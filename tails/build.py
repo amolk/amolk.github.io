@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Build Dispatches from the Tails from the released stories in tails/stories into public/tails/.
+"""Build Dispatches from the Tails from the released stories in tails/stories into public/singularity/dispatches-from-the-tails/.
 Usage: python3 tails/build.py"""
 import json,glob,re,html,os,math
 ROOT=os.path.dirname(os.path.abspath(__file__))
-OUT=os.path.join(os.path.dirname(ROOT),'public','tails')
+OUT=os.path.join(os.path.dirname(ROOT),'public','singularity','dispatches-from-the-tails')
 os.makedirs(OUT,exist_ok=True)
 CFG=json.load(open(os.path.join(ROOT,'config.json')))
 VIS=json.load(open(os.path.join(ROOT,'data','visuals.json'))) if os.path.exists(os.path.join(ROOT,'data','visuals.json')) else {}

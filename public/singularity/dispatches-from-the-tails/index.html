@@ -2,19 +2,19 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dispatches from the Tails</title>
 <meta name="description" content="Newspaper dispatches from the outer edges of the AI singularity.">
-<link rel="canonical" href="https://amolkelkar.me/tails/">
+<link rel="canonical" href="https://amolkelkar.me/singularity/dispatches-from-the-tails/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Dispatches from the Tails">
 <meta property="og:title" content="Dispatches from the Tails">
 <meta property="og:description" content="Newspaper dispatches from the outer edges of the AI singularity.">
-<meta property="og:url" content="https://amolkelkar.me/tails/">
+<meta property="og:url" content="https://amolkelkar.me/singularity/dispatches-from-the-tails/">
 <meta property="og:image" content="">
 <meta property="og:image:width" content="1400"><meta property="og:image:height" content="933">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Dispatches from the Tails">
 <meta name="twitter:description" content="Newspaper dispatches from the outer edges of the AI singularity.">
 <meta name="twitter:image" content="">
-<link rel="alternate" type="application/rss+xml" title="Dispatches from the Tails" href="https://amolkelkar.me/tails/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Dispatches from the Tails" href="https://amolkelkar.me/singularity/dispatches-from-the-tails/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,800;1,6..72,400;1,6..72,600&family=Archivo+Narrow:wght@500;700&family=Archivo:wght@800;900&family=Bodoni+Moda:ital,opsz,wght@1,6..96,700&family=Oswald:wght@600&family=UnifrakturCook:wght@700&family=DM+Serif+Display&display=swap" rel="stylesheet">
 <style>
@@ -216,7 +216,7 @@ const pins=S.concat(UPC).map(s=>{const v=vk(s.valence),p=pos(yf(s.report_date)),
 const yr=document.getElementById('yr'),yn=document.getElementById('yrnote');
 const YMAX=Math.max(2026,...S.concat(UPC).map(s=>+s.report_date.slice(0,4)));
 function sweep(t){cur.style.left=t*100+'%';const y=inv(Math.max(t,.0001));yr.textContent=Math.min(Math.floor(y),YMAX);pins.forEach(o=>o.b.classList.toggle('on',o.p<=t+.003));
- yn.textContent=!S.length?`The first dispatch opens ${lg(pub(1))}`:`${S.length} of ${S.length+UPC.length} dispatches published so far`}
+ yn.textContent=!S.length?`The first dispatch opens ${lg(pub(1))}`:`${S.length} dispatch${S.length==1?"":"es"} published so far`}
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(reduce)sweep(1);else{const st=performance.now();const f=now=>{const t=Math.min(1,(now-st)/3200);sweep(1-Math.pow(1-t,2.2));if(t<1)requestAnimationFrame(f);else sweep(1)};requestAnimationFrame(f)}
 let drag=false;const scrub=e=>{const r=tl.getBoundingClientRect();sweep(Math.max(0,Math.min(1,(e.clientX-r.left)/r.width)))};
