@@ -88,7 +88,11 @@ export default async function () {
     }
     for (const [field, label, icon] of linkFields) {
       if (project[field])
-        project.links.push({ href: project[field], label, icon });
+        project.links.push({
+          href: project[field],
+          label: project[field.replace(/_url$/, "_label")] ?? label,
+          icon,
+        });
     }
     all.push(project);
   }
