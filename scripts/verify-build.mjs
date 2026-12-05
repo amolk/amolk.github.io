@@ -25,6 +25,8 @@ assert.deepEqual(
   walk("out")
     .filter((f) => f.endsWith(".html"))
     .map((f) => f.slice(4))
+    // Dispatches from the Tails is a standalone static site copied from public/tails/.
+    .filter((f) => !f.startsWith("tails/"))
     .sort(),
   expected.sort(),
   "Generated routes",
