@@ -19,6 +19,8 @@
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/home.js" defer></script>
 {% if not home %}<script src="/assets/site.js" defer></script><script src="/assets/portfolio.js" defer></script>{% endif %}
+{% if site.gaId %}<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.gaId }}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ site.gaId }}');</script>{% endif %}
 </head>
 <body class="home-page{% if not home %} portfolio-page{% endif %}">
 <a class="home-skip" href="#main-content">Skip to content</a>{% include "home-nav.njk" %}
