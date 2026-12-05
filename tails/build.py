@@ -66,6 +66,7 @@ for p in sorted(glob.glob(os.path.join(ROOT,'stories','*.md'))):
     s['caption']=v.get('caption',''); s['chart']=v.get('chart'); s['speed']=v.get('speed',0); s['outcome']=v.get('outcome',0)
     try: s['rar']=int(s['odds'].split()[-1].replace(',',''))
     except: s['rar']=10
+    for k in ('tail','odds','source'): s.pop(k,None)
     s['img']=os.path.exists(os.path.join(OUT,'images',s['id']+'.jpg'))
     stories.append(s)
 stories.sort(key=lambda s:s['tale'])

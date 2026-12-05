@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dispatches from the Tails</title>
-<meta name="description" content="We are living through the AI singularity. AI is improving at an exponential pace, and in one field after another people are falling behind it. Nobody can say how this plays out. These are stories exploring the fringes of possibility: newspaper dispatches from futures six months to twenty years ahead. They are not the most likely futures. They come from the edges, good surprises, bad turns and strange sideways outcomes, so that together they show how wide the range really is.">
+<meta name="description" content="Newspaper dispatches from the outer edges of the AI singularity.">
 <link rel="canonical" href="https://amolkelkar.me/tails/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Dispatches from the Tails">
 <meta property="og:title" content="Dispatches from the Tails">
-<meta property="og:description" content="We are living through the AI singularity. AI is improving at an exponential pace, and in one field after another people are falling behind it. Nobody can say how this plays out. These are stories exploring the fringes of possibility: newspaper dispatches from futures six months to twenty years ahead. They are not the most likely futures. They come from the edges, good surprises, bad turns and strange sideways outcomes, so that together they show how wide the range really is.">
+<meta property="og:description" content="Newspaper dispatches from the outer edges of the AI singularity.">
 <meta property="og:url" content="https://amolkelkar.me/tails/">
 <meta property="og:image" content="">
 <meta property="og:image:width" content="1400"><meta property="og:image:height" content="933">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Dispatches from the Tails">
-<meta name="twitter:description" content="We are living through the AI singularity. AI is improving at an exponential pace, and in one field after another people are falling behind it. Nobody can say how this plays out. These are stories exploring the fringes of possibility: newspaper dispatches from futures six months to twenty years ahead. They are not the most likely futures. They come from the edges, good surprises, bad turns and strange sideways outcomes, so that together they show how wide the range really is.">
+<meta name="twitter:description" content="Newspaper dispatches from the outer edges of the AI singularity.">
 <meta name="twitter:image" content="">
 <link rel="alternate" type="application/rss+xml" title="Dispatches from the Tails" href="https://amolkelkar.me/tails/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -154,26 +154,14 @@ details.floor summary{cursor:pointer;font:800 26px/1.2 Newsreader,serif;min-heig
 </style></head><body>
 <div id="home">
 <section class="hero band"><div class="wrap">
- <div class="lab">Dispatches from the outer edges of the AI singularity · a new one every day from 8 December 2026</div>
+ <div class="lab">Dispatches from the outer edges of the AI singularity</div>
  <h1>Dispatches from the Tails</h1>
- <p class="lede">We are living through the AI singularity. AI is improving at an exponential pace, and in one field after another people are falling behind it. Nobody can say how this plays out. These are stories exploring the fringes of possibility: newspaper dispatches from futures six months to twenty years ahead. They are not the most likely futures. They come from the edges, good surprises, bad turns and strange sideways outcomes, so that together they show how wide the range really is.</p>
  <div class="clock"><b id="yr">2026</b><span id="yrnote">Today: Friday, 4 December 2026</span></div>
- <div class="tl" id="tl" aria-label="Timeline of dispatches"><span class="side" style="top:4%">Good surprises above</span><span class="side" style="bottom:28px">Bad turns below</span><div class="axis"></div><div class="cursor" id="cur"></div><div class="tip" id="tip"></div></div>
- <div class="key lab"><span class="good"><i></i>Good surprise</span><span class="weird"><i></i>Weird, sideways</span><span class="mixed"><i></i>Mixed</span><span class="bad"><i></i>Bad turn</span></div>
-</div></section>
-<section class="band spread"><div class="wrap">
- <h2>Where the dispatches sit</h2>
- <p class="lab" style="max-width:70ch">Across: how fast AI advanced in that world. Up: how ordinary people fared by the report date. Bigger dot means a rarer future. The hatched cells are roughly where the median forecast lives; the point of this set is everything around them.</p>
- <div class="scroll" style="overflow-x:auto"><div class="sg" id="sg"></div></div>
+ <div class="tl" id="tl" aria-label="Timeline of dispatches"><div class="axis"></div><div class="cursor" id="cur"></div><div class="tip" id="tip"></div></div>
 </div></section>
 <section class="band"><div class="wrap">
  <div class="bar" id="bar"></div>
  <div class="stand" id="stand"></div>
- <section class="about">
-  <div><h2>What this is</h2><p>Each dispatch is a newspaper story from a future that is unlikely on its own. Together they cover the spread of what could happen, from six months to twenty years ahead: good surprises, bad turns, and futures that go sideways in ways nobody planned for.</p><p>The odds on each story are a rough estimate of how likely that future is. Most sit at somewhere between 1 in 10 and 1 in 60.</p></div>
-  <div><h2>A record to check later</h2><p>Every dispatch carries two dates: the date on the newspaper, and the day it was published here. The second one doesn't change. As the real future arrives, we can come back and see what these stories got right and what they got wrong.</p></div>
-  <div><h2>How to read one</h2><p>Each one ends with the steps that led there, the numbers that matter, and a short note on what people in 2026 got wrong. Use the arrow keys or swipe to move between dispatches, in the order they were released.</p></div>
- </section>
  <p class="fine">Everything here is fiction set in the future. All people, publications and quotations are invented. Real companies, institutions and countries appear only as plausible actors, and no real person is quoted.</p>
 </div></section>
 </div>
@@ -207,7 +195,7 @@ const BASE={good:-58,mixed:-24,weird:26,bad:62},DIR={good:-1,mixed:-1,weird:1,ba
 const pins=S.map(s=>{const v=vk(s.valence),p=pos(yf(s.report_date)),k=v+Math.round(p*12);used[k]=(used[k]||0)+1;const off=(BASE[v]+DIR[v]*(used[k]-1)*28)*fz;
  const st=document.createElement('div');st.className='stem';st.style.left=p*100+'%';st.style.top=`calc(50% + ${Math.min(0,off)}px)`;st.style.height=Math.abs(off)+'px';tl.appendChild(st);
  const b=document.createElement('button');b.className='pin '+v;b.style.left=p*100+'%';b.style.top=`calc(50% + ${off}px)`;b.setAttribute('aria-label',SHORT[s.id]||s.headline);
- const showTip=()=>{tip.className='tip show '+v;tip.innerHTML=`<small>${esc(s.dateline.split(',')[0])} · ${esc(ld(s.report_date).toLocaleDateString('en-GB',{month:'short',year:'numeric'}))} · ${esc(s.odds)}</small>${esc(s.headline)}`;const r=tl.getBoundingClientRect(),w=tip.offsetWidth;tip.style.left=Math.max(0,Math.min(r.width-w,p*r.width-w/2))+'px';tip.style.top=(off<0?`calc(50% + ${off+22}px)`:`calc(50% + ${off-22-tip.offsetHeight}px)`)};
+ const showTip=()=>{tip.className='tip show '+v;tip.innerHTML=`<small>${esc(s.dateline.split(',')[0])} · ${esc(ld(s.report_date).toLocaleDateString('en-GB',{month:'short',year:'numeric'}))}</small>${esc(s.headline)}`;const r=tl.getBoundingClientRect(),w=tip.offsetWidth;tip.style.left=Math.max(0,Math.min(r.width-w,p*r.width-w/2))+'px';tip.style.top=(off<0?`calc(50% + ${off+22}px)`:`calc(50% + ${off-22-tip.offsetHeight}px)`)};
  b.onmouseenter=showTip;b.onfocus=showTip;b.onmouseleave=b.onblur=()=>tip.className='tip';b.onclick=()=>location.hash=s.id;tl.appendChild(b);return{b,p}});
 const yr=document.getElementById('yr'),yn=document.getElementById('yrnote');
 const YMAX=S.length?Math.max(...S.map(s=>+s.report_date.slice(0,4))):2026;
@@ -219,19 +207,13 @@ let drag=false;const scrub=e=>{const r=tl.getBoundingClientRect();sweep(Math.max
 tl.addEventListener('pointermove',e=>{if(e.pointerType=='mouse'&&!e.target.classList.contains('pin'))scrub(e)});tl.addEventListener('pointerleave',()=>sweep(1));
 /* newsstand */
 let fh=null,fv=null;
-function bar(){document.getElementById('bar').innerHTML=HZ.map(([l,i])=>`<button class="chipb" data-h="${i}" aria-pressed="${fh===i}">${esc(l)}</button>`).join('')+VK.map(v=>`<button class="chipb ${v}" data-v="${v}" aria-pressed="${fv===v}"><i></i>${v[0].toUpperCase()+v.slice(1)}</button>`).join('')+`<button class="chipb" id="rnd">Surprise me</button>`}
+function bar(){document.getElementById('bar').innerHTML=HZ.map(([l,i])=>`<button class="chipb" data-h="${i}" aria-pressed="${fh===i}">${esc(l)}</button>`).join('')+`<button class="chipb" id="rnd">Surprise me</button>`}
 function stand(){const L=S.filter(s=>(fh===null||hz(s.report_date)==fh)&&(fv===null||vk(s.valence)==fv)).slice().reverse();const last=S.length?S[S.length-1].tale:0;
  const sealed=(fh===null&&fv===null&&last<M.total)?`<div class="front sealed"><span class="lab">Dispatch ${last+1}</span><h3>Opens ${esc(lg(pub(last+1)))}</h3><p>A new dispatch from the tails every day.</p></div>`:'';
- document.getElementById('stand').innerHTML=sealed+(L.length?L.map(s=>{const v=vk(s.valence);return`<a class="front ${v}${s.tale==last?' new':''}" href="#${esc(s.id)}"><span class="no">Dispatch ${esc(s.tale)}${s.tale==last?' · new':''}</span><div class="mh f-${FACE[s.id]||'news'}">${esc(s.outlet)}</div><div class="dl lab"><span>${esc(ld(s.report_date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}))}</span><span>${esc(s.dateline.split(',')[0])}</span></div>${s.img?`<img class="pic" loading="lazy" alt="" onerror="this.remove()" src="${M.base}images/${esc(s.id)}.jpg">`:''}<h3>${esc(s.headline)}</h3><p class="dk">${esc(s.dek)}</p><p class="ex">${esc(s.excerpt)}</p><div class="foot"><span class="tag">${esc(v)} · ${esc(s.odds)}</span><span class="read">${read[s.id]?'Read ✓':esc(s.mins)+' min read'}</span></div></a>`}).join(''):'<p class="empty">No dispatches match. Clear a filter.</p>')}
+ document.getElementById('stand').innerHTML=sealed+(L.length?L.map(s=>{const v=vk(s.valence);return`<a class="front ${v}${s.tale==last?' new':''}" href="#${esc(s.id)}"><span class="no">Dispatch ${esc(s.tale)}${s.tale==last?' · new':''}</span><div class="mh f-${FACE[s.id]||'news'}">${esc(s.outlet)}</div><div class="dl lab"><span>${esc(ld(s.report_date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}))}</span><span>${esc(s.dateline.split(',')[0])}</span></div>${s.img?`<img class="pic" loading="lazy" alt="" onerror="this.remove()" src="${M.base}images/${esc(s.id)}.jpg">`:''}<h3>${esc(s.headline)}</h3><p class="dk">${esc(s.dek)}</p><p class="ex">${esc(s.excerpt)}</p><div class="foot"><span class="tag">${esc(s.dateline.split(",")[0])}</span><span class="read">${read[s.id]?'Read ✓':esc(s.mins)+' min read'}</span></div></a>`}).join(''):'<p class="empty">No dispatches match. Clear a filter.</p>')}
 document.getElementById('bar').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id=='rnd'){const u=S.filter(s=>!read[s.id]),p=(u.length?u:S);location.hash=p[Math.floor(Math.random()*p.length)].id;return}
  if('h' in b.dataset){const h=b.dataset.h=='null'?null:+b.dataset.h;fh=fh===h?null:h}if(b.dataset.v)fv=fv===b.dataset.v?null:b.dataset.v;bar();stand()});
 bar();stand();
-/* spread grid */
-const SP=[-2,-1,0,1,2],OC=[2,1,0,-1,-2],SPL={'-2':'Stalled','-1':'Slowing','0':'Steady','1':'Fast','2':'Explosive'},OCL={'2':'Good','1':'Better','0':'Even','-1':'Worse','-2':'Bad'};
-let g='<div class="ax"></div>'+SP.map(x=>`<div class="ax">${SPL[x]}</div>`).join('');
-OC.forEach(o=>{g+=`<div class="ax">${OCL[o]}</div>`;SP.forEach(x=>{const c=S.filter(s=>Math.round(+s.speed)==x&&Math.max(-2,Math.min(2,Math.sign(+s.outcome)*Math.round(Math.abs(+s.outcome))))==o);
- g+=`<div class="${o==0&&(x==0||x==1)?'mid':''}">${c.map(s=>{const z=Math.round(9+7*Math.log10(Math.max(5,s.rar)/5));return`<a class="sc ${vk(s.valence)}" href="#${esc(s.id)}"><i style="width:${z}px;height:${z}px"></i>${esc(SHORT[s.id]||s.headline)}</a>`}).join('')}</div>`})});
-document.getElementById('sg').innerHTML=g;
 /* charts */
 const nf=v=>{const a=Math.abs(v);return a>=1e9?+(v/1e9).toFixed(1)+'B':a>=1e6?+(v/1e6).toFixed(1)+'M':a>=1e4?+(v/1e3).toFixed(0)+'k':a>=100?Math.round(v).toLocaleString('en-US'):+v.toFixed(a<1?2:1)+''};
 const nice=(lo,hi,n)=>{const r=hi-lo||1,st=Math.pow(10,Math.floor(Math.log10(r/n))),m=[1,2,2.5,5,10].find(k=>r/(st*k)<=n)*st;return[Math.floor(lo/m)*m,Math.ceil(hi/m)*m,m]};
@@ -258,12 +240,12 @@ function open_(){const id=decodeURIComponent(location.hash.slice(1));idx=S.findI
  const s=S[idx],v=vk(s.valence),nx=S[idx+1];document.body.classList.add('reading');document.body.className='reading '+v;
  const ps=s.body.split('</p>'),n=ps.length;if(s.pull)ps.splice(Math.max(3,Math.floor(n*.62)),0,`<blockquote class="pq">"${esc(s.pull)}"</blockquote>`);if(s.chart)ps.splice(Math.max(2,Math.floor(n*.32)),0,'<figure class="gfx" id="gfx"></figure>');const body=ps.join('</p>');
  art.innerHTML=`<div class="omh f-${FACE[s.id]||'news'}">${esc(s.outlet)}</div><div class="oline lab"><span>${esc(long(s.report_date))}</span><span>${esc(ago(s.report_date,s.published))}</span><span>${esc(s.section)}</span></div>
- <div class="rgrid"><article><div class="rh"><div class="stamp"><b>Dispatch ${esc(s.tale)}</b><span>Published ${esc(long(s.published))}</span></div><br><span class="tag">${esc(v)} · tail odds ${esc(s.odds)}</span><h1>${esc(s.headline)}</h1><p class="dek">${esc(s.dek)}</p><div class="by lab"><span>By ${esc(s.byline)}</span><span>${esc(s.dateline)}</span><span>${esc(s.mins)} min read</span></div></div>
+ <div class="rgrid"><article><div class="rh"><div class="stamp"><b>Dispatch ${esc(s.tale)}</b><span>Published ${esc(long(s.published))}</span></div><h1>${esc(s.headline)}</h1><p class="dek">${esc(s.dek)}</p><div class="by lab"><span>By ${esc(s.byline)}</span><span>${esc(s.dateline)}</span><span>${esc(s.mins)} min read</span></div></div>
  ${s.img?`<figure class="lead"><img onerror="this.parentNode.remove()" alt="${esc(s.caption)}" src="${M.base}images/${esc(s.id)}.jpg"><figcaption class="lab">${esc(s.caption)}</figcaption></figure>`:''}<div class="body">${body}</div>
  ${s.numsL?`<section class="nums"><h4>By the numbers</h4><div class="tiles">${s.numsL.map(n=>`<div class="tile"><b>${esc(n.n)}</b><span>${esc(n.t)}</span></div>`).join('')}</div></section>`:''}
  ${s.wrongT?`<section class="wrong"><h4>What 2026 got wrong</h4><p>${esc(s.wrongT)}</p></section>`:''}
  ${nx?`<a class="nextc ${vk(nx.valence)}" href="#${esc(nx.id)}"><span class="lab">Next · Dispatch ${esc(nx.tale)} · ${esc(nx.outlet)} · ${esc(long(nx.report_date))}</span><h3>${esc(nx.headline)}</h3><span class="lab">${esc(nx.dek)}</span></a>`:(s.tale<M.total?`<div class="nextc sealed mixed"><span class="lab">Dispatch ${s.tale+1}</span><h3>The next dispatch opens ${esc(lg(pub(s.tale+1)))}</h3></div>`:'')}</article>
- <aside class="rail"><div class="meta"><h4 style="font:700 14px 'Archivo Narrow',sans-serif;margin:0 0 6px">The tail</h4>${esc(s.tail)}</div>${s.howL?`<h4>How we got here</h4><ol class="tline">${s.howL.map(h=>`<li><b>${esc(h.d)}</b>${esc(h.t)}</li>`).join('')}</ol>`:''}</aside></div>`;
+ <aside class="rail">${s.howL?`<h4>How we got here</h4><ol class="tline">${s.howL.map(h=>`<li><b>${esc(h.d)}</b>${esc(h.t)}</li>`).join('')}</ol>`:''}</aside></div>`;
  document.getElementById('tt').textContent=s.outlet+' · '+s.headline;
  document.getElementById('prev').disabled=idx==0;document.getElementById('next').disabled=idx==S.length-1;
  document.title=s.headline+' · Dispatches from the Tails';window.scrollTo(0,0);if(s.chart)chart(document.getElementById('gfx'),s.chart);read[s.id]=1;saveRead();lights();progress()}
