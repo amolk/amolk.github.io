@@ -1,6 +1,6 @@
 # Dispatches from the Tails
 
-One newspaper story a day from the edges of the future, 8 December 2026 to 5 January 2027.
+One newspaper story a day from the edges of the future, 5 December 2026 to 2 January 2027.
 Served at https://amolkelkar.me/singularity/dispatches-from-the-tails/ (one page per tale at `/singularity/dispatches-from-the-tails/<slug>/`, RSS at `/singularity/dispatches-from-the-tails/feed.xml`).
 
 - `stories/` holds only the tales released so far. Each carries `tale` (its number) and `published` (the real date it went out), which the page shows as a permanent record.
