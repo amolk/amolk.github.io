@@ -141,7 +141,7 @@ details.floor summary{cursor:pointer;font:800 26px/1.2 Newsreader,serif;min-heig
 </style></head><body>
 <div id="home">
 <section class="hero band"><div class="wrap">
- <div class="lab">Fiction from the edges of the future · one new tale a day, {{RANGE}}</div>
+ <div class="lab">Fiction from the edges of the future · {{RANGE}}</div>
  <h1>Dispatches from the Tails</h1>
  <p class="lede">{{INTRO}}</p>
  <div class="clock"><b id="yr">2026</b><span id="yrnote">Today: Friday, 4 December 2026</span></div>
@@ -149,7 +149,7 @@ details.floor summary{cursor:pointer;font:800 26px/1.2 Newsreader,serif;min-heig
  <div class="key lab"><span class="good"><i></i>Good surprise</span><span class="weird"><i></i>Weird, sideways</span><span class="mixed"><i></i>Mixed</span><span class="bad"><i></i>Bad turn</span></div>
 </div></section>
 <section class="band spread"><div class="wrap">
- <h2>Where the tales sit</h2>
+ <h2>Where the dispatches sit</h2>
  <p class="lab" style="max-width:70ch">Across: how fast AI advanced in that world. Up: how ordinary people fared by the report date. Bigger dot means a rarer future. The hatched cells are roughly where the median forecast lives; the point of this set is everything around them.</p>
  <div class="scroll" style="overflow-x:auto"><div class="sg" id="sg"></div></div>
 </div></section>
@@ -157,15 +157,15 @@ details.floor summary{cursor:pointer;font:800 26px/1.2 Newsreader,serif;min-heig
  <div class="bar" id="bar"></div>
  <div class="stand" id="stand"></div>
  <section class="about">
-  <div><h2>What this is</h2><p>Each tale is a newspaper story from a future that is unlikely on its own. Together they cover the spread of what could happen, from six months to twenty years ahead: good surprises, bad turns, and futures that go sideways in ways nobody planned for.</p><p>The odds on each story are a rough estimate of how likely that future is. Most sit at somewhere between 1 in 10 and 1 in 60.</p></div>
-  <div><h2>A record to check later</h2><p>Every tale carries two dates: the date on the newspaper, and the day it was published here. The second one doesn't change. As the real future arrives, we can come back and see what these stories got right and what they got wrong.</p></div>
-  <div><h2>How to read one</h2><p>Each story ends with the steps that led there, the numbers that matter, and a short note on what people in 2026 got wrong. Use the arrow keys or swipe to move between tales, in the order they were released.</p></div>
+  <div><h2>What this is</h2><p>Each dispatch is a newspaper story from a future that is unlikely on its own. Together they cover the spread of what could happen, from six months to twenty years ahead: good surprises, bad turns, and futures that go sideways in ways nobody planned for.</p><p>The odds on each story are a rough estimate of how likely that future is. Most sit at somewhere between 1 in 10 and 1 in 60.</p></div>
+  <div><h2>A record to check later</h2><p>Every dispatch carries two dates: the date on the newspaper, and the day it was published here. The second one doesn't change. As the real future arrives, we can come back and see what these stories got right and what they got wrong.</p></div>
+  <div><h2>How to read one</h2><p>Each one ends with the steps that led there, the numbers that matter, and a short note on what people in 2026 got wrong. Use the arrow keys or swipe to move between dispatches, in the order they were released.</p></div>
  </section>
  <p class="fine">Everything here is fiction set in the future. All people, publications and quotations are invented. Real companies, institutions and countries appear only as plausible actors, and no real person is quoted.</p>
 </div></section>
 </div>
 <div id="reader">
- <div class="top"><div class="in"><button class="btn" id="back">All tales</button><span class="t lab" id="tt"></span><button class="btn" id="prev" aria-label="Previous tale">←</button><button class="btn" id="next" aria-label="Next tale">→</button></div><div class="prog" id="prog"></div></div>
+ <div class="top"><div class="in"><button class="btn" id="back">All dispatches</button><span class="t lab" id="tt"></span><button class="btn" id="prev" aria-label="Previous tale">←</button><button class="btn" id="next" aria-label="Next tale">→</button></div><div class="prog" id="prog"></div></div>
  <div class="band"><div class="wrap" id="art"></div></div>
 </div>
 <script>
@@ -199,7 +199,7 @@ const pins=S.map(s=>{const v=vk(s.valence),p=pos(yf(s.report_date)),k=v+Math.rou
 const yr=document.getElementById('yr'),yn=document.getElementById('yrnote');
 const YMAX=S.length?Math.max(...S.map(s=>+s.report_date.slice(0,4))):2026;
 function sweep(t){cur.style.left=t*100+'%';const y=inv(Math.max(t,.0001));yr.textContent=Math.min(Math.floor(y),YMAX);pins.forEach(o=>o.b.classList.toggle('on',o.p<=t+.003));
- const n=pins.filter(o=>o.p<=t+.003).length;yn.textContent=!S.length?`The first tale opens ${lg(pub(1))}`:t<.01?'From December 2026':`${n} of ${M.total} tales published so far`}
+ const n=pins.filter(o=>o.p<=t+.003).length;yn.textContent=!S.length?`The first dispatch opens ${lg(pub(1))}`:t<.01?'From December 2026':`${n} of ${S.length} dispatches published so far`}
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(reduce)sweep(1);else{const st=performance.now();const f=now=>{const t=Math.min(1,(now-st)/3200);sweep(1-Math.pow(1-t,2.2));if(t<1)requestAnimationFrame(f);else sweep(1)};requestAnimationFrame(f)}
 let drag=false;const scrub=e=>{const r=tl.getBoundingClientRect();sweep(Math.max(0,Math.min(1,(e.clientX-r.left)/r.width)))};
@@ -208,8 +208,8 @@ tl.addEventListener('pointermove',e=>{if(e.pointerType=='mouse'&&!e.target.class
 let fh=null,fv=null;
 function bar(){document.getElementById('bar').innerHTML=HZ.map(([l,i])=>`<button class="chipb" data-h="${i}" aria-pressed="${fh===i}">${esc(l)}</button>`).join('')+VK.map(v=>`<button class="chipb ${v}" data-v="${v}" aria-pressed="${fv===v}"><i></i>${v[0].toUpperCase()+v.slice(1)}</button>`).join('')+`<button class="chipb" id="rnd">Surprise me</button>`}
 function stand(){const L=S.filter(s=>(fh===null||hz(s.report_date)==fh)&&(fv===null||vk(s.valence)==fv)).slice().reverse();const last=S.length?S[S.length-1].tale:0;
- const sealed=(fh===null&&fv===null&&last<M.total)?`<div class="front sealed"><span class="lab">Tale ${last+1} of ${M.total}</span><h3>Opens ${esc(lg(pub(last+1)))}</h3><p>One new tale from the tails, every day until ${esc(lg(pub(M.total)))}.</p></div>`:'';
- document.getElementById('stand').innerHTML=sealed+(L.length?L.map(s=>{const v=vk(s.valence);return`<a class="front ${v}${s.tale==last?' new':''}" href="#${esc(s.id)}"><span class="no">Tale ${esc(s.tale)}${s.tale==last?' · new':''}</span><div class="mh f-${FACE[s.id]||'news'}">${esc(s.outlet)}</div><div class="dl lab"><span>${esc(ld(s.report_date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}))}</span><span>${esc(s.dateline.split(',')[0])}</span></div>${s.img?`<img class="pic" loading="lazy" alt="" onerror="this.remove()" src="${M.base}images/${esc(s.id)}.jpg">`:''}<h3>${esc(s.headline)}</h3><p class="dk">${esc(s.dek)}</p><p class="ex">${esc(s.excerpt)}</p><div class="foot"><span class="tag">${esc(v)} · ${esc(s.odds)}</span><span class="read">${read[s.id]?'Read ✓':esc(s.mins)+' min read'}</span></div></a>`}).join(''):'<p class="empty">No tales match. Clear a filter.</p>')}
+ const sealed=(fh===null&&fv===null&&last<M.total)?`<div class="front sealed"><span class="lab">Dispatch ${last+1}</span><h3>Opens ${esc(lg(pub(last+1)))}</h3><p>A new dispatch from the tails every day.</p></div>`:'';
+ document.getElementById('stand').innerHTML=sealed+(L.length?L.map(s=>{const v=vk(s.valence);return`<a class="front ${v}${s.tale==last?' new':''}" href="#${esc(s.id)}"><span class="no">Dispatch ${esc(s.tale)}${s.tale==last?' · new':''}</span><div class="mh f-${FACE[s.id]||'news'}">${esc(s.outlet)}</div><div class="dl lab"><span>${esc(ld(s.report_date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}))}</span><span>${esc(s.dateline.split(',')[0])}</span></div>${s.img?`<img class="pic" loading="lazy" alt="" onerror="this.remove()" src="${M.base}images/${esc(s.id)}.jpg">`:''}<h3>${esc(s.headline)}</h3><p class="dk">${esc(s.dek)}</p><p class="ex">${esc(s.excerpt)}</p><div class="foot"><span class="tag">${esc(v)} · ${esc(s.odds)}</span><span class="read">${read[s.id]?'Read ✓':esc(s.mins)+' min read'}</span></div></a>`}).join(''):'<p class="empty">No dispatches match. Clear a filter.</p>')}
 document.getElementById('bar').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id=='rnd'){const u=S.filter(s=>!read[s.id]),p=(u.length?u:S);location.hash=p[Math.floor(Math.random()*p.length)].id;return}
  if('h' in b.dataset){const h=b.dataset.h=='null'?null:+b.dataset.h;fh=fh===h?null:h}if(b.dataset.v)fv=fv===b.dataset.v?null:b.dataset.v;bar();stand()});
 bar();stand();
@@ -245,11 +245,11 @@ function open_(){const id=decodeURIComponent(location.hash.slice(1));idx=S.findI
  const s=S[idx],v=vk(s.valence),nx=S[idx+1];document.body.classList.add('reading');document.body.className='reading '+v;
  const ps=s.body.split('</p>'),n=ps.length;if(s.pull)ps.splice(Math.max(3,Math.floor(n*.62)),0,`<blockquote class="pq">"${esc(s.pull)}"</blockquote>`);if(s.chart)ps.splice(Math.max(2,Math.floor(n*.32)),0,'<figure class="gfx" id="gfx"></figure>');const body=ps.join('</p>');
  art.innerHTML=`<div class="omh f-${FACE[s.id]||'news'}">${esc(s.outlet)}</div><div class="oline lab"><span>${esc(long(s.report_date))}</span><span>${esc(ago(s.report_date,s.published))}</span><span>${esc(s.section)}</span></div>
- <div class="rgrid"><article><div class="rh"><div class="stamp"><b>Tale ${esc(s.tale)} of ${esc(M.total)}</b><span>Published ${esc(long(s.published))}</span></div><br><span class="tag">${esc(v)} · tail odds ${esc(s.odds)}</span><h1>${esc(s.headline)}</h1><p class="dek">${esc(s.dek)}</p><div class="by lab"><span>By ${esc(s.byline)}</span><span>${esc(s.dateline)}</span><span>${esc(s.mins)} min read</span></div></div>
+ <div class="rgrid"><article><div class="rh"><div class="stamp"><b>Dispatch ${esc(s.tale)}</b><span>Published ${esc(long(s.published))}</span></div><br><span class="tag">${esc(v)} · tail odds ${esc(s.odds)}</span><h1>${esc(s.headline)}</h1><p class="dek">${esc(s.dek)}</p><div class="by lab"><span>By ${esc(s.byline)}</span><span>${esc(s.dateline)}</span><span>${esc(s.mins)} min read</span></div></div>
  ${s.img?`<figure class="lead"><img onerror="this.parentNode.remove()" alt="${esc(s.caption)}" src="${M.base}images/${esc(s.id)}.jpg"><figcaption class="lab">${esc(s.caption)}</figcaption></figure>`:''}<div class="body">${body}</div>
  ${s.numsL?`<section class="nums"><h4>By the numbers</h4><div class="tiles">${s.numsL.map(n=>`<div class="tile"><b>${esc(n.n)}</b><span>${esc(n.t)}</span></div>`).join('')}</div></section>`:''}
  ${s.wrongT?`<section class="wrong"><h4>What 2026 got wrong</h4><p>${esc(s.wrongT)}</p></section>`:''}
- ${nx?`<a class="nextc ${vk(nx.valence)}" href="#${esc(nx.id)}"><span class="lab">Next · Tale ${esc(nx.tale)} · ${esc(nx.outlet)} · ${esc(long(nx.report_date))}</span><h3>${esc(nx.headline)}</h3><span class="lab">${esc(nx.dek)}</span></a>`:(s.tale<M.total?`<div class="nextc sealed mixed"><span class="lab">Tale ${s.tale+1} of ${M.total}</span><h3>The next tale opens ${esc(lg(pub(s.tale+1)))}</h3></div>`:'')}</article>
+ ${nx?`<a class="nextc ${vk(nx.valence)}" href="#${esc(nx.id)}"><span class="lab">Next · Dispatch ${esc(nx.tale)} · ${esc(nx.outlet)} · ${esc(long(nx.report_date))}</span><h3>${esc(nx.headline)}</h3><span class="lab">${esc(nx.dek)}</span></a>`:(s.tale<M.total?`<div class="nextc sealed mixed"><span class="lab">Dispatch ${s.tale+1}</span><h3>The next dispatch opens ${esc(lg(pub(s.tale+1)))}</h3></div>`:'')}</article>
  <aside class="rail"><div class="meta"><h4 style="font:700 14px 'Archivo Narrow',sans-serif;margin:0 0 6px">The tail</h4>${esc(s.tail)}</div>${s.howL?`<h4>How we got here</h4><ol class="tline">${s.howL.map(h=>`<li><b>${esc(h.d)}</b>${esc(h.t)}</li>`).join('')}</ol>`:''}</aside></div>`;
  document.getElementById('tt').textContent=s.outlet+' · '+s.headline;
  document.getElementById('prev').disabled=idx==0;document.getElementById('next').disabled=idx==S.length-1;

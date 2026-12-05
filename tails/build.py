@@ -77,7 +77,7 @@ def page(story,base):
     data=json.dumps({'stories':stories,'meta':meta},ensure_ascii=False).replace('</','<\\/')
     if story:
         title=f"{story['headline']} · Dispatches from the Tails"
-        desc=f"Tale {story['tale']} of {CFG['total']}. {story['outlet']}, {story['report_date'][:4]}. {story['dek']}"
+        desc=f"Dispatch {story['tale']}. {story['outlet']}, {story['report_date'][:4]}. {story['dek']}"
         img=URL+'images/'+story['id']+'.jpg'; url=URL+story['id']+'/'
     else:
         title='Dispatches from the Tails'; desc=CFG['intro']
@@ -98,6 +98,6 @@ for s in stories:
 # RSS
 from email.utils import format_datetime
 import datetime
-items=''.join(f"<item><title>{esc('Tale '+str(s['tale'])+': '+s['headline'])}</title><link>{URL}{s['id']}/</link><guid>{URL}{s['id']}/</guid><pubDate>{format_datetime(datetime.datetime.fromisoformat(s['published']+'T07:00:00-08:00'))}</pubDate><description>{esc(s['dek'])}</description></item>" for s in reversed(stories))
+items=''.join(f"<item><title>{esc('Dispatch '+str(s['tale'])+': '+s['headline'])}</title><link>{URL}{s['id']}/</link><guid>{URL}{s['id']}/</guid><pubDate>{format_datetime(datetime.datetime.fromisoformat(s['published']+'T07:00:00-08:00'))}</pubDate><description>{esc(s['dek'])}</description></item>" for s in reversed(stories))
 open(os.path.join(OUT,'feed.xml'),'w',encoding='utf-8').write(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Dispatches from the Tails</title><link>{URL}</link><description>{esc(CFG["intro"])}</description>{items}</channel></rss>')
 print(len(stories),'tales built')
