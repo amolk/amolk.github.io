@@ -70,11 +70,13 @@ for p in sorted(glob.glob(os.path.join(ROOT,'stories','*.md'))):
     s['img']=os.path.exists(os.path.join(OUT,'images',s['id']+'.jpg'))
     stories.append(s)
 stories.sort(key=lambda s:s['tale'])
+try: UP=json.load(open(os.path.join(ROOT,'data','upcoming.json')))
+except FileNotFoundError: UP=[]
 tpl=open(os.path.join(ROOT,'template.html'),encoding='utf-8').read()
 URL=CFG['url'].rstrip('/')+'/'
 def esc(x): return html.escape(str(x),quote=True)
 def page(story,base):
-    meta={'total':CFG['total'],'start':CFG['start'],'base':base,'story':story['id'] if story else None}
+    meta={'total':CFG['total'],'start':CFG['start'],'base':base,'story':story['id'] if story else None,'upcoming':UP}
     data=json.dumps({'stories':stories,'meta':meta},ensure_ascii=False).replace('</','<\\/')
     if story:
         title=f"{story['headline']} · Dispatches from the Tails"
