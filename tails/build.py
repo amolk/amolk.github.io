@@ -92,7 +92,7 @@ def page(story,base):
        f'<meta property="og:image" content="{esc(img)}">','<meta property="og:image:width" content="1400"><meta property="og:image:height" content="933">',
        '<meta name="twitter:card" content="summary_large_image">',f'<meta name="twitter:title" content="{esc(title)}">',f'<meta name="twitter:description" content="{esc(desc)}">',f'<meta name="twitter:image" content="{esc(img)}">',
        f'<link rel="alternate" type="application/rss+xml" title="Dispatches from the Tails" href="{esc(URL)}feed.xml">']
-    out=tpl.replace('{{TITLE}}',esc(title)).replace('{{META}}','\n'.join(M)).replace('{{INTRO}}',esc(CFG['intro'])).replace('{{LEDE}}',re.sub(r'\bsingularity\b','<a class="sg" href="/singularity/">singularity</a>',esc(CFG.get('lede','')))).replace('{{RANGE}}',esc(CFG['range'])).replace('/*DATA*/null',data)
+    out=tpl.replace('{{TITLE}}',esc(title)).replace('{{META}}','\n'.join(M)).replace('{{INTRO}}',esc(CFG['intro'])).replace('{{LEDE}}',re.sub(r'\bsingularity\b','<a class="sg" href="/singularity/">singularity</a>',esc(CFG.get('lede','')))).replace('{{RANGE}}',esc(CFG['range'])).replace('/*DATA*/null',data).replace('{{GA}}',(lambda g:(f'<script async src="https://www.googletagmanager.com/gtag/js?id={g}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag(\'js\',new Date());gtag(\'config\',\'{g}\');</script>' if g else ''))(CFG.get('ga_id','')))
     return out
 open(os.path.join(OUT,'index.html'),'w',encoding='utf-8').write(page(None,''))
 for s in stories:
