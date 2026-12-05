@@ -16,6 +16,7 @@ const expected = [
   "projects/index.html",
   "about/index.html",
   "publications/index.html",
+  "singularity/index.html",
   "404.html",
   "404/index.html",
   ...projects.visible.map((p) => `${p.url.slice(1)}index.html`),
