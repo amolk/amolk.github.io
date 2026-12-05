@@ -203,7 +203,7 @@ const pins=S.concat(UPC).map(s=>{const v=vk(s.valence),p=pos(yf(s.report_date)),
 const yr=document.getElementById('yr'),yn=document.getElementById('yrnote');
 const YMAX=Math.max(2026,...S.concat(UPC).map(s=>+s.report_date.slice(0,4)));
 function sweep(t){cur.style.left=t*100+'%';const y=inv(Math.max(t,.0001));yr.textContent=Math.min(Math.floor(y),YMAX);pins.forEach(o=>o.b.classList.toggle('on',o.p<=t+.003));
- yn.textContent=!S.length?`The first dispatch opens ${lg(pub(1))}`:`${S.length} of ${S.length+UPC.length} dispatches published so far`}
+ yn.textContent=!S.length?`The first dispatch opens ${lg(pub(1))}`:`${S.length} dispatch${S.length==1?"":"es"} published so far`}
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(reduce)sweep(1);else{const st=performance.now();const f=now=>{const t=Math.min(1,(now-st)/3200);sweep(1-Math.pow(1-t,2.2));if(t<1)requestAnimationFrame(f);else sweep(1)};requestAnimationFrame(f)}
 let drag=false;const scrub=e=>{const r=tl.getBoundingClientRect();sweep(Math.max(0,Math.min(1,(e.clientX-r.left)/r.width)))};
