@@ -1,175 +1,117 @@
 [
  {
-  "tale": 1,
-  "published": "2026-12-08",
   "report_date": "2027-06-18",
   "valence": "bad"
  },
  {
-  "tale": 2,
-  "published": "2026-12-09",
-  "report_date": "2040-09-16",
-  "valence": "good"
- },
- {
-  "tale": 3,
-  "published": "2026-12-10",
-  "report_date": "2027-12-12",
-  "valence": "bad"
- },
- {
-  "tale": 4,
-  "published": "2026-12-11",
-  "report_date": "2030-03-17",
-  "valence": "weird"
- },
- {
-  "tale": 5,
-  "published": "2026-12-12",
-  "report_date": "2027-12-12",
-  "valence": "good"
- },
- {
-  "tale": 6,
-  "published": "2026-12-13",
-  "report_date": "2040-05-19",
-  "valence": "good"
- },
- {
-  "tale": 7,
-  "published": "2026-12-14",
-  "report_date": "2035-08-11",
-  "valence": "good"
- },
- {
-  "tale": 8,
-  "published": "2026-12-15",
   "report_date": "2027-06-18",
   "valence": "bad"
  },
  {
-  "tale": 9,
-  "published": "2026-12-16",
-  "report_date": "2035-10-12",
-  "valence": "weird"
- },
- {
-  "tale": 10,
-  "published": "2026-12-17",
-  "report_date": "2027-12-12",
-  "valence": "bad"
- },
- {
-  "tale": 11,
-  "published": "2026-12-18",
-  "report_date": "2030-10-27",
-  "valence": "weird"
- },
- {
-  "tale": 12,
-  "published": "2026-12-19",
-  "report_date": "2027-12-14",
-  "valence": "good"
- },
- {
-  "tale": 13,
-  "published": "2026-12-20",
-  "report_date": "2035-05-11",
-  "valence": "mixed"
- },
- {
-  "tale": 14,
-  "published": "2026-12-21",
-  "report_date": "2030-11-22",
-  "valence": "mixed"
- },
- {
-  "tale": 15,
-  "published": "2026-12-22",
   "report_date": "2027-12-09",
   "valence": "weird"
  },
  {
-  "tale": 16,
-  "published": "2026-12-23",
-  "report_date": "2035-10-14",
-  "valence": "weird"
- },
- {
-  "tale": 17,
-  "published": "2026-12-24",
-  "report_date": "2038-09-18",
-  "valence": "mixed"
- },
- {
-  "tale": 18,
-  "published": "2026-12-25",
-  "report_date": "2033-05-14",
-  "valence": "good"
- },
- {
-  "tale": 19,
-  "published": "2026-12-26",
-  "report_date": "2040-03-19",
-  "valence": "good"
- },
- {
-  "tale": 20,
-  "published": "2026-12-27",
-  "report_date": "2030-09-08",
-  "valence": "weird"
- },
- {
-  "tale": 21,
-  "published": "2026-12-28",
-  "report_date": "2040-10-19",
-  "valence": "weird"
- },
- {
-  "tale": 22,
-  "published": "2026-12-29",
   "report_date": "2027-12-12",
   "valence": "bad"
  },
  {
-  "tale": 23,
-  "published": "2026-12-30",
-  "report_date": "2035-07-22",
+  "report_date": "2027-12-12",
   "valence": "good"
  },
  {
-  "tale": 24,
-  "published": "2026-12-31",
-  "report_date": "2031-08-17",
-  "valence": "weird"
+  "report_date": "2027-12-12",
+  "valence": "bad"
  },
  {
-  "tale": 25,
-  "published": "2027-01-01",
-  "report_date": "2040-03-18",
-  "valence": "weird"
+  "report_date": "2027-12-12",
+  "valence": "bad"
  },
  {
-  "tale": 26,
-  "published": "2027-01-02",
   "report_date": "2027-12-13",
   "valence": "mixed"
  },
  {
-  "tale": 27,
-  "published": "2027-01-03",
-  "report_date": "2035-02-13",
-  "valence": "bad"
+  "report_date": "2027-12-14",
+  "valence": "good"
  },
  {
-  "tale": 28,
-  "published": "2027-01-04",
   "report_date": "2029-03-27",
   "valence": "bad"
  },
  {
-  "tale": 29,
-  "published": "2027-01-05",
+  "report_date": "2030-03-17",
+  "valence": "weird"
+ },
+ {
+  "report_date": "2030-09-08",
+  "valence": "weird"
+ },
+ {
+  "report_date": "2030-10-27",
+  "valence": "weird"
+ },
+ {
+  "report_date": "2030-11-22",
+  "valence": "mixed"
+ },
+ {
+  "report_date": "2031-08-17",
+  "valence": "weird"
+ },
+ {
+  "report_date": "2033-05-14",
+  "valence": "good"
+ },
+ {
+  "report_date": "2035-02-13",
+  "valence": "bad"
+ },
+ {
+  "report_date": "2035-05-11",
+  "valence": "mixed"
+ },
+ {
+  "report_date": "2035-07-22",
+  "valence": "good"
+ },
+ {
+  "report_date": "2035-08-11",
+  "valence": "good"
+ },
+ {
+  "report_date": "2035-10-12",
+  "valence": "weird"
+ },
+ {
+  "report_date": "2035-10-14",
+  "valence": "weird"
+ },
+ {
+  "report_date": "2038-09-18",
+  "valence": "mixed"
+ },
+ {
+  "report_date": "2040-03-18",
+  "valence": "weird"
+ },
+ {
+  "report_date": "2040-03-19",
+  "valence": "good"
+ },
+ {
+  "report_date": "2040-05-19",
+  "valence": "good"
+ },
+ {
+  "report_date": "2040-09-16",
+  "valence": "good"
+ },
+ {
+  "report_date": "2040-10-19",
+  "valence": "weird"
+ },
+ {
   "report_date": "2046-05-17",
   "valence": "mixed"
  }
