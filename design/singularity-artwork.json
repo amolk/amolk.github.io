@@ -1,0 +1,7 @@
+{
+ "generator": "Codex image generation",
+ "intent": "Hero artwork for the /singularity/ landing page: a paper ribbon tracing an exponential curve.",
+ "prompt": "Use case: stylized-concept. Asset type: wide website hero artwork, landscape 1536x1024, for a page about the AI singularity. A breathtaking fine-art still-life photograph of a single long ribbon of thick porcelain-white uncoated paper laid on a pale blue-grey surface, tracing an exponential curve: it runs almost flat and low from the lower middle of the frame, then bends ever more steeply on the right until it rises nearly vertical and disappears upward into soft bright light at the top-right edge. Only the final steep vertical stretch has a saturated vermilion red-orange inner face, fading to a thin saffron edge. Left 45% clear blue-grey negative space for a heading. Background #edf2f6 / #dce5ec. No text, numbers, axes, graph lines, logos, glass, circuitry, neon or people.",
+ "asset": "public/images/artwork/singularity.webp",
+ "chosen": "variation A of 3 (camera slightly above the table, wider ribbon across the bottom), picked by Amol"
+}

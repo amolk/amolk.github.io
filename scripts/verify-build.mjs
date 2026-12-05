@@ -16,6 +16,7 @@ const expected = [
   "projects/index.html",
   "about/index.html",
   "publications/index.html",
+  "singularity/index.html",
   "404.html",
   "404/index.html",
   ...projects.visible.map((p) => `${p.url.slice(1)}index.html`),
@@ -25,6 +26,8 @@ assert.deepEqual(
   walk("out")
     .filter((f) => f.endsWith(".html"))
     .map((f) => f.slice(4))
+    // Dispatches from the Tails is a standalone static site copied from public/singularity/dispatches-from-the-tails/.
+    .filter((f) => !f.startsWith("singularity/dispatches-from-the-tails/"))
     .sort(),
   expected.sort(),
   "Generated routes",

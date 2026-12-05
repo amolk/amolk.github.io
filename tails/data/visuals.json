@@ -1,0 +1,108 @@
+{
+ "flatline": {
+  "caption": "A power trader watches the Clear Fork campus north of Abilene, where the metered load no longer falls at night. (Illustration)",
+  "chart": {
+   "type": "line",
+   "title": "Clear Fork no longer sleeps: its load at 3 a.m. matches its load at 3 p.m.",
+   "unit": "% of daily peak load",
+   "x_label": "Hour of day",
+   "series": [
+    {
+     "label": "Halden Clear Fork, May",
+     "points": [
+      [
+       0,
+       99.0
+      ],
+      [
+       3,
+       98.8
+      ],
+      [
+       6,
+       99.1
+      ],
+      [
+       9,
+       99.5
+      ],
+      [
+       12,
+       99.8
+      ],
+      [
+       15,
+       100
+      ],
+      [
+       18,
+       99.6
+      ],
+      [
+       21,
+       99.2
+      ],
+      [
+       24,
+       99.0
+      ]
+     ]
+    },
+    {
+     "label": "Typical public campus",
+     "points": [
+      [
+       0,
+       58
+      ],
+      [
+       3,
+       48
+      ],
+      [
+       6,
+       52
+      ],
+      [
+       9,
+       74
+      ],
+      [
+       12,
+       92
+      ],
+      [
+       15,
+       100
+      ],
+      [
+       18,
+       90
+      ],
+      [
+       21,
+       74
+      ],
+      [
+       24,
+       58
+      ]
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "x": 3,
+     "label": "3 a.m.: 1,190 MW"
+    },
+    {
+     "x": 15,
+     "label": "3 p.m.: 1,204 MW"
+    }
+   ],
+   "note": "Source: West Texas Current reconstruction from ERCOT interval filings; typical campus shape is illustrative of a 62-78% load factor (fictional)"
+  },
+  "speed": 2,
+  "outcome": -1
+ }
+}

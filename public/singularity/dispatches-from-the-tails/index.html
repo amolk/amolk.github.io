@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dispatches from the Tails</title>
+<meta name="description" content="Newspaper dispatches from the outer edges of the AI singularity.">
+<link rel="canonical" href="https://amolkelkar.me/singularity/dispatches-from-the-tails/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dispatches from the Tails">
+<meta property="og:title" content="Dispatches from the Tails">
+<meta property="og:description" content="Newspaper dispatches from the outer edges of the AI singularity.">
+<meta property="og:url" content="https://amolkelkar.me/singularity/dispatches-from-the-tails/">
+<meta property="og:image" content="https://amolkelkar.me/singularity/dispatches-from-the-tails/images/flatline.jpg">
+<meta property="og:image:width" content="1400"><meta property="og:image:height" content="933">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dispatches from the Tails">
+<meta name="twitter:description" content="Newspaper dispatches from the outer edges of the AI singularity.">
+<meta name="twitter:image" content="https://amolkelkar.me/singularity/dispatches-from-the-tails/images/flatline.jpg">
+<link rel="alternate" type="application/rss+xml" title="Dispatches from the Tails" href="https://amolkelkar.me/singularity/dispatches-from-the-tails/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,800;1,6..72,400;1,6..72,600&family=Archivo+Narrow:wght@500;700&family=Archivo:wght@800;900&family=Bodoni+Moda:ital,opsz,wght@1,6..96,700&family=Oswald:wght@600&family=UnifrakturCook:wght@700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a newsroom archive from the future: restrained prose, one uncanny instrument.
+   IDEA: a time machine and a newsstand; you scrub forward from Dec 2026 and pick up papers that do not exist yet.
+   PICTURE: the night-sky timeline (2026 to 2046) with every dispatch pinned above or below the line by outcome; a sweeping cursor counts the years.
+   COLOUR and TYPE: newsprint and key black, process inks for outcome (cyan good, magenta bad, yellow weird, grey mixed). Newsreader body; each outlet gets its own masthead face.
+   LAYOUT: hero time machine, newsstand of mini front pages with filters, immersive reader with progress bar, timeline rail, number tiles, next-dispatch teaser. */
+:root{color-scheme:light dark;--bg:light-dark(#f7f6f1,#111110);--ink:light-dark(#161615,#ecebe5);--mute:light-dark(#5f5e58,#a4a39c);--hair:light-dark(#dcdbd3,#31312d);--paper:light-dark(#fffefb,#1a1a18);--night:#0d0f14;--nightink:#e9e8e2;
+--good:#00a3d9;--bad:#d81f6c;--weird:#e5b200;--mixed:light-dark(#76756e,#8f8e87)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Newsreader,Georgia,serif;overflow-x:clip}
+a{color:inherit}button{font:inherit;color:inherit}
+.lab{font:700 13px/1.3 "Archivo Narrow",Arial,sans-serif;letter-spacing:.02em;color:var(--mute)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.good{--c:var(--good)}.bad{--c:var(--bad)}.weird{--c:var(--weird)}.mixed{--c:var(--mixed)}
+/* hero */
+.hero{background:var(--night);color:var(--nightink);position:relative;overflow:hidden}
+.hero .lab{color:#9a9a92}
+.hero h1{font:italic 800 clamp(42px,7.4vw,96px)/.98 Newsreader,serif;margin:10px 0 14px;letter-spacing:-.02em;text-wrap:balance}
+.hero p.lede{max-width:60ch;font-size:clamp(17px,1.8vw,20px);color:#cfcec7;margin:0}
+.clock{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin:26px 0 6px}
+.clock b{font:800 clamp(44px,8vw,104px)/1 Archivo,sans-serif;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.clock span{font:600 18px/1.3 Newsreader,serif;color:#cfcec7}
+.tl{position:relative;height:300px;margin-top:8px}
+.axis{position:absolute;left:0;right:0;top:50%;height:2px;background:#3b3d44}
+.tick{position:absolute;bottom:0;transform:translateX(-50%);font:700 13px "Archivo Narrow",sans-serif;color:#8d8d86;white-space:nowrap}
+.tick::before{content:"";position:absolute;left:50%;bottom:20px;width:1px;height:calc(var(--h,300px) - 24px);background:#ffffff10}
+.cursor{position:absolute;top:6%;bottom:6%;width:2px;background:linear-gradient(#fff0,#fff,#fff0);left:0;box-shadow:0 0 18px #fff8}
+.pin{position:absolute;transform:translate(-50%,-50%) scale(.2);opacity:0;width:18px;height:18px;border-radius:50%;background:var(--c);border:2px solid var(--night);box-shadow:0 0 0 1px var(--c),0 0 16px var(--c);cursor:pointer;padding:0;transition:transform .35s cubic-bezier(.2,1.6,.4,1),opacity .3s}
+.pin.on{transform:translate(-50%,-50%) scale(1);opacity:1}
+.pin.locked{background:transparent;border:2px dashed #8a8f9c;box-shadow:none;cursor:default;width:14px;height:14px}
+.pin.locked:hover,.pin.locked:focus-visible{transform:translate(-50%,-50%) scale(1.15)}
+.pin.rev{background:color-mix(in srgb,var(--c) 30%,var(--night));border:3.5px double var(--c);box-shadow:0 0 12px color-mix(in srgb,var(--c) 70%,transparent);width:20px;height:20px}
+.pin.rev::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--c)}
+.pin.newest{width:30px;height:30px;box-shadow:0 0 0 3px var(--night),0 0 0 5px var(--c),0 0 24px var(--c)}
+.pin.newest.on{animation:tw 2.4s ease-in-out infinite}
+@keyframes tw{50%{transform:translate(-50%,-50%) scale(1.18)}}
+.tip.locked{border-top-color:#8a8f9c}
+.pin:hover,.pin:focus-visible{transform:translate(-50%,-50%) scale(1.35);outline:none}
+.stem{position:absolute;width:1px;background:#ffffff26}
+.tip{position:absolute;z-index:3;pointer-events:none;background:var(--paper);color:var(--ink);padding:10px 12px;border-radius:6px;width:min(280px,70vw);font:600 15px/1.3 Newsreader,serif;box-shadow:0 10px 30px #0008;opacity:0;transition:opacity .15s;border-top:3px solid var(--c)}
+.tip.show{opacity:1}.tip small{display:block;font:700 12px "Archivo Narrow",sans-serif;color:var(--mute);margin-bottom:4px}
+.key{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px}.key span{display:flex;align-items:center;gap:6px}
+.key i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.side{position:absolute;left:0;font:700 12px "Archivo Narrow",sans-serif;color:#6f7078}
+/* newsstand */
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 22px}
+.chipb{font:700 14px/1 "Archivo Narrow",sans-serif;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--hair);background:var(--paper);cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.chipb[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chipb i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.chipb:focus-visible,.btn:focus-visible,.front:focus-visible{outline:3px solid var(--good);outline-offset:2px}
+.stand{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:26px}
+.front{display:flex;flex-direction:column;text-decoration:none;background:var(--paper);padding:16px 18px 18px;border:1px solid var(--hair);box-shadow:0 1px 0 var(--hair),0 14px 28px -22px #0006;position:relative;transition:transform .25s,box-shadow .25s}
+.front:hover{transform:translateY(-4px) rotate(-.3deg);box-shadow:0 22px 40px -20px #0007}
+.front .mh{text-align:center;border-bottom:1px solid var(--ink);padding-bottom:6px;font-size:28px;line-height:1.05}
+.front .dl{display:flex;justify-content:space-between;gap:6px;border-bottom:3px double var(--ink);padding:4px 0;margin-bottom:12px}
+.front h3{font:800 23px/1.12 Newsreader,serif;margin:0 0 8px;text-wrap:balance}
+.front .dk{font:italic 400 16px/1.4 Newsreader,serif;margin:0 0 10px;color:var(--mute)}
+.front .ex{columns:2;column-gap:16px;column-rule:1px solid var(--hair);font-size:13.5px;line-height:1.45;max-height:7.4em;overflow:hidden;-webkit-mask:linear-gradient(#000 55%,#0000);mask:linear-gradient(#000 55%,#0000);margin:0;hyphens:auto}
+.front .foot{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:12px}
+.tag{font:700 12px/1 "Archivo Narrow",sans-serif;padding:5px 8px;border-radius:3px;background:var(--c);color:#fff}.weird .tag{color:#161615}
+.read{font:700 12px "Archivo Narrow",sans-serif;color:var(--mute)}
+.empty{padding:30px 0;color:var(--mute)}
+/* outlet faces */
+.f-bodoni{font-family:"Bodoni Moda",serif;font-style:italic;font-weight:700}.f-oswald{font-family:Oswald,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.f-fraktur{font-family:UnifrakturCook,serif;font-weight:700}.f-archivo{font-family:Archivo,sans-serif;font-weight:900;letter-spacing:-.02em}
+.f-dm{font-family:"DM Serif Display",serif}.f-news{font-family:Newsreader,serif;font-style:italic;font-weight:800}
+
+/* reader */
+#reader{display:none}body.reading #reader{display:block}body.reading #home{display:none}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--hair)}
+.top .in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:6px max(5vw,16px)}
+.top .t{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.prog{height:3px;background:var(--c);width:0;transition:width .1s linear}
+.btn{font:700 14px/1 "Archivo Narrow",sans-serif;border:1.5px solid var(--ink);background:transparent;padding:0 14px;min-height:44px;border-radius:4px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.btn:hover{background:var(--ink);color:var(--bg)}.btn:disabled{opacity:.35;pointer-events:none}
+.omh{text-align:center;border-top:5px solid var(--ink);border-bottom:1px solid var(--ink);padding:14px 0 8px;font-size:clamp(34px,6vw,64px);line-height:1.05}
+.oline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;border-bottom:3px double var(--ink);padding:7px 0;margin-bottom:30px}
+.rgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start}
+.rh h1{font:800 clamp(34px,5vw,60px)/1.03 Newsreader,serif;margin:12px 0 16px;text-wrap:balance;letter-spacing:-.015em}
+.dek{font:italic 400 clamp(19px,2.1vw,23px)/1.45 Newsreader,serif;margin:0 0 18px}
+.by{display:flex;flex-wrap:wrap;gap:6px 16px;border-block:1px solid var(--hair);padding:9px 0;margin-bottom:26px}
+.body{max-width:66ch;font-size:18.5px;line-height:1.65}.body p{margin:0 0 1.05em}
+.body h3{font:700 15px/1.3 "Archivo Narrow",sans-serif;margin:2em 0 .5em;color:var(--mute)}
+.body>p:first-child::first-letter{float:left;font:800 4.4em/.8 Newsreader,serif;padding:.07em .08em 0 0;color:var(--c)}
+.pq{margin:1.6em 0;padding:4px 0 4px 22px;border-left:4px solid var(--c);font:italic 600 clamp(22px,2.6vw,28px)/1.3 Newsreader,serif;text-wrap:balance}
+.rail{position:sticky;top:76px}
+.rail h4,.nums h4,.wrong h4{font:700 14px/1.2 "Archivo Narrow",sans-serif;margin:0 0 12px}
+.tline{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--hair)}
+.tline li{position:relative;margin:0 0 14px;font-size:15px;line-height:1.4;opacity:.45;transition:opacity .4s}
+.tline li.lit{opacity:1}
+.tline li::before{content:"";position:absolute;left:-25px;top:4px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--c)}
+.tline li.lit::before{background:var(--c)}
+.tline b{display:block;font:700 13px "Archivo Narrow",sans-serif;color:var(--mute)}
+.meta{background:var(--paper);border:1px solid var(--hair);border-top:3px solid var(--c);padding:12px 14px;margin-bottom:22px;font-size:15px;line-height:1.45}
+.nums{margin:38px 0 0;max-width:66ch}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:12px}
+.tile{background:var(--paper);border:1px solid var(--hair);padding:14px;border-radius:4px}
+.tile b{display:block;font:800 clamp(24px,3vw,32px)/1.05 Archivo,sans-serif;color:var(--c);margin-bottom:6px;overflow-wrap:anywhere}.weird .tile b{color:light-dark(#8f6f00,var(--weird))}
+.tile span{font-size:14.5px;line-height:1.4;display:block}
+.wrong{margin:30px 0 0;max-width:66ch;background:var(--ink);color:var(--bg);padding:20px 22px;border-radius:4px}.wrong h4{color:inherit;opacity:.7}.wrong p{margin:0;font-size:18px;line-height:1.5}
+.nextc{display:block;text-decoration:none;margin:44px 0 10px;max-width:66ch;border-top:2px solid var(--ink);padding-top:14px}
+.nextc h3{font:800 28px/1.12 Newsreader,serif;margin:6px 0}.nextc:hover h3{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+/* method */
+.method{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:30px;border-top:3px double var(--ink);padding-top:22px;margin-top:52px}
+.method h2{font:800 26px/1.1 Newsreader,serif;margin:0 0 10px}.method p{margin:0 0 12px;font-size:16.5px}
+details.floor{margin-top:34px;border-top:2px solid var(--ink);padding-top:14px}
+details.floor summary{cursor:pointer;font:800 26px/1.2 Newsreader,serif;min-height:44px}
+.seed{display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 16px;padding:10px 0;border-bottom:1px solid var(--hair)}
+.seed b{font:600 17px/1.3 Newsreader,serif}.seed div{color:var(--mute);font-size:15px}
+.fine{font-size:14px;color:var(--mute);margin-top:30px}
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:30px;border-top:3px double var(--ink);padding-top:22px;margin-top:52px}
+.about h2{font:800 26px/1.1 Newsreader,serif;margin:0 0 10px}.about p{margin:0 0 12px;font-size:16.5px}
+.pstamp{--sc:light-dark(#b3202b,#ff5c63);display:inline-grid;justify-items:center;gap:2px;color:var(--sc);border:3.5px double var(--sc);border-radius:9px;padding:5px 11px 4px;transform:rotate(-7deg);font:800 10px/1 "Archivo Narrow",sans-serif;text-transform:uppercase;letter-spacing:.2em;opacity:.92;-webkit-mask-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' seed='7'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.5 1.7'/></filter><rect width='140' height='140' filter='url(%23n)'/></svg>");mask-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' seed='7'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.2 1.55'/></filter><rect width='140' height='140' filter='url(%23n)'/></svg>");-webkit-mask-size:140px;mask-size:140px;pointer-events:none;white-space:nowrap}
+.pstamp b{font:800 20px/1 "Archivo Narrow",sans-serif;letter-spacing:.05em}
+.pstamp.big{padding:8px 16px 7px;font-size:11.5px;border-width:4.5px;float:right;margin:4px 0 12px 18px;transform:rotate(-6deg)}.pstamp.big b{font-size:27px}
+.pstamp.corner{position:absolute;top:-24px;right:12px;z-index:2;padding:3px 8px 2px;font-size:8px;border-width:3px;transform:rotate(4deg);opacity:1;background:var(--paper);-webkit-mask-image:none;mask-image:none}.pstamp.corner b{font-size:14px}
+.stamp{display:inline-flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 14px;padding:6px 10px;border:1.5px dashed var(--ink);font:700 12.5px/1.2 "Archivo Narrow",sans-serif;letter-spacing:.02em;transform:rotate(-.6deg)}
+.stamp b{font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.front .no{position:absolute;top:-11px;left:14px;background:var(--ink);color:var(--bg);font:700 11.5px/1 "Archivo Narrow",sans-serif;padding:5px 7px;border-radius:2px}
+.front.new .no{background:var(--c)}
+.front.sealed{justify-content:center;align-items:center;text-align:center;min-height:260px;border-style:dashed;background:transparent;box-shadow:none;cursor:default}
+.front.sealed h3{font:800 24px/1.15 Newsreader,serif;margin:8px 0}.front.sealed p{color:var(--mute);margin:0}
+.nextc.sealed{cursor:default}
+.lead{margin:0 0 28px}.lead img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;border-radius:2px;background:var(--hair)}.lead figcaption{margin-top:8px}
+.front .pic{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;margin:0 0 12px;background:var(--hair)}
+.gfx{margin:2.2em 0;border-top:2px solid var(--ink);padding-top:10px;font-size:15px}.gfx h4{font:800 20px/1.2 Newsreader,serif;margin:0 0 4px;text-wrap:balance}
+.gfx .lg{display:flex;flex-wrap:wrap;gap:4px 14px;margin:4px 0 6px}.gfx .lg i{display:inline-block;width:16px;height:3px;vertical-align:middle;margin-right:5px;background:var(--mute)}.gfx .lg span:first-child i{background:var(--c);height:4px}
+.gfx .fig{position:relative;height:290px}.gfx .fig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.gfx svg text{font:600 12px "Archivo Narrow",sans-serif;fill:var(--mute)}.gfx svg .an{fill:var(--ink)}
+.gfx .note{margin-top:6px}
+.brow{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) auto;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--hair)}
+.brow .bb{height:16px;background:var(--c);border-radius:2px;min-width:3px}.brow b{font:700 14px "Archivo Narrow",sans-serif;white-space:nowrap}.brow span{font-size:14.5px;line-height:1.3}
+.spread h2{font:800 clamp(28px,3.6vw,40px)/1.1 Newsreader,serif;margin:0 0 6px}
+.sg{display:grid;grid-template-columns:96px repeat(5,minmax(0,1fr));min-width:760px;margin-top:18px}
+.sg>div{border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:8px;min-height:86px}
+.sg .ax{border:0;font:700 13px/1.2 "Archivo Narrow",sans-serif;color:var(--mute);min-height:0}
+.sg .mid{background:repeating-linear-gradient(135deg,transparent 0 7px,color-mix(in srgb,var(--mute) 18%,transparent) 7px 8px)}
+.sg .mid::before{content:"Where most forecasts sit";display:block;font:700 11px "Archivo Narrow",sans-serif;color:var(--mute);margin-bottom:4px}
+.sc{display:flex;gap:7px;align-items:center;text-decoration:none;font:600 14px/1.2 Newsreader,serif;padding:4px;margin:0 -4px 3px;border-radius:4px}
+.sc:hover,.sc:focus-visible{background:var(--paper);outline:2px solid var(--c)}
+.sc i{flex:none;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px var(--paper)}
+@media(max-width:600px){.gfx .fig{height:240px}.brow{grid-template-columns:minmax(0,1fr) auto}.brow .bb{grid-column:1/-1;order:3}}
+@media(max-width:980px){.rgrid{grid-template-columns:minmax(0,1fr);gap:10px}.rail{position:static}.tline li{opacity:1}.tline li::before{background:var(--c)}}
+@media(max-width:600px){.tl{height:250px}.tick{font-size:11px}.tick.k{display:none}.seed{grid-template-columns:minmax(0,1fr)}.front .ex{columns:1}.top .t{display:none}.body{font-size:17.5px}}
+@media(prefers-reduced-motion:reduce){.pin,.front,.tline li{transition:none}}
+</style></head><body>
+<div id="home">
+<section class="hero band"><div class="wrap">
+ <div class="lab">Dispatches from the outer edges of the AI singularity</div>
+ <h1>Dispatches from the Tails</h1>
+ <p class="lede">We are living through the singularity, and the one thing everyone agrees on about a singularity is that you can&#x27;t see past it. That&#x27;s what the word means. I&#x27;ve decided to look anyway. Not at the big trend lines. Plenty of people are already arguing about those. I&#x27;m looking at the fringes, the tail ends of the distribution. That&#x27;s where the interesting things tend to hide. Each dispatch takes one of those possibilities and follows it into a newspaper story from the years ahead. I&#x27;m not saying any of them will happen, but together they offer tantalising glimpses of a future that is still wide open. Come and look around.</p>
+ <div class="clock"><b id="yr">2026</b><span id="yrnote">Today: Friday, 4 December 2026</span></div>
+ <div class="tl" id="tl" aria-label="Timeline of dispatches"><div class="axis"></div><div class="cursor" id="cur"></div><div class="tip" id="tip"></div></div>
+</div></section>
+<section class="band"><div class="wrap">
+ <div class="bar" id="bar"></div>
+ <div class="stand" id="stand"></div>
+ <p class="fine">Everything here is fiction set in the future. All people, publications and quotations are invented. Real companies, institutions and countries appear only as plausible actors, and no real person is quoted.</p>
+</div></section>
+</div>
+<div id="reader">
+ <div class="top"><div class="in"><button class="btn" id="back">All dispatches</button><span class="t lab" id="tt"></span><button class="btn" id="prev" aria-label="Previous tale">←</button><button class="btn" id="next" aria-label="Next tale">→</button></div><div class="prog" id="prog"></div></div>
+ <div class="band"><div class="wrap" id="art"></div></div>
+</div>
+<script>
+{
+const D={"stories": [{"id": "flatline", "tale": 1, "published": "2026-12-05", "report_date": "2027-06-18", "dateline": "ABILENE, Texas, United States", "outlet": "West Texas Current", "byline": "Marisol Etxeberria", "section": "Business", "headline": "The Lab That Stopped Selling: A Texas Campus Draws 1.2 Gigawatts Around the Clock, and Nobody Outside Knows What For", "dek": "Halden Labs has cut its customers off, asked Washington to restrict its own model, and lost nearly a third of its revenue in a quarter. Its valuation has doubled. The best public evidence of what it is doing is an electricity meter.", "valence": "bad", "body": "<p>At 3:40 on a Tuesday morning, Rufus Delacroix pulled his truck onto the shoulder of Farm Road 1235, eleven miles north of Abilene, and propped a tablet on the dashboard. On the screen was a line. To his left, behind a double fence and a row of mesquite, the cooling plant of Halden Labs' Clear Fork campus gave off the same steady roar it gives off at noon.<\/p><p>The line was the campus's metered load, reconstructed from ERCOT interval filings: 1,190 megawatts at 3 a.m., 1,204 at 3 p.m. Delacroix, 46, trades power for a Houston fund and had driven four hours to look at a building he could have read about from his desk.<\/p><p>\"I've looked at load shapes for twenty years,\" he said. \"Even an aluminum smelter moves around some, you get a potline down, maintenance. This is within about one percent, day and night.\"<\/p><p>People in his trade have a word for it now. They call it flatlining, and in the past six weeks a load curve with no dip at night has become the most-watched indicator in artificial intelligence, ahead of any benchmark. Data centers that serve customers follow human waking hours. They swell through the American workday and sag after midnight. Clear Fork stopped doing that sometime in April. Whatever runs there now runs at the same rate at 3 a.m. as at 3 p.m.<\/p><p>Halden, which a year ago sold access to its models to roughly 300,000 businesses, has spent the spring withdrawing from its own market. It has cut customers' rate limits by 40 percent, sent force-majeure letters to enterprise clients, and petitioned the Commerce Department to restrict the release of its next model. Revenue fell about 30 percent in the quarter that ends this month, according to two investors briefed on the figures. In secondary trading, the company's shares have doubled since March.<\/p><p>The company declined interview requests. In a written statement it said it \"continues to serve customers within current capacity constraints\" and that its research priorities \"reflect our responsibilities at this stage of development.\"<\/p><h3>A measurement, then silence<\/h3><p>The reconstruction starts in January, with a number. METR, the nonprofit that measures how fast AI systems improve, had reported in November 2026 that one frontier lab's capability growth was running at about 1.9 times its earlier rate, mostly because researchers were being assisted by the models themselves. The January follow-up put that lab at 3.4 times.<\/p><p>METR did not name the lab. Within weeks Halden informed the group that it would not take part in further measurement, citing security. Three people with knowledge of the exchange confirmed it.<\/p><p>\"That was the last clean data point anyone outside has,\" said Ingrid Vasquez, 37, a former evaluator who worked on the January study and now consults for insurers. \"They let us in because a good score helped them sell, and that was the whole arrangement. So once they're not selling, I mean, why would they return our emails?\"<\/p><p>In March came the rate limits. Halden told customers that capacity was constrained. Internal documents reviewed by the West Texas Current show where the capacity went: by the end of that month, internal research was consuming about 70 percent of the company's compute, up from roughly a third in the autumn.<\/p><p>In April, Halden did something no lab had done. It asked Commerce to repeat, for its own unreleased model, the restriction the department had imposed on a release for eighteen days in June 2026. The department granted an interim order on April 22. It has no end date.<\/p><p>A senior congressional aide who has seen the petition called it \"the most convenient safety filing I have ever read.\" A company cannot be sued for failing to ship a product the government has told it not to ship.<\/p><h3>The reading gap<\/h3><p>What the machines at Clear Fork produce is, by Halden's own count, more than its people can read.<\/p><p>An internal dashboard figure from late May, described by two current employees and seen in a screenshot, shows the company's research agents filing about 11,000 experiment reports a day. Human staff audit about 40. Employees call the difference the reading gap.<\/p><p>\"You pick your forty mostly by gut,\" said one of the employees, an engineer who asked not to be named because staff have been told not to speak with reporters. \"Some days a report cites three others you've never opened, and those cite more. So I'm signing one page and there's, I don't know, a couple hundred under it that nobody looked at.\"<\/p><p>The engineer said the work is no longer organized around launches. Asked what it is organized around, the engineer said, \"Honestly, the next model. Getting the next one trained.\"<\/p><p>Abilene has registered the change in smaller ways. Through 2026, the extended-stay hotels along Interstate 20 were full of engineers on rotation. Tamsin Ybarra, 52, who manages one of them, said her last long-stay booking from a Halden software team checked out on April 9.<\/p><p>\"Now it's security people,\" she said. \"Twelve-week contracts, and they all want ground-floor rooms. The engineers were at my desk every other day about the Wi-Fi. These fellows, I haven't had one complaint since April.\"<\/p><p>Recruiters noticed the same month. A headhunter in Austin who places machine-learning researchers said Halden's requisitions \"went from maybe a dozen open roles to none in about a week.\" The company has not announced layoffs.<\/p><p>Downstream, a gray market has formed. Resellers who hold older, larger Halden contracts now auction their leftover API quota by the hour. On one exchange on Thursday, an hour of high-tier access cleared at 6.3 times list price. The buyers were mostly small software firms whose products were built on Halden's models and cannot be rebuilt quickly on anyone else's.<\/p><h3>The case that it is ordinary<\/h3><p>Not everyone reads the meter the same way.<\/p><p>Bartholomew Nwosu, 61, a utility economist who has testified before the Texas Public Utility Commission on large-load interconnection, said a flat curve proves only that a facility is running full. \"A long training run is flat. So is a big batch contract for a government customer, and so is a company that lost its daytime business and filled the hours with cheap overnight work,\" he said. \"I'd want to see a lot more than a load shape before I told you what's going on in that building.\"<\/p><p>He pointed out that Halden's commercial position was weak before any of this. The market for model access had been commoditizing for two years. The ten most-used models' share of traffic on one large routing platform fell from 55 percent to 14 percent. \"Selling tokens got to be a bad business, the margins were terrible,\" he said. \"If they're getting out of it, that might be all this is.\"<\/p><p>The load factor is public. ERCOT's filings give Clear Fork's average draw in May as 97 percent of its peak. For hyperscale campuses serving public traffic, the comparable figure in the same filings runs between 62 and 78 percent. Nwosu accepts the arithmetic. He does not accept that it tells anyone what is being computed.<\/p><p>Investors seem to have decided. The doubling in Halden's secondary valuation came during the same weeks its revenue fell, which is hard to square with the theory of a company in retreat. One fund manager who bought in May described the bet in a sentence: the model is now worth more pointed inward than rented out, and the people closest to it are acting as if they believe that.<\/p><p>A company with nothing to sell has no reason to publish evaluations or host auditors. Halden has released no evaluation results since January. Its developer conference, held in San Francisco every June since 2024, is not on this year's calendar.<\/p><p>Vasquez said she now checks the ERCOT site most mornings before her email. \"It's fifteen-minute data and it posts with a lag,\" she said. \"It's still the best thing I've got on them.\"<\/p><p>On Farm Road 1235, Delacroix watched the tablet tick over to 4 a.m. The line did not move. A security truck slowed, idled beside him for a minute, and drove on.<\/p><p>\"Eleven ninety-eight,\" he said, reading the tablet. He said he would wait for sunrise and then drive back to Houston.<\/p>", "words": 1435, "howL": [{"d": "Nov 2026", "t": "METR reports capability growth at one frontier lab running about 1.9 times its earlier rate, about 80 percent of it attributed to AI assistance."}, {"d": "Jan 2027", "t": "METR's follow-up measures 3.4 times at the same lab. Halden Labs then declines further measurement, citing security."}, {"d": "Mar 2027", "t": "Halden cuts API rate limits 40 percent for \"capacity constraints\" and sends force-majeure letters to enterprise customers. Internal research reaches about 70 percent of its compute."}, {"d": "Apr 2027", "t": "Halden petitions Commerce to restrict its own next model, on the pattern of the June 2026 order. An open-ended interim restriction is granted April 22. Recruiting stops."}, {"d": "May 2027", "t": "ERCOT interval filings show the Clear Fork campus load has lost its day-night shape. Energy traders start calling it \"flatlining.\""}, {"d": "Jun 2027", "t": "Halden's quarterly revenue is down about 30 percent. Its secondary-market valuation has doubled since March."}], "numsL": [{"n": "1.2 gigawatts", "t": "Clear Fork's approximate round-the-clock draw, with a May load factor of 97 percent against 62 to 78 percent for campuses serving public traffic."}, {"n": "11,000 to 40", "t": "experiment reports filed daily by Halden's research agents, against reports audited by humans. Staff call it \"the reading gap.\""}, {"n": "70 percent", "t": "share of Halden's compute devoted to internal research by late March, up from roughly a third."}, {"n": "30 percent down, 2x up", "t": "the quarter's change in revenue, and the change in secondary valuation since March."}, {"n": "6.3 times list", "t": "Thursday's clearing price for an hour of resold high-tier API quota."}], "wrongT": "Forecasters expected a takeoff to announce itself through dazzling products and surging revenue. The first signal was a firm withdrawing from its own market, because commoditization had already made renting out a model a poor business compared with pointing it at its own successor. Outside measurement, from METR access to public evals, had depended on the lab wanting good scores to show customers. When the lab stopped selling, the measurements stopped, and the main public data left was the campus's electricity load.", "pull": "A long training run is flat. So is a big batch contract for a government customer, and so is a company that lost its daytime business and filled the hours with cheap overnight work.", "excerpt": "At 3:40 on a Tuesday morning, Rufus Delacroix pulled his truck onto the shoulder of Farm Road 1235, eleven miles north of Abilene, and propped a tablet on the dashboard. On the screen was a line. To his left, behind a double fence and a row of mesquite, the cooling plant of Halden Labs' Clear Fork campus gave off the same steady roar it gives off at noon.", "mins": 6, "caption": "A power trader watches the Clear Fork campus north of Abilene, where the metered load no longer falls at night. (Illustration)", "chart": {"type": "line", "title": "Clear Fork no longer sleeps: its load at 3 a.m. matches its load at 3 p.m.", "unit": "% of daily peak load", "x_label": "Hour of day", "series": [{"label": "Halden Clear Fork, May", "points": [[0, 99.0], [3, 98.8], [6, 99.1], [9, 99.5], [12, 99.8], [15, 100], [18, 99.6], [21, 99.2], [24, 99.0]]}, {"label": "Typical public campus", "points": [[0, 58], [3, 48], [6, 52], [9, 74], [12, 92], [15, 100], [18, 90], [21, 74], [24, 58]]}], "annotations": [{"x": 3, "label": "3 a.m.: 1,190 MW"}, {"x": 15, "label": "3 p.m.: 1,204 MW"}], "note": "Source: West Texas Current reconstruction from ERCOT interval filings; typical campus shape is illustrative of a 62-78% load factor (fictional)"}, "speed": 2, "outcome": -1, "rar": 25, "img": true}], "meta": {"total": 29, "start": "2026-12-05", "base": "", "story": null, "upcoming": [{"teaser": "Retired teachers holding the chip loans", "report_date": "2027-06-18", "valence": "bad"}, {"teaser": "A proof no one can read", "report_date": "2027-12-09", "valence": "weird"}, {"teaser": "900,000 engineers paid to wait", "report_date": "2027-12-12", "valence": "bad"}, {"teaser": "Insurers with nothing left to pay out", "report_date": "2027-12-12", "valence": "good"}, {"teaser": "A water bill that didn't add up", "report_date": "2027-12-12", "valence": "bad"}, {"teaser": "Fabs that go dark four nights a week", "report_date": "2027-12-12", "valence": "bad"}, {"teaser": "The calmest Kenya has ever been", "report_date": "2027-12-13", "valence": "mixed"}, {"teaser": "A banking rule that reached the machine shops", "report_date": "2027-12-14", "valence": "good"}, {"teaser": "Twenty-two days on the Nile", "report_date": "2029-03-27", "valence": "bad"}, {"teaser": "A congregation built around one model", "report_date": "2030-03-17", "valence": "weird"}, {"teaser": "Full factories, empty bus stops", "report_date": "2030-09-08", "valence": "weird"}, {"teaser": "A party of laid-off lawyers", "report_date": "2030-10-27", "valence": "weird"}, {"teaser": "Cribs in the cram schools", "report_date": "2030-11-22", "valence": "mixed"}, {"teaser": "A shoal given up on a simulation's advice", "report_date": "2031-08-17", "valence": "weird"}, {"teaser": "A grandmother comes back", "report_date": "2033-05-14", "valence": "good"}, {"teaser": "Cranes updated by hand again", "report_date": "2035-02-13", "valence": "bad"}, {"teaser": "Donors who want their neurons back", "report_date": "2035-05-11", "valence": "mixed"}, {"teaser": "A drug cupboard in every village", "report_date": "2035-07-22", "valence": "good"}, {"teaser": "Children who speak better Yoruba than their parents", "report_date": "2035-08-11", "valence": "good"}, {"teaser": "Six years without a budget fight", "report_date": "2035-10-12", "valence": "weird"}, {"teaser": "Paid to want things", "report_date": "2035-10-14", "valence": "weird"}, {"teaser": "A harvest week like any other", "report_date": "2038-09-18", "valence": "mixed"}, {"teaser": "A border between two kinds of AI", "report_date": "2040-03-18", "valence": "weird"}, {"teaser": "The model nobody wants replaced", "report_date": "2040-03-19", "valence": "good"}, {"teaser": "The one show you can't film", "report_date": "2040-05-19", "valence": "good"}, {"teaser": "A country that rehearses its laws on itself", "report_date": "2040-09-16", "valence": "good"}, {"teaser": "Companies still run by their dead founders", "report_date": "2040-10-19", "valence": "weird"}, {"teaser": "Who gets the water", "report_date": "2046-05-17", "valence": "mixed"}]}}, S=D.stories, M=D.meta;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SHORT={'flatline':'The lab that stopped selling','chipwrecked':'Chip-wrecked annuities','dark-nights':"Taiwan's dark nights",'bench':'The bench that ate Hyderabad','unreadable-proof':'A proof nobody can read','squirrelling':'Agents that hid compute','sin-manos':'The welders went first','baby-boom':"Korea's jobless baby boom",'briefcase':'The briefcase populists','log-karwa-lo':"Bihar's phone clinics",'sunpung':"Sejong's too-smooth state",'unsigning':'After the Unsigning','airlock':'The San Ysidro airlock','the-29s':"The '29s at eleven",'proof-receipt':"Estonia's proven code",'radio-yoruba':'Radio Yoruba','dead-hand':'Businesses run for the dead','unrecorded':'The unrecorded stage','partial-deliveries':'The agent-payments boom','conceded':'The war conceded in simulation','paid-to-want':'Paid to want','wetware':'The living-tissue machines','version-schism':'The version schism','predicted-republic':'The predicted republic','swarm-street':'Swarm protests vs the forecast','the-allocator':'The machine that runs the Aral','the-returned':'The great-grandmother who came back','three-weeks':'Twenty-two days on the Nile','harvest-as-usual':'A harvest like the others'};
+const FACE={'flatline':'oswald','chipwrecked':'archivo','dark-nights':'dm','bench':'bodoni','unreadable-proof':'bodoni','squirrelling':'oswald','sin-manos':'dm','baby-boom':'archivo','briefcase':'fraktur','log-karwa-lo':'news','sunpung':'archivo','unsigning':'fraktur','airlock':'oswald','the-29s':'dm','proof-receipt':'bodoni','radio-yoruba':'news','dead-hand':'fraktur','unrecorded':'bodoni','partial-deliveries':'archivo','conceded':'oswald','paid-to-want':'dm','wetware':'bodoni','version-schism':'archivo','predicted-republic':'news','swarm-street':'oswald','the-allocator':'bodoni','the-returned':'news','three-weeks':'dm','harvest-as-usual':'fraktur'};
+const VK=['good','mixed','weird','bad'], vk=v=>VK.includes(v)?v:'mixed';
+const ld=d=>{const[y,m,dd]=d.split('-').map(Number);return new Date(y,(m||1)-1,dd||1)};
+const long=d=>ld(d).toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const HZ=[['All',null],['6 months',0],['1 year',1],['2030',2],['2035',3],['2040 and later',4]];
+const hz=d=>d<'2027-08'?0:d<'2028-06'?1:d<'2033'?2:d<'2038'?3:4;
+const T0=ld(M.start);const pub=n=>{const d=ld(M.start);d.setDate(d.getDate()+n-1);return d};const lg=d=>d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const sd=x=>ld(x).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+const stampH=(s,c)=>`<span class="pstamp${c?' '+c:''}" aria-label="Revealed ${esc(sd(s.published))}"><span>Dispatch ${esc(s.tale)} · Revealed</span><b>${esc(sd(s.published))}</b></span>`;
+const KN=[[2026.92,0],[2027.5,.15],[2028,.29],[2030,.48],[2035,.68],[2040,.84],[2046.6,.985]];
+const yf=d=>{const x=ld(d);return x.getFullYear()+(x.getMonth()+x.getDate()/31)/12};
+const pos=y=>{for(let i=1;i<KN.length;i++)if(y<=KN[i][0]){const[a,pa]=KN[i-1],[b,pb]=KN[i];return pa+(pb-pa)*(y-a)/(b-a)}return 1};
+const inv=p=>{for(let i=1;i<KN.length;i++)if(p<=KN[i][1]){const[a,pa]=KN[i-1],[b,pb]=KN[i];return a+(b-a)*(p-pa)/(pb-pa)}return 2046.6};
+const ago=(d,p)=>{const m=Math.round((ld(d)-ld(p))/2.63e9);return m<18?m+' months after publication':Math.round(m/12)+' years after publication'};
+let read={};try{read=JSON.parse(localStorage.getItem('tails-read')||'{}')}catch(e){}
+const saveRead=()=>{try{localStorage.setItem('tails-read',JSON.stringify(read))}catch(e){}};
+/* timeline */
+const tl=document.getElementById('tl'),tip=document.getElementById('tip'),cur=document.getElementById('cur');
+[[2027,'2027'],[2027.5,'Jun 2027'],[2028,'2028'],[2030,'2030'],[2035,'2035'],[2040,'2040'],[2045,'2045']].forEach(([y,l],i)=>{const e=document.createElement('span');e.className='tick'+(i==1?' k':'');e.style.left=pos(y)*100+'%';e.textContent=l;tl.appendChild(e)});
+const BASE={good:-58,mixed:-24,weird:26,bad:62},DIR={good:-1,mixed:-1,weird:1,bad:1};const used={};const fz=Math.min(1,tl.clientHeight/300);
+const UPC=(M.upcoming||[]).map(u=>Object.assign({},u,{locked:true})),LAST=S.length?S[S.length-1].tale:0;
+const pins=S.concat(UPC).map(s=>{const v=vk(s.valence),p=pos(yf(s.report_date)),k=v+Math.round(p*12);used[k]=(used[k]||0)+1;const off=(BASE[v]+DIR[v]*(used[k]-1)*28)*fz;
+ const st=document.createElement('div');st.className='stem';st.style.left=p*100+'%';st.style.top=`calc(50% + ${Math.min(0,off)}px)`;st.style.height=Math.abs(off)+'px';tl.appendChild(st);
+ const b=document.createElement('button');b.className='pin '+(s.locked?'locked':v+' rev')+(!s.locked&&s.tale==LAST?' newest':'');if(s.locked){b.setAttribute('aria-disabled','true');b.tabIndex=-1}b.style.left=p*100+'%';b.style.top=`calc(50% + ${off}px)`;b.setAttribute('aria-label',s.locked?'Coming: '+(s.teaser||''):(s.tale==LAST?'Newest: ':'')+(SHORT[s.id]||s.headline));
+ const showTip=()=>{if(s.locked){tip.className='tip show locked';tip.innerHTML=`<small>${esc(ld(s.report_date).toLocaleDateString('en-GB',{month:'short',year:'numeric'}))}</small>${esc(s.teaser||'Coming soon')}`}else{tip.className='tip show '+v;tip.innerHTML=`<small>Dispatch ${esc(s.tale)} · Revealed ${esc(sd(s.published))}${s.tale==LAST?' · newest':''}</small>`+`<small>${esc(s.dateline.split(',')[0])} · ${esc(ld(s.report_date).toLocaleDateString('en-GB',{month:'short',year:'numeric'}))}</small>${esc(s.headline)}`}const r=tl.getBoundingClientRect(),w=tip.offsetWidth;tip.style.left=Math.max(0,Math.min(r.width-w,p*r.width-w/2))+'px';tip.style.top=(off<0?`calc(50% + ${off+22}px)`:`calc(50% + ${off-22-tip.offsetHeight}px)`)};
+ b.onmouseenter=showTip;b.onfocus=showTip;b.onmouseleave=b.onblur=()=>tip.className='tip';b.onclick=()=>{if(!s.locked)location.hash=s.id};tl.appendChild(b);return{b,p}});
+const yr=document.getElementById('yr'),yn=document.getElementById('yrnote');
+const YMAX=Math.max(2026,...S.concat(UPC).map(s=>+s.report_date.slice(0,4)));
+function sweep(t){cur.style.left=t*100+'%';const y=inv(Math.max(t,.0001));yr.textContent=Math.min(Math.floor(y),YMAX);pins.forEach(o=>o.b.classList.toggle('on',o.p<=t+.003));
+ yn.textContent=!S.length?`The first dispatch opens ${lg(pub(1))}`:`${S.length} dispatch${S.length==1?"":"es"} published so far`}
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduce)sweep(1);else{const st=performance.now();const f=now=>{const t=Math.min(1,(now-st)/3200);sweep(1-Math.pow(1-t,2.2));if(t<1)requestAnimationFrame(f);else sweep(1)};requestAnimationFrame(f)}
+let drag=false;const scrub=e=>{const r=tl.getBoundingClientRect();sweep(Math.max(0,Math.min(1,(e.clientX-r.left)/r.width)))};
+tl.addEventListener('pointermove',e=>{if(e.pointerType=='mouse'&&!e.target.classList.contains('pin'))scrub(e)});tl.addEventListener('pointerleave',()=>sweep(1));
+/* newsstand */
+let fh=null,fv=null;
+function bar(){document.getElementById('bar').innerHTML=HZ.map(([l,i])=>`<button class="chipb" data-h="${i}" aria-pressed="${fh===i}">${esc(l)}</button>`).join('')+`<button class="chipb" id="rnd">Surprise me</button>`}
+function stand(){const L=S.filter(s=>(fh===null||hz(s.report_date)==fh)&&(fv===null||vk(s.valence)==fv)).slice().reverse();const last=S.length?S[S.length-1].tale:0;
+ const sealed=(fh===null&&fv===null&&last<M.total)?`<div class="front sealed"><span class="lab">Dispatch ${last+1}</span><h3>Opens ${esc(lg(pub(last+1)))}</h3><p>A new dispatch from the tails every day.</p></div>`:'';
+ document.getElementById('stand').innerHTML=sealed+(L.length?L.map(s=>{const v=vk(s.valence);return`<a class="front ${v}${s.tale==last?' new':''}" href="#${esc(s.id)}"><span class="no">Dispatch ${esc(s.tale)} · Revealed ${esc(ld(s.published).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}))}${s.tale==last?' · New':''}</span><div class="mh f-${FACE[s.id]||'news'}">${esc(s.outlet)}</div><div class="dl lab"><span>${esc(ld(s.report_date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}))}</span><span>${esc(s.dateline.split(',')[0])}</span></div>${s.img?`<img class="pic" loading="lazy" alt="" onerror="this.remove()" src="${M.base}images/${esc(s.id)}.jpg">`:''}<h3>${esc(s.headline)}</h3><p class="dk">${esc(s.dek)}</p><p class="ex">${esc(s.excerpt)}</p><div class="foot"><span class="tag">${esc(s.dateline.split(",")[0])}</span><span class="read">${read[s.id]?'Read ✓':esc(s.mins)+' min read'}</span></div></a>`}).join(''):'<p class="empty">No dispatches match. Clear a filter.</p>')}
+document.getElementById('bar').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id=='rnd'){const u=S.filter(s=>!read[s.id]),p=(u.length?u:S);location.hash=p[Math.floor(Math.random()*p.length)].id;return}
+ if('h' in b.dataset){const h=b.dataset.h=='null'?null:+b.dataset.h;fh=fh===h?null:h}if(b.dataset.v)fv=fv===b.dataset.v?null:b.dataset.v;bar();stand()});
+bar();stand();
+/* charts */
+const nf=v=>{const a=Math.abs(v);return a>=1e9?+(v/1e9).toFixed(1)+'B':a>=1e6?+(v/1e6).toFixed(1)+'M':a>=1e4?+(v/1e3).toFixed(0)+'k':a>=100?Math.round(v).toLocaleString('en-US'):+v.toFixed(a<1?2:1)+''};
+const nice=(lo,hi,n)=>{const r=hi-lo||1,st=Math.pow(10,Math.floor(Math.log10(r/n))),m=[1,2,2.5,5,10].find(k=>r/(st*k)<=n)*st;return[Math.floor(lo/m)*m,Math.ceil(hi/m)*m,m]};
+function chart(el,c){el.innerHTML=`<h4>${esc(c.title)}</h4>`+(c.type=='line'?`<div class="lg lab">${(c.series||[]).map(s=>`<span><i></i>${esc(s.label)}</span>`).join('')}${c.unit?`<span>${esc(c.unit)}</span>`:''}</div><div class="fig"><svg role="img" aria-label="${esc(c.title)}"></svg></div>`:`<div class="bars"></div>`)+`<div class="note lab">${esc(c.note||'')}</div>`;
+ if(c.type!='line'){const B=c.bars||[],vals=B.map(b=>+b[1]),mx=Math.max(...vals),mn=Math.min(...vals.filter(v=>v>0)),lg=mn>0&&mx/mn>200;const w=v=>lg?Math.log10(v/mn*10)/Math.log10(mx/mn*10):v/mx;
+  el.querySelector('.bars').innerHTML=(c.unit?`<div class="lab" style="margin-bottom:4px">${esc(c.unit)}${lg?' (log scale)':''}</div>`:'')+B.map((b,i)=>`<div class="brow" style="${i?'--c:var(--mute)':''}"><span>${esc(b[0])}</span><div class="bb" style="width:${Math.max(1,100*w(+b[1]))}%"></div><b>${esc(nf(+b[1]))}</b></div>`).join('');return}
+ const svg=el.querySelector('svg'),ser=c.series||[];
+ const draw=()=>{const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;const sm=W<520,m={l:46,r:12,t:sm?16:26,b:26};
+  const P=ser.flatMap(s=>s.points);const xs=P.map(p=>+p[0]),ys=P.map(p=>+p[1]);let x0=Math.min(...xs),x1=Math.max(...xs);if(x0==x1)x1=x0+1;
+  let lo=Math.min(...ys),hi=Math.max(...ys);if(lo>0&&lo<hi*.45)lo=0;const[y0,y1,ys_]=nice(lo,hi,sm?3:5);
+  const X=x=>m.l+(x-x0)/(x1-x0)*(W-m.l-m.r),Y=y=>H-m.b-(y-y0)/(y1-y0||1)*(H-m.t-m.b);let o='';
+  for(let y=y0;y<=y1+1e-9;y+=ys_)o+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(y)}" y2="${Y(y)}" stroke="var(--hair)"/><text x="${m.l-6}" y="${Y(y)+4}" text-anchor="end">${esc(nf(y))}</text>`;
+  if(y0<0)o+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--mute)"/>`;
+  const yr=x0>1900,[a,b,st]=nice(x0,x1,sm?3:6);for(let x=a;x<=b+1e-9;x+=st){if(x<x0-1e-9||x>x1+1e-9)continue;o+=`<text x="${X(x)}" y="${H-6}" text-anchor="middle">${esc(yr?(st<1&&x%1?'':Math.round(x)):nf(x))}</text>`}
+  (c.annotations||[]).slice(0,3).forEach((n,i)=>{const ax=X(+n.x);if(ax<m.l-1||ax>W-m.r+1)return;const ty=m.t-6+i*14,rt=ax>W*.62;o+=`<line x1="${ax}" x2="${ax}" y1="${ty+4}" y2="${H-m.b}" stroke="var(--ink)" stroke-dasharray="3 3" opacity=".5"/><text class="an" x="${ax+(rt?-4:4)}" y="${ty}" text-anchor="${rt?'end':'start'}">${esc(sm&&n.label.length>18?n.label.slice(0,17)+'…':n.label)}</text>`});
+  ser.forEach((s,i)=>{const pts=s.points.map(p=>[X(+p[0]),Y(+p[1])]);o+=`<polyline fill="none" stroke="${i?'var(--mute)':'var(--c)'}" stroke-width="${i?2:3.2}" ${i?'stroke-dasharray="5 4"':''} stroke-linejoin="round" points="${pts.map(p=>p.join(',')).join(' ')}"/>`;
+   const L=pts[pts.length-1],v=s.points[s.points.length-1][1];o+=`<circle cx="${L[0]}" cy="${L[1]}" r="${i?3:4.5}" fill="${i?'var(--mute)':'var(--c)'}"/><text class="an" x="${L[0]-6}" y="${L[1]+(i?16:-9)}" text-anchor="end">${esc(nf(+v))}</text>`});
+  svg.innerHTML=o};
+ if(window.chartRO)chartRO.disconnect();window.chartRO=new ResizeObserver(draw);chartRO.observe(svg);draw()}
+/* reader */
+const art=document.getElementById('art'),prog=document.getElementById('prog');let idx=-1,io=null;
+function open_(){const id=decodeURIComponent(location.hash.slice(1));idx=S.findIndex(s=>s.id==id);
+ if(idx<0){document.body.classList.remove('reading');document.title='Dispatches from the Tails';stand();return}
+ const s=S[idx],v=vk(s.valence),nx=S[idx+1];document.body.classList.add('reading');document.body.className='reading '+v;
+ const ps=s.body.split('</p>'),n=ps.length;if(s.pull)ps.splice(Math.max(3,Math.floor(n*.62)),0,`<blockquote class="pq">"${esc(s.pull)}"</blockquote>`);if(s.chart)ps.splice(Math.max(2,Math.floor(n*.32)),0,'<figure class="gfx" id="gfx"></figure>');const body=ps.join('</p>');
+ art.innerHTML=`<div class="omh f-${FACE[s.id]||'news'}">${esc(s.outlet)}</div><div class="oline lab"><span>${esc(long(s.report_date))}</span><span>${esc(ago(s.report_date,s.published))}</span><span>${esc(s.section)}</span></div>
+ <div class="rgrid"><article><div class="rh">${stampH(s,'big')}<h1>${esc(s.headline)}</h1><p class="dek">${esc(s.dek)}</p><div class="by lab"><span>By ${esc(s.byline)}</span><span>${esc(s.dateline)}</span><span>${esc(s.mins)} min read</span></div></div>
+ ${s.img?`<figure class="lead"><img onerror="this.parentNode.remove()" alt="${esc(s.caption)}" src="${M.base}images/${esc(s.id)}.jpg"><figcaption class="lab">${esc(s.caption)}</figcaption></figure>`:''}<div class="body">${body}</div>
+ ${s.numsL?`<section class="nums"><h4>By the numbers</h4><div class="tiles">${s.numsL.map(n=>`<div class="tile"><b>${esc(n.n)}</b><span>${esc(n.t)}</span></div>`).join('')}</div></section>`:''}
+ ${s.wrongT?`<section class="wrong"><h4>What 2026 got wrong</h4><p>${esc(s.wrongT)}</p></section>`:''}
+ ${nx?`<a class="nextc ${vk(nx.valence)}" href="#${esc(nx.id)}"><span class="lab">Next · Dispatch ${esc(nx.tale)} · ${esc(nx.outlet)} · ${esc(long(nx.report_date))}</span><h3>${esc(nx.headline)}</h3><span class="lab">${esc(nx.dek)}</span></a>`:(s.tale<M.total?`<div class="nextc sealed mixed"><span class="lab">Dispatch ${s.tale+1}</span><h3>The next dispatch opens ${esc(lg(pub(s.tale+1)))}</h3></div>`:'')}</article>
+ <aside class="rail">${s.howL?`<h4>How we got here</h4><ol class="tline">${s.howL.map(h=>`<li><b>${esc(h.d)}</b>${esc(h.t)}</li>`).join('')}</ol>`:''}</aside></div>`;
+ document.getElementById('tt').textContent=s.outlet+' · '+s.headline;
+ document.getElementById('prev').disabled=idx==0;document.getElementById('next').disabled=idx==S.length-1;
+ document.title=s.headline+' · Dispatches from the Tails';window.scrollTo(0,0);if(s.chart)chart(document.getElementById('gfx'),s.chart);read[s.id]=1;saveRead();lights();progress()}
+function lights(){const li=[...art.querySelectorAll('.tline li')];if(!li.length)return;const h=document.documentElement,f=h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight);const n=Math.ceil(f*li.length*1.15);li.forEach((e,i)=>e.classList.toggle('lit',i<Math.max(1,n)))}
+function progress(){const h=document.documentElement;prog.style.width=(document.body.classList.contains('reading')?100*h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight):0)+'%'}
+addEventListener('scroll',()=>{progress();lights()},{passive:true});
+addEventListener('hashchange',open_);
+document.getElementById('back').onclick=()=>{if(M.story){location.href=M.base;return}history.pushState('','',location.pathname+location.search);open_();document.getElementById('stand').scrollIntoView()};
+document.getElementById('prev').onclick=()=>{if(idx>0)location.hash=S[idx-1].id};document.getElementById('next').onclick=()=>{if(idx<S.length-1)location.hash=S[idx+1].id};
+addEventListener('keydown',e=>{if(idx<0||e.metaKey||e.ctrlKey)return;if(e.key=='ArrowLeft')document.getElementById('prev').click();if(e.key=='ArrowRight')document.getElementById('next').click();if(e.key=='Escape')document.getElementById('back').click()});
+let tx=null;addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});addEventListener('touchend',e=>{if(idx<0||tx===null)return;const dx=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(dx)>110&&!getSelection().toString())(dx<0?document.getElementById('next'):document.getElementById('prev')).click()},{passive:true});
+if(M.story&&!location.hash)history.replaceState('','','#'+M.story);open_();
+}
+</script></body></html>

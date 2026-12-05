@@ -49,6 +49,41 @@
   object-position: right center;
   mask-image: linear-gradient(90deg, transparent, #000 20%);
 }
+.singularity-masthead::after {
+  display: none;
+}
+.singularity-masthead h1 {
+  padding-bottom: 0.14em;
+  margin-bottom: -0.14em;
+}
+@media (min-width: 768px) {
+  .singularity-masthead {
+    min-height: calc(100vw * 2 / 3);
+  }
+  .page-masthead-illustrated.singularity-masthead .page-masthead-art {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+    object-position: center bottom;
+    mask-image: none;
+    filter: none;
+  }
+}
+@media (max-width: 767px) {
+  .page-masthead.singularity-masthead {
+    min-height: min(760px, 100svh);
+    padding-bottom: 96px;
+  }
+  .page-masthead-illustrated.singularity-masthead .page-masthead-art {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-position: 96% bottom;
+    mask-image: none;
+    filter: none;
+  }
+}
 .page-masthead-illustrated::after {
   content: "";
   position: absolute;
