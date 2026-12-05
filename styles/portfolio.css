@@ -49,6 +49,9 @@
   object-position: right center;
   mask-image: linear-gradient(90deg, transparent, #000 20%);
 }
+.singularity-masthead::after {
+  display: none;
+}
 .singularity-masthead h1 {
   padding-bottom: 0.14em;
   margin-bottom: -0.14em;
@@ -63,7 +66,8 @@
     height: 100%;
     opacity: 1;
     object-position: center bottom;
-    mask-image: linear-gradient(180deg, #000 88%, transparent);
+    mask-image: none;
+    filter: none;
   }
 }
 @media (max-width: 767px) {
@@ -76,7 +80,8 @@
     width: 100%;
     height: 100%;
     object-position: 96% bottom;
-    mask-image: linear-gradient(180deg, #000 88%, transparent);
+    mask-image: none;
+    filter: none;
   }
 }
 .page-masthead-illustrated::after {
