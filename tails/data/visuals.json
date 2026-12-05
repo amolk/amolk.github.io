@@ -1,9 +1,9 @@
 {
  "flatline": {
-  "caption": "A power trader watches the Clear Fork campus north of Abilene, where the metered load no longer falls at night. (Illustration)",
+  "caption": "A power trader's truck on the shoulder of Farm Road 1235, outside Halden Labs' Clear Fork campus north of Abilene. (Illustration)",
   "chart": {
    "type": "line",
-   "title": "Clear Fork no longer sleeps: its load at 3 a.m. matches its load at 3 p.m.",
+   "title": "Clear Fork campus load by hour of day, May 2027, compared with a typical public data-center campus",
    "unit": "% of daily peak load",
    "x_label": "Hour of day",
    "series": [
