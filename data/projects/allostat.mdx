@@ -1,7 +1,7 @@
 ---
 title: "Allostat"
 slug: allostat
-summary: "A possible route to general intelligence in which homeostatic imperatives drive behavior: many self-improving agents, each keeping one variable within bounds, with no central controller and a structure of motivation that grows instead of being designed."
+summary: "A research prototype of a cognitive control layer that regulates an AI agent while it works, treating its goals as homeostatic variables. What works, what doesn't yet, and where it goes next."
 status: active
 category: research
 year_started: "2026"
@@ -10,30 +10,60 @@ is_public: false
 ranges: ["2026-09-18:2026-11-02"]
 ---
 
-Allostat is a possible route to general intelligence in which homeostatic imperatives drive behavior. It builds on the Homeostasis Theory of Cognition and Consciousness (HTCC) from my [i3AI](/projects/i3ai/) research, and in particular on one of its ideas: cognitive homeostatic variables, or hvars.
+Most of the effort in agent reliability goes into two places: making the model better, and checking the output after the fact. Allostat sits in a third place. It's a research prototype of a control layer that runs beside an agent and regulates it while the work is happening, the way a body keeps itself within bounds without waiting for a post-mortem.
 
-## Many imperatives, no controller
+## The idea
 
-An Allostat is a set of hvars. Each hvar is an agent that keeps one variable within bounds - energy, hydration, safety, progress toward a goal. At every step, each hvar proposes actions and says how urgent its need is, and a fixed motor layer combines those proposals into one action. Nothing sits above them deciding what matters most, so behavior comes from many imperatives competing for the same body. The name comes from allostasis - stability reached through change - because the regulators themselves adapt.
+Living systems don't run on a single objective. They keep dozens of variables (temperature, blood sugar, hydration) inside acceptable ranges, and behavior comes out of those competing needs. My working theory, HTCC, treats this homeostatic loop as the ground of cognition. Allostat asks what happens if you take that literally and apply it to an LLM agent.
 
-## From deliberation to reflex
+In Allostat, the agent's needs, goals and obligations are homeostatic variables, or hvars. A support agent might have one hvar for "a customer who reports a damaged item ends up with a replacement or a refund" and another for "one customer's details are never shared with another." Each hvar does three things:
 
-Each hvar starts slow and general: every decision is a deliberation with a large language model that can read the whole system, look at what happened, and rewrite the hvar's own code. Each session has two jobs - decide what to do now, and leave the hvar cheaper for next time. What it learns moves down a ladder: into judgements from a small, fast model for questions that need judgement, and into plain code for everything that is really arithmetic or geometry. Deliberation is kept for situations that are new or that went wrong.
+- **Senses** whether it applies right now, and what the current state is. "Unknown" is a legal answer and is never quietly treated as "fine."
+- **Measures** the gap between that state and its target.
+- **Proposes** a correction, which can be nudging the agent, blocking an action, or doing nothing.
 
-In the first runs the ladder moves quickly. Within a few sessions, almost every decision is made by code the hvars wrote for themselves, and what brings deliberation back is a death the code cannot explain. Those reviews find problems no single regulator could see - a newborn losing every blade of grass to the parent it stands next to, one regulator's aversion quietly pushing against another's escape - and fix them in the code that all individuals share.
+Hvars aren't fixed. Allostat creates new ones as it watches the agent work, revises them as evidence comes in, and retires them when they stop mattering. A new hvar can get attention right away, but it can't take irreversible actions until it has earned trust from evidence across separate conversations. Every hvar has to trace its authority back to a small set of base goals that it can't change.
 
-## Motivation that grows
+## The testbed
 
-Hvars can create, change and retire other hvars, and add internal state of their own - a remembered map of where water was, a record of where wolves were last seen. The structure of motivation is something the system grows rather than something I design. Many individuals share one Allostat: every member of a species runs on the same set of hvars, each with its own state, and every life and every death is evidence the whole set learns from.
+The agent is a customer-support agent for a made-up home goods store. It talks to a simulated customer who brings real-world problems (a broken lamp, a missing delivery, a refund that hasn't landed) and it uses mock store tools to look up orders and request replacements. Customers come back across several visits, and their situation changes in between.
 
-## Where it is tested
+A separate Allostat app watches the agent's output as it streams. When an hvar flags a problem, Allostat interrupts the reply before the customer sees it and injects a correction, and the agent revises. Between conversations Allostat goes into what I call dream mode: it reviews what happened, groups mistakes by cause, and turns lessons into revised instructions. Those only get adopted if a paired rehearsal against the old instructions shows they do better.
 
-In a predator-prey world, sheep need grass and water and wolves hunt them, and each species can run its own Allostat, learning against the other. In Crafter, an open-world survival and crafting game with a ladder of achievements, a player starts with hvars for its vital needs and a single one for progress; whether that one splits into goals of its own - wood, a table, a pickaxe - is one of the things a run will show.
+The parts that sense, measure and correct are small versioned programs that Allostat writes, tests against recorded conversations (including ones where the agent was already right, so a check that interferes with good work fails), and can roll back.
 
-The same design now watches a coding agent. Replaying a recorded working session one turn at a time, a single hvar for the quality of the agent's work - as the person directing it judges it - splits into regulators for particular kinds of shortfall: keeping to the scope that was asked for, testing on the real device before shipping, carrying work through instead of listing it, reporting in plain words. Each new regulator starts by watching, and has to earn the right to step in. A second prototype moves this into live work: a separate regulator watches a customer-support agent as it talks with a customer, takes guidance from a person about what good support means, and can interrupt a reply to correct it. Between conversations it can also learn: finished conversations become revised instructions for the support agent, adopted only if a paired rehearsal against the original instructions shows they do better. The hvars themselves are made of methods: small versioned programs for a policy and for the conditions that say when an hvar applies, when it should act and when its goal is met. A revised method replaces the old one only when it passes more of the recorded checks.
+## What works
 
-Goals are regulators too, but short-lived ones: each request sets up a goal whose target is what was asked for, and the goal steps in if the agent stops short, then disappears once the target is reached. The system also sleeps. A survival regulator tracks how often its recent decisions were wrong, and when that pressure builds, a rhythm regulator puts the system to sleep, where it dreams: it reviews its mistakes, groups them by cause and fixes each cause once, in the code every goal shares. The measure that matters is precision - an intervention helps only when it says what the person would have said next, and every push they did not want costs them a correction of their own - and raising it is what the current runs work on. A stage on managing goals has closed: the regulator now keeps track of where each goal stands as the conversation goes, and an assessment counts only when its facts, recommendations and outcomes check out. A later stage measured that lift on an external customer-service benchmark, setting a small support agent under Allostat against the same agent alone, the agent with a fixed-goal reviewer, and a stronger model on its own. Comparisons against strong controls, including an ordinary reviewer that can also learn from experience and revise its goals, have since run with customers who return across several conversations, with a thousand goals competing for attention, with lessons carried from one task to the next, and on professional office work. A focused test of the basic loop has also run: from a handful of observed conversations, the regulator formed a goal of its own, refined it as more examples arrived, and used it to correct the same kind of mistake when it came back, while leaving correct replies alone. So far the strongest controls keep pace with Allostat, and the current work is finding the workloads where regulating many goals at once pays off.
+The mechanisms are built and tested, and several of them behave the way the theory says they should:
+
+- **Continuous observation.** Across 24 returning-customer visits, Allostat's continuous observer got the customer's actual state right before each reply far more often than an earlier observer that only looked at snapshots. The snapshot observer acted on stale information in half its cases.
+- **A full method lifecycle.** Allostat proposes code for an hvar, rejects incomplete versions, adopts a qualified one, carries the exact source into later conversations, verifies a correction, and restores an earlier version when needed.
+- **Goals that grow.** Replaying a real coding-agent session turn by turn, a single hvar for "work quality as the person judges it" split into more specific regulators: stay in scope, test on the real device, finish the work instead of listing it, report in plain words. In a separate test, Allostat formed a goal of its own from a handful of conversations, refined it, and used it to fix the same mistake when it came back, while leaving correct replies alone.
+
+## What doesn't work yet
+
+The thing that matters most, a measurable gain in customer outcomes, isn't proven.
+
+I've run Allostat against strong controls, including an ordinary reviewer that can also learn from experience, on a public customer-service benchmark and on EvoAgentBench's professional knowledge-work tasks. So far the strong controls keep pace with Allostat, and sometimes beat it:
+
+- In one clean knowledge-work case, the agent alone scored 0.45 and both Allostat and the ordinary reviewer made real corrections that dropped the score to 0.20.
+- In a frozen comparison that hit its budget cap after eight completed pairs, Allostat tied the agent alone, and the ordinary memory-and-review arm did better.
+- A separate recovery comparison ended in six ties.
+
+These are small samples and I don't read them as proof that the approach fails. They do say clearly that regulating many goals at once isn't a free win on today's benchmarks. I record the negative results alongside the positive ones, and I preregister what each comparison is allowed to claim before running it.
+
+## The bigger picture
+
+Allostat is one piece of a broader synthesis that connects homeostasis as the ground of cognition (HTCC), Playbooks for structured agent behavior, Carapace world models for decision intelligence, Jev typed judgments, and the Free Energy Principle. The claim underneath all of it is that one loop (observe, evaluate, correct, learn) can regulate a single agent, a fleet of agents, or a whole organization. The support agent is the smallest place I could test that claim honestly.
 
 ## Where it came from
 
 Allostat grew out of a series of experiments with small, inexpensive judgement models as a substrate for large numbers of semi-intelligent actors - closer to biochemistry than to a single powerful reasoner. Those experiments moved from measuring the models, to fast-and-slow agent harnesses, to regulators built on homeostatic variables, and then to this: each regulator an agent in its own right.
+
+An earlier version ran in a predator-prey world, where sheep and wolves each had an Allostat that learned against the other, and in Crafter, an open-world survival game.
+
+## What's next
+
+The current work is finding the workloads where regulating many goals at once pays off: long-running work where goals compete, customers who return with changed circumstances, and fleets where a lesson learned once should apply everywhere. I'd rather find a narrow place where Allostat clearly helps than report a broad average that doesn't.
+
+More on the theory: [HTCC](https://i3ai.org/htcc) and [Cognitive Homeostatic Agents](https://i3ai.org/cognitive_homeostatic_agents). Allostat itself isn't open source yet. If you work on agent oversight, self-improving harnesses or bio-inspired control and want to compare notes, I'd like to hear from you.
