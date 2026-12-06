@@ -104,5 +104,70 @@
   },
   "speed": 2,
   "outcome": -1
+ },
+ "predicted-republic": {
+  "caption": "A young woman rolls a twelve-sided die on a tray at the Tristán Narvaja street market in Montevideo to decide which way to walk. (Illustration)",
+  "chart": {
+   "type": "line",
+   "title": "Uruguay's homicide rate per 100,000 people, 2026 to 2039",
+   "unit": "homicides per 100,000",
+   "series": [
+    {
+     "label": "Homicide rate",
+     "points": [
+      [
+       2026,
+       11
+      ],
+      [
+       2028,
+       10.7
+      ],
+      [
+       2029,
+       10.2
+      ],
+      [
+       2031,
+       8.4
+      ],
+      [
+       2033,
+       5.9
+      ],
+      [
+       2035,
+       3.9
+      ],
+      [
+       2037,
+       2.7
+      ],
+      [
+       2039,
+       1.9
+      ]
+     ]
+    }
+   ],
+   "x_label": "Year",
+   "note": "Source: national statistics as cited by the National Institute of Counterfactuals; intermediate years interpolated (fictional)",
+   "annotations": [
+    {
+     "x": 2029.6,
+     "label": "First Espejo pilot"
+    },
+    {
+     "x": 2033.8,
+     "label": "Simulated referendums"
+    },
+    {
+     "x": 2037,
+     "label": "Legibility index sold"
+    }
+   ]
+  },
+  "speed": 2,
+  "outcome": 1
  }
 }
