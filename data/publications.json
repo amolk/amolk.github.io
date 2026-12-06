@@ -1,6 +1,14 @@
 {
   "publications": [
     {
+      "title": "Dispatches from the Tails",
+      "authors": "A Kelkar",
+      "year": "2026+",
+      "venue": "amolkelkar.me",
+      "type": "series",
+      "link": "/singularity/dispatches-from-the-tails/"
+    },
+    {
       "title": "Autonomous conversational AI system without any configuration by a human",
       "authors": "A Kelkar, N Varghese, C Khatri, U Mittal, N Rajpurohit, P Relan, H Tran",
       "year": 2025,
