@@ -15,11 +15,6 @@
   "valence": "bad"
  },
  {
-  "teaser": "Estonia rewrites its state software with proofs",
-  "report_date": "2027-12-12",
-  "valence": "good"
- },
- {
   "teaser": "A water bill at an Arizona AI lab",
   "report_date": "2027-12-12",
   "valence": "bad"
@@ -28,11 +23,6 @@
   "teaser": "Taiwan's chip plants dark four nights a week",
   "report_date": "2027-12-12",
   "valence": "bad"
- },
- {
-  "teaser": "Kenyan churches settle trade in exercise books",
-  "report_date": "2027-12-13",
-  "valence": "mixed"
  },
  {
   "teaser": "Birmingham machine shops paid in 18 days",
@@ -50,7 +40,7 @@
   "valence": "weird"
  },
  {
-  "teaser": "Monterrey's robot welders and busy notaries",
+  "teaser": "Monterrey's robot-run lines and busy notaries",
   "report_date": "2030-09-08",
   "valence": "weird"
  },
@@ -73,16 +63,6 @@
   "teaser": "An Osaka grandmother recovers from dementia",
   "report_date": "2033-05-14",
   "valence": "good"
- },
- {
-  "teaser": "Rotterdam's crane software arrives by van",
-  "report_date": "2035-02-13",
-  "valence": "bad"
- },
- {
-  "teaser": "Swiss cell donors say no",
-  "report_date": "2035-05-11",
-  "valence": "mixed"
  },
  {
   "teaser": "Phone calls and drug cupboards in Bihar",
