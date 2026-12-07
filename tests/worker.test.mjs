@@ -8,12 +8,17 @@ import { readFile } from "node:fs/promises";
 let worker, directory;
 const bytes = Buffer.from(Array.from({ length: 4096 }, (_, i) => i % 256));
 const video = "/images/projects/callstack/demo.mp4";
+const audio = "/singularity/dispatches-from-the-tails/audio/demo.mp3";
 before(async () => {
   directory = await mkdtemp(join(tmpdir(), "portfolio-worker-test-"));
   await mkdir(join(directory, "images/projects/callstack"), {
     recursive: true,
   });
   await writeFile(join(directory, video), bytes);
+  await mkdir(join(directory, "singularity/dispatches-from-the-tails/audio"), {
+    recursive: true,
+  });
+  await writeFile(join(directory, audio), bytes);
   await writeFile(join(directory, "index.html"), "<h1>Portfolio</h1>");
   await writeFile(join(directory, "404.html"), "<h1>Not found</h1>");
   process.env.WRANGLER_LOG_PATH = join(directory, "wrangler.log");
@@ -76,4 +81,11 @@ test("ordinary videos, HEAD requests, and custom 404 pages retain static behavio
   const missing = await request("/missing/");
   assert.equal(missing.status, 404);
   assert.match(await missing.text(), /Not found/);
+});
+
+test("dispatch audio answers byte ranges so players can seek", { timeout: 30_000 }, async () => {
+  const response = await request(audio, { headers: { Range: "bytes=100-199" } });
+  assert.equal(response.status, 206);
+  assert.equal(response.headers.get("Content-Range"), "bytes 100-199/4096");
+  assert.deepEqual(Buffer.from(await response.arrayBuffer()), bytes.subarray(100, 200));
 });
