@@ -1,4 +1,4 @@
-"""Sentence splitting shared by build.py (page markup), narrate.py (voice turns) and align.py (timings).
+"""Sentence splitting shared by build.py (page markup) and narrate.py (voice turns and timings).
 
 All three must cut a paragraph into the same sentences, or the read-along highlight drifts.
 """
