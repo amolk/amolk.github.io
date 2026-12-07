@@ -2,10 +2,16 @@
 """Render read-aloud MP3s for released dispatches.
 
 Two voices take turns every 3 to 7 sentences, switching only at paragraph
-ends. Speech is generated locally, one sentence at a time, with Maya2
-(maya-research/maya2-native, an Indic-aware model) through mlx-audio on Apple
-Silicon. Because each sentence is rendered on its own, its start time in the
-MP3 is known exactly; those times drive the page's read-along highlight.
+ends. Speech is generated locally through mlx-audio on Apple Silicon, one
+sentence at a time, so each sentence's start time in the MP3 is known exactly;
+those times drive the page's read-along highlight.
+
+The model depends on where the dispatch is set (the country in its dateline):
+  India      -> Maya2 (maya-research/maya2-native), voices Siddhant and Vaidehi.
+                Indic-aware: Devanagari words inside English are read as Hindi.
+  elsewhere  -> Fish Audio Drama 3, with the reference clips in tails/voices/.
+In both cases, write local names and terms in the local script in
+data/pronounce.json (keyed by story id; "*" applies to every story).
 
 Usage (from the repo root, with a Python that has mlx-audio and num2words):
   ~/work/tts-lab/.venv/bin/python tails/narrate.py            # dispatches with no audio yet
@@ -23,9 +29,18 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(os.path.dirname(ROOT), "public", "singularity", "dispatches-from-the-tails", "audio")
 INDEX = os.path.join(ROOT, "data", "audio.json")
 PRONOUNCE = os.path.join(ROOT, "data", "pronounce.json")
-MODEL = "maya-research/maya2-native"
-VOICES = ["Siddhant", "Vaidehi"]      # male, female: built-in Maya2 voices
-LANG = "en"                           # Devanagari words inside English text are read as Hindi
+ENGINES = {
+    "maya2": {"model": "maya-research/maya2-native", "credit": "maya2",
+              # Built-in voices (male, female). lang en: Devanagari words inside English are read as Hindi.
+              "voices": [{"voice": "Siddhant", "lang_code": "en"}, {"voice": "Vaidehi", "lang_code": "en"}]},
+    "drama3": {"model": "mlx-community/fish-audio-drama-3-4bit", "credit": "fish",
+               # Drama 3 copies voice and pace from a reference clip that says exactly ref_text.
+               "voices": [{"ref_audio": os.path.join(ROOT, "voices", v + ".wav"),
+                           "ref_text": "Before dawn on Tuesday, Rufus Delacroix was parked on the shoulder of "
+                                       "Farm Road twelve thirty-five with a tablet propped on the dashboard of his truck."}
+                          for v in ("male", "female")]},
+}
+INDIC = {"India"}                     # countries whose dispatches Maya2 reads
 TURN_MIN, TURN_MAX, BITRATE = 3, 7, "64k"
 GAP_SENTENCE, GAP_PARAGRAPH, GAP_TURN = 0.3, 0.55, 0.7   # seconds of silence
 # All-caps words that are read as letters. Other all-caps runs (signs, banners) are read as words.
@@ -42,14 +57,15 @@ def script(path):
     meta = dict(l.split(":", 1) for l in front.splitlines() if ":" in l)
     meta = {k.strip(): v.strip().strip("\"'") for k, v in meta.items()}
     body = re.split(r"^### ", body, flags=re.M)[0]
+    engine = "maya2" if meta.get("dateline", "").split(",")[-1].strip() in INDIC else "drama3"
     paras = [[meta["headline"] + "."], ["By " + meta["byline"] + "."]]
     for kind, ss in blocks(body):
         ss = [re.sub(r"(?<!\w)[*_](\S.*?\S|\S)[*_](?!\w)", r"\1", s) for s in ss]   # drop emphasis marks
         paras.append([ss[0] + "."] if kind == "h3" else ss)                           # a heading is a short sentence
-    return meta["id"], paras
+    return meta["id"], (engine, paras)
 
 
-def speakable(text):
+def speakable(text, story_id="*"):
     """Spell out numbers and apply the pronunciation list; every model misreads some digits otherwise."""
     from num2words import num2words
     # Shouted runs (a banner, a sign) read as words, not letters: "OWNER WILL PAY" -> "Owner Will Pay".
@@ -61,7 +77,8 @@ def speakable(text):
     text = re.sub(rf"\$({num}(?:\s+(?:million|billion|trillion)\b)?)", r"\1 dollars", text)            # $600 -> 600 dollars
     text = re.sub(rf"({num})\s*%", r"\1 percent", text)
     text = re.sub(r"(\d)([A-Z]{2,})\b", r"\1 \2", text)                                                # 3BHK -> 3 BHK
-    for word, say in json.load(open(PRONOUNCE, encoding="utf-8")).items():
+    lists = json.load(open(PRONOUNCE, encoding="utf-8"))
+    for word, say in {**lists.get("*", {}), **lists.get(story_id, {})}.items():
         text = re.sub(rf"\b{re.escape(word)}\b", say, text, flags=re.I if word.islower() else 0)
     text = re.sub(r"(\d+)\.(\d+)", lambda m: num2words(int(m.group(1))) + " point " +
                   " ".join(num2words(int(d)) for d in m.group(2)), text)
@@ -88,7 +105,39 @@ def turns(paras):
     return out
 
 
-def render(model, story_id, paras):
+def clean(a, sr):
+    """Trim the clicks Maya2 leaves at a sentence's edges.
+
+    Each clip starts on a DC step and often ends with a short burst after the
+    speech has died away; joined end to end these sound like noise between
+    sentences. Drop any burst under 80 ms that is cut off from the speech by
+    40 ms of near-silence, trim the silence, and fade both ends."""
+    import numpy as np
+    f = sr // 100                                                   # 10 ms frames
+    rms = np.array([np.sqrt(np.mean(a[i:i + f] ** 2)) for i in range(0, len(a) - f + 1, f)])
+    loud = rms > 0.003
+    idx = np.flatnonzero(loud)
+    if not len(idx):
+        return a
+    # Split loud frames into islands separated by >= 4 quiet frames; drop short islands at either end.
+    islands, start = [], idx[0]
+    for prev, cur in zip(idx, idx[1:]):
+        if cur - prev > 4:
+            islands.append((start, prev)); start = cur
+    islands.append((start, idx[-1]))
+    while len(islands) > 1 and islands[-1][1] - islands[-1][0] < 8:
+        islands.pop()
+    while len(islands) > 1 and islands[0][1] - islands[0][0] < 8:
+        islands.pop(0)
+    lo, hi = max(0, islands[0][0] - 3) * f, min(len(a), (islands[-1][1] + 4) * f)
+    out = a[lo:hi].astype(np.float32).copy()
+    fade = min(len(out) // 2, sr // 100)
+    ramp = np.linspace(0, 1, fade, dtype=np.float32)
+    out[:fade] *= ramp; out[-fade:] *= ramp[::-1]
+    return out
+
+
+def render(model, engine, story_id, paras):
     """Render sentence by sentence. Returns the MP3 path, its length and each body sentence's start time."""
     import numpy as np
     from mlx_audio.audio_io import write
@@ -108,11 +157,11 @@ def render(model, story_id, paras):
                 if si:
                     silence(GAP_SENTENCE)
                 audio = []
-                for r in model.generate(text=speakable(sentence), voice=VOICES[turn_no % 2], lang_code=LANG):
+                for r in model.generate(text=speakable(sentence, story_id), **ENGINES[engine]["voices"][turn_no % 2]):
                     audio.append(np.array(r.audio, dtype=np.float32).reshape(-1)); sr = r.sample_rate
                 if para_no >= 2:
                     starts.append(round(t, 2))
-                pieces.append(np.concatenate(audio)); t += len(pieces[-1]) / sr
+                pieces.append(clean(np.concatenate(audio), sr)); t += len(pieces[-1]) / sr
     os.makedirs(OUT, exist_ok=True)
     mp3 = os.path.join(OUT, story_id + ".mp3")
     with tempfile.TemporaryDirectory() as tmp:
@@ -133,13 +182,16 @@ def main(ids):
     if not todo:
         print("Every released dispatch already has audio."); return
     from mlx_audio.tts.utils import load_model
-    model = load_model(MODEL)
+    models = {}
     for sid in todo:
+        engine, paras = stories[sid]
+        if engine not in models:
+            models[engine] = load_model(ENGINES[engine]["model"])
         t0 = time.time()
-        mp3, seconds, marks = render(model, sid, stories[sid])
-        index[sid] = {"seconds": seconds, "marks": marks, "engine": "maya2"}
+        mp3, seconds, marks = render(models[engine], engine, sid, paras)
+        index[sid] = {"seconds": seconds, "marks": marks, "engine": engine}
         json.dump(index, open(INDEX, "w"), indent=1, sort_keys=True)
-        print(f"{sid}: {seconds // 60}:{seconds % 60:02d} of audio, {len(marks)} sentences, "
+        print(f"{sid}: {seconds // 60}:{seconds % 60:02d} of audio read by {engine}, {len(marks)} sentences, "
               f"{os.path.getsize(mp3) / 1e6:.1f} MB, rendered in {time.time() - t0:.0f} s")
 
 
