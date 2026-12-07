@@ -12,16 +12,15 @@ Unreleased tales are not in this repository. A daily scheduled job adds the day'
 
 ## Read-aloud audio
 
-Each dispatch page shows a Listen button, which opens a mini player docked in the top bar, when `audio/<id>.mp3` exists. Two AI voices (`voices/male.wav`, `voices/female.wav`) take turns every 3 to 7 sentences. The audio is rendered locally on an Apple Silicon Mac with Fish Audio Drama 3 through mlx-audio, about 5 minutes per dispatch:
+Each dispatch page shows a Listen button, which opens a mini player docked in the top bar, when `audio/<id>.mp3` exists. Two AI voices, Siddhant (male) and Vaidehi (female), take turns every 3 to 7 sentences. The audio is rendered locally on an Apple Silicon Mac with Maya2 (`maya-research/maya2-native`, Apache 2.0), an Indic-aware model, through mlx-audio:
 
 ```bash
 ~/work/tts-lab/.venv/bin/python tails/narrate.py    # renders every released dispatch that has no audio yet
-~/work/tts-lab/.venv/bin/python tails/align.py      # times each sentence for the read-along highlight
 python3 tails/build.py
 ```
 
-While audio plays, the page highlights the sentence being read, and clicking a sentence jumps the audio there. `align.py` transcribes each MP3 with a speech-recognition model (parakeet), lines the words up with the story text, and stores each body sentence's start time as `marks` in `data/audio.json`. `build.py`, `narrate.py` and `align.py` share `sentences.py`, so the page's sentence spans and the timings always match; if their counts differ, the page turns the highlight off for that dispatch. Re-run `align.py <id>` after re-rendering or editing a dispatch.
+`narrate.py <id>` re-renders one dispatch. Before synthesis it spells numbers out, turns "Rs 6 lakh" and "$600" into words, and reads shouted runs such as "OWNER WILL PAY" as words rather than letters. `data/pronounce.json` maps words to how they should be said: write Indian names and terms in Devanagari (for example "Pune" → "पुणे"), which Maya2 reads with Hindi pronunciation inside English sentences.
 
-`narrate.py <id>` re-renders one dispatch. Numbers are spelled out before synthesis, and `data/pronounce.json` maps names to how they should be said. Drama 3's licence requires the "Built with Fish Audio" credit shown next to the player.
+While audio plays, the page highlights the sentence being read, and clicking a sentence jumps the audio there. `narrate.py` renders one sentence at a time and records each body sentence's start time as `marks` in `data/audio.json`. `build.py` and `narrate.py` share `sentences.py`, so the page's sentence spans and the timings always match; if their counts differ, the page turns the highlight off for that dispatch.
 
 The MP3s live in git under `public/singularity/dispatches-from-the-tails/audio/`. To serve them from elsewhere (for example an R2 bucket), set `"audio_base": "https://audio.example.com/"` in `config.json`; the player and the RSS enclosures use it, and `narrate.py` still writes the files locally for upload.

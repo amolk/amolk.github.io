@@ -73,6 +73,7 @@ for p in sorted(glob.glob(os.path.join(ROOT,'stories','*.md'))):
     mp3=os.path.join(OUT,'audio',s['id']+'.mp3')
     s['audio']=AUD.get(s['id'],{}).get('seconds',0) if os.path.exists(mp3) else 0
     s['marks']=AUD.get(s['id'],{}).get('marks',[]) if s['audio'] else []  # start time of each body sentence
+    s['credit']='Read by AI voices from Maya Research (Maya2)' if AUD.get(s['id'],{}).get('engine')=='maya2' else 'Read by AI voices on Fish Audio'
     stories.append(s)
 stories.sort(key=lambda s:s['tale'])
 try: UP=json.load(open(os.path.join(ROOT,'data','upcoming.json')))
