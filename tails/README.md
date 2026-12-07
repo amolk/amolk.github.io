@@ -9,3 +9,16 @@ Served at https://amolkelkar.me/singularity/dispatches-from-the-tails/ (one page
 
 Unreleased tales are not in this repository. A daily scheduled job adds the day's tale and rebuilds:
 `python3 release.py --repo <this checkout>` then commit and push to `main`.
+
+## Read-aloud audio
+
+Each dispatch page shows an audio player when `audio/<id>.mp3` exists. Two AI voices (`voices/male.wav`, `voices/female.wav`) take turns every 3 to 7 sentences. The audio is rendered locally on an Apple Silicon Mac with Fish Audio Drama 3 through mlx-audio, about 5 minutes per dispatch:
+
+```bash
+~/work/tts-lab/.venv/bin/python tails/narrate.py    # renders every released dispatch that has no audio yet
+python3 tails/build.py
+```
+
+`narrate.py <id>` re-renders one dispatch. Numbers are spelled out before synthesis, and `data/pronounce.json` maps names to how they should be said. Drama 3's licence requires the "Built with Fish Audio" credit shown next to the player.
+
+The MP3s live in git under `public/singularity/dispatches-from-the-tails/audio/`. To serve them from elsewhere (for example an R2 bucket), set `"audio_base": "https://audio.example.com/"` in `config.json`; the player and the RSS enclosures use it, and `narrate.py` still writes the files locally for upload.

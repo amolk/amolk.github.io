@@ -7,6 +7,7 @@ OUT=os.path.join(os.path.dirname(ROOT),'public','singularity','dispatches-from-t
 os.makedirs(OUT,exist_ok=True)
 CFG=json.load(open(os.path.join(ROOT,'config.json')))
 VIS=json.load(open(os.path.join(ROOT,'data','visuals.json'))) if os.path.exists(os.path.join(ROOT,'data','visuals.json')) else {}
+AUD=json.load(open(os.path.join(ROOT,'data','audio.json'))) if os.path.exists(os.path.join(ROOT,'data','audio.json')) else {}
 
 def inline(s):
     s=html.escape(s,quote=False)
@@ -68,6 +69,8 @@ for p in sorted(glob.glob(os.path.join(ROOT,'stories','*.md'))):
     except: s['rar']=10
     for k in ('tail','odds','source'): s.pop(k,None)
     s['img']=os.path.exists(os.path.join(OUT,'images',s['id']+'.jpg'))
+    mp3=os.path.join(OUT,'audio',s['id']+'.mp3')
+    s['audio']=AUD.get(s['id'],{}).get('seconds',0) if os.path.exists(mp3) else 0
     stories.append(s)
 stories.sort(key=lambda s:s['tale'])
 try: UP=json.load(open(os.path.join(ROOT,'data','upcoming.json')))
@@ -76,7 +79,7 @@ tpl=open(os.path.join(ROOT,'template.html'),encoding='utf-8').read()
 URL=CFG['url'].rstrip('/')+'/'
 def esc(x): return html.escape(str(x),quote=True)
 def page(story,base):
-    meta={'total':CFG['total'],'start':CFG['start'],'base':base,'story':story['id'] if story else None,'upcoming':UP}
+    meta={'total':CFG['total'],'start':CFG['start'],'base':base,'audio':CFG.get('audio_base',''),'story':story['id'] if story else None,'upcoming':UP}
     data=json.dumps({'stories':stories,'meta':meta},ensure_ascii=False).replace('</','<\\/')
     if story:
         title=f"{story['headline']} · Dispatches from the Tails"
@@ -99,8 +102,11 @@ for s in stories:
     d=os.path.join(OUT,s['id']); os.makedirs(d,exist_ok=True)
     open(os.path.join(d,'index.html'),'w',encoding='utf-8').write(page(s,'../'))
 # RSS
+def enclosure(s):
+    if not s['audio']: return ''
+    return f'<enclosure url="{CFG.get("audio_base") or URL+"audio/"}{s["id"]}.mp3" length="{os.path.getsize(os.path.join(OUT,"audio",s["id"]+".mp3"))}" type="audio/mpeg"/>'
 from email.utils import format_datetime
 import datetime
-items=''.join(f"<item><title>{esc('Dispatch '+str(s['tale'])+': '+s['headline'])}</title><link>{URL}{s['id']}/</link><guid>{URL}{s['id']}/</guid><pubDate>{format_datetime(datetime.datetime.fromisoformat(s['published']+'T07:00:00-08:00'))}</pubDate><description>{esc(s['dek'])}</description></item>" for s in reversed(stories))
+items=''.join(f"<item><title>{esc('Dispatch '+str(s['tale'])+': '+s['headline'])}</title><link>{URL}{s['id']}/</link><guid>{URL}{s['id']}/</guid><pubDate>{format_datetime(datetime.datetime.fromisoformat(s['published']+'T07:00:00-08:00'))}</pubDate><description>{esc(s['dek'])}</description>{enclosure(s)}</item>" for s in reversed(stories))
 open(os.path.join(OUT,'feed.xml'),'w',encoding='utf-8').write(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Dispatches from the Tails</title><link>{URL}</link><description>{esc(CFG["intro"])}</description>{items}</channel></rss>')
 print(len(stories),'tales built')
