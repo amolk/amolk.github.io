@@ -253,6 +253,7 @@ function chart(el,c){el.innerHTML=`<h4>${esc(c.title)}</h4>`+(c.type=='line'?`<d
 /* reader */
 const art=document.getElementById('art'),prog=document.getElementById('prog');let idx=-1,io=null;
 function open_(){const id=decodeURIComponent(location.hash.slice(1));idx=S.findIndex(s=>s.id==id);
+ if(aCur&&(idx<0||S[idx].id!=aCur.id))closePlayer(); // the player belongs to one dispatch: leaving it pauses (keeping the place) and closes it
  if(idx<0){document.body.classList.remove('reading');document.title='Dispatches from the Tails';stand();return}
  const s=S[idx],v=vk(s.valence),nx=S[idx+1];document.body.classList.add('reading');document.body.className='reading '+v;
  const ps=s.body.split('</p>'),n=ps.length;if(s.pull)ps.splice(Math.max(3,Math.floor(n*.62)),0,`<blockquote class="pq">"${esc(s.pull)}"</blockquote>`);if(s.chart)ps.splice(Math.max(2,Math.floor(n*.32)),0,'<figure class="gfx" id="gfx"></figure>');const body=ps.join('</p>');
@@ -318,7 +319,8 @@ mpp.onclick=()=>{if(aCur)au.paused?au.play():au.pause()};
 mps.oninput=()=>{const d=au.duration||aCur.audio;mpc.textContent=aClock(d*mps.value/1000)};
 mps.onchange=()=>{const d=au.duration||aCur.audio;au.currentTime=d*mps.value/1000};
 mpr.onclick=()=>{aRate=A_RATES[(A_RATES.indexOf(aRate)+1)%A_RATES.length];au.playbackRate=aRate;try{localStorage.setItem('tails-aRate',aRate)}catch(e){}syncBar()};
-document.getElementById('mpx').onclick=()=>{au.pause();mp.className='mp';aCur=null;syncListen()};
+function closePlayer(){au.pause();if(aCur&&au.currentTime>0&&!au.ended){aPos[aCur.id]=Math.floor(au.currentTime);savePos()}mp.className='mp';aCur=null;syncListen()}
+document.getElementById('mpx').onclick=closePlayer;
 au.addEventListener('timeupdate',()=>{syncBar();if(aCur&&Date.now()-lastSave>4000){lastSave=Date.now();aPos[aCur.id]=Math.floor(au.currentTime);savePos()}});
 ['play','pause','loadedmetadata'].forEach(ev=>au.addEventListener(ev,()=>{if(aCur&&ev=='pause'){aPos[aCur.id]=Math.floor(au.currentTime);savePos()}syncBar()}));
 au.addEventListener('ended',()=>{if(aCur){delete aPos[aCur.id];savePos()}syncBar()});
