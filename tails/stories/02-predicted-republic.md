@@ -25,7 +25,7 @@ By most measures Uruguay is now the best-run country in the Americas. It also ha
 
 **The copy**
 
-Uruguay was easier to model than most countries. By late 2026 it had a single national health record, a digital identity for nearly every adult and a school programme that had given each child a laptop since 2007. It had 3.4 million people, who by regional standards trusted their institutions. AI systems were improving quickly that winter. The length of task they could finish unaided was doubling every 3.6 months, and the best models had become cheap enough for a mid-sized ministry. In December the planning office began linking the health, school and tax records.
+Espejo exists because Uruguay was easier to model than most countries. By late 2026 it had a single national health record, a digital identity for nearly every adult and a school programme that had given each child a laptop since 2007. It had 3.4 million people, who by regional standards trusted their institutions. AI systems were improving quickly that winter. The length of task they could finish unaided was doubling every 3.6 months, and the best models had become cheap enough for a mid-sized ministry. In December the planning office began linking the health, school and tax records.
 
 The first version, in 2029, answered one question: what would happen to hospital waiting lists if clinic hours moved. It was right to within a day. By 2031 it was being asked about sentencing. A year later every bill had to carry a simulation report.
 
@@ -39,7 +39,7 @@ In 2033 a constitutional reform extended the method to referendums. Under the "c
 
 Any citizen can request a ficha, the model's twelve-month forecast for that person. About 600,000 have.
 
-Dr. Valeria Piñeyro, 47, runs a clinic for lo previsto at the Hospital Maciel and has treated 2,300 patients since 2036. They are not depressed in the usual sense, she said. They sleep and they work. Many describe standing in a supermarket aisle unable to pick a yoghurt, and say they feel the choice was made before they got there.
+Dr. Valeria Piñeyro, 47, runs a clinic for lo previsto at the Hospital Maciel. She has treated 2,300 patients there since 2036. They are not depressed in the usual sense, she said. They sleep and they work. Many describe standing in a supermarket aisle unable to pick a yoghurt, and say they feel the choice was made before they got there.
 
 "I had a man who proposed to his girlfriend in October, and his ficha had it at 88% for the spring," Piñeyro said. "He said it felt like he was late for something. Then they compared files, which I tell people not to do, and hers had it as well."
 
@@ -49,9 +49,9 @@ The Ministry of Public Health estimates that 9% of adults under 35 meet the crit
 
 Ruido began around 2035 as a party game in the bars of the Cordón district. Within a couple of years people were running their lives by it. Ruidistas carry dice, or a pendant called a cascabel, which draws random numbers from a decaying isotope the size of a grain of rice. They let it choose a route or a dinner, and sometimes a degree. There are ruido concerts in which the audience's rolls set the score, and a gallery on Calle Durazno that opens on random days.
 
-Ferreiro left a nursing course in her third year on a roll she had promised herself to obey. On Sunday her street ended at a railway yard in Bella Vista, an hour north of the market. She sat on a sleeper and took the die out again. Asked what she would do if it ever sent her back to nursing, she shrugged. "Then I go back, I suppose. I'd have to redo third year."
+Ferreiro left a nursing course in her third year on a roll she had promised herself to obey.
 
-Emergency wards log a category of injury, mostly to cyclists, that staff call a tirada, a throw. Since 2037 employers have been allowed to buy an applicant's legibility index, a score of how forecastable the person is, with the applicant's consent. Most pay a "constancy bonus," typically 12% of salary, to staff in the top band. Lenders and health mutuals price by it too. A ruidista pays more for a flat, a loan and a dentist.
+Noise has a price. Emergency wards log a category of injury, mostly to cyclists, that staff call a tirada, a throw. Since 2037 employers have been allowed to buy an applicant's legibility index, a score of how forecastable the person is, with the applicant's consent. Most pay a "constancy bonus," typically 12% of salary, to staff in the top band. Lenders and health mutuals price by it too. A ruidista pays more for a flat, a loan and a dentist.
 
 Espejo has been changed to deal with them. The die is random, but a person chooses the options on the bus ticket, and those choices can be forecast. The model now predicts each ruidista as a spread of outcomes with odds attached. The institute says it also identifies who will take up ruido two years before they do, with 91% accuracy.
 
@@ -73,9 +73,13 @@ Each departure makes Espejo's accuracy figure a little better, and the engineers
 
 Cabrera has also audited the 94%. The institute scores Espejo on its own list of major choices. She asked citizens which of their decisions they considered important and scored the model on those. It got 71%.
 
+Paraguay licensed the model in 2038. An Argentine province and two Chilean regions signed last year. Early results in all four are weaker than Uruguay's. Their records are thinner, Cabrera said, and go back fewer years.
+
 In March the institute proposed a "beca de ruido," a noise grant: a monthly payment to 5,000 citizens to go on deciding by cascabel. The ruidistas' assemblies voted it down by show of hands. Espejo had put the chance of a refusal at 97%.
 
-Paraguay licensed the model in 2038. An Argentine province and two Chilean regions signed last year. Early results in all four are weaker than Uruguay's. Their records are thinner, Cabrera said, and go back fewer years.
+Three of the twelve options on Ferreiro's bus ticket sent her to the port, where the ferries leave for Buenos Aires. On Sunday the die sent her north instead, and her street ended at a railway yard in Bella Vista, an hour from the market. She sat on a sleeper. Asked what she would do if a roll ever sent her back to nursing, she shrugged.
+
+"Then I go back, I suppose. I'd have to redo third year," she said. Then she took the die out again.
 
 ### How we got here
 - Dec 2026: With the length of task AI systems can finish doubling every 3.6 months and model prices collapsing, Uruguay's planning office begins linking national health, school and tax records for policy modelling.

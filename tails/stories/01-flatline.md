@@ -39,7 +39,7 @@ At 4 a.m. the tablet read 1,198. A security truck slowed, idled beside Delacroix
 
 **January to April**
 
-METR, the nonprofit that measures how fast AI systems improve, reported in November 2026 that capability growth at one frontier lab was running at about 1.9 times its earlier rate, mostly because the models were assisting the researchers. Its follow-up in January put the same lab at 3.4 times.
+The flat line has a history, and it starts with the last outside measurement anyone made of Halden. METR, the nonprofit that measures how fast AI systems improve, reported in November 2026 that capability growth at one frontier lab was running at about 1.9 times its earlier rate, mostly because the models were assisting the researchers. Its follow-up in January put the same lab at 3.4 times.
 
 METR did not name the lab. Within weeks, Halden told the group it would not take part in further measurement, citing security. Three people with knowledge of the exchange confirmed it.
 
@@ -47,7 +47,7 @@ METR did not name the lab. Within weeks, Halden told the group it would not take
 
 The rate limits came in March. Halden told customers that capacity was constrained. Internal documents reviewed by the West Texas Current show that by the end of that month internal research was using about 70 percent of the company's compute, up from roughly a third in the autumn.
 
-In April the company asked Commerce to repeat, for its own unreleased model, the restriction the department had placed on a release for eighteen days in June 2026. No lab had asked for that before. The department granted an interim order on April 22. It has no end date.
+In April the company asked Commerce to restrict the release of its own unreleased model. The department had held back a release once before, for eighteen days in June 2026. No lab had asked for that before. The department granted an interim order on April 22. It has no end date.
 
 A senior congressional aide who has read the petition did not dispute its safety argument. "I'm not telling you the safety part is made up, I don't know that," the aide said. "But you read it like a lawyer and it's awful convenient. Nobody collects on a contract for a product the government told you not to ship."
 
@@ -65,7 +65,7 @@ Customers who built on Halden's models are buying access where they can. Reselle
 
 **What the meter does not show**
 
-Bartholomew Nwosu, 61, a utility economist who has testified before the Texas Public Utility Commission on large-load interconnection, accepts the 97 percent figure. He said it shows that the campus is running full and nothing about what is running.
+Delacroix's tablet shows how hard Clear Fork is working. Bartholomew Nwosu, 61, a utility economist who has testified before the Texas Public Utility Commission on large-load interconnection, accepts the 97 percent figure. He said it shows that the campus is running full and nothing about what is running.
 
 "A long training run is flat. So is a big batch contract for a government customer, and so is a company that lost its daytime business and filled the hours with cheap overnight work," he said. "I'd want to see a lot more than a load shape before I told you what's going on in that building."
 
@@ -73,9 +73,9 @@ He noted that Halden's commercial position was weak before any of this. Prices f
 
 That would not explain the share price, which doubled in the same weeks revenue fell. One fund manager who bought in May said he had no information the public lacks. "They're turning away paying customers, on purpose, and they asked the government to help them do it," he said. "The people who'd know what the thing can do are the ones making that call. That's it, that's what I bought on. I know it's not much."
 
-Vasquez said she now checks the ERCOT site most mornings before her email. "It's fifteen-minute data and it posts with a lag," she said. "It's still the best thing I've got on them."
-
 Halden has released no evaluation results since January. Its developer conference, held in San Francisco every June since 2024, is not on this year's calendar. The quarter closes June 30, and as a private company Halden does not have to publish the result.
+
+That leaves the meter. Vasquez said she now checks the ERCOT site most mornings, before her email. "It's fifteen-minute data and it posts with a lag," she said. "It's still the best thing I've got on them."
 
 ### How we got here
 - Nov 2026: METR reports capability growth at one frontier lab running about 1.9 times its earlier rate, about 80 percent of it attributed to AI assistance.
