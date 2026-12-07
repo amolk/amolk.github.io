@@ -2,6 +2,7 @@
 """Build Dispatches from the Tails from the released stories in tails/stories into public/singularity/dispatches-from-the-tails/.
 Usage: python3 tails/build.py"""
 import json,glob,re,html,os,math
+from sentences import split as sentences
 ROOT=os.path.dirname(os.path.abspath(__file__))
 OUT=os.path.join(os.path.dirname(ROOT),'public','singularity','dispatches-from-the-tails')
 os.makedirs(OUT,exist_ok=True)
@@ -23,9 +24,9 @@ def md(block):
         if all(l.lstrip().startswith('- ') for l in lines):
             out.append('<ul>'+''.join('<li>'+inline(l.lstrip()[2:])+'</li>' for l in lines)+'</ul>')
         elif len(lines)==1 and re.fullmatch(r'\*\*[^*]+\*\*',lines[0].strip()):
-            out.append('<h3>'+inline(lines[0].strip()[2:-2])+'</h3>')
-        else:
-            out.append('<p>'+inline(' '.join(lines))+'</p>')
+            out.append('<h3><span class="s">'+inline(lines[0].strip()[2:-2])+'</span></h3>')
+        else:  # one span per sentence, for the read-along highlight
+            out.append('<p>'+' '.join('<span class="s">'+inline(x)+'</span>' for x in sentences(' '.join(lines)))+'</p>')
     return ''.join(out)
 def parse(p):
     t=open(p,encoding='utf-8').read()
@@ -69,8 +70,9 @@ for p in sorted(glob.glob(os.path.join(ROOT,'stories','*.md'))):
     except: s['rar']=10
     for k in ('tail','odds','source'): s.pop(k,None)
     s['img']=os.path.exists(os.path.join(OUT,'images',s['id']+'.jpg'))
-    mp3=os.path.join(OUT,'audio',s['id']+'.mp3')
-    s['audio']=AUD.get(s['id'],{}).get('seconds',0) if os.path.exists(mp3) else 0
+    s['audio']=AUD.get(s['id'],{}).get('seconds',0)  # the MP3s live in R2, so audio.json is the record
+    s['marks']=AUD.get(s['id'],{}).get('marks',[]) if s['audio'] else []  # start time of each body sentence
+    s['credit']='Read by AI voices from Maya Research (Maya2)' if AUD.get(s['id'],{}).get('engine')=='maya2' else 'Read by AI voices on Fish Audio'
     stories.append(s)
 stories.sort(key=lambda s:s['tale'])
 try: UP=json.load(open(os.path.join(ROOT,'data','upcoming.json')))
@@ -104,7 +106,7 @@ for s in stories:
 # RSS
 def enclosure(s):
     if not s['audio']: return ''
-    return f'<enclosure url="{CFG.get("audio_base") or URL+"audio/"}{s["id"]}.mp3" length="{os.path.getsize(os.path.join(OUT,"audio",s["id"]+".mp3"))}" type="audio/mpeg"/>'
+    return f'<enclosure url="{CFG.get("audio_base") or URL+"audio/"}{s["id"]}.mp3" length="{AUD[s["id"]]["bytes"]}" type="audio/mpeg"/>'
 from email.utils import format_datetime
 import datetime
 items=''.join(f"<item><title>{esc('Dispatch '+str(s['tale'])+': '+s['headline'])}</title><link>{URL}{s['id']}/</link><guid>{URL}{s['id']}/</guid><pubDate>{format_datetime(datetime.datetime.fromisoformat(s['published']+'T07:00:00-08:00'))}</pubDate><description>{esc(s['dek'])}</description>{enclosure(s)}</item>" for s in reversed(stories))

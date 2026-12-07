@@ -1,3 +1,29 @@
 {
+ "*": {
   "METR": "Meter"
+ },
+ "bench": {
+  "Ravi Teja": "रवि तेजा",
+  "Malladi": "मल्लादी",
+  "Sahyadri": "सह्याद्री",
+  "Kokapet": "कोकापेट",
+  "Hyderabad": "हैदराबाद",
+  "Telangana": "तेलंगाना",
+  "Karnataka": "कर्नाटक",
+  "Pune": "पुणे",
+  "Hinjewadi": "हिंजवडी",
+  "Mumbai": "मुंबई",
+  "Deccan Griha": "डेक्कन गृह",
+  "Suresh Padmanabhan": "सुरेश पद्मनाभन",
+  "Meenakshi Dandekar": "मीनाक्षी दांडेकर",
+  "Arif Quadri": "आरिफ़ क़ादरी",
+  "Sravanthi": "श्रवंती",
+  "Coromandel": "कोरोमंडल",
+  "benchwala": "बेंचवाला",
+  "benchwalas": "बेंचवाले",
+  "lakh": "लाख",
+  "crore": "करोड़",
+  "Farzana": "फ़रज़ाना",
+  "Sheikh": "शेख़"
+ }
 }

@@ -12,13 +12,18 @@ Unreleased tales are not in this repository. A daily scheduled job adds the day'
 
 ## Read-aloud audio
 
-Each dispatch page shows a Listen button, which opens a mini player docked in the top bar, when `audio/<id>.mp3` exists. Two AI voices (`voices/male.wav`, `voices/female.wav`) take turns every 3 to 7 sentences. The audio is rendered locally on an Apple Silicon Mac with Fish Audio Drama 3 through mlx-audio, about 5 minutes per dispatch:
+Each dispatch page shows a Listen button, which opens a mini player docked in the top bar, when `audio/<id>.mp3` exists. Two AI voices, one male and one female, take turns every 3 to 7 sentences. The audio is rendered locally on an Apple Silicon Mac through mlx-audio, and the model depends on the country in the dispatch's dateline:
+
+- **India:** Maya2 (`maya-research/maya2-native`, Apache 2.0), an Indic-aware model, with its built-in Siddhant and Vaidehi voices.
+- **Everywhere else:** Fish Audio Drama 3, with the reference clips in `voices/`. Its licence requires the "Fish Audio" credit shown under the Listen button.
 
 ```bash
 ~/work/tts-lab/.venv/bin/python tails/narrate.py    # renders every released dispatch that has no audio yet
 python3 tails/build.py
 ```
 
-`narrate.py <id>` re-renders one dispatch. Numbers are spelled out before synthesis, and `data/pronounce.json` maps names to how they should be said. Drama 3's licence requires the "Built with Fish Audio" credit shown next to the player.
+`narrate.py <id>` re-renders one dispatch. Before synthesis it spells numbers out, turns "Rs 6 lakh" and "$600" into words, and reads shouted runs such as "OWNER WILL PAY" as words rather than letters. `data/pronounce.json` maps words to how they should be said, per story id (`"*"` applies to every story). Write local names and terms in the local script, for example "Pune" → "पुणे" in an Indian dispatch; Maya2 pronounces them far better that way than in English spelling. Drama 3 with local script is untested so far, so listen to each new render before you publish it.
 
-The MP3s live in git under `public/singularity/dispatches-from-the-tails/audio/`. To serve them from elsewhere (for example an R2 bucket), set `"audio_base": "https://audio.example.com/"` in `config.json`; the player and the RSS enclosures use it, and `narrate.py` still writes the files locally for upload.
+While audio plays, the page highlights the sentence being read, and clicking a sentence jumps the audio there. `narrate.py` renders one sentence at a time and records each body sentence's start time as `marks` in `data/audio.json`. `build.py` and `narrate.py` share `sentences.py`, so the page's sentence spans and the timings always match; if their counts differ, the page turns the highlight off for that dispatch.
+
+The MP3s live in the `dispatch-audio` R2 bucket, not in git. `narrate.py` writes each file to `public/singularity/dispatches-from-the-tails/audio/` (ignored by git), uploads it with `wrangler r2 object put`, and records its length and size in `data/audio.json`, which is what `build.py` reads. The site worker (`worker.mjs`) serves `/singularity/dispatches-from-the-tails/audio/<id>.mp3` from the bucket, with byte ranges for seeking. To serve the files from another host instead, set `"audio_base": "https://audio.example.com/"` in `config.json`; the player and the RSS enclosures use it.

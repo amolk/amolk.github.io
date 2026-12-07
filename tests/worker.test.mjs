@@ -89,3 +89,37 @@ test("dispatch audio answers byte ranges so players can seek", { timeout: 30_000
   assert.equal(response.headers.get("Content-Range"), "bytes 100-199/4096");
   assert.deepEqual(Buffer.from(await response.arrayBuffer()), bytes.subarray(100, 200));
 });
+
+const r2Audio = "/singularity/dispatches-from-the-tails/audio/stored.mp3";
+const r2Bytes = Buffer.from(Array.from({ length: 4096 }, (_, i) => (i * 7) % 256));
+test("dispatch audio in the R2 bucket answers byte ranges, whole files, HEAD and 416", { timeout: 30_000 }, async () => {
+  const env = await worker.getWorker().getEnv();
+  await env.AUDIO.put("stored.mp3", r2Bytes);
+  for (const [range, start, end] of [["bytes=100-199", 100, 199], ["bytes=4000-", 4000, 4095], ["bytes=-12", 4084, 4095]]) {
+    const response = await request(r2Audio, { headers: { Range: range } });
+    assert.equal(response.status, 206, range);
+    assert.equal(response.headers.get("Content-Range"), `bytes ${start}-${end}/4096`);
+    assert.equal(response.headers.get("Content-Type"), "audio/mpeg");
+    assert.deepEqual(Buffer.from(await response.arrayBuffer()), r2Bytes.subarray(start, end + 1));
+  }
+  const full = await request(r2Audio);
+  assert.equal(full.status, 200);
+  assert.equal(full.headers.get("Accept-Ranges"), "bytes");
+  assert.deepEqual(Buffer.from(await full.arrayBuffer()), r2Bytes);
+  const head = await request(r2Audio, { method: "HEAD" });
+  assert.equal(head.status, 200);
+  assert.equal(head.headers.get("Content-Length"), "4096");
+  await head.arrayBuffer();
+  const past = await request(r2Audio, { headers: { Range: "bytes=5000-" } });
+  assert.equal(past.status, 416);
+  await past.arrayBuffer();
+});
+
+test("dispatch audio missing from R2 falls back to static assets, then 404", { timeout: 30_000 }, async () => {
+  const fromAssets = await request(audio, { headers: { Range: "bytes=100-199" } });
+  assert.equal(fromAssets.status, 206);
+  assert.deepEqual(Buffer.from(await fromAssets.arrayBuffer()), bytes.subarray(100, 200));
+  const missing = await request("/singularity/dispatches-from-the-tails/audio/none.mp3");
+  assert.equal(missing.status, 404);
+  await missing.arrayBuffer();
+});
