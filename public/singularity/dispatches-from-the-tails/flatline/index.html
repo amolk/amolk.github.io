@@ -99,7 +99,18 @@ a{color:inherit}button{font:inherit;color:inherit}
 .rh h1{font:800 clamp(34px,5vw,60px)/1.03 Newsreader,serif;margin:12px 0 16px;text-wrap:balance;letter-spacing:-.015em}
 .dek{font:italic 400 clamp(19px,2.1vw,23px)/1.45 Newsreader,serif;margin:0 0 18px}
 .by{display:flex;flex-wrap:wrap;gap:6px 16px;border-block:1px solid var(--hair);padding:9px 0;margin-bottom:26px}
-.listen{display:grid;gap:6px;margin:-12px 0 26px}.listen audio{width:100%;height:40px}.listen .lab{cursor:help;justify-self:start}.listen .info{font-weight:500}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.listen{display:flex;align-items:center;gap:10px;margin:-12px 0 26px}.listen .btn{gap:8px}.listen .btn svg{width:14px;height:14px;fill:currentColor}
+.listen .info{cursor:help;font:500 15px/1 "Archivo Narrow",sans-serif;color:var(--mute);border:0;background:none;padding:6px;min-width:32px;min-height:32px}
+.mp{display:none;max-width:1240px;margin:0 auto;align-items:center;gap:10px;padding:4px max(5vw,16px) 7px}.mp.on{display:flex}
+.mp button{border:0;background:none;cursor:pointer;min-width:36px;min-height:36px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%}
+.mp .pp{background:var(--ink);color:var(--bg)}.mp .pp svg{width:14px;height:14px;fill:currentColor}
+.mp .tm{font:700 12px/1 "Archivo Narrow",sans-serif;color:var(--mute);font-variant-numeric:tabular-nums;min-width:34px}
+.mp .ttl{font:700 13px/1.2 "Archivo Narrow",sans-serif;max-width:28ch;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.mp input[type=range]{flex:1;accent-color:var(--c,var(--ink));min-width:60px}
+.mp .rate{font:700 13px/1 "Archivo Narrow",sans-serif;border:1px solid var(--hair)!important;border-radius:14px!important;min-width:48px!important;min-height:30px!important}
+.mp .x{font-size:20px;color:var(--mute)}
+.front .foot .hp{display:inline-flex;align-items:center;gap:4px}.front .foot .hp svg{width:13px;height:13px;fill:currentColor}
 .body{max-width:66ch;font-size:18.5px;line-height:1.65}.body p{margin:0 0 1.05em}
 .body h3{font:700 15px/1.3 "Archivo Narrow",sans-serif;margin:2em 0 .5em;color:var(--mute)}
 .body>p:first-child::first-letter{float:left;font:800 4.4em/.8 Newsreader,serif;padding:.07em .08em 0 0;color:var(--c)}
@@ -162,7 +173,7 @@ details.floor summary{cursor:pointer;font:800 26px/1.2 Newsreader,serif;min-heig
 .sc i{flex:none;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px var(--paper)}
 @media(max-width:600px){.gfx .fig{height:240px}.brow{grid-template-columns:minmax(0,1fr) auto}.brow .bb{grid-column:1/-1;order:3}}
 @media(max-width:980px){.rgrid{grid-template-columns:minmax(0,1fr);gap:10px}.rail{position:static}.tline li{opacity:1}.tline li::before{background:var(--c)}}
-@media(max-width:600px){.tl{height:250px}.tick{font-size:11px}.tick.k{display:none}.seed{grid-template-columns:minmax(0,1fr)}.front .ex{columns:1}.top .t{display:none}.body{font-size:17.5px}}
+@media(max-width:600px){.tl{height:250px}.tick{font-size:11px}.tick.k{display:none}.seed{grid-template-columns:minmax(0,1fr)}.front .ex{columns:1}.top .t{display:none}.mp .ttl{display:none}.mp{gap:6px}.body{font-size:17.5px}}
 @media(prefers-reduced-motion:reduce){.pin,.front,.tline li{transition:none}}
 </style><script async src="https://www.googletagmanager.com/gtag/js?id=G-W0EHBBYDZF"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-W0EHBBYDZF');</script></head><body>
 <div id="home">
@@ -180,7 +191,7 @@ details.floor summary{cursor:pointer;font:800 26px/1.2 Newsreader,serif;min-heig
 </div></section>
 </div>
 <div id="reader">
- <div class="top"><div class="in"><button class="btn" id="back">All dispatches</button><span class="t lab" id="tt"></span><button class="btn" id="prev" aria-label="Previous tale">←</button><button class="btn" id="next" aria-label="Next tale">→</button></div><div class="prog" id="prog"></div></div>
+ <div class="top"><div class="in"><button class="btn" id="back">All dispatches</button><span class="t lab" id="tt"></span><button class="btn" id="prev" aria-label="Previous tale">←</button><button class="btn" id="next" aria-label="Next tale">→</button></div><div class="mp" id="mp" role="region" aria-label="Audio player"><button class="pp" id="mpp" aria-label="Play"></button><span class="ttl" id="mpt"></span><span class="tm" id="mpc">0:00</span><input type="range" id="mps" min="0" max="1000" value="0" aria-label="Seek"><span class="tm" id="mpl">-0:00</span><button class="rate" id="mpr" aria-label="Playback speed">1×</button><button class="x" id="mpx" aria-label="Close player">×</button></div><div class="prog" id="prog"></div></div>
  <div class="band"><div class="wrap" id="art"></div></div>
 </div>
 <script>
@@ -227,7 +238,7 @@ let fh=null,fv=null;
 function bar(){document.getElementById('bar').innerHTML=HZ.map(([l,i])=>`<button class="chipb" data-h="${i}" aria-pressed="${fh===i}">${esc(l)}</button>`).join('')+`<button class="chipb" id="rnd">Surprise me</button>`}
 function stand(){const L=S.filter(s=>(fh===null||hz(s.report_date)==fh)&&(fv===null||vk(s.valence)==fv)).slice().reverse();const last=S.length?S[S.length-1].tale:0;
  const sealed=(fh===null&&fv===null&&last<M.total)?`<div class="front sealed"><span class="lab">Dispatch ${last+1}</span><h3>Opens ${esc(lg(pub(last+1)))}</h3><p>A new dispatch from the tails every day.</p></div>`:'';
- document.getElementById('stand').innerHTML=sealed+(L.length?L.map(s=>{const v=vk(s.valence);return`<a class="front ${v}${s.tale==last?' new':''}" href="#${esc(s.id)}"><span class="no">Dispatch ${esc(s.tale)} · Revealed ${esc(ld(s.published).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}))}${s.tale==last?' · New':''}</span><div class="mh f-${FACE[s.id]||'news'}">${esc(s.outlet)}</div><div class="dl lab"><span>${esc(ld(s.report_date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}))}</span><span>${esc(s.dateline.split(',')[0])}</span></div>${s.img?`<img class="pic" loading="lazy" alt="" onerror="this.remove()" src="${M.base}images/${esc(s.id)}.jpg">`:''}<h3>${esc(s.headline)}</h3><p class="dk">${esc(s.dek)}</p><p class="ex">${esc(s.excerpt)}</p><div class="foot"><span class="tag">${esc(s.dateline.split(",")[0])}</span><span class="read">${read[s.id]?'Read ✓':esc(s.mins)+' min read'}</span></div></a>`}).join(''):'<p class="empty">No dispatches match. Clear a filter.</p>')}
+ document.getElementById('stand').innerHTML=sealed+(L.length?L.map(s=>{const v=vk(s.valence);return`<a class="front ${v}${s.tale==last?' new':''}" href="#${esc(s.id)}"><span class="no">Dispatch ${esc(s.tale)} · Revealed ${esc(ld(s.published).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}))}${s.tale==last?' · New':''}</span><div class="mh f-${FACE[s.id]||'news'}">${esc(s.outlet)}</div><div class="dl lab"><span>${esc(ld(s.report_date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}))}</span><span>${esc(s.dateline.split(',')[0])}</span></div>${s.img?`<img class="pic" loading="lazy" alt="" onerror="this.remove()" src="${M.base}images/${esc(s.id)}.jpg">`:''}<h3>${esc(s.headline)}</h3><p class="dk">${esc(s.dek)}</p><p class="ex">${esc(s.excerpt)}</p><div class="foot"><span class="tag">${esc(s.dateline.split(",")[0])}</span><span class="read">${s.audio?`<span class="hp" title="Has audio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-9 9v6a3 3 0 0 0 3 3h2v-8H5v-1a7 7 0 0 1 14 0v1h-3v8h2a3 3 0 0 0 3-3v-6a9 9 0 0 0-9-9z"/></svg><span class="vh">Has audio · </span></span> `:''}${read[s.id]?'Read ✓':esc(s.mins)+' min read'}</span></div></a>`}).join(''):'<p class="empty">No dispatches match. Clear a filter.</p>')}
 document.getElementById('bar').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id=='rnd'){const u=S.filter(s=>!read[s.id]),p=(u.length?u:S);location.hash=p[Math.floor(Math.random()*p.length)].id;return}
  if('h' in b.dataset){const h=b.dataset.h=='null'?null:+b.dataset.h;fh=fh===h?null:h}if(b.dataset.v)fv=fv===b.dataset.v?null:b.dataset.v;bar();stand()});
 bar();stand();
@@ -257,7 +268,7 @@ function open_(){const id=decodeURIComponent(location.hash.slice(1));idx=S.findI
  const s=S[idx],v=vk(s.valence),nx=S[idx+1];document.body.classList.add('reading');document.body.className='reading '+v;
  const ps=s.body.split('</p>'),n=ps.length;if(s.pull)ps.splice(Math.max(3,Math.floor(n*.62)),0,`<blockquote class="pq">"${esc(s.pull)}"</blockquote>`);if(s.chart)ps.splice(Math.max(2,Math.floor(n*.32)),0,'<figure class="gfx" id="gfx"></figure>');const body=ps.join('</p>');
  art.innerHTML=`<div class="omh f-${FACE[s.id]||'news'}">${esc(s.outlet)}</div><div class="oline lab"><span>${esc(long(s.report_date))}</span><span>${esc(ago(s.report_date,s.published))}</span><span>${esc(s.section)}</span></div>
- <div class="rgrid"><article><div class="rh">${stampH(s,'big')}<h1>${esc(s.headline)}</h1><p class="dek">${esc(s.dek)}</p><div class="by lab"><span>By ${esc(s.byline)}</span><span>${esc(s.dateline)}</span><span>${esc(s.mins)} min read</span></div>${s.audio?`<div class="listen"><span class="lab" title="Read by AI voices on Fish Audio">Listen · ${Math.round(s.audio/60)} min <span class="info" aria-hidden="true">ⓘ</span><span class="vh"> · Read by AI voices on Fish Audio</span></span><audio controls preload="none" src="${M.audio||M.base+'audio/'}${esc(s.id)}.mp3"></audio></div>`:''}</div>
+ <div class="rgrid"><article><div class="rh">${stampH(s,'big')}<h1>${esc(s.headline)}</h1><p class="dek">${esc(s.dek)}</p><div class="by lab"><span>By ${esc(s.byline)}</span><span>${esc(s.dateline)}</span><span>${esc(s.mins)} min read</span></div>${s.audio?`<div class="listen"><button class="btn" data-listen="${esc(s.id)}"></button><button class="info" title="Read by AI voices on Fish Audio" aria-label="About the audio: read by AI voices on Fish Audio" onclick="this.nextElementSibling.hidden=!this.nextElementSibling.hidden">ⓘ</button><span class="lab" hidden>Read by AI voices on Fish Audio</span></div>`:''}</div>
  ${s.img?`<figure class="lead"><img onerror="this.parentNode.remove()" alt="${esc(s.caption)}" src="${M.base}images/${esc(s.id)}.jpg"><figcaption class="lab">${esc(s.caption)}</figcaption></figure>`:''}<div class="body">${body}</div>
  ${s.numsL?`<section class="nums"><h4>By the numbers</h4><div class="tiles">${s.numsL.map(n=>`<div class="tile"><b>${esc(n.n)}</b><span>${esc(n.t)}</span></div>`).join('')}</div></section>`:''}
  ${s.wrongT?`<section class="wrong"><h4>What 2026 got wrong</h4><p>${esc(s.wrongT)}</p></section>`:''}
@@ -265,7 +276,7 @@ function open_(){const id=decodeURIComponent(location.hash.slice(1));idx=S.findI
  ${nx?`<a class="nextc ${vk(nx.valence)}" href="#${esc(nx.id)}"><span class="lab">Next · Dispatch ${esc(nx.tale)} · ${esc(nx.outlet)} · ${esc(long(nx.report_date))}</span><h3>${esc(nx.headline)}</h3><span class="lab">${esc(nx.dek)}</span></a>`:(s.tale<M.total?`<div class="nextc sealed mixed"><span class="lab">Dispatch ${s.tale+1}</span><h3>The next dispatch opens ${esc(lg(pub(s.tale+1)))}</h3></div>`:'')}</article></div>`;
  document.getElementById('tt').textContent=s.outlet+' · '+s.headline;
  document.getElementById('prev').disabled=idx==0;document.getElementById('next').disabled=idx==S.length-1;
- document.title=s.headline+' · Dispatches from the Tails';window.scrollTo(0,0);if(s.chart)chart(document.getElementById('gfx'),s.chart);read[s.id]=1;saveRead();lights();progress()}
+ document.title=s.headline+' · Dispatches from the Tails';window.scrollTo(0,0);if(s.chart)chart(document.getElementById('gfx'),s.chart);read[s.id]=1;saveRead();lights();progress();syncListen()}
 function lights(){const li=[...art.querySelectorAll('.tline li')];if(!li.length)return;const h=document.documentElement,f=h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight);const n=Math.ceil(f*li.length*1.15);li.forEach((e,i)=>e.classList.toggle('lit',i<Math.max(1,n)))}
 function progress(){const h=document.documentElement;prog.style.width=(document.body.classList.contains('reading')?100*h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight):0)+'%'}
 addEventListener('scroll',()=>{progress();lights()},{passive:true});
@@ -274,6 +285,43 @@ document.getElementById('back').onclick=()=>{if(M.story){location.href=M.base;re
 document.getElementById('prev').onclick=()=>{if(idx>0)location.hash=S[idx-1].id};document.getElementById('next').onclick=()=>{if(idx<S.length-1)location.hash=S[idx+1].id};
 addEventListener('keydown',e=>{if(idx<0||e.metaKey||e.ctrlKey)return;if(e.key=='ArrowLeft')document.getElementById('prev').click();if(e.key=='ArrowRight')document.getElementById('next').click();if(e.key=='Escape')document.getElementById('back').click()});
 let tx=null;addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});addEventListener('touchend',e=>{if(idx<0||tx===null)return;const dx=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(dx)>110&&!getSelection().toString())(dx<0?document.getElementById('next'):document.getElementById('prev')).click()},{passive:true});
+
+// ---- audio: one player for the whole page, docked in the reader's top bar ----
+const PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>',PAUSE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
+const au=new Audio();au.preload='none';let aCur=null,lastSave=0;
+const mp=document.getElementById('mp'),mpp=document.getElementById('mpp'),mps=document.getElementById('mps'),mpc=document.getElementById('mpc'),mpl=document.getElementById('mpl'),mpr=document.getElementById('mpr'),mpt=document.getElementById('mpt');
+let aPos={};try{aPos=JSON.parse(localStorage.getItem('tails-audio')||'{}')}catch(e){}
+const savePos=()=>{try{localStorage.setItem('tails-audio',JSON.stringify(aPos))}catch(e){}};
+const A_RATES=[1,1.25,1.5];let aRate=+(localStorage.getItem('tails-aRate')||1);if(!A_RATES.includes(aRate))aRate=1;
+const aClock=t=>{t=Math.max(0,Math.round(t||0));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')};
+const audioSrc=id=>(M.audio||M.base+'audio/')+id+'.mp3';
+function syncListen(){
+ const b=art.querySelector('[data-listen]');if(!b)return;const s=S.find(x=>x.id==b.dataset.listen),on=aCur&&aCur.id==s.id&&!au.paused,p=aPos[s.id];
+ const label=on?'Pause':(p?'Resume · '+aClock(s.audio-p)+' left':'Listen · '+Math.round(s.audio/60)+' min');
+ b.innerHTML=(on?PAUSE:PLAY)+label;b.setAttribute('aria-label',on?'Pause audio':label.replace(' · ',', '));
+}
+function syncBar(){
+ mpp.innerHTML=au.paused?PLAY:PAUSE;mpp.setAttribute('aria-label',au.paused?'Play':'Pause');
+ const d=au.duration||(aCur&&aCur.audio)||0;mpc.textContent=aClock(au.currentTime);mpl.textContent='-'+aClock(d-au.currentTime);
+ if(!mps.matches(':active'))mps.value=d?Math.round(1000*au.currentTime/d):0;mpr.textContent=aRate+'×';syncListen();
+}
+function start(s){
+ if(aCur&&aCur.id==s.id){au.paused?au.play():au.pause();return}
+ aCur=s;au.src=audioSrc(s.id);au.playbackRate=aRate;mpt.textContent=s.headline;mp.classList.add('on');mp.className='mp on '+vk(s.valence);
+ const resume=aPos[s.id]||0;if(resume)au.addEventListener('loadedmetadata',()=>{au.currentTime=resume},{once:true});
+ au.play().catch(()=>{});
+ if('mediaSession' in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:s.headline,artist:s.outlet+' · Dispatches from the Tails',artwork:s.img?[{src:new URL(M.base+'images/'+s.id+'.jpg',location.href).href,sizes:'1400x933',type:'image/jpeg'}]:[]});
+  navigator.mediaSession.setActionHandler('seekbackward',()=>{au.currentTime-=15});navigator.mediaSession.setActionHandler('seekforward',()=>{au.currentTime+=15})}
+}
+art.addEventListener('click',e=>{const b=e.target.closest('[data-listen]');if(b)start(S.find(x=>x.id==b.dataset.listen))});
+mpp.onclick=()=>{if(aCur)au.paused?au.play():au.pause()};
+mps.oninput=()=>{const d=au.duration||aCur.audio;mpc.textContent=aClock(d*mps.value/1000)};
+mps.onchange=()=>{const d=au.duration||aCur.audio;au.currentTime=d*mps.value/1000};
+mpr.onclick=()=>{aRate=A_RATES[(A_RATES.indexOf(aRate)+1)%A_RATES.length];au.playbackRate=aRate;try{localStorage.setItem('tails-aRate',aRate)}catch(e){}syncBar()};
+document.getElementById('mpx').onclick=()=>{au.pause();mp.className='mp';aCur=null;syncListen()};
+au.addEventListener('timeupdate',()=>{syncBar();if(aCur&&Date.now()-lastSave>4000){lastSave=Date.now();aPos[aCur.id]=Math.floor(au.currentTime);savePos()}});
+['play','pause','loadedmetadata'].forEach(ev=>au.addEventListener(ev,()=>{if(aCur&&ev=='pause'){aPos[aCur.id]=Math.floor(au.currentTime);savePos()}syncBar()}));
+au.addEventListener('ended',()=>{if(aCur){delete aPos[aCur.id];savePos()}syncBar()});
 if(M.story&&!location.hash)history.replaceState('','','#'+M.story);open_();
 }
 </script></body></html>

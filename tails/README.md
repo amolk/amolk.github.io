@@ -12,7 +12,7 @@ Unreleased tales are not in this repository. A daily scheduled job adds the day'
 
 ## Read-aloud audio
 
-Each dispatch page shows an audio player when `audio/<id>.mp3` exists. Two AI voices (`voices/male.wav`, `voices/female.wav`) take turns every 3 to 7 sentences. The audio is rendered locally on an Apple Silicon Mac with Fish Audio Drama 3 through mlx-audio, about 5 minutes per dispatch:
+Each dispatch page shows a Listen button, which opens a mini player docked in the top bar, when `audio/<id>.mp3` exists. Two AI voices (`voices/male.wav`, `voices/female.wav`) take turns every 3 to 7 sentences. The audio is rendered locally on an Apple Silicon Mac with Fish Audio Drama 3 through mlx-audio, about 5 minutes per dispatch:
 
 ```bash
 ~/work/tts-lab/.venv/bin/python tails/narrate.py    # renders every released dispatch that has no audio yet
