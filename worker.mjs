@@ -1,5 +1,5 @@
-// Static Assets handles ordinary requests. MP4 requests run here so the Cache
-// API can return byte ranges, preserving video seeking after the hosting move.
+// Static Assets handles ordinary requests. MP4 and dispatch MP3 requests run here
+// so the Cache API can return byte ranges, which video and audio seeking need.
 export default {
   async fetch(request, env) {
     const asset = await env.ASSETS.fetch(request);

@@ -6,7 +6,7 @@
   "assets": {
     "binding": "ASSETS",
     "directory": "./out",
-    "run_worker_first": ["/images/*.mp4"],
+    "run_worker_first": ["/images/*.mp4", "/singularity/dispatches-from-the-tails/audio/*.mp3"],
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
   },
