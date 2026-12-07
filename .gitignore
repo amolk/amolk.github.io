@@ -13,3 +13,6 @@ output/
 .playwright-cli/
 
 .wrangler/
+
+# Dispatch read-aloud MP3s live in the dispatch-audio R2 bucket (see tails/README.md)
+public/singularity/dispatches-from-the-tails/audio/

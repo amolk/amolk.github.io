@@ -70,8 +70,7 @@ for p in sorted(glob.glob(os.path.join(ROOT,'stories','*.md'))):
     except: s['rar']=10
     for k in ('tail','odds','source'): s.pop(k,None)
     s['img']=os.path.exists(os.path.join(OUT,'images',s['id']+'.jpg'))
-    mp3=os.path.join(OUT,'audio',s['id']+'.mp3')
-    s['audio']=AUD.get(s['id'],{}).get('seconds',0) if os.path.exists(mp3) else 0
+    s['audio']=AUD.get(s['id'],{}).get('seconds',0)  # the MP3s live in R2, so audio.json is the record
     s['marks']=AUD.get(s['id'],{}).get('marks',[]) if s['audio'] else []  # start time of each body sentence
     s['credit']='Read by AI voices from Maya Research (Maya2)' if AUD.get(s['id'],{}).get('engine')=='maya2' else 'Read by AI voices on Fish Audio'
     stories.append(s)
@@ -107,7 +106,7 @@ for s in stories:
 # RSS
 def enclosure(s):
     if not s['audio']: return ''
-    return f'<enclosure url="{CFG.get("audio_base") or URL+"audio/"}{s["id"]}.mp3" length="{os.path.getsize(os.path.join(OUT,"audio",s["id"]+".mp3"))}" type="audio/mpeg"/>'
+    return f'<enclosure url="{CFG.get("audio_base") or URL+"audio/"}{s["id"]}.mp3" length="{AUD[s["id"]]["bytes"]}" type="audio/mpeg"/>'
 from email.utils import format_datetime
 import datetime
 items=''.join(f"<item><title>{esc('Dispatch '+str(s['tale'])+': '+s['headline'])}</title><link>{URL}{s['id']}/</link><guid>{URL}{s['id']}/</guid><pubDate>{format_datetime(datetime.datetime.fromisoformat(s['published']+'T07:00:00-08:00'))}</pubDate><description>{esc(s['dek'])}</description>{enclosure(s)}</item>" for s in reversed(stories))

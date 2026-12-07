@@ -10,5 +10,6 @@
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
   },
+  "r2_buckets": [{ "binding": "AUDIO", "bucket_name": "dispatch-audio" }],
   "observability": { "enabled": true, "head_sampling_rate": 0.1 },
 }

@@ -18,8 +18,10 @@ Usage (from the repo root, with a Python that has mlx-audio and num2words):
   ~/work/tts-lab/.venv/bin/python tails/narrate.py flatline   # one dispatch, re-rendered
 Then run: python3 tails/build.py
 
-Writes public/singularity/dispatches-from-the-tails/audio/<id>.mp3 and records
-its length and sentence start times in tails/data/audio.json. Needs ffmpeg on PATH.
+Writes public/singularity/dispatches-from-the-tails/audio/<id>.mp3 (kept out of
+git), uploads it to the dispatch-audio R2 bucket with wrangler, and records its
+length, size and sentence start times in tails/data/audio.json. The site's worker
+serves the MP3s from the bucket. Needs ffmpeg and a wrangler login.
 """
 import glob, json, os, re, subprocess, sys, tempfile, time
 
@@ -40,6 +42,7 @@ ENGINES = {
                                        "Farm Road twelve thirty-five with a tablet propped on the dashboard of his truck."}
                           for v in ("male", "female")]},
 }
+BUCKET = "dispatch-audio"
 INDIC = {"India"}                     # countries whose dispatches Maya2 reads
 TURN_MIN, TURN_MAX, BITRATE = 3, 7, "64k"
 GAP_SENTENCE, GAP_PARAGRAPH, GAP_TURN = 0.3, 0.55, 0.7   # seconds of silence
@@ -175,7 +178,7 @@ def render(model, engine, story_id, paras):
 def main(ids):
     index = json.load(open(INDEX)) if os.path.exists(INDEX) else {}
     stories = dict(script(p) for p in sorted(glob.glob(os.path.join(ROOT, "stories", "*.md"))))
-    todo = ids or [sid for sid in stories if not os.path.exists(os.path.join(OUT, sid + ".mp3"))]
+    todo = ids or [sid for sid in stories if sid not in index]
     unknown = [i for i in todo if i not in stories]
     if unknown:
         sys.exit(f"No released story with id: {', '.join(unknown)}")
@@ -189,7 +192,9 @@ def main(ids):
             models[engine] = load_model(ENGINES[engine]["model"])
         t0 = time.time()
         mp3, seconds, marks = render(models[engine], engine, sid, paras)
-        index[sid] = {"seconds": seconds, "marks": marks, "engine": engine}
+        subprocess.run(["npx", "wrangler", "r2", "object", "put", f"{BUCKET}/{sid}.mp3", "--file", mp3,
+                        "--content-type", "audio/mpeg", "--remote"], check=True, cwd=os.path.dirname(ROOT))
+        index[sid] = {"seconds": seconds, "marks": marks, "engine": engine, "bytes": os.path.getsize(mp3)}
         json.dump(index, open(INDEX, "w"), indent=1, sort_keys=True)
         print(f"{sid}: {seconds // 60}:{seconds % 60:02d} of audio read by {engine}, {len(marks)} sentences, "
               f"{os.path.getsize(mp3) / 1e6:.1f} MB, rendered in {time.time() - t0:.0f} s")
