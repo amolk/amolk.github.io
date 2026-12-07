@@ -169,5 +169,66 @@
   },
   "speed": 2,
   "outcome": 1
+ },
+ "bench": {
+  "caption": "Banners offering to hand over home loans hang from balconies of an apartment tower in Kokapet, Hyderabad, where many owners are software engineers on reduced pay. (Illustration)",
+  "chart": {
+   "type": "line",
+   "title": "Home loans more than 90 days overdue in Hyderabad's western corridor, March to September 2027 (% of balances)",
+   "unit": "% of balances 90+ days overdue",
+   "x_label": "Mar to Sep 2027",
+   "series": [
+    {
+     "label": "Western corridor pin codes",
+     "points": [
+      [
+       2027.21,
+       1.1
+      ],
+      [
+       2027.29,
+       1.2
+      ],
+      [
+       2027.37,
+       1.3
+      ],
+      [
+       2027.46,
+       1.5
+      ],
+      [
+       2027.54,
+       1.8
+      ],
+      [
+       2027.62,
+       2.5
+      ],
+      [
+       2027.71,
+       3.4
+      ]
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "x": 2027.37,
+     "label": "GCCs freeze hiring"
+    },
+    {
+     "x": 2027.54,
+     "label": "Variable pay set to zero"
+    },
+    {
+     "x": 2027.71,
+     "label": "RBI rescues two lenders"
+    }
+   ],
+   "note": "Source: lender filings compiled by The Deccan Ledger; months between March and September interpolated (fictional)"
+  },
+  "speed": 1,
+  "outcome": -1
  }
 }
