@@ -16,8 +16,11 @@ Each dispatch page shows a Listen button, which opens a mini player docked in th
 
 ```bash
 ~/work/tts-lab/.venv/bin/python tails/narrate.py    # renders every released dispatch that has no audio yet
+~/work/tts-lab/.venv/bin/python tails/align.py      # times each sentence for the read-along highlight
 python3 tails/build.py
 ```
+
+While audio plays, the page highlights the sentence being read, and clicking a sentence jumps the audio there. `align.py` transcribes each MP3 with a speech-recognition model (parakeet), lines the words up with the story text, and stores each body sentence's start time as `marks` in `data/audio.json`. `build.py`, `narrate.py` and `align.py` share `sentences.py`, so the page's sentence spans and the timings always match; if their counts differ, the page turns the highlight off for that dispatch. Re-run `align.py <id>` after re-rendering or editing a dispatch.
 
 `narrate.py <id>` re-renders one dispatch. Numbers are spelled out before synthesis, and `data/pronounce.json` maps names to how they should be said. Drama 3's licence requires the "Built with Fish Audio" credit shown next to the player.
 

@@ -8,12 +8,16 @@ ends. Speech is generated locally with Fish Audio Drama 3 through mlx-audio
 Usage (from the repo root, with a Python that has mlx-audio and num2words):
   ~/work/tts-lab/.venv/bin/python tails/narrate.py            # dispatches with no audio yet
   ~/work/tts-lab/.venv/bin/python tails/narrate.py flatline   # one dispatch, re-rendered
-Then run: python3 tails/build.py
+Then time each sentence for the read-along highlight, and rebuild:
+  ~/work/tts-lab/.venv/bin/python tails/align.py
+  python3 tails/build.py
 
 Writes public/singularity/dispatches-from-the-tails/audio/<id>.mp3 and records
 its length in tails/data/audio.json. Needs ffmpeg on PATH.
 """
 import glob, json, os, re, subprocess, sys, tempfile, time
+
+from sentences import split as sentences
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(os.path.dirname(ROOT), "public", "singularity", "dispatches-from-the-tails", "audio")
@@ -53,12 +57,6 @@ def speakable(text):
             return num2words(n, to="year")                       # 2026 -> twenty twenty-six
         return num2words(n).replace(" and ", " ").replace(",", "")
     return re.sub(r"\d{1,3}(?:,\d{3})+|\d+", number, text)
-
-
-def sentences(p):
-    p = p.replace("a.m.", "a․m․").replace("p.m.", "p․m․")
-    parts = re.split(r'(?:(?<=[.?!])|(?<=[.?!]["”]))\s+(?=["“A-Z])', p)
-    return [s.replace("․", ".") for s in parts if s.strip()]
 
 
 def turns(text):

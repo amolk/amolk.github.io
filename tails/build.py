@@ -2,6 +2,7 @@
 """Build Dispatches from the Tails from the released stories in tails/stories into public/singularity/dispatches-from-the-tails/.
 Usage: python3 tails/build.py"""
 import json,glob,re,html,os,math
+from sentences import split as sentences
 ROOT=os.path.dirname(os.path.abspath(__file__))
 OUT=os.path.join(os.path.dirname(ROOT),'public','singularity','dispatches-from-the-tails')
 os.makedirs(OUT,exist_ok=True)
@@ -23,9 +24,9 @@ def md(block):
         if all(l.lstrip().startswith('- ') for l in lines):
             out.append('<ul>'+''.join('<li>'+inline(l.lstrip()[2:])+'</li>' for l in lines)+'</ul>')
         elif len(lines)==1 and re.fullmatch(r'\*\*[^*]+\*\*',lines[0].strip()):
-            out.append('<h3>'+inline(lines[0].strip()[2:-2])+'</h3>')
-        else:
-            out.append('<p>'+inline(' '.join(lines))+'</p>')
+            out.append('<h3><span class="s">'+inline(lines[0].strip()[2:-2])+'</span></h3>')
+        else:  # one span per sentence, for the read-along highlight
+            out.append('<p>'+' '.join('<span class="s">'+inline(x)+'</span>' for x in sentences(' '.join(lines)))+'</p>')
     return ''.join(out)
 def parse(p):
     t=open(p,encoding='utf-8').read()
@@ -71,6 +72,7 @@ for p in sorted(glob.glob(os.path.join(ROOT,'stories','*.md'))):
     s['img']=os.path.exists(os.path.join(OUT,'images',s['id']+'.jpg'))
     mp3=os.path.join(OUT,'audio',s['id']+'.mp3')
     s['audio']=AUD.get(s['id'],{}).get('seconds',0) if os.path.exists(mp3) else 0
+    s['marks']=AUD.get(s['id'],{}).get('marks',[]) if s['audio'] else []  # start time of each body sentence
     stories.append(s)
 stories.sort(key=lambda s:s['tale'])
 try: UP=json.load(open(os.path.join(ROOT,'data','upcoming.json')))

@@ -99,6 +99,8 @@ a{color:inherit}button{font:inherit;color:inherit}
 .mp .x{font-size:20px;color:var(--mute)}
 .front .foot .hp{display:inline-flex;align-items:center;gap:4px}.front .foot .hp svg{width:13px;height:13px;fill:currentColor}
 .body{max-width:66ch;font-size:18.5px;line-height:1.65}.body p{margin:0 0 1.05em}
+.body .s{border-radius:3px;transition:background-color .25s,box-shadow .25s;-webkit-box-decoration-break:clone;box-decoration-break:clone}.body.follow .s{cursor:pointer}.body.follow .s:hover{background:color-mix(in srgb,var(--c) 7%,transparent)}
+.body .s.now{background:color-mix(in srgb,var(--c) 17%,transparent);box-shadow:0 0 0 2px color-mix(in srgb,var(--c) 17%,transparent)}
 .body h3{font:700 15px/1.3 "Archivo Narrow",sans-serif;margin:2em 0 .5em;color:var(--mute)}
 .body>p:first-child::first-letter{float:left;font:800 4.4em/.8 Newsreader,serif;padding:.07em .08em 0 0;color:var(--c)}
 .pq{margin:1.6em 0;padding:4px 0 4px 22px;border-left:4px solid var(--c);font:italic 600 clamp(22px,2.6vw,28px)/1.3 Newsreader,serif;text-wrap:balance}
@@ -263,7 +265,7 @@ function open_(){const id=decodeURIComponent(location.hash.slice(1));idx=S.findI
  ${nx?`<a class="nextc ${vk(nx.valence)}" href="#${esc(nx.id)}"><span class="lab">Next · Dispatch ${esc(nx.tale)} · ${esc(nx.outlet)} · ${esc(long(nx.report_date))}</span><h3>${esc(nx.headline)}</h3><span class="lab">${esc(nx.dek)}</span></a>`:(s.tale<M.total?`<div class="nextc sealed mixed"><span class="lab">Dispatch ${s.tale+1}</span><h3>The next dispatch opens ${esc(lg(pub(s.tale+1)))}</h3></div>`:'')}</article></div>`;
  document.getElementById('tt').textContent=s.outlet+' · '+s.headline;
  document.getElementById('prev').disabled=idx==0;document.getElementById('next').disabled=idx==S.length-1;
- document.title=s.headline+' · Dispatches from the Tails';window.scrollTo(0,0);if(s.chart)chart(document.getElementById('gfx'),s.chart);read[s.id]=1;saveRead();lights();progress();syncListen()}
+ document.title=s.headline+' · Dispatches from the Tails';window.scrollTo(0,0);if(s.chart)chart(document.getElementById('gfx'),s.chart);read[s.id]=1;saveRead();lights();progress();aMark=-1;syncListen();follow()}
 function lights(){const li=[...art.querySelectorAll('.tline li')];if(!li.length)return;const h=document.documentElement,f=h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight);const n=Math.ceil(f*li.length*1.15);li.forEach((e,i)=>e.classList.toggle('lit',i<Math.max(1,n)))}
 function progress(){const h=document.documentElement;prog.style.width=(document.body.classList.contains('reading')?100*h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight):0)+'%'}
 addEventListener('scroll',()=>{progress();lights()},{passive:true});
@@ -290,7 +292,17 @@ function syncListen(){
 function syncBar(){
  mpp.innerHTML=au.paused?PLAY:PAUSE;mpp.setAttribute('aria-label',au.paused?'Play':'Pause');
  const d=au.duration||(aCur&&aCur.audio)||0;mpc.textContent=aClock(au.currentTime);mpl.textContent='-'+aClock(d-au.currentTime);
- if(!mps.matches(':active'))mps.value=d?Math.round(1000*au.currentTime/d):0;mpr.textContent=aRate+'×';syncListen();
+ if(!mps.matches(':active'))mps.value=d?Math.round(1000*au.currentTime/d):0;mpr.textContent=aRate+'×';syncListen();follow();
+}
+// Read-along: highlight the sentence being read, from the start times align.py recorded.
+let aMark=-1,userScroll=0;const sents=()=>art.querySelectorAll('.body .s');
+['wheel','touchmove','keydown'].forEach(ev=>addEventListener(ev,()=>{userScroll=Date.now()},{passive:true}));
+function follow(){
+ const el=art.querySelector('.body'),s=idx>=0?S[idx]:null;if(!el||!s)return;const ss=sents();
+ const on=!!(aCur&&aCur.id==s.id&&s.marks&&s.marks.length==ss.length);el.classList.toggle('follow',on);
+ let i=-1;if(on&&au.currentTime>0){const m=s.marks,t=au.currentTime+.15;let lo=0,hi=m.length-1;while(lo<=hi){const k=(lo+hi)>>1;if(m[k]<=t){i=k;lo=k+1}else hi=k-1}}
+ if(i==aMark)return;if(ss[aMark])ss[aMark].classList.remove('now');aMark=i;if(i<0)return;const n=ss[i];n.classList.add('now');
+ if(!au.paused&&Date.now()-userScroll>5000){const r=n.getBoundingClientRect();if(r.top<90||r.bottom>innerHeight-40)n.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
 }
 function start(s){
  if(aCur&&aCur.id==s.id){au.paused?au.play():au.pause();return}
@@ -300,7 +312,8 @@ function start(s){
  if('mediaSession' in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:s.headline,artist:s.outlet+' · Dispatches from the Tails',artwork:s.img?[{src:new URL(M.base+'images/'+s.id+'.jpg',location.href).href,sizes:'1400x933',type:'image/jpeg'}]:[]});
   navigator.mediaSession.setActionHandler('seekbackward',()=>{au.currentTime-=15});navigator.mediaSession.setActionHandler('seekforward',()=>{au.currentTime+=15})}
 }
-art.addEventListener('click',e=>{const b=e.target.closest('[data-listen]');if(b)start(S.find(x=>x.id==b.dataset.listen))});
+art.addEventListener('click',e=>{const b=e.target.closest('[data-listen]');if(b)start(S.find(x=>x.id==b.dataset.listen));
+ const sp=e.target.closest('.body.follow .s');if(sp&&!getSelection().toString()){au.currentTime=S[idx].marks[[...sents()].indexOf(sp)];userScroll=Date.now();if(au.paused)au.play()}});
 mpp.onclick=()=>{if(aCur)au.paused?au.play():au.pause()};
 mps.oninput=()=>{const d=au.duration||aCur.audio;mpc.textContent=aClock(d*mps.value/1000)};
 mps.onchange=()=>{const d=au.duration||aCur.audio;au.currentTime=d*mps.value/1000};
