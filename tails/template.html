@@ -319,11 +319,30 @@ mpp.onclick=()=>{if(aCur)au.paused?au.play():au.pause()};
 mps.oninput=()=>{const d=au.duration||aCur.audio;mpc.textContent=aClock(d*mps.value/1000)};
 mps.onchange=()=>{const d=au.duration||aCur.audio;au.currentTime=d*mps.value/1000};
 mpr.onclick=()=>{aRate=A_RATES[(A_RATES.indexOf(aRate)+1)%A_RATES.length];au.playbackRate=aRate;try{localStorage.setItem('tails-aRate',aRate)}catch(e){}syncBar()};
-function closePlayer(){au.pause();if(aCur&&au.currentTime>0&&!au.ended){aPos[aCur.id]=Math.floor(au.currentTime);savePos()}mp.className='mp';aCur=null;syncListen()}
+function closePlayer(){heardFlush();au.pause();if(aCur&&au.currentTime>0&&!au.ended){aPos[aCur.id]=Math.floor(au.currentTime);savePos()}mp.className='mp';aCur=null;syncListen()}
 document.getElementById('mpx').onclick=closePlayer;
 au.addEventListener('timeupdate',()=>{syncBar();if(aCur&&Date.now()-lastSave>4000){lastSave=Date.now();aPos[aCur.id]=Math.floor(au.currentTime);savePos()}});
 ['play','pause','loadedmetadata'].forEach(ev=>au.addEventListener(ev,()=>{if(aCur&&ev=='pause'){aPos[aCur.id]=Math.floor(au.currentTime);savePos()}syncBar()}));
 au.addEventListener('ended',()=>{if(aCur){delete aPos[aCur.id];savePos()}syncBar()});
+// Listening analytics (Google Analytics 4). Events carry dispatch_id:
+//  audio_play      each time playback starts; resume=1 if it starts past the first second
+//  audio_progress  once per page view when playback crosses 25, 50 or 75 percent (percent)
+//  audio_complete  when the dispatch plays to its end
+//  audio_listen    seconds of audio actually heard since the last report (seconds, percent_reached),
+//                  sent on pause, close, switching dispatch, end, and when the page is hidden or closed.
+// Seconds are audio time, so 60 s at 1.5x counts 60; skipped stretches don't count.
+const track=(name,p)=>{if(aCur&&typeof gtag=='function')gtag('event',name,{dispatch_id:aCur.id,...p,transport_type:'beacon'})};
+let heard=0,heardAt=null;const miles={};
+function heardFlush(){if(heard>=1){const d=au.duration||(aCur&&aCur.audio)||0;track('audio_listen',{seconds:Math.round(heard),percent_reached:d?Math.min(100,Math.round(100*au.currentTime/d)):0})}heard=0;heardAt=null}
+au.addEventListener('play',()=>{heardAt=au.currentTime;track('audio_play',{resume:au.currentTime>1?1:0})});
+au.addEventListener('seeking',()=>{heardAt=null});
+au.addEventListener('timeupdate',()=>{if(!aCur||au.paused)return;const t=au.currentTime,from=heardAt;heardAt=t;
+ if(from===null||t<=from||t-from>=3)return;heard+=t-from;
+ // A milestone counts only when playback crosses it, not when a seek jumps past it.
+ const d=au.duration;if(!d)return;const m=miles[aCur.id]=miles[aCur.id]||{};for(const q of [25,50,75])if(!m[q]&&from<d*q/100&&t>=d*q/100){m[q]=1;track('audio_progress',{percent:q})}});
+au.addEventListener('pause',()=>{if(!au.ended)heardFlush()});
+au.addEventListener('ended',()=>{heardFlush();track('audio_complete',{})});
+addEventListener('pagehide',heardFlush);document.addEventListener('visibilitychange',()=>{if(document.visibilityState=='hidden')heardFlush()});
 if(M.story&&!location.hash)history.replaceState('','','#'+M.story);open_();
 }
 </script></body></html>
