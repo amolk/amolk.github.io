@@ -34,6 +34,11 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(os.path.dirname(ROOT), "public", "singularity", "dispatches-from-the-tails", "audio")
 INDEX = os.path.join(ROOT, "data", "audio.json")
 PRONOUNCE = os.path.join(ROOT, "data", "pronounce.json")
+# Who speaks each quoted paragraph: story id -> {first 48 characters of the paragraph: "M" or "F"}.
+# Quoted sentences in a tagged paragraph are read by the voice of the speaker's gender in the
+# story, whatever the turn. Untagged quotes (scare quotes, written statements, speakers whose
+# gender the story doesn't give) stay with the narrating voice.
+QUOTES = os.path.join(ROOT, "data", "quote_voices.json")
 # Engine name recorded in audio.json (build.py picks the credit from it) -> tts sound.
 SOUNDS = {"maya2": "indic", "drama3": "standard"}
 BUCKET = "dispatch-audio"
@@ -72,12 +77,38 @@ def turns(paras):
     return out
 
 
+def quote_voices(story_id, paras):
+    """{(paragraph, sentence): "M"|"F"} for quoted sentences in tagged paragraphs.
+
+    A sentence counts as quoted if it has a quotation mark or falls inside a quote
+    left open by an earlier sentence of the same paragraph."""
+    tags = json.load(open(QUOTES, encoding="utf-8")).get(story_id, {}) if os.path.exists(QUOTES) else {}
+    out, used = {}, set()
+    for p, sents in enumerate(paras[2:], 2):
+        voice = tags.get(sents[0][:48])
+        if not voice:
+            continue
+        used.add(sents[0][:48])
+        inside = False
+        for i, s in enumerate(sents):
+            t = s.replace("\u201c", '"').replace("\u201d", '"')
+            if '"' in t or inside:
+                out[(p, i)] = voice
+            if t.count('"') % 2:
+                inside = not inside
+    for key in set(tags) - used:
+        print(f"warning: {story_id}: no paragraph starts with {key!r}; its quote voice is unused", file=sys.stderr)
+    return out
+
+
 def render(engine, story_id, paras):
     """Speak the dispatch with tts. Returns the MP3 path, its length and each body sentence's start time."""
     lists = json.load(open(PRONOUNCE, encoding="utf-8"))
     lexicon = {**lists.get("*", {}), **lists.get(story_id, {})}
-    units = [{"text": sentence, "speaker": "MF"[turn_no % 2], "para": para_no}
-             for turn_no, turn in enumerate(turns(paras)) for para_no in turn for sentence in paras[para_no]]
+    quoted = quote_voices(story_id, paras)
+    units = [{"text": sentence, "speaker": quoted.get((para_no, i), "MF"[turn_no % 2]), "para": para_no}
+             for turn_no, turn in enumerate(turns(paras)) for para_no in turn
+             for i, sentence in enumerate(paras[para_no])]
     os.makedirs(OUT, exist_ok=True)
     mp3 = os.path.join(OUT, story_id + ".mp3")
     with tempfile.TemporaryDirectory() as tmp:
