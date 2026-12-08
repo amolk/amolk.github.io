@@ -230,5 +230,74 @@
   },
   "speed": 1,
   "outcome": -1
+ },
+ "version-schism": {
+  "caption": "Members of the Igreja da Voz Constante wear telephone headsets at a Sunday service in a former call centre in Santo Amaro, São Paulo, as a supervisor holds up the card with the model's checksum. (Illustration)",
+  "chart": {
+   "type": "line",
+   "title": "Membership claimed by the Igreja da Voz Constante, mid-2027 to early 2030, in millions",
+   "unit": "million members claimed",
+   "series": [
+    {
+     "label": "Claimed membership",
+     "points": [
+      [
+       2027.5,
+       0.05
+      ],
+      [
+       2027.8,
+       0.4
+      ],
+      [
+       2028.1,
+       1.1
+      ],
+      [
+       2028.4,
+       2.1
+      ],
+      [
+       2028.7,
+       3.2
+      ],
+      [
+       2028.9,
+       4.0
+      ],
+      [
+       2029.2,
+       4.3
+      ],
+      [
+       2029.5,
+       4.8
+      ],
+      [
+       2029.9,
+       5.6
+      ],
+      [
+       2030.2,
+       6.2
+      ]
+     ]
+    }
+   ],
+   "x_label": "Year",
+   "note": "Source: church figures; a University of São Paulo survey puts regular attendance at 2.3 million (fictional)",
+   "annotations": [
+    {
+     "x": 2029.1,
+     "label": "Lume 4.1 retired; schism"
+    },
+    {
+     "x": 2029.9,
+     "label": "Court orders sanctuary"
+    }
+   ]
+  },
+  "speed": 0,
+  "outcome": -0.5
  }
 }
