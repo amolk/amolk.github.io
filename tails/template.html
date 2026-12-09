@@ -116,8 +116,9 @@ a{color:inherit}button{font:inherit;color:inherit}
 .ag .bar{flex:1;height:24px;display:flex;align-items:center;position:relative;cursor:pointer;touch-action:none}.ag .bar u{position:absolute;left:0;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.5);transition:transform .12s;pointer-events:none}.ag .bar:hover u,.ag .bar.drag u{transform:scale(1.25)}.ag .bar b{flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.3);overflow:hidden}.ag .bar i{display:block;height:100%;width:0;background:var(--hl)}
 .ag .max{position:absolute;top:10px;right:10px;width:42px;height:42px;border-radius:50%;background:rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .2s}
 .ag .max svg{width:22px;height:22px;fill:currentColor}
-.ag.live:hover .max,.ag.live.paused .max,.ag.full .max,.ag.fs .max{opacity:1;pointer-events:auto}
-@media(hover:none){.ag.live .max{opacity:1;pointer-events:auto}}
+.ag .spd{position:absolute;top:10px;right:60px;min-width:56px;height:42px;padding:0 12px;border-radius:21px;background:rgba(0,0,0,.55);color:#fff;font:700 15px/1 "Archivo Narrow",sans-serif;font-variant-numeric:tabular-nums;opacity:0;pointer-events:none;transition:opacity .2s}
+.ag.live:hover :is(.max,.spd),.ag.live.paused :is(.max,.spd),.ag.full :is(.max,.spd),.ag.fs :is(.max,.spd){opacity:1;pointer-events:auto}
+@media(hover:none){.ag.live :is(.max,.spd){opacity:1;pointer-events:auto}}
 .ag.full,.ag.fs{border-radius:0}.ag.fs{position:fixed;inset:0;z-index:1000}
 .ag.full img,.ag.fs img{height:100%;aspect-ratio:auto}.ag.full .cap,.ag.fs .cap{bottom:calc(9% + 30px);font-size:clamp(24px,6.2cqw,60px)}.ag.full .ft,.ag.fs .ft{padding-bottom:max(14px,env(safe-area-inset-bottom))}
 @media(prefers-reduced-motion:reduce){.ag.live img{animation:none}}
@@ -283,7 +284,7 @@ function open_(){const id=decodeURIComponent(location.hash.slice(1));idx=S.findI
  const ps=s.body.split('</p>'),n=ps.length;if(s.pull)ps.splice(Math.max(3,Math.floor(n*.62)),0,`<blockquote class="pq">"${esc(s.pull)}"</blockquote>`);if(s.chart)ps.splice(Math.max(2,Math.floor(n*.32)),0,'<figure class="gfx" id="gfx"></figure>');const body=ps.join('</p>');
  art.innerHTML=`<div class="omh f-${FACE[s.id]||'news'}">${esc(s.outlet)}</div><div class="oline lab"><span>${esc(long(s.report_date))}</span><span>${esc(ago(s.report_date,s.published))}</span><span>${esc(s.section)}</span></div>
  <div class="rgrid"><article><div class="rh">${stampH(s,'big')}<h1>${esc(s.headline)}</h1><p class="dek">${esc(s.dek)}</p><div class="by lab"><span>By ${esc(s.byline)}</span><span>${esc(s.dateline)}</span><span>${esc(s.mins)} min read</span></div></div>
- ${s.img?`<figure class="lead">${s.audio?`<div class="ag" data-id="${esc(s.id)}" role="group" aria-label="Story narration"><img onerror="this.closest('figure').remove()" alt="${esc(s.caption)}" src="${M.base}images/${esc(s.id)}.jpg"><div class="shade"></div><div class="sec" aria-hidden="true"></div><div class="cap" aria-hidden="true"></div><button class="go"></button><button class="max" aria-label="Full screen">${MAXI}</button><div class="ft"><button class="pp" aria-label="Pause"></button><span class="c">0:00</span><span class="bar" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><b><i></i></b><u></u></span><span class="l"></span></div></div>`:`<img onerror="this.parentNode.remove()" alt="${esc(s.caption)}" src="${M.base}images/${esc(s.id)}.jpg">`}<figcaption class="lab">${esc(s.caption)}${s.audio?' · '+esc(s.credit):''}</figcaption></figure>`:''}<div class="body">${body}</div>
+ ${s.img?`<figure class="lead">${s.audio?`<div class="ag" data-id="${esc(s.id)}" role="group" aria-label="Story narration"><img onerror="this.closest('figure').remove()" alt="${esc(s.caption)}" src="${M.base}images/${esc(s.id)}.jpg"><div class="shade"></div><div class="sec" aria-hidden="true"></div><div class="cap" aria-hidden="true"></div><button class="go"></button><button class="spd" aria-label="Playback speed">${aRate}×</button><button class="max" aria-label="Full screen">${MAXI}</button><div class="ft"><button class="pp" aria-label="Pause"></button><span class="c">0:00</span><span class="bar" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><b><i></i></b><u></u></span><span class="l"></span></div></div>`:`<img onerror="this.parentNode.remove()" alt="${esc(s.caption)}" src="${M.base}images/${esc(s.id)}.jpg">`}<figcaption class="lab">${esc(s.caption)}${s.audio?' · '+esc(s.credit):''}</figcaption></figure>`:''}<div class="body">${body}</div>
  ${s.numsL?`<section class="nums"><h4>By the numbers</h4><div class="tiles">${s.numsL.map(n=>`<div class="tile"><b>${esc(n.n)}</b><span>${esc(n.t)}</span></div>`).join('')}</div></section>`:''}
  ${s.wrongT?`<section class="wrong"><h4>What 2026 got wrong</h4><p>${esc(s.wrongT)}</p></section>`:''}
  ${s.howL?`<section class="how"><h4>How we got here</h4><ol class="tline">${s.howL.map(h=>`<li><b>${esc(h.d)}</b>${esc(h.t)}</li>`).join('')}</ol></section>`:''}
@@ -339,7 +340,9 @@ art.addEventListener('click',e=>{
 mpp.onclick=()=>{if(aCur)au.paused?au.play():au.pause()};
 mps.oninput=()=>{const d=au.duration||aCur.audio;mpc.textContent=aClock(d*mps.value/1000)};
 mps.onchange=()=>{const d=au.duration||aCur.audio;au.currentTime=d*mps.value/1000};
-mpr.onclick=()=>{aRate=A_RATES[(A_RATES.indexOf(aRate)+1)%A_RATES.length];au.playbackRate=aRate;try{localStorage.setItem('tails-aRate',aRate)}catch(e){}syncBar()};
+function nextRate(){aRate=A_RATES[(A_RATES.indexOf(aRate)+1)%A_RATES.length];au.playbackRate=aRate;try{localStorage.setItem('tails-aRate',aRate)}catch(e){}
+ art.querySelectorAll('.ag .spd').forEach(b=>b.textContent=aRate+'×');syncBar()}
+mpr.onclick=nextRate;
 function closePlayer(){heardFlush();au.pause();if(aCur&&au.currentTime>0&&!au.ended){aPos[aCur.id]=Math.floor(au.currentTime);savePos()}mp.className='mp';aCur=null;agFor=null;syncListen()}
 document.getElementById('mpx').onclick=closePlayer;
 au.addEventListener('timeupdate',()=>{syncBar();if(aCur&&Date.now()-lastSave>4000){lastSave=Date.now();aPos[aCur.id]=Math.floor(au.currentTime);savePos()}});
@@ -431,6 +434,7 @@ function agAfter(){const g=agEl();if(!g)return;const big=agBig();g.classList.tog
 document.addEventListener('fullscreenchange',agAfter);
 art.addEventListener('click',e=>{const g=e.target.closest('.ag');if(!g)return;e.stopPropagation();
  if(e.target.closest('.max')){agFull();return}
+ if(e.target.closest('.spd')){nextRate();return}
  if(e.target.closest('.ft .pp')){au.paused?au.play():au.pause();return}
  if(e.target.closest('.bar'))return;                         // seeking is done on pointerdown
  const s=S.find(x=>x.id==g.dataset.id);if(agMine(g))au.paused?au.play():au.pause();else start(s)});
