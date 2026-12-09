@@ -72,6 +72,11 @@ for p in sorted(glob.glob(os.path.join(ROOT,'stories','*.md'))):
     s['img']=os.path.exists(os.path.join(OUT,'images',s['id']+'.jpg'))
     s['audio']=AUD.get(s['id'],{}).get('seconds',0)  # the MP3s live in R2, so audio.json is the record
     s['marks']=AUD.get(s['id'],{}).get('marks',[]) if s['audio'] else []  # start time of each body sentence
+    wf=os.path.join(ROOT,'data','words',s['id']+'.json')  # word start times for the cinematic mode (words.py)
+    s['words']=1 if s['audio'] and os.path.exists(wf) else 0
+    if s['words']:
+        os.makedirs(os.path.join(OUT,'words'),exist_ok=True)
+        open(os.path.join(OUT,'words',s['id']+'.json'),'w',encoding='utf-8').write(open(wf,encoding='utf-8').read())
     s['credit']='Read by AI voices from Maya Research (Maya2)' if AUD.get(s['id'],{}).get('engine')=='maya2' else 'Read by AI voices on Fish Audio'
     stories.append(s)
 stories.sort(key=lambda s:s['tale'])
