@@ -1,0 +1,1800 @@
+{
+ "tts_job": 1,
+ "sound": "standard",
+ "lang": "en",
+ "locale": null,
+ "sounds": [
+  "standard",
+  "indic"
+ ],
+ "voices": null,
+ "cast": true,
+ "narrators": {
+  "Narrator 1": "standard:radio-male",
+  "Narrator 2": "standard:radio-female-british"
+ },
+ "characters": [
+  {
+   "name": "Yacine Belkacem",
+   "gender": "male",
+   "age": "58",
+   "accent": "French (Marseille)",
+   "voice": "standard:us-man-southern"
+  },
+  {
+   "name": "Corentin Abadie",
+   "gender": "male",
+   "age": "47",
+   "accent": "French",
+   "voice": "standard:uk-man"
+  },
+  {
+   "name": "Vasudha Kelkar",
+   "gender": "female",
+   "age": "61",
+   "accent": "Indian English (Marathi)",
+   "voice": "indic:Malini"
+  },
+  {
+   "name": "Maud Ferrand",
+   "gender": "female",
+   "age": "44",
+   "accent": "French",
+   "voice": "standard:radio-female"
+  },
+  {
+   "name": "Gustav Lindqvist",
+   "gender": "male",
+   "age": "52",
+   "accent": "Swedish",
+   "voice": "standard:uk-man-elder"
+  }
+ ],
+ "transcript": "d82f9cd941c7ed1c",
+ "spans": [
+  {
+   "id": 1,
+   "units": [
+    11
+   ],
+   "text": "The first year, people argued, every night, somebody with a reason why his phone was special,",
+   "ranges": [
+    {
+     "unit": 11,
+     "start": 1,
+     "end": 94
+    }
+   ],
+   "character": "Yacine Belkacem"
+  },
+  {
+   "id": 2,
+   "units": [
+    12,
+    13,
+    14
+   ],
+   "text": "Now they have it out before I ask. The glasses as well. The rings are the problem, the ones with the microphone, because people forget they have them on.",
+   "ranges": [
+    {
+     "unit": 12,
+     "start": 1,
+     "end": 35
+    },
+    {
+     "unit": 13,
+     "start": 0,
+     "end": 20
+    },
+    {
+     "unit": 14,
+     "start": 0,
+     "end": 97
+    }
+   ],
+   "character": "Yacine Belkacem"
+  },
+  {
+   "id": 3,
+   "units": [
+    37
+   ],
+   "text": "Last month an actor lost her lines, I would say for most of a minute, which on a stage is very long,",
+   "ranges": [
+    {
+     "unit": 37,
+     "start": 1,
+     "end": 101
+    }
+   ],
+   "character": "Corentin Abadie"
+  },
+  {
+   "id": 4,
+   "units": [
+    38,
+    39
+   ],
+   "text": "People still stop me in the street to tell me they were there that night. If we had filmed it we would have cut it, obviously.",
+   "ranges": [
+    {
+     "unit": 38,
+     "start": 1,
+     "end": 74
+    },
+    {
+     "unit": 39,
+     "start": 0,
+     "end": 52
+    }
+   ],
+   "character": "Corentin Abadie"
+  },
+  {
+   "id": 5,
+   "units": [
+    60
+   ],
+   "text": "My teacher sang for forty years before anyone put a machine in front of him, and he did not like it when they did,",
+   "ranges": [
+    {
+     "unit": 60,
+     "start": 1,
+     "end": 115
+    }
+   ],
+   "character": "Vasudha Kelkar"
+  },
+  {
+   "id": 6,
+   "units": [
+    61,
+    62,
+    63
+   ],
+   "text": "He thought it made students lazy. I did not agree with him then, I recorded a lot. Now the hall in Marseille sells in four minutes and my old records are free, so maybe he had a point.",
+   "ranges": [
+    {
+     "unit": 61,
+     "start": 1,
+     "end": 34
+    },
+    {
+     "unit": 62,
+     "start": 0,
+     "end": 48
+    },
+    {
+     "unit": 63,
+     "start": 0,
+     "end": 101
+    }
+   ],
+   "character": "Vasudha Kelkar"
+  },
+  {
+   "id": 7,
+   "units": [
+    74
+   ],
+   "text": "I take notes in the dark, on paper, and half of them I can't read afterwards,",
+   "ranges": [
+    {
+     "unit": 74,
+     "start": 1,
+     "end": 78
+    }
+   ],
+   "character": "Maud Ferrand"
+  },
+  {
+   "id": 8,
+   "units": [
+    75,
+    76,
+    77
+   ],
+   "text": "So I write what I'm sure of and I say where I'm not sure. Two people who sat near me, row H I think, wrote in to say I had the ending wrong. I printed both letters.",
+   "ranges": [
+    {
+     "unit": 75,
+     "start": 1,
+     "end": 58
+    },
+    {
+     "unit": 76,
+     "start": 0,
+     "end": 82
+    },
+    {
+     "unit": 77,
+     "start": 0,
+     "end": 23
+    }
+   ],
+   "character": "Maud Ferrand"
+  },
+  {
+   "id": 9,
+   "units": [
+    90
+   ],
+   "text": "I can give you the set list of a club gig in 1974, somebody taped it on a cassette,",
+   "ranges": [
+    {
+     "unit": 90,
+     "start": 1,
+     "end": 84
+    }
+   ],
+   "character": "Gustav Lindqvist"
+  },
+  {
+   "id": 10,
+   "units": [
+    91,
+    92,
+    93
+   ],
+   "text": "For 2038 I have reviews, a few letters and some people's memories, and the memories already don't match. In fifty years my students will have nothing to work with, and the reason is that tickets sell for more this way. I find that hard to defend.",
+   "ranges": [
+    {
+     "unit": 91,
+     "start": 1,
+     "end": 105
+    },
+    {
+     "unit": 92,
+     "start": 0,
+     "end": 113
+    },
+    {
+     "unit": 93,
+     "start": 0,
+     "end": 27
+    }
+   ],
+   "character": "Gustav Lindqvist"
+  }
+ ],
+ "ranges": [
+  {
+   "unit": 0,
+   "start": 0,
+   "end": 98,
+   "text": "In Marseille, 900 People a Night Lock Away Their Phones to See a Play That Will Never Be Recorded.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 1,
+   "start": 0,
+   "end": 15,
+   "text": "By Inès Haddad.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 2,
+   "start": 0,
+   "end": 137,
+   "text": "The season brochure of the Théâtre des Salins gives the play running there this month a title, a running time and a list of eleven names.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 3,
+   "start": 0,
+   "end": 90,
+   "text": "The names belong to people who saw the show in Ghent and agreed to be listed as witnesses.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 4,
+   "start": 0,
+   "end": 65,
+   "text": "There is no photograph, synopsis or trailer, because none exists.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 5,
+   "start": 0,
+   "end": 84,
+   "text": "The Flemish company on stage, Het Lege Huis, has never let the production be filmed.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 6,
+   "start": 0,
+   "end": 35,
+   "text": "The audience cannot film it either.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 7,
+   "start": 0,
+   "end": 71,
+   "text": "The Salins is a converted sugar warehouse behind the port of Marseille.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 8,
+   "start": 0,
+   "end": 183,
+   "text": "At ten to eight on Saturday, in its foyer, Yacine Belkacem took a phone from a woman in a green coat, slid it into locker 611 and handed her a brass token the size of a two-euro coin.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 9,
+   "start": 0,
+   "end": 64,
+   "text": "Belkacem, 58, had done this about 600 times since seven o'clock.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 10,
+   "start": 0,
+   "end": 100,
+   "text": "There are 900 lockers along the foyer wall, one for each seat, and by curtain all of them were shut.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 11,
+   "start": 1,
+   "end": 94,
+   "text": "The first year, people argued, every night, somebody with a reason why his phone was special,",
+   "speaker": "Yacine Belkacem",
+   "voice": "standard:us-man-southern"
+  },
+  {
+   "unit": 11,
+   "start": 96,
+   "end": 104,
+   "text": "he said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 12,
+   "start": 1,
+   "end": 35,
+   "text": "Now they have it out before I ask.",
+   "speaker": "Yacine Belkacem",
+   "voice": "standard:us-man-southern"
+  },
+  {
+   "unit": 13,
+   "start": 0,
+   "end": 20,
+   "text": "The glasses as well.",
+   "speaker": "Yacine Belkacem",
+   "voice": "standard:us-man-southern"
+  },
+  {
+   "unit": 14,
+   "start": 0,
+   "end": 97,
+   "text": "The rings are the problem, the ones with the microphone, because people forget they have them on.",
+   "speaker": "Yacine Belkacem",
+   "voice": "standard:us-man-southern"
+  },
+  {
+   "unit": 15,
+   "start": 0,
+   "end": 95,
+   "text": "The auditorium has no production camera, no archive microphone and no feed from the sound desk.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 16,
+   "start": 0,
+   "end": 159,
+   "text": "Each ticket-holder has signed a contract that makes them personally liable for any recording, and the theatre has signed away its right to make one of its own.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 17,
+   "start": 0,
+   "end": 79,
+   "text": "Evenings sold on these terms are now Europe's largest cultural export by value.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 18,
+   "start": 0,
+   "end": 158,
+   "text": "Eurostat's cultural trade series counts tickets bought by non-residents plus the fees touring companies earn abroad, and puts the 2039 total at €23.4 billion.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 19,
+   "start": 0,
+   "end": 74,
+   "text": "Recorded music, film and game licensing together brought in €19.8 billion.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 20,
+   "start": 0,
+   "end": 91,
+   "text": "Since 2031 the first figure has grown ninefold and the second has fallen by more than half.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 21,
+   "start": 0,
+   "end": 22,
+   "text": "Two nights in Leipzig.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 22,
+   "start": 0,
+   "end": 70,
+   "text": "The lockers exist because recorded entertainment lost its price first.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 23,
+   "start": 0,
+   "end": 164,
+   "text": "By the end of 2026, generative systems could produce a competent song, episode or short film to one person's specification in less time than it took to describe it.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 24,
+   "start": 0,
+   "end": 47,
+   "text": "Within two years the cost was close to nothing.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 25,
+   "start": 0,
+   "end": 138,
+   "text": "A viewer in Lille could have a detective series set on her own street, scored in the style she liked, with an ending adjusted to her mood.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 26,
+   "start": 0,
+   "end": 143,
+   "text": "The old catalogue of records and films stayed available, but it was competing with unlimited free material, and licensing fees fell every year.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 27,
+   "start": 0,
+   "end": 106,
+   "text": "In 2030 a Leipzig pianist, Henrike Vogt, played the same programme in the same hall on consecutive nights.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 28,
+   "start": 0,
+   "end": 56,
+   "text": "The first night was livestreamed and the second was not.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 29,
+   "start": 0,
+   "end": 110,
+   "text": "On the resale exchange, seats for the streamed night traded at 38 percent of the price of seats for the other.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 30,
+   "start": 0,
+   "end": 32,
+   "text": "Her agent published the figures.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 31,
+   "start": 0,
+   "end": 82,
+   "text": "Other artists repeated the experiment through that season and got similar results.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 32,
+   "start": 0,
+   "end": 102,
+   "text": "Economists who studied the gap concluded that a stream took away two things audiences were paying for.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 33,
+   "start": 0,
+   "end": 131,
+   "text": "One was sitting in a room where nobody could pause, rewind or check afterwards whether they had heard what they thought they heard.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 34,
+   "start": 0,
+   "end": 55,
+   "text": "The other was the chance that something would go wrong.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 35,
+   "start": 0,
+   "end": 58,
+   "text": "A generated performance that fails can be generated again.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 36,
+   "start": 0,
+   "end": 77,
+   "text": "A mistake in a live one, with no recording to correct or reissue, stays made.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 37,
+   "start": 1,
+   "end": 101,
+   "text": "Last month an actor lost her lines, I would say for most of a minute, which on a stage is very long,",
+   "speaker": "Corentin Abadie",
+   "voice": "standard:uk-man"
+  },
+  {
+   "unit": 37,
+   "start": 103,
+   "end": 152,
+   "text": "said Corentin Abadie, 47, director of the Salins.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 38,
+   "start": 1,
+   "end": 74,
+   "text": "People still stop me in the street to tell me they were there that night.",
+   "speaker": "Corentin Abadie",
+   "voice": "standard:uk-man"
+  },
+  {
+   "unit": 39,
+   "start": 0,
+   "end": 52,
+   "text": "If we had filmed it we would have cut it, obviously.",
+   "speaker": "Corentin Abadie",
+   "voice": "standard:uk-man"
+  },
+  {
+   "unit": 40,
+   "start": 0,
+   "end": 33,
+   "text": "A contract and a €9 subscription.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 41,
+   "start": 0,
+   "end": 75,
+   "text": "Those two nights showed there was money in a performance nobody could keep.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 42,
+   "start": 0,
+   "end": 34,
+   "text": "For several years it was a luxury.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 43,
+   "start": 0,
+   "end": 89,
+   "text": "From 2031 they were sold in private salons and members' rooms in Paris, Vienna and Milan.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 44,
+   "start": 0,
+   "end": 55,
+   "text": "Two events in 2035 brought them into ordinary theatres.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 45,
+   "start": 0,
+   "end": 127,
+   "text": "The Avignon festival had drafted a standard attendance contract the year before, the one ticket-holders at the Salins now sign.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 46,
+   "start": 0,
+   "end": 109,
+   "text": "In 2035 the court of appeal in Aix-en-Provence upheld it, and insurers began writing policies against breach.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 47,
+   "start": 0,
+   "end": 94,
+   "text": "The same year Marseille made it a civic service, folding unrecorded seats into a subscription.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 48,
+   "start": 0,
+   "end": 73,
+   "text": "A resident pays €9 a month for two evenings, allocated partly by lottery.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 49,
+   "start": 0,
+   "end": 31,
+   "text": "Bologna and Rotterdam followed.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 50,
+   "start": 0,
+   "end": 72,
+   "text": "At the Salins, 540 of the 900 seats each night are held for subscribers.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 51,
+   "start": 0,
+   "end": 15,
+   "text": "The raga class.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 52,
+   "start": 0,
+   "end": 109,
+   "text": "The forms that have gained most are the ones that never had a fixed text, because no two nights are the same.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 53,
+   "start": 0,
+   "end": 136,
+   "text": "Flamenco cante, Persian radif, griot recitation and commedia troupes all have European bookings of a kind they did not get in the 2020s.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 54,
+   "start": 0,
+   "end": 150,
+   "text": "None has gained more than Hindustani classical music, in which a raga is a framework of notes and rules, and each rendering is composed as it is sung.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 55,
+   "start": 0,
+   "end": 143,
+   "text": "Vasudha Kelkar, 61, a vocalist of the Gwalior tradition who lives in Pune, sold out her most recent concert in Marseille in under four minutes.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 56,
+   "start": 0,
+   "end": 72,
+   "text": "She has sung 31 concerts in Europe since 2036, and all of them sold out.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 57,
+   "start": 0,
+   "end": 78,
+   "text": "Her studio albums from the 2010s circulate freely and earn her almost nothing.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 58,
+   "start": 0,
+   "end": 77,
+   "text": "The performances her reputation rests on have never existed as an audio file.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 59,
+   "start": 0,
+   "end": 101,
+   "text": "One of them, a Raga Marwa in Ghent, ran two hours and ten minutes according to people who were there.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 60,
+   "start": 1,
+   "end": 115,
+   "text": "My teacher sang for forty years before anyone put a machine in front of him, and he did not like it when they did,",
+   "speaker": "Vasudha Kelkar",
+   "voice": "indic:Malini"
+  },
+  {
+   "unit": 60,
+   "start": 117,
+   "end": 152,
+   "text": "Kelkar said through an interpreter.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 61,
+   "start": 1,
+   "end": 34,
+   "text": "He thought it made students lazy.",
+   "speaker": "Vasudha Kelkar",
+   "voice": "indic:Malini"
+  },
+  {
+   "unit": 62,
+   "start": 0,
+   "end": 48,
+   "text": "I did not agree with him then, I recorded a lot.",
+   "speaker": "Vasudha Kelkar",
+   "voice": "indic:Malini"
+  },
+  {
+   "unit": 63,
+   "start": 0,
+   "end": 101,
+   "text": "Now the hall in Marseille sells in four minutes and my old records are free, so maybe he had a point.",
+   "speaker": "Vasudha Kelkar",
+   "voice": "indic:Malini"
+  },
+  {
+   "unit": 64,
+   "start": 0,
+   "end": 81,
+   "text": "The Marseille conservatoire opened a raga vocal class in 2037 with twelve places.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 65,
+   "start": 0,
+   "end": 56,
+   "text": "It now runs nine sections and has a waiting list of 410.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 66,
+   "start": 0,
+   "end": 156,
+   "text": "Teachers trained in the guru-shishya system, in which a student learns by ear from one master for years, report offers of residencies from Porto to Tallinn.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 67,
+   "start": 0,
+   "end": 98,
+   "text": "Several said they had turned down pupils who asked whether lessons could be recorded for practice.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 68,
+   "start": 0,
+   "end": 17,
+   "text": "Eleven witnesses.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 69,
+   "start": 0,
+   "end": 96,
+   "text": "Kelkar's Marwa is known only from what people say about it, and so is every show on the circuit.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 70,
+   "start": 0,
+   "end": 82,
+   "text": "With no trailer and no clip, a reputation travels as it did before the phonograph.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 71,
+   "start": 0,
+   "end": 117,
+   "text": "Companies tour on named witnesses like the eleven in the Salins brochure, on repeat invitations and on local critics.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 72,
+   "start": 0,
+   "end": 91,
+   "text": "Maud Ferrand, 44, reviews for a Marseille weekly and signs each piece with her seat number.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 73,
+   "start": 0,
+   "end": 121,
+   "text": "Her account of the Flemish company's opening night ran to 1,400 words, and no reader can compare any of it with a replay.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 74,
+   "start": 1,
+   "end": 78,
+   "text": "I take notes in the dark, on paper, and half of them I can't read afterwards,",
+   "speaker": "Maud Ferrand",
+   "voice": "standard:radio-female"
+  },
+  {
+   "unit": 74,
+   "start": 80,
+   "end": 89,
+   "text": "she said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 75,
+   "start": 1,
+   "end": 58,
+   "text": "So I write what I'm sure of and I say where I'm not sure.",
+   "speaker": "Maud Ferrand",
+   "voice": "standard:radio-female"
+  },
+  {
+   "unit": 76,
+   "start": 0,
+   "end": 82,
+   "text": "Two people who sat near me, row H I think, wrote in to say I had the ending wrong.",
+   "speaker": "Maud Ferrand",
+   "voice": "standard:radio-female"
+  },
+  {
+   "unit": 77,
+   "start": 0,
+   "end": 23,
+   "text": "I printed both letters.",
+   "speaker": "Maud Ferrand",
+   "voice": "standard:radio-female"
+  },
+  {
+   "unit": 78,
+   "start": 0,
+   "end": 35,
+   "text": "Witness lists have attracted fraud.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 79,
+   "start": 0,
+   "end": 94,
+   "text": "At least one touring producer was fined last year for paying the people whose names he listed.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 80,
+   "start": 0,
+   "end": 72,
+   "text": "Sceptics usually ask first whether recordings leak, despite the lockers.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 81,
+   "start": 0,
+   "end": 86,
+   "text": "The European Venues Federation audited roughly 61,000 contracted performances in 2039.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 82,
+   "start": 0,
+   "end": 61,
+   "text": "It found 236 alleged recordings and could confirm 19 as real.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 83,
+   "start": 0,
+   "end": 118,
+   "text": "The rest could not be told apart from generated fakes, which are posted by the thousand every week under famous names.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 84,
+   "start": 0,
+   "end": 112,
+   "text": "The federation says a real leak has little resale value for the same reason: a buyer cannot tell it from a fake.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 85,
+   "start": 0,
+   "end": 16,
+   "text": "Who is left out.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 86,
+   "start": 0,
+   "end": 38,
+   "text": "The lockers also keep some people out.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 87,
+   "start": 0,
+   "end": 144,
+   "text": "Disability groups in France have filed two complaints arguing that a culture built on physical attendance excludes people who cannot leave home.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 88,
+   "start": 0,
+   "end": 140,
+   "text": "The Salins now sets aside 30 places a night in a room at a hospital across the city, where the performance is relayed live and not recorded.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 89,
+   "start": 0,
+   "end": 105,
+   "text": "Gustav Lindqvist, 52, a performance historian in Stockholm, objects to what he will not be able to study.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 90,
+   "start": 1,
+   "end": 84,
+   "text": "I can give you the set list of a club gig in 1974, somebody taped it on a cassette,",
+   "speaker": "Gustav Lindqvist",
+   "voice": "standard:uk-man-elder"
+  },
+  {
+   "unit": 90,
+   "start": 86,
+   "end": 94,
+   "text": "he said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 91,
+   "start": 1,
+   "end": 105,
+   "text": "For 2038 I have reviews, a few letters and some people's memories, and the memories already don't match.",
+   "speaker": "Gustav Lindqvist",
+   "voice": "standard:uk-man-elder"
+  },
+  {
+   "unit": 92,
+   "start": 0,
+   "end": 113,
+   "text": "In fifty years my students will have nothing to work with, and the reason is that tickets sell for more this way.",
+   "speaker": "Gustav Lindqvist",
+   "voice": "standard:uk-man-elder"
+  },
+  {
+   "unit": 93,
+   "start": 0,
+   "end": 27,
+   "text": "I find that hard to defend.",
+   "speaker": "Gustav Lindqvist",
+   "voice": "standard:uk-man-elder"
+  },
+  {
+   "unit": 94,
+   "start": 0,
+   "end": 39,
+   "text": "Abadie did not dispute the description.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 95,
+   "start": 0,
+   "end": 127,
+   "text": "He said his own daughter will never see the productions that made his theatre's name, and that she has told him this is unfair.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 96,
+   "start": 0,
+   "end": 101,
+   "text": "At twenty to eleven on Saturday the doors opened and Belkacem began on the lockers again, in reverse.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 97,
+   "start": 0,
+   "end": 98,
+   "text": "The woman in the green coat handed back her token and asked him how the night had gone at his end.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 98,
+   "start": 0,
+   "end": 59,
+   "text": "Two rings, he said, and both of them turned up at the door.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  }
+ ],
+ "estimate": {
+  "characters": 8881,
+  "by_sound": {
+   "standard": {
+    "characters": 8585,
+    "usd": 0.0
+   },
+   "indic": {
+    "characters": 296,
+    "usd": 0.0
+   }
+  },
+  "usd": 0.0
+ },
+ "units": [
+  {
+   "text": "In Marseille, 900 People a Night Lock Away Their Phones to See a Play That Will Never Be Recorded.",
+   "para": 0,
+   "spoken": "In Marseille, nine hundred People a Night Lock Away Their Phones to See a Play That Will Never Be Recorded.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "By Inès Haddad.",
+   "para": 1,
+   "spoken": "By Inès Haddad.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The season brochure of the Théâtre des Salins gives the play running there this month a title, a running time and a list of eleven names.",
+   "para": 2,
+   "spoken": "The season brochure of the Théâtre des Salins gives the play running there this month a title, a running time and a list of eleven names.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The names belong to people who saw the show in Ghent and agreed to be listed as witnesses.",
+   "para": 3,
+   "spoken": "The names belong to people who saw the show in Ghent and agreed to be listed as witnesses.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "There is no photograph, synopsis or trailer, because none exists.",
+   "para": 3,
+   "spoken": "There is no photograph, synopsis or trailer, because none exists.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The Flemish company on stage, Het Lege Huis, has never let the production be filmed.",
+   "para": 3,
+   "spoken": "The Flemish company on stage, Het Lege Huis, has never let the production be filmed.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The audience cannot film it either.",
+   "para": 4,
+   "spoken": "The audience cannot film it either.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The Salins is a converted sugar warehouse behind the port of Marseille.",
+   "para": 4,
+   "spoken": "The Salins is a converted sugar warehouse behind the port of Marseille.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "At ten to eight on Saturday, in its foyer, Yacine Belkacem took a phone from a woman in a green coat, slid it into locker 611 and handed her a brass token the size of a two-euro coin.",
+   "para": 4,
+   "spoken": "At ten to eight on Saturday, in its foyer, Yacine Belkacem took a phone from a woman in a green coat, slid it into locker six hundred eleven and handed her a brass token the size of a two-euro coin.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Belkacem, 58, had done this about 600 times since seven o'clock.",
+   "para": 4,
+   "spoken": "Belkacem, fifty-eight, had done this about six hundred times since seven o'clock.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "There are 900 lockers along the foyer wall, one for each seat, and by curtain all of them were shut.",
+   "para": 4,
+   "spoken": "There are nine hundred lockers along the foyer wall, one for each seat, and by curtain all of them were shut.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"The first year, people argued, every night, somebody with a reason why his phone was special,\" he said.",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "The first year, people argued, every night, somebody with a reason why his phone was special,",
+     "voice": "standard:us-man-southern"
+    },
+    {
+     "spoken": "he said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"Now they have it out before I ask.",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "Now they have it out before I ask.",
+     "voice": "standard:us-man-southern"
+    }
+   ]
+  },
+  {
+   "text": "The glasses as well.",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "The glasses as well.",
+     "voice": "standard:us-man-southern"
+    }
+   ]
+  },
+  {
+   "text": "The rings are the problem, the ones with the microphone, because people forget they have them on.\"",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "The rings are the problem, the ones with the microphone, because people forget they have them on.",
+     "voice": "standard:us-man-southern"
+    }
+   ]
+  },
+  {
+   "text": "The auditorium has no production camera, no archive microphone and no feed from the sound desk.",
+   "para": 6,
+   "spoken": "The auditorium has no production camera, no archive microphone and no feed from the sound desk.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Each ticket-holder has signed a contract that makes them personally liable for any recording, and the theatre has signed away its right to make one of its own.",
+   "para": 6,
+   "spoken": "Each ticket-holder has signed a contract that makes them personally liable for any recording, and the theatre has signed away its right to make one of its own.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Evenings sold on these terms are now Europe's largest cultural export by value.",
+   "para": 7,
+   "spoken": "Evenings sold on these terms are now Europe's largest cultural export by value.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Eurostat's cultural trade series counts tickets bought by non-residents plus the fees touring companies earn abroad, and puts the 2039 total at €23.4 billion.",
+   "para": 7,
+   "spoken": "Eurostat's cultural trade series counts tickets bought by non-residents plus the fees touring companies earn abroad, and puts the twenty thirty-nine total at €twenty-three point four billion.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Recorded music, film and game licensing together brought in €19.8 billion.",
+   "para": 7,
+   "spoken": "Recorded music, film and game licensing together brought in €nineteen point eight billion.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Since 2031 the first figure has grown ninefold and the second has fallen by more than half.",
+   "para": 7,
+   "spoken": "Since twenty thirty-one the first figure has grown ninefold and the second has fallen by more than half.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Two nights in Leipzig.",
+   "para": 8,
+   "spoken": "Two nights in Leipzig.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The lockers exist because recorded entertainment lost its price first.",
+   "para": 9,
+   "spoken": "The lockers exist because recorded entertainment lost its price first.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "By the end of 2026, generative systems could produce a competent song, episode or short film to one person's specification in less time than it took to describe it.",
+   "para": 9,
+   "spoken": "By the end of twenty twenty-six, generative systems could produce a competent song, episode or short film to one person's specification in less time than it took to describe it.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Within two years the cost was close to nothing.",
+   "para": 9,
+   "spoken": "Within two years the cost was close to nothing.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "A viewer in Lille could have a detective series set on her own street, scored in the style she liked, with an ending adjusted to her mood.",
+   "para": 9,
+   "spoken": "A viewer in Lille could have a detective series set on her own street, scored in the style she liked, with an ending adjusted to her mood.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The old catalogue of records and films stayed available, but it was competing with unlimited free material, and licensing fees fell every year.",
+   "para": 9,
+   "spoken": "The old catalogue of records and films stayed available, but it was competing with unlimited free material, and licensing fees fell every year.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "In 2030 a Leipzig pianist, Henrike Vogt, played the same programme in the same hall on consecutive nights.",
+   "para": 10,
+   "spoken": "In twenty thirty a Leipzig pianist, Henrike Vogt, played the same programme in the same hall on consecutive nights.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The first night was livestreamed and the second was not.",
+   "para": 10,
+   "spoken": "The first night was livestreamed and the second was not.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "On the resale exchange, seats for the streamed night traded at 38 percent of the price of seats for the other.",
+   "para": 10,
+   "spoken": "On the resale exchange, seats for the streamed night traded at thirty-eight percent of the price of seats for the other.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Her agent published the figures.",
+   "para": 10,
+   "spoken": "Her agent published the figures.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Other artists repeated the experiment through that season and got similar results.",
+   "para": 10,
+   "spoken": "Other artists repeated the experiment through that season and got similar results.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Economists who studied the gap concluded that a stream took away two things audiences were paying for.",
+   "para": 11,
+   "spoken": "Economists who studied the gap concluded that a stream took away two things audiences were paying for.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "One was sitting in a room where nobody could pause, rewind or check afterwards whether they had heard what they thought they heard.",
+   "para": 11,
+   "spoken": "One was sitting in a room where nobody could pause, rewind or check afterwards whether they had heard what they thought they heard.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The other was the chance that something would go wrong.",
+   "para": 11,
+   "spoken": "The other was the chance that something would go wrong.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "A generated performance that fails can be generated again.",
+   "para": 11,
+   "spoken": "A generated performance that fails can be generated again.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "A mistake in a live one, with no recording to correct or reissue, stays made.",
+   "para": 11,
+   "spoken": "A mistake in a live one, with no recording to correct or reissue, stays made.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"Last month an actor lost her lines, I would say for most of a minute, which on a stage is very long,\" said Corentin Abadie, 47, director of the Salins.",
+   "para": 12,
+   "parts": [
+    {
+     "spoken": "Last month an actor lost her lines, I would say for most of a minute, which on a stage is very long,",
+     "voice": "standard:uk-man"
+    },
+    {
+     "spoken": "said Corentin Abadie, forty-seven, director of the Salins.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"People still stop me in the street to tell me they were there that night.",
+   "para": 12,
+   "parts": [
+    {
+     "spoken": "People still stop me in the street to tell me they were there that night.",
+     "voice": "standard:uk-man"
+    }
+   ]
+  },
+  {
+   "text": "If we had filmed it we would have cut it, obviously.\"",
+   "para": 12,
+   "parts": [
+    {
+     "spoken": "If we had filmed it we would have cut it, obviously.",
+     "voice": "standard:uk-man"
+    }
+   ]
+  },
+  {
+   "text": "A contract and a €9 subscription.",
+   "para": 13,
+   "spoken": "A contract and a €nine subscription.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Those two nights showed there was money in a performance nobody could keep.",
+   "para": 14,
+   "spoken": "Those two nights showed there was money in a performance nobody could keep.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "For several years it was a luxury.",
+   "para": 14,
+   "spoken": "For several years it was a luxury.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "From 2031 they were sold in private salons and members' rooms in Paris, Vienna and Milan.",
+   "para": 14,
+   "spoken": "From twenty thirty-one they were sold in private salons and members' rooms in Paris, Vienna and Milan.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Two events in 2035 brought them into ordinary theatres.",
+   "para": 14,
+   "spoken": "Two events in twenty thirty-five brought them into ordinary theatres.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The Avignon festival had drafted a standard attendance contract the year before, the one ticket-holders at the Salins now sign.",
+   "para": 15,
+   "spoken": "The Avignon festival had drafted a standard attendance contract the year before, the one ticket-holders at the Salins now sign.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "In 2035 the court of appeal in Aix-en-Provence upheld it, and insurers began writing policies against breach.",
+   "para": 15,
+   "spoken": "In twenty thirty-five the court of appeal in Aix-en-Provence upheld it, and insurers began writing policies against breach.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The same year Marseille made it a civic service, folding unrecorded seats into a subscription.",
+   "para": 16,
+   "spoken": "The same year Marseille made it a civic service, folding unrecorded seats into a subscription.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "A resident pays €9 a month for two evenings, allocated partly by lottery.",
+   "para": 16,
+   "spoken": "A resident pays €nine a month for two evenings, allocated partly by lottery.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Bologna and Rotterdam followed.",
+   "para": 16,
+   "spoken": "Bologna and Rotterdam followed.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "At the Salins, 540 of the 900 seats each night are held for subscribers.",
+   "para": 16,
+   "spoken": "At the Salins, five hundred forty of the nine hundred seats each night are held for subscribers.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The raga class.",
+   "para": 17,
+   "spoken": "The raga class.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The forms that have gained most are the ones that never had a fixed text, because no two nights are the same.",
+   "para": 18,
+   "spoken": "The forms that have gained most are the ones that never had a fixed text, because no two nights are the same.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Flamenco cante, Persian radif, griot recitation and commedia troupes all have European bookings of a kind they did not get in the 2020s.",
+   "para": 18,
+   "spoken": "Flamenco cante, Persian radif, griot recitation and commedia troupes all have European bookings of a kind they did not get in the twenty twentys.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "None has gained more than Hindustani classical music, in which a raga is a framework of notes and rules, and each rendering is composed as it is sung.",
+   "para": 18,
+   "spoken": "None has gained more than Hindustani classical music, in which a raga is a framework of notes and rules, and each rendering is composed as it is sung.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Vasudha Kelkar, 61, a vocalist of the Gwalior tradition who lives in Pune, sold out her most recent concert in Marseille in under four minutes.",
+   "para": 19,
+   "spoken": "Vasudha Kelkar, sixty-one, a vocalist of the Gwalior tradition who lives in Pune, sold out her most recent concert in Marseille in under four minutes.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "She has sung 31 concerts in Europe since 2036, and all of them sold out.",
+   "para": 19,
+   "spoken": "She has sung thirty-one concerts in Europe since twenty thirty-six, and all of them sold out.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Her studio albums from the 2010s circulate freely and earn her almost nothing.",
+   "para": 19,
+   "spoken": "Her studio albums from the twenty tens circulate freely and earn her almost nothing.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The performances her reputation rests on have never existed as an audio file.",
+   "para": 19,
+   "spoken": "The performances her reputation rests on have never existed as an audio file.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "One of them, a Raga Marwa in Ghent, ran two hours and ten minutes according to people who were there.",
+   "para": 19,
+   "spoken": "One of them, a Raga Marwa in Ghent, ran two hours and ten minutes according to people who were there.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"My teacher sang for forty years before anyone put a machine in front of him, and he did not like it when they did,\" Kelkar said through an interpreter.",
+   "para": 20,
+   "parts": [
+    {
+     "spoken": "My teacher sang for forty years before anyone put a machine in front of him, and he did not like it when they did,",
+     "voice": "indic:Malini"
+    },
+    {
+     "spoken": "Kelkar said through an interpreter.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"He thought it made students lazy.",
+   "para": 20,
+   "parts": [
+    {
+     "spoken": "He thought it made students lazy.",
+     "voice": "indic:Malini"
+    }
+   ]
+  },
+  {
+   "text": "I did not agree with him then, I recorded a lot.",
+   "para": 20,
+   "parts": [
+    {
+     "spoken": "I did not agree with him then, I recorded a lot.",
+     "voice": "indic:Malini"
+    }
+   ]
+  },
+  {
+   "text": "Now the hall in Marseille sells in four minutes and my old records are free, so maybe he had a point.\"",
+   "para": 20,
+   "parts": [
+    {
+     "spoken": "Now the hall in Marseille sells in four minutes and my old records are free, so maybe he had a point.",
+     "voice": "indic:Malini"
+    }
+   ]
+  },
+  {
+   "text": "The Marseille conservatoire opened a raga vocal class in 2037 with twelve places.",
+   "para": 21,
+   "spoken": "The Marseille conservatoire opened a raga vocal class in twenty thirty-seven with twelve places.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "It now runs nine sections and has a waiting list of 410.",
+   "para": 21,
+   "spoken": "It now runs nine sections and has a waiting list of four hundred ten.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Teachers trained in the guru-shishya system, in which a student learns by ear from one master for years, report offers of residencies from Porto to Tallinn.",
+   "para": 21,
+   "spoken": "Teachers trained in the guru-shishya system, in which a student learns by ear from one master for years, report offers of residencies from Porto to Tallinn.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Several said they had turned down pupils who asked whether lessons could be recorded for practice.",
+   "para": 21,
+   "spoken": "Several said they had turned down pupils who asked whether lessons could be recorded for practice.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Eleven witnesses.",
+   "para": 22,
+   "spoken": "Eleven witnesses.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Kelkar's Marwa is known only from what people say about it, and so is every show on the circuit.",
+   "para": 23,
+   "spoken": "Kelkar's Marwa is known only from what people say about it, and so is every show on the circuit.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "With no trailer and no clip, a reputation travels as it did before the phonograph.",
+   "para": 23,
+   "spoken": "With no trailer and no clip, a reputation travels as it did before the phonograph.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Companies tour on named witnesses like the eleven in the Salins brochure, on repeat invitations and on local critics.",
+   "para": 23,
+   "spoken": "Companies tour on named witnesses like the eleven in the Salins brochure, on repeat invitations and on local critics.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Maud Ferrand, 44, reviews for a Marseille weekly and signs each piece with her seat number.",
+   "para": 24,
+   "spoken": "Maud Ferrand, forty-four, reviews for a Marseille weekly and signs each piece with her seat number.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Her account of the Flemish company's opening night ran to 1,400 words, and no reader can compare any of it with a replay.",
+   "para": 24,
+   "spoken": "Her account of the Flemish company's opening night ran to one thousand four hundred words, and no reader can compare any of it with a replay.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"I take notes in the dark, on paper, and half of them I can't read afterwards,\" she said.",
+   "para": 25,
+   "parts": [
+    {
+     "spoken": "I take notes in the dark, on paper, and half of them I can't read afterwards,",
+     "voice": "standard:radio-female"
+    },
+    {
+     "spoken": "she said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"So I write what I'm sure of and I say where I'm not sure.",
+   "para": 25,
+   "parts": [
+    {
+     "spoken": "So I write what I'm sure of and I say where I'm not sure.",
+     "voice": "standard:radio-female"
+    }
+   ]
+  },
+  {
+   "text": "Two people who sat near me, row H I think, wrote in to say I had the ending wrong.",
+   "para": 25,
+   "parts": [
+    {
+     "spoken": "Two people who sat near me, row H I think, wrote in to say I had the ending wrong.",
+     "voice": "standard:radio-female"
+    }
+   ]
+  },
+  {
+   "text": "I printed both letters.\"",
+   "para": 25,
+   "parts": [
+    {
+     "spoken": "I printed both letters.",
+     "voice": "standard:radio-female"
+    }
+   ]
+  },
+  {
+   "text": "Witness lists have attracted fraud.",
+   "para": 26,
+   "spoken": "Witness lists have attracted fraud.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "At least one touring producer was fined last year for paying the people whose names he listed.",
+   "para": 26,
+   "spoken": "At least one touring producer was fined last year for paying the people whose names he listed.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Sceptics usually ask first whether recordings leak, despite the lockers.",
+   "para": 27,
+   "spoken": "Sceptics usually ask first whether recordings leak, despite the lockers.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The European Venues Federation audited roughly 61,000 contracted performances in 2039.",
+   "para": 27,
+   "spoken": "The European Venues Federation audited roughly sixty-one thousand contracted performances in twenty thirty-nine.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "It found 236 alleged recordings and could confirm 19 as real.",
+   "para": 27,
+   "spoken": "It found two hundred thirty-six alleged recordings and could confirm nineteen as real.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The rest could not be told apart from generated fakes, which are posted by the thousand every week under famous names.",
+   "para": 27,
+   "spoken": "The rest could not be told apart from generated fakes, which are posted by the thousand every week under famous names.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The federation says a real leak has little resale value for the same reason: a buyer cannot tell it from a fake.",
+   "para": 27,
+   "spoken": "The federation says a real leak has little resale value for the same reason: a buyer cannot tell it from a fake.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Who is left out.",
+   "para": 28,
+   "spoken": "Who is left out.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The lockers also keep some people out.",
+   "para": 29,
+   "spoken": "The lockers also keep some people out.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Disability groups in France have filed two complaints arguing that a culture built on physical attendance excludes people who cannot leave home.",
+   "para": 29,
+   "spoken": "Disability groups in France have filed two complaints arguing that a culture built on physical attendance excludes people who cannot leave home.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The Salins now sets aside 30 places a night in a room at a hospital across the city, where the performance is relayed live and not recorded.",
+   "para": 29,
+   "spoken": "The Salins now sets aside thirty places a night in a room at a hospital across the city, where the performance is relayed live and not recorded.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Gustav Lindqvist, 52, a performance historian in Stockholm, objects to what he will not be able to study.",
+   "para": 30,
+   "spoken": "Gustav Lindqvist, fifty-two, a performance historian in Stockholm, objects to what he will not be able to study.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"I can give you the set list of a club gig in 1974, somebody taped it on a cassette,\" he said.",
+   "para": 31,
+   "parts": [
+    {
+     "spoken": "I can give you the set list of a club gig in nineteen seventy-four, somebody taped it on a cassette,",
+     "voice": "standard:uk-man-elder"
+    },
+    {
+     "spoken": "he said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"For 2038 I have reviews, a few letters and some people's memories, and the memories already don't match.",
+   "para": 31,
+   "parts": [
+    {
+     "spoken": "For twenty thirty-eight I have reviews, a few letters and some people's memories, and the memories already don't match.",
+     "voice": "standard:uk-man-elder"
+    }
+   ]
+  },
+  {
+   "text": "In fifty years my students will have nothing to work with, and the reason is that tickets sell for more this way.",
+   "para": 31,
+   "parts": [
+    {
+     "spoken": "In fifty years my students will have nothing to work with, and the reason is that tickets sell for more this way.",
+     "voice": "standard:uk-man-elder"
+    }
+   ]
+  },
+  {
+   "text": "I find that hard to defend.\"",
+   "para": 31,
+   "parts": [
+    {
+     "spoken": "I find that hard to defend.",
+     "voice": "standard:uk-man-elder"
+    }
+   ]
+  },
+  {
+   "text": "Abadie did not dispute the description.",
+   "para": 32,
+   "spoken": "Abadie did not dispute the description.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "He said his own daughter will never see the productions that made his theatre's name, and that she has told him this is unfair.",
+   "para": 32,
+   "spoken": "He said his own daughter will never see the productions that made his theatre's name, and that she has told him this is unfair.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "At twenty to eleven on Saturday the doors opened and Belkacem began on the lockers again, in reverse.",
+   "para": 33,
+   "spoken": "At twenty to eleven on Saturday the doors opened and Belkacem began on the lockers again, in reverse.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The woman in the green coat handed back her token and asked him how the night had gone at his end.",
+   "para": 33,
+   "spoken": "The woman in the green coat handed back her token and asked him how the night had gone at his end.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Two rings, he said, and both of them turned up at the door.",
+   "para": 33,
+   "spoken": "Two rings, he said, and both of them turned up at the door.",
+   "voice": "standard:radio-male"
+  }
+ ]
+}
