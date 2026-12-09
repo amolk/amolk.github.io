@@ -56,8 +56,9 @@
     const xl = Math.max(W * 0.04, 20);
     const top = narrow ? head.getBoundingClientRect().bottom - sr.top + 28 : Math.max(head.getBoundingClientRect().top - sr.top, 120);
     const xr = Math.min(E.xAtY(top) + 14 * E.s, W - 10);
-    const yb = Math.min(E.yAtX(xl), barTop - picker.offsetHeight - 76);
-    picker.style.top = yb + 40 + "px";
+    // Start the curve on the paper: about halfway into the ribbon's width, not on its top edge.
+    const yb = Math.min(E.yAtX(xl) + 38 * E.s, barTop - picker.offsetHeight - 84);
+    picker.style.top = yb + 46 + "px";
     const vis = P.filter((p) => p.t >= zt), k0 = N - vis.length;
     const x = (t) => xl + ((t - zt) / span) * (xr - xl);
     const y = (k) => yb - ((k - k0) / Math.max(N - k0, 1)) * (yb - top);

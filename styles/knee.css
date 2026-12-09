@@ -206,10 +206,27 @@
   }
 }
 @media (max-width: 600px) {
+  .knee-bar {
+    width: calc(100% - 24px);
+  }
+  .knee-row {
+    flex-direction: column;
+    gap: 6px;
+  }
   .knee-legend {
-    display: none;
+    margin-left: 0;
+    justify-content: center;
+    gap: 4px 9px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  .knee-legend i {
+    width: 8px;
+    height: 8px;
+    margin-right: 4px;
   }
   .knee-hint {
+    order: 2;
     text-align: center;
     padding-left: 0;
   }
