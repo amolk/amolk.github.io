@@ -33,6 +33,7 @@ SITE = os.path.join(os.path.dirname(ROOT), "public", "singularity", "dispatches-
 TEASERS = os.path.join(ROOT, "data", "teasers.json")
 CONFIG = json.load(open(os.path.join(ROOT, "config.json")))
 FPS, W, H = 30, 1080, 1080
+# Video capped at 1.4 Mb/s, so a 53 s teaser stays under the 10 MB a browser upload tool can attach.
 FADE_IN, FADE_OUT = 3.0, 6.0          # seconds of audio fade at each end of the excerpt
 HOLD = 3.4                            # end card shown after the audio ends
 MIN_LEN, MAX_LEN = 30.0, 50.0         # excerpt length, seconds (the whole video stays under 60 s)
@@ -291,7 +292,7 @@ def render(sid, out, mp3=None, words_path=None, still=None):
                        check=True)
         ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                                "-r", str(FPS), "-i", "-", "-i", m4a, "-map", "0:v", "-map", "1:a", "-c:v", "libx264",
-                               "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "copy",
+                               "-preset", "slow", "-crf", "23", "-maxrate", "1.4M", "-bufsize", "2.8M", "-pix_fmt", "yuv420p", "-c:a", "copy",
                                "-movflags", "+faststart", "-t", f"{t_end:.3f}", out], stdin=subprocess.PIPE)
         for i in range(int(t_end * FPS)):
             ff.stdin.write(frame(i / FPS).tobytes())
