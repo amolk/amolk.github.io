@@ -337,7 +337,7 @@ function follow(){
  const on=!!(aCur&&aCur.id==s.id&&s.marks&&s.marks.length==ss.length);el.classList.toggle('follow',on);
  let i=-1;if(on&&au.currentTime>0){const m=s.marks,t=au.currentTime+.15;let lo=0,hi=m.length-1;while(lo<=hi){const k=(lo+hi)>>1;if(m[k]<=t){i=k;lo=k+1}else hi=k-1}}
  if(i==aMark)return;if(ss[aMark])ss[aMark].classList.remove('now');aMark=i;if(i<0)return;const n=ss[i];n.classList.add('now');
- if(!au.paused&&!agBig()&&Date.now()-userScroll>5000){const r=n.getBoundingClientRect();if(r.top<90||r.bottom>innerHeight-40)n.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+ if(!au.paused&&!agEl()&&Date.now()-userScroll>5000){/* not under the hero player: it shows the words itself, so the page stays put */const r=n.getBoundingClientRect();if(r.top<90||r.bottom>innerHeight-40)n.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
 }
 function start(s){
  if(aCur&&aCur.id==s.id){au.paused?au.play():au.pause();return}
