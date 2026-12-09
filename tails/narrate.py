@@ -19,7 +19,8 @@ shouted runs.
 Quotes are read in the speaker's own voice. `tts cast` lists the characters
 who speak, says who says each quote, and gives each character a voice from the
 voice registry in ~/work/tts (approved voices only, once any are approved). The
-cast is saved in data/casts/<id>.json; edit it to change a voice. It is reused
+cast is saved in data/casts/<id>.json, a tts job config; edit a narrator's or
+character's voice there to change it. It is reused
 until the story's text changes; then the story is cast again, keeping each
 character's voice. The narrator still reads "she said".
 With --gender-tags, quotes are instead read by the narrators' M or F voice from
@@ -122,7 +123,7 @@ def cast_file(story_id, units, transcript, sound):
     os.makedirs(CASTS, exist_ok=True)
     keep = []
     if os.path.exists(path):              # text changed: re-cast, but keep each character's voice
-        keep = ["--assign", path + ".old"]
+        keep = ["--config", path + ".old"]
         os.replace(path, path + ".old")
     subprocess.run(["tts", "cast", transcript, "--sound", sound, "-o", path] + keep
                    + (["--voices", ",".join(VOICES)] if VOICES else [])
@@ -148,7 +149,7 @@ def render(engine, story_id, paras):
         transcript, lex = os.path.join(tmp, "units.json"), os.path.join(tmp, "lexicon.json")
         json.dump({"units": units}, open(transcript, "w", encoding="utf-8"), ensure_ascii=False)
         json.dump(lexicon, open(lex, "w", encoding="utf-8"), ensure_ascii=False)
-        cast = ["--cast", cast_file(story_id, units, transcript, SOUNDS[engine])] if CAST else []
+        cast = ["--config", cast_file(story_id, units, transcript, SOUNDS[engine])] if CAST else []
         cast += ["--narrators", ",".join(NARRATORS)] if NARRATORS else []
         subprocess.run(["tts", "render", transcript, "--sound", SOUNDS[engine], "--lang", "en",
                         "--lexicon", lex, "-o", mp3] + cast, check=True)
