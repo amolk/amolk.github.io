@@ -1,0 +1,2150 @@
+{
+ "tts_job": 1,
+ "sound": "indic",
+ "lang": "en",
+ "locale": null,
+ "sounds": [
+  "indic",
+  "standard"
+ ],
+ "voices": null,
+ "cast": true,
+ "narrators": {
+  "Narrator 1": "indic:Siddhant",
+  "Narrator 2": "indic:Vaidehi"
+ },
+ "characters": [
+  {
+   "name": "Ravi Teja Malladi",
+   "gender": "male",
+   "age": "34",
+   "accent": "Indian (Telugu, Hyderabad)",
+   "voice": "indic:Sreekar"
+  },
+  {
+   "name": "former delivery head at Coromandel Systems",
+   "gender": "male",
+   "age": "adult",
+   "accent": "Indian",
+   "voice": "indic:Akshat"
+  },
+  {
+   "name": "Farzana Sheikh",
+   "gender": "female",
+   "age": "41",
+   "accent": "Indian (Hyderabad)",
+   "voice": "indic:Nivedita"
+  },
+  {
+   "name": "Suresh Padmanabhan",
+   "gender": "male",
+   "age": "adult",
+   "accent": "Indian",
+   "voice": "indic:Vasant"
+  }
+ ],
+ "transcript": "ea65c280b8f8f90c",
+ "spans": [
+  {
+   "id": 1,
+   "units": [
+    15,
+    16
+   ],
+   "text": "My project closed in July. HR said two, three weeks on the bench,",
+   "ranges": [
+    {
+     "unit": 15,
+     "start": 1,
+     "end": 27
+    },
+    {
+     "unit": 16,
+     "start": 0,
+     "end": 38
+    }
+   ],
+   "character": "Ravi Teja Malladi"
+  },
+  {
+   "id": 2,
+   "units": [
+    17,
+    18,
+    19
+   ],
+   "text": "That was five months back. I still go in, I badge, I sit in the cafeteria with the laptop. The coffee is still free, that they have not touched.",
+   "ranges": [
+    {
+     "unit": 17,
+     "start": 1,
+     "end": 27
+    },
+    {
+     "unit": 18,
+     "start": 0,
+     "end": 63
+    },
+    {
+     "unit": 19,
+     "start": 0,
+     "end": 53
+    }
+   ],
+   "character": "Ravi Teja Malladi"
+  },
+  {
+   "id": 3,
+   "units": [
+    32
+   ],
+   "text": "agent-first",
+   "ranges": [
+    {
+     "unit": 32,
+     "start": 146,
+     "end": 157
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 4,
+   "units": [
+    36
+   ],
+   "text": "On price alone we could have got close,",
+   "ranges": [
+    {
+     "unit": 36,
+     "start": 1,
+     "end": 40
+    }
+   ],
+   "character": "former delivery head at Coromandel Systems"
+  },
+  {
+   "id": 5,
+   "units": [
+    37,
+    38,
+    39
+   ],
+   "text": "But the contract was 1,400 people on a rate card. That is how the bank bought it and how we sold it for fifteen years. You cut the price 65% and you still have 1,400 salaries.",
+   "ranges": [
+    {
+     "unit": 37,
+     "start": 1,
+     "end": 50
+    },
+    {
+     "unit": 38,
+     "start": 0,
+     "end": 68
+    },
+    {
+     "unit": 39,
+     "start": 0,
+     "end": 56
+    }
+   ],
+   "character": "former delivery head at Coromandel Systems"
+  },
+  {
+   "id": 6,
+   "units": [
+    41
+   ],
+   "text": "unexplained human hours",
+   "ranges": [
+    {
+     "unit": 41,
+     "start": 26,
+     "end": 49
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 7,
+   "units": [
+    46
+   ],
+   "text": "agent supervision",
+   "ranges": [
+    {
+     "unit": 46,
+     "start": 75,
+     "end": 92
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 8,
+   "units": [
+    62
+   ],
+   "text": "If someone is laid off there is severance, notice pay, the PF withdrawal, and the loan has job-loss cover,",
+   "ranges": [
+    {
+     "unit": 62,
+     "start": 1,
+     "end": 107
+    }
+   ],
+   "character": "Farzana Sheikh"
+  },
+  {
+   "id": 9,
+   "units": [
+    62,
+    63,
+    64
+   ],
+   "text": "With a pay cut you get none of that. And on our system he still shows as salaried, same employer, so nothing flags. We were finding out when the auto-debit bounced.",
+   "ranges": [
+    {
+     "unit": 62,
+     "start": 302,
+     "end": 338
+    },
+    {
+     "unit": 63,
+     "start": 0,
+     "end": 78
+    },
+    {
+     "unit": 64,
+     "start": 0,
+     "end": 48
+    }
+   ],
+   "character": "Farzana Sheikh"
+  },
+  {
+   "id": 10,
+   "units": [
+    70,
+    71
+   ],
+   "text": "For ten years she sent money for our parents' house, for festivals. Now it goes straight to my EMI,",
+   "ranges": [
+    {
+     "unit": 70,
+     "start": 1,
+     "end": 68
+    },
+    {
+     "unit": 71,
+     "start": 0,
+     "end": 31
+    }
+   ],
+   "character": "Ravi Teja Malladi"
+  },
+  {
+   "id": 11,
+   "units": [
+    72,
+    73
+   ],
+   "text": "Her own team went from eleven people to four in the spring. So I don't ask her how long she can keep doing it.",
+   "ranges": [
+    {
+     "unit": 72,
+     "start": 1,
+     "end": 60
+    },
+    {
+     "unit": 73,
+     "start": 0,
+     "end": 50
+    }
+   ],
+   "character": "Ravi Teja Malladi"
+  },
+  {
+   "id": 12,
+   "units": [
+    77
+   ],
+   "text": "a local problem in two or three micro-markets",
+   "ranges": [
+    {
+     "unit": 77,
+     "start": 69,
+     "end": 114
+    }
+   ],
+   "character": "Suresh Padmanabhan"
+  },
+  {
+   "id": 13,
+   "units": [
+    79,
+    80,
+    81
+   ],
+   "text": "Those two lenders had a funding problem. They were rolling 90-day paper against 20-year loans. And Kokapet resale is down 30% from prices that were, frankly, silly.",
+   "ranges": [
+    {
+     "unit": 79,
+     "start": 1,
+     "end": 41
+    },
+    {
+     "unit": 80,
+     "start": 0,
+     "end": 53
+    },
+    {
+     "unit": 81,
+     "start": 0,
+     "end": 69
+    }
+   ],
+   "character": "Suresh Padmanabhan"
+  },
+  {
+   "id": 14,
+   "units": [
+    87
+   ],
+   "text": "Billable: yes/no.",
+   "ranges": [
+    {
+     "unit": 87,
+     "start": 71,
+     "end": 88
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 15,
+   "units": [
+    95
+   ],
+   "text": "Four and a half lakh families have a salary, health cover and a place to retrain,",
+   "ranges": [
+    {
+     "unit": 95,
+     "start": 1,
+     "end": 82
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 16,
+   "units": [
+    96
+   ],
+   "text": "Without the bench, most of these roles would have been retrenched.",
+   "ranges": [
+    {
+     "unit": 96,
+     "start": 1,
+     "end": 67
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 17,
+   "units": [
+    97
+   ],
+   "text": "bench protection",
+   "ranges": [
+    {
+     "unit": 97,
+     "start": 49,
+     "end": 65
+    }
+   ],
+   "character": null
+  }
+ ],
+ "ranges": [
+  {
+   "unit": 0,
+   "start": 0,
+   "end": 123,
+   "text": "India's Big IT Firms Kept 450,000 Idle Engineers on Base Pay. In Hyderabad's Tech Suburbs, Overdue Home Loans Have Tripled.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 1,
+   "start": 0,
+   "end": 38,
+   "text": "By Meenakshi Dandekar and Arif Quadri.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 2,
+   "start": 0,
+   "end": 115,
+   "text": "The banner on the ninth-floor balcony of Tower C is printed on flex vinyl, the material used for wedding hoardings.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 3,
+   "start": 0,
+   "end": 29,
+   "text": "It reads: EMI TAKEOVER. 3BHK.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 4,
+   "start": 0,
+   "end": 25,
+   "text": "OWNER WILL PAY RS 6 LAKH.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 5,
+   "start": 0,
+   "end": 43,
+   "text": "An EMI is the monthly instalment on a loan.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 6,
+   "start": 0,
+   "end": 62,
+   "text": "The owner of this three-bedroom flat is not trying to sell it.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 7,
+   "start": 0,
+   "end": 77,
+   "text": "He is offering Rs 600,000 to anyone who will take the mortgage off his hands.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 8,
+   "start": 0,
+   "end": 134,
+   "text": "The phone number underneath belongs to Ravi Teja Malladi, 34, a test lead at Sahyadri Infotech who has not tested anything since July.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 9,
+   "start": 0,
+   "end": 29,
+   "text": "Malladi has not lost his job.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 10,
+   "start": 0,
+   "end": 180,
+   "text": "His badge still opens the lobby turnstile at Sahyadri's campus in the Financial District, four kilometres away, and his payslip still arrives on the last working day of each month.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 11,
+   "start": 0,
+   "end": 41,
+   "text": "It shows Rs 1.43 lakh, or 143,000 rupees.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 12,
+   "start": 0,
+   "end": 33,
+   "text": "A year ago it showed Rs 1.9 lakh.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 13,
+   "start": 0,
+   "end": 57,
+   "text": "His variable pay and project allowance are both now zero.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 14,
+   "start": 0,
+   "end": 46,
+   "text": "The home loan takes Rs 97,200 of what is left.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 15,
+   "start": 1,
+   "end": 27,
+   "text": "My project closed in July.",
+   "speaker": "Ravi Teja Malladi",
+   "voice": "indic:Sreekar"
+  },
+  {
+   "unit": 16,
+   "start": 0,
+   "end": 38,
+   "text": "HR said two, three weeks on the bench,",
+   "speaker": "Ravi Teja Malladi",
+   "voice": "indic:Sreekar"
+  },
+  {
+   "unit": 16,
+   "start": 40,
+   "end": 82,
+   "text": "he said on the balcony on a recent Sunday.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 17,
+   "start": 1,
+   "end": 27,
+   "text": "That was five months back.",
+   "speaker": "Ravi Teja Malladi",
+   "voice": "indic:Sreekar"
+  },
+  {
+   "unit": 18,
+   "start": 0,
+   "end": 63,
+   "text": "I still go in, I badge, I sit in the cafeteria with the laptop.",
+   "speaker": "Ravi Teja Malladi",
+   "voice": "indic:Sreekar"
+  },
+  {
+   "unit": 19,
+   "start": 0,
+   "end": 53,
+   "text": "The coffee is still free, that they have not touched.",
+   "speaker": "Ravi Teja Malladi",
+   "voice": "indic:Sreekar"
+  },
+  {
+   "unit": 20,
+   "start": 0,
+   "end": 72,
+   "text": "In Indian IT, the bench is where engineers wait between client projects.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 21,
+   "start": 0,
+   "end": 44,
+   "text": "A year ago a spell on it lasted a few weeks.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 22,
+   "start": 0,
+   "end": 113,
+   "text": "Now roughly 450,000 of the 1.5 million people at the five largest firms are on it, paid but with nothing to bill.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 23,
+   "start": 0,
+   "end": 42,
+   "text": "Hyderabad has a word for them: benchwalas.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 24,
+   "start": 0,
+   "end": 85,
+   "text": "They are why India's technology slump has not shown up where economists usually look.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 25,
+   "start": 0,
+   "end": 152,
+   "text": "The benchwalas are employed, so they do not count as jobless: urban unemployment was 6.7% in the July to September quarter, against 6.5% a year earlier.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 26,
+   "start": 0,
+   "end": 55,
+   "text": "Their lost pay has surfaced in their mortgages instead.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 27,
+   "start": 0,
+   "end": 157,
+   "text": "In the six pin codes of Hyderabad's western corridor, the share of home-loan balances more than 90 days overdue rose from 1.1% in March to 3.4% in September.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 28,
+   "start": 0,
+   "end": 68,
+   "text": "Lenders report a similar rise in Hinjewadi, the IT district of Pune.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 29,
+   "start": 0,
+   "end": 103,
+   "text": "In Malladi's complex in Kokapet, the residents' association counts banners like his on 97 of 528 flats.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 30,
+   "start": 0,
+   "end": 24,
+   "text": "Unexplained human hours.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 31,
+   "start": 0,
+   "end": 74,
+   "text": "Malladi's last project was testing software releases for an American bank.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 32,
+   "start": 0,
+   "end": 144,
+   "text": "In January that bank and two others put their application-maintenance contracts for the 2028 fiscal year out to what the tender documents called",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 32,
+   "start": 146,
+   "end": 157,
+   "text": "agent-first",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 32,
+   "start": 159,
+   "end": 167,
+   "text": "bidding.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 33,
+   "start": 0,
+   "end": 95,
+   "text": "Application maintenance means keeping old systems running, fixing tickets and testing releases.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 34,
+   "start": 0,
+   "end": 49,
+   "text": "It is the core of the Indian industry's business.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 35,
+   "start": 0,
+   "end": 122,
+   "text": "Systems integrators allied with the AI labs bid to do it with software agents, at prices 60% to 70% below the incumbents'.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 36,
+   "start": 1,
+   "end": 40,
+   "text": "On price alone we could have got close,",
+   "speaker": "former delivery head at Coromandel Systems",
+   "voice": "indic:Akshat"
+  },
+  {
+   "unit": 36,
+   "start": 42,
+   "end": 165,
+   "text": "said a former delivery head at Coromandel Systems, who asked not to be named because he is bound by a separation agreement.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 37,
+   "start": 1,
+   "end": 50,
+   "text": "But the contract was 1,400 people on a rate card.",
+   "speaker": "former delivery head at Coromandel Systems",
+   "voice": "indic:Akshat"
+  },
+  {
+   "unit": 38,
+   "start": 0,
+   "end": 68,
+   "text": "That is how the bank bought it and how we sold it for fifteen years.",
+   "speaker": "former delivery head at Coromandel Systems",
+   "voice": "indic:Akshat"
+  },
+  {
+   "unit": 39,
+   "start": 0,
+   "end": 56,
+   "text": "You cut the price 65% and you still have 1,400 salaries.",
+   "speaker": "former delivery head at Coromandel Systems",
+   "voice": "indic:Akshat"
+  },
+  {
+   "unit": 40,
+   "start": 0,
+   "end": 96,
+   "text": "In March the banks' auditors began flagging contracts billed by headcount as a control weakness.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 41,
+   "start": 0,
+   "end": 24,
+   "text": "One audit memo called it",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 41,
+   "start": 26,
+   "end": 49,
+   "text": "unexplained human hours",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 41,
+   "start": 50,
+   "end": 107,
+   "text": ", and within weeks the phrase was on standard checklists.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 42,
+   "start": 0,
+   "end": 62,
+   "text": "About half the sector's revenue came from billing by the hour.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 43,
+   "start": 0,
+   "end": 73,
+   "text": "Every such contract now had to be justified to a client's risk committee.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 44,
+   "start": 0,
+   "end": 127,
+   "text": "Hyderabad had assumed the safer employers were the global capability centres, the in-house Indian offices of foreign companies.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 45,
+   "start": 0,
+   "end": 25,
+   "text": "They froze hiring in May.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 46,
+   "start": 0,
+   "end": 73,
+   "text": "Several parent companies have since replaced centres of 3,000 people with",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 46,
+   "start": 75,
+   "end": 92,
+   "text": "agent supervision",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 46,
+   "start": 94,
+   "end": 112,
+   "text": "pods of about 200.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 47,
+   "start": 0,
+   "end": 123,
+   "text": "That left the big five with hundreds of thousands of people and no work for them, and laying them off carried its own risk.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 48,
+   "start": 0,
+   "end": 209,
+   "text": "When one firm cut 12,000 jobs in 2025, the Karnataka labour department summoned it and a union filed a case under the Industrial Disputes Act, which requires government permission for large-scale retrenchment.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 49,
+   "start": 0,
+   "end": 118,
+   "text": "Cutting nearly forty times as many would have forced the government to decide, and no firm wanted to be the test case.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 50,
+   "start": 0,
+   "end": 76,
+   "text": "In July, within three weeks of each other, all five adopted the same policy.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 51,
+   "start": 0,
+   "end": 59,
+   "text": "Staff without a billable project would keep their base pay.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 52,
+   "start": 0,
+   "end": 117,
+   "text": "Variable pay and project and shift allowances, together about a quarter of take-home pay at mid levels, went to zero.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 53,
+   "start": 0,
+   "end": 35,
+   "text": "No retrenchment notices were filed.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 54,
+   "start": 0,
+   "end": 67,
+   "text": "In a few dozen pin codes, household income fell by about a quarter.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 55,
+   "start": 0,
+   "end": 28,
+   "text": "Twenty years, floating rate.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 56,
+   "start": 0,
+   "end": 59,
+   "text": "Flats in Kokapet were sold to couples with two IT salaries.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 57,
+   "start": 0,
+   "end": 47,
+   "text": "The usual loan ran 20 years at a floating rate.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 58,
+   "start": 0,
+   "end": 103,
+   "text": "The instalment took close to half of take-home pay, a share that annual raises were expected to shrink.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 59,
+   "start": 0,
+   "end": 89,
+   "text": "Malladi borrowed Rs 1.1 crore, or 11 million rupees, in 2025, near the top of the market.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 60,
+   "start": 0,
+   "end": 45,
+   "text": "A year ago his instalment was 51% of his pay.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 61,
+   "start": 0,
+   "end": 14,
+   "text": "Now it is 68%.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 62,
+   "start": 1,
+   "end": 107,
+   "text": "If someone is laid off there is severance, notice pay, the PF withdrawal, and the loan has job-loss cover,",
+   "speaker": "Farzana Sheikh",
+   "voice": "indic:Nivedita"
+  },
+  {
+   "unit": 62,
+   "start": 109,
+   "end": 300,
+   "text": "said Farzana Sheikh, 41, who ran collections for a Hyderabad housing-finance company until October. (The PF, or provident fund, is a retirement account that can be drawn on after a job loss.)",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 62,
+   "start": 302,
+   "end": 338,
+   "text": "With a pay cut you get none of that.",
+   "speaker": "Farzana Sheikh",
+   "voice": "indic:Nivedita"
+  },
+  {
+   "unit": 63,
+   "start": 0,
+   "end": 78,
+   "text": "And on our system he still shows as salaried, same employer, so nothing flags.",
+   "speaker": "Farzana Sheikh",
+   "voice": "indic:Nivedita"
+  },
+  {
+   "unit": 64,
+   "start": 0,
+   "end": 48,
+   "text": "We were finding out when the auto-debit bounced.",
+   "speaker": "Farzana Sheikh",
+   "voice": "indic:Nivedita"
+  },
+  {
+   "unit": 65,
+   "start": 0,
+   "end": 54,
+   "text": "Sheikh said the overdue figure understates the strain.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 66,
+   "start": 0,
+   "end": 114,
+   "text": "It leaves out borrowers who still pay on time by drawing down savings, pledging gold and borrowing from relatives.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 67,
+   "start": 0,
+   "end": 93,
+   "text": "Her old employer estimated internally that one borrower in four in the corridor was doing so.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 68,
+   "start": 0,
+   "end": 23,
+   "text": "Malladi is one of them.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 69,
+   "start": 0,
+   "end": 143,
+   "text": "His sister, Sravanthi, 38, is a platform engineer near Dallas, and since August she has wired $600 a month, which covers most of his shortfall.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 70,
+   "start": 1,
+   "end": 68,
+   "text": "For ten years she sent money for our parents' house, for festivals.",
+   "speaker": "Ravi Teja Malladi",
+   "voice": "indic:Sreekar"
+  },
+  {
+   "unit": 71,
+   "start": 0,
+   "end": 31,
+   "text": "Now it goes straight to my EMI,",
+   "speaker": "Ravi Teja Malladi",
+   "voice": "indic:Sreekar"
+  },
+  {
+   "unit": 71,
+   "start": 33,
+   "end": 41,
+   "text": "he said.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 72,
+   "start": 1,
+   "end": 60,
+   "text": "Her own team went from eleven people to four in the spring.",
+   "speaker": "Ravi Teja Malladi",
+   "voice": "indic:Sreekar"
+  },
+  {
+   "unit": 73,
+   "start": 0,
+   "end": 50,
+   "text": "So I don't ask her how long she can keep doing it.",
+   "speaker": "Ravi Teja Malladi",
+   "voice": "indic:Sreekar"
+  },
+  {
+   "unit": 74,
+   "start": 0,
+   "end": 42,
+   "text": "Not every borrower has a sister in Dallas.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 75,
+   "start": 0,
+   "end": 168,
+   "text": "In September two housing-finance companies with heavy lending in the corridor, Deccan Griha Finance and Westline Home Loans, could not renew their short-term borrowing.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 76,
+   "start": 0,
+   "end": 80,
+   "text": "The Reserve Bank of India arranged their sale to larger banks over two weekends.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 77,
+   "start": 0,
+   "end": 67,
+   "text": "Suresh Padmanabhan, chief economist at a Mumbai brokerage, calls it",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 77,
+   "start": 69,
+   "end": 114,
+   "text": "a local problem in two or three micro-markets",
+   "speaker": "Suresh Padmanabhan",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 77,
+   "start": 115,
+   "end": 116,
+   "text": ".",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 78,
+   "start": 0,
+   "end": 161,
+   "text": "Home loans to IT employees are less than a tenth of the national mortgage book, he said, and 3.4% overdue would be an ordinary bad year for a credit-card lender.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 79,
+   "start": 1,
+   "end": 41,
+   "text": "Those two lenders had a funding problem.",
+   "speaker": "Suresh Padmanabhan",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 80,
+   "start": 0,
+   "end": 53,
+   "text": "They were rolling 90-day paper against 20-year loans.",
+   "speaker": "Suresh Padmanabhan",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 81,
+   "start": 0,
+   "end": 69,
+   "text": "And Kokapet resale is down 30% from prices that were, frankly, silly.",
+   "speaker": "Suresh Padmanabhan",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 82,
+   "start": 0,
+   "end": 44,
+   "text": "The national figures have not caught up yet.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 83,
+   "start": 0,
+   "end": 131,
+   "text": "Reported software exports for the first half of the fiscal year were down only 6%, because old contracts are still running to term.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 84,
+   "start": 0,
+   "end": 53,
+   "text": "Most of the repriced bank contracts start in January.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 85,
+   "start": 0,
+   "end": 140,
+   "text": "The industry association expects revenue for the year ending March 2029, the first full year at the new prices, to fall 27% in dollar terms.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 86,
+   "start": 0,
+   "end": 17,
+   "text": "Billable: yes/no.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 87,
+   "start": 0,
+   "end": 69,
+   "text": "In October two of the large matrimonial sites added a profile filter:",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 87,
+   "start": 71,
+   "end": 88,
+   "text": "Billable: yes/no.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 88,
+   "start": 0,
+   "end": 47,
+   "text": "Lenders now ask a version of the same question.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 89,
+   "start": 0,
+   "end": 162,
+   "text": "Several buy what vendors call attendance scores, built from office badge-swipe data that employees agreed to share somewhere in the terms of a salary-account app.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 90,
+   "start": 0,
+   "end": 96,
+   "text": "A borrower who badges onto a project floor four days a week scores better than one who does not.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 91,
+   "start": 0,
+   "end": 95,
+   "text": "Sahyadri's benchwalas learned of the scores in the autumn and began commuting in just to swipe.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 92,
+   "start": 0,
+   "end": 102,
+   "text": "In November the company reprogrammed its turnstiles so that only swipes on project floors are counted.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 93,
+   "start": 0,
+   "end": 54,
+   "text": "A benched employee's badge does not open those floors.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 94,
+   "start": 0,
+   "end": 46,
+   "text": "The firms say the bench was the kinder option.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 95,
+   "start": 1,
+   "end": 82,
+   "text": "Four and a half lakh families have a salary, health cover and a place to retrain,",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 95,
+   "start": 84,
+   "end": 132,
+   "text": "a Sahyadri spokesperson said in a written reply.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 96,
+   "start": 1,
+   "end": 67,
+   "text": "Without the bench, most of these roles would have been retrenched.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 97,
+   "start": 0,
+   "end": 47,
+   "text": "Last month Telangana and Karnataka passed rival",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 97,
+   "start": 49,
+   "end": 65,
+   "text": "bench protection",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 97,
+   "start": 67,
+   "end": 73,
+   "text": "bills.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 98,
+   "start": 0,
+   "end": 83,
+   "text": "Telangana's would let a firm hold variable pay at zero for no more than six months.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 99,
+   "start": 0,
+   "end": 105,
+   "text": "Karnataka's would require firms to keep benched staff at 70% of their average pay over the previous year.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 100,
+   "start": 0,
+   "end": 142,
+   "text": "Industry lawyers expect both to be challenged in court, and say either law would push the firms into the layoffs the bench was meant to avoid.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 101,
+   "start": 0,
+   "end": 46,
+   "text": "Malladi has had eleven calls about the banner.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 102,
+   "start": 0,
+   "end": 23,
+   "text": "Nine were from brokers.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 103,
+   "start": 0,
+   "end": 81,
+   "text": "The other two were from benchwalas who wanted to know what the printing had cost.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 104,
+   "start": 0,
+   "end": 121,
+   "text": "On Monday he starts a mandatory four-day course at the campus on supervising the software agents that now do his old job.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 105,
+   "start": 0,
+   "end": 64,
+   "text": "He will badge in at the lobby, where the swipe no longer counts.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 106,
+   "start": 0,
+   "end": 40,
+   "text": "His next instalment is due on January 5.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 107,
+   "start": 0,
+   "end": 71,
+   "text": "The Rs 6 lakh on his banner would cover a little more than six of them.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 108,
+   "start": 0,
+   "end": 50,
+   "text": "He would rather hand it to a stranger and be done.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  }
+ ],
+ "estimate": {
+  "characters": 9449,
+  "by_sound": {
+   "indic": {
+    "characters": 9449,
+    "usd": 0.0
+   }
+  },
+  "usd": 0.0
+ },
+ "units": [
+  {
+   "text": "India's Big IT Firms Kept 450,000 Idle Engineers on Base Pay. In Hyderabad's Tech Suburbs, Overdue Home Loans Have Tripled.",
+   "para": 0,
+   "spoken": "India's Big IT Firms Kept four hundred fifty thousand Idle Engineers on Base Pay. In Hyderabad's Tech Suburbs, Overdue Home Loans Have Tripled.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "By Meenakshi Dandekar and Arif Quadri.",
+   "para": 1,
+   "spoken": "By Meenakshi Dandekar and Arif Quadri.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "The banner on the ninth-floor balcony of Tower C is printed on flex vinyl, the material used for wedding hoardings.",
+   "para": 2,
+   "spoken": "The banner on the ninth-floor balcony of Tower C is printed on flex vinyl, the material used for wedding hoardings.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "It reads: EMI TAKEOVER. 3BHK.",
+   "para": 2,
+   "spoken": "It reads: EMI Takeover. three BHK.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "OWNER WILL PAY RS 6 LAKH.",
+   "para": 2,
+   "spoken": "Owner Will Pay six LAKH rupees.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "An EMI is the monthly instalment on a loan.",
+   "para": 3,
+   "spoken": "An EMI is the monthly instalment on a loan.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "The owner of this three-bedroom flat is not trying to sell it.",
+   "para": 3,
+   "spoken": "The owner of this three-bedroom flat is not trying to sell it.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "He is offering Rs 600,000 to anyone who will take the mortgage off his hands.",
+   "para": 3,
+   "spoken": "He is offering six hundred thousand rupees to anyone who will take the mortgage off his hands.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "The phone number underneath belongs to Ravi Teja Malladi, 34, a test lead at Sahyadri Infotech who has not tested anything since July.",
+   "para": 3,
+   "spoken": "The phone number underneath belongs to Ravi Teja Malladi, thirty-four, a test lead at Sahyadri Infotech who has not tested anything since July.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Malladi has not lost his job.",
+   "para": 4,
+   "spoken": "Malladi has not lost his job.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "His badge still opens the lobby turnstile at Sahyadri's campus in the Financial District, four kilometres away, and his payslip still arrives on the last working day of each month.",
+   "para": 4,
+   "spoken": "His badge still opens the lobby turnstile at Sahyadri's campus in the Financial District, four kilometres away, and his payslip still arrives on the last working day of each month.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "It shows Rs 1.43 lakh, or 143,000 rupees.",
+   "para": 4,
+   "spoken": "It shows one point four three lakh rupees, or one hundred forty-three thousand rupees.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "A year ago it showed Rs 1.9 lakh.",
+   "para": 4,
+   "spoken": "A year ago it showed one point nine lakh rupees.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "His variable pay and project allowance are both now zero.",
+   "para": 4,
+   "spoken": "His variable pay and project allowance are both now zero.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "The home loan takes Rs 97,200 of what is left.",
+   "para": 4,
+   "spoken": "The home loan takes ninety-seven thousand two hundred rupees of what is left.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "\"My project closed in July.",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "My project closed in July.",
+     "voice": "indic:Sreekar"
+    }
+   ]
+  },
+  {
+   "text": "HR said two, three weeks on the bench,\" he said on the balcony on a recent Sunday.",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "HR said two, three weeks on the bench,",
+     "voice": "indic:Sreekar"
+    },
+    {
+     "spoken": "he said on the balcony on a recent Sunday.",
+     "voice": "indic:Vaidehi"
+    }
+   ]
+  },
+  {
+   "text": "\"That was five months back.",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "That was five months back.",
+     "voice": "indic:Sreekar"
+    }
+   ]
+  },
+  {
+   "text": "I still go in, I badge, I sit in the cafeteria with the laptop.",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "I still go in, I badge, I sit in the cafeteria with the laptop.",
+     "voice": "indic:Sreekar"
+    }
+   ]
+  },
+  {
+   "text": "The coffee is still free, that they have not touched.\"",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "The coffee is still free, that they have not touched.",
+     "voice": "indic:Sreekar"
+    }
+   ]
+  },
+  {
+   "text": "In Indian IT, the bench is where engineers wait between client projects.",
+   "para": 6,
+   "spoken": "In Indian IT, the bench is where engineers wait between client projects.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "A year ago a spell on it lasted a few weeks.",
+   "para": 6,
+   "spoken": "A year ago a spell on it lasted a few weeks.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Now roughly 450,000 of the 1.5 million people at the five largest firms are on it, paid but with nothing to bill.",
+   "para": 6,
+   "spoken": "Now roughly four hundred fifty thousand of the one point five million people at the five largest firms are on it, paid but with nothing to bill.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Hyderabad has a word for them: benchwalas.",
+   "para": 6,
+   "spoken": "Hyderabad has a word for them: benchwalas.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "They are why India's technology slump has not shown up where economists usually look.",
+   "para": 7,
+   "spoken": "They are why India's technology slump has not shown up where economists usually look.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "The benchwalas are employed, so they do not count as jobless: urban unemployment was 6.7% in the July to September quarter, against 6.5% a year earlier.",
+   "para": 7,
+   "spoken": "The benchwalas are employed, so they do not count as jobless: urban unemployment was six point seven percent in the July to September quarter, against six point five percent a year earlier.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Their lost pay has surfaced in their mortgages instead.",
+   "para": 7,
+   "spoken": "Their lost pay has surfaced in their mortgages instead.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "In the six pin codes of Hyderabad's western corridor, the share of home-loan balances more than 90 days overdue rose from 1.1% in March to 3.4% in September.",
+   "para": 7,
+   "spoken": "In the six pin codes of Hyderabad's western corridor, the share of home-loan balances more than ninety days overdue rose from one point one percent in March to three point four percent in September.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Lenders report a similar rise in Hinjewadi, the IT district of Pune.",
+   "para": 7,
+   "spoken": "Lenders report a similar rise in Hinjewadi, the IT district of Pune.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "In Malladi's complex in Kokapet, the residents' association counts banners like his on 97 of 528 flats.",
+   "para": 7,
+   "spoken": "In Malladi's complex in Kokapet, the residents' association counts banners like his on ninety-seven of five hundred twenty-eight flats.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Unexplained human hours.",
+   "para": 8,
+   "spoken": "Unexplained human hours.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Malladi's last project was testing software releases for an American bank.",
+   "para": 9,
+   "spoken": "Malladi's last project was testing software releases for an American bank.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "In January that bank and two others put their application-maintenance contracts for the 2028 fiscal year out to what the tender documents called \"agent-first\" bidding.",
+   "para": 9,
+   "spoken": "In January that bank and two others put their application-maintenance contracts for the twenty twenty-eight fiscal year out to what the tender documents called \"agent-first\" bidding.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Application maintenance means keeping old systems running, fixing tickets and testing releases.",
+   "para": 9,
+   "spoken": "Application maintenance means keeping old systems running, fixing tickets and testing releases.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "It is the core of the Indian industry's business.",
+   "para": 9,
+   "spoken": "It is the core of the Indian industry's business.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Systems integrators allied with the AI labs bid to do it with software agents, at prices 60% to 70% below the incumbents'.",
+   "para": 9,
+   "spoken": "Systems integrators allied with the AI labs bid to do it with software agents, at prices sixty percent to seventy percent below the incumbents'.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "\"On price alone we could have got close,\" said a former delivery head at Coromandel Systems, who asked not to be named because he is bound by a separation agreement.",
+   "para": 10,
+   "parts": [
+    {
+     "spoken": "On price alone we could have got close,",
+     "voice": "indic:Akshat"
+    },
+    {
+     "spoken": "said a former delivery head at Coromandel Systems, who asked not to be named because he is bound by a separation agreement.",
+     "voice": "indic:Vaidehi"
+    }
+   ]
+  },
+  {
+   "text": "\"But the contract was 1,400 people on a rate card.",
+   "para": 10,
+   "parts": [
+    {
+     "spoken": "But the contract was one thousand four hundred people on a rate card.",
+     "voice": "indic:Akshat"
+    }
+   ]
+  },
+  {
+   "text": "That is how the bank bought it and how we sold it for fifteen years.",
+   "para": 10,
+   "parts": [
+    {
+     "spoken": "That is how the bank bought it and how we sold it for fifteen years.",
+     "voice": "indic:Akshat"
+    }
+   ]
+  },
+  {
+   "text": "You cut the price 65% and you still have 1,400 salaries.\"",
+   "para": 10,
+   "parts": [
+    {
+     "spoken": "You cut the price sixty-five percent and you still have one thousand four hundred salaries.",
+     "voice": "indic:Akshat"
+    }
+   ]
+  },
+  {
+   "text": "In March the banks' auditors began flagging contracts billed by headcount as a control weakness.",
+   "para": 11,
+   "spoken": "In March the banks' auditors began flagging contracts billed by headcount as a control weakness.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "One audit memo called it \"unexplained human hours\", and within weeks the phrase was on standard checklists.",
+   "para": 11,
+   "spoken": "One audit memo called it \"unexplained human hours\", and within weeks the phrase was on standard checklists.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "About half the sector's revenue came from billing by the hour.",
+   "para": 11,
+   "spoken": "About half the sector's revenue came from billing by the hour.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Every such contract now had to be justified to a client's risk committee.",
+   "para": 11,
+   "spoken": "Every such contract now had to be justified to a client's risk committee.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Hyderabad had assumed the safer employers were the global capability centres, the in-house Indian offices of foreign companies.",
+   "para": 12,
+   "spoken": "Hyderabad had assumed the safer employers were the global capability centres, the in-house Indian offices of foreign companies.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "They froze hiring in May.",
+   "para": 12,
+   "spoken": "They froze hiring in May.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Several parent companies have since replaced centres of 3,000 people with \"agent supervision\" pods of about 200.",
+   "para": 12,
+   "spoken": "Several parent companies have since replaced centres of three thousand people with \"agent supervision\" pods of about two hundred.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "That left the big five with hundreds of thousands of people and no work for them, and laying them off carried its own risk.",
+   "para": 13,
+   "spoken": "That left the big five with hundreds of thousands of people and no work for them, and laying them off carried its own risk.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "When one firm cut 12,000 jobs in 2025, the Karnataka labour department summoned it and a union filed a case under the Industrial Disputes Act, which requires government permission for large-scale retrenchment.",
+   "para": 13,
+   "spoken": "When one firm cut twelve thousand jobs in twenty twenty-five, the Karnataka labour department summoned it and a union filed a case under the Industrial Disputes Act, which requires government permission for large-scale retrenchment.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Cutting nearly forty times as many would have forced the government to decide, and no firm wanted to be the test case.",
+   "para": 13,
+   "spoken": "Cutting nearly forty times as many would have forced the government to decide, and no firm wanted to be the test case.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "In July, within three weeks of each other, all five adopted the same policy.",
+   "para": 13,
+   "spoken": "In July, within three weeks of each other, all five adopted the same policy.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Staff without a billable project would keep their base pay.",
+   "para": 13,
+   "spoken": "Staff without a billable project would keep their base pay.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Variable pay and project and shift allowances, together about a quarter of take-home pay at mid levels, went to zero.",
+   "para": 13,
+   "spoken": "Variable pay and project and shift allowances, together about a quarter of take-home pay at mid levels, went to zero.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "No retrenchment notices were filed.",
+   "para": 14,
+   "spoken": "No retrenchment notices were filed.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "In a few dozen pin codes, household income fell by about a quarter.",
+   "para": 14,
+   "spoken": "In a few dozen pin codes, household income fell by about a quarter.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Twenty years, floating rate.",
+   "para": 15,
+   "spoken": "Twenty years, floating rate.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Flats in Kokapet were sold to couples with two IT salaries.",
+   "para": 16,
+   "spoken": "Flats in Kokapet were sold to couples with two IT salaries.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "The usual loan ran 20 years at a floating rate.",
+   "para": 16,
+   "spoken": "The usual loan ran twenty years at a floating rate.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "The instalment took close to half of take-home pay, a share that annual raises were expected to shrink.",
+   "para": 16,
+   "spoken": "The instalment took close to half of take-home pay, a share that annual raises were expected to shrink.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Malladi borrowed Rs 1.1 crore, or 11 million rupees, in 2025, near the top of the market.",
+   "para": 16,
+   "spoken": "Malladi borrowed one point one crore rupees, or eleven million rupees, in twenty twenty-five, near the top of the market.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "A year ago his instalment was 51% of his pay.",
+   "para": 16,
+   "spoken": "A year ago his instalment was fifty-one percent of his pay.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Now it is 68%.",
+   "para": 16,
+   "spoken": "Now it is sixty-eight percent.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "\"If someone is laid off there is severance, notice pay, the PF withdrawal, and the loan has job-loss cover,\" said Farzana Sheikh, 41, who ran collections for a Hyderabad housing-finance company until October. (The PF, or provident fund, is a retirement account that can be drawn on after a job loss.) \"With a pay cut you get none of that.",
+   "para": 17,
+   "parts": [
+    {
+     "spoken": "If someone is laid off there is severance, notice pay, the PF withdrawal, and the loan has job-loss cover,",
+     "voice": "indic:Nivedita"
+    },
+    {
+     "spoken": "said Farzana Sheikh, forty-one, who ran collections for a Hyderabad housing-finance company until October. (The PF, or provident fund, is a retirement account that can be drawn on after a job loss.)",
+     "voice": "indic:Siddhant"
+    },
+    {
+     "spoken": "With a pay cut you get none of that.",
+     "voice": "indic:Nivedita"
+    }
+   ]
+  },
+  {
+   "text": "And on our system he still shows as salaried, same employer, so nothing flags.",
+   "para": 17,
+   "parts": [
+    {
+     "spoken": "And on our system he still shows as salaried, same employer, so nothing flags.",
+     "voice": "indic:Nivedita"
+    }
+   ]
+  },
+  {
+   "text": "We were finding out when the auto-debit bounced.\"",
+   "para": 17,
+   "parts": [
+    {
+     "spoken": "We were finding out when the auto-debit bounced.",
+     "voice": "indic:Nivedita"
+    }
+   ]
+  },
+  {
+   "text": "Sheikh said the overdue figure understates the strain.",
+   "para": 18,
+   "spoken": "Sheikh said the overdue figure understates the strain.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "It leaves out borrowers who still pay on time by drawing down savings, pledging gold and borrowing from relatives.",
+   "para": 18,
+   "spoken": "It leaves out borrowers who still pay on time by drawing down savings, pledging gold and borrowing from relatives.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Her old employer estimated internally that one borrower in four in the corridor was doing so.",
+   "para": 18,
+   "spoken": "Her old employer estimated internally that one borrower in four in the corridor was doing so.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Malladi is one of them.",
+   "para": 19,
+   "spoken": "Malladi is one of them.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "His sister, Sravanthi, 38, is a platform engineer near Dallas, and since August she has wired $600 a month, which covers most of his shortfall.",
+   "para": 19,
+   "spoken": "His sister, Sravanthi, thirty-eight, is a platform engineer near Dallas, and since August she has wired six hundred dollars a month, which covers most of his shortfall.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "\"For ten years she sent money for our parents' house, for festivals.",
+   "para": 19,
+   "parts": [
+    {
+     "spoken": "For ten years she sent money for our parents' house, for festivals.",
+     "voice": "indic:Sreekar"
+    }
+   ]
+  },
+  {
+   "text": "Now it goes straight to my EMI,\" he said.",
+   "para": 19,
+   "parts": [
+    {
+     "spoken": "Now it goes straight to my EMI,",
+     "voice": "indic:Sreekar"
+    },
+    {
+     "spoken": "he said.",
+     "voice": "indic:Vaidehi"
+    }
+   ]
+  },
+  {
+   "text": "\"Her own team went from eleven people to four in the spring.",
+   "para": 19,
+   "parts": [
+    {
+     "spoken": "Her own team went from eleven people to four in the spring.",
+     "voice": "indic:Sreekar"
+    }
+   ]
+  },
+  {
+   "text": "So I don't ask her how long she can keep doing it.\"",
+   "para": 19,
+   "parts": [
+    {
+     "spoken": "So I don't ask her how long she can keep doing it.",
+     "voice": "indic:Sreekar"
+    }
+   ]
+  },
+  {
+   "text": "Not every borrower has a sister in Dallas.",
+   "para": 20,
+   "spoken": "Not every borrower has a sister in Dallas.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "In September two housing-finance companies with heavy lending in the corridor, Deccan Griha Finance and Westline Home Loans, could not renew their short-term borrowing.",
+   "para": 20,
+   "spoken": "In September two housing-finance companies with heavy lending in the corridor, Deccan Griha Finance and Westline Home Loans, could not renew their short-term borrowing.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "The Reserve Bank of India arranged their sale to larger banks over two weekends.",
+   "para": 20,
+   "spoken": "The Reserve Bank of India arranged their sale to larger banks over two weekends.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Suresh Padmanabhan, chief economist at a Mumbai brokerage, calls it \"a local problem in two or three micro-markets\".",
+   "para": 21,
+   "parts": [
+    {
+     "spoken": "Suresh Padmanabhan, chief economist at a Mumbai brokerage, calls it",
+     "voice": "indic:Vaidehi"
+    },
+    {
+     "spoken": "a local problem in two or three micro-markets.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "Home loans to IT employees are less than a tenth of the national mortgage book, he said, and 3.4% overdue would be an ordinary bad year for a credit-card lender.",
+   "para": 21,
+   "spoken": "Home loans to IT employees are less than a tenth of the national mortgage book, he said, and three point four percent overdue would be an ordinary bad year for a credit-card lender.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "\"Those two lenders had a funding problem.",
+   "para": 21,
+   "parts": [
+    {
+     "spoken": "Those two lenders had a funding problem.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "They were rolling 90-day paper against 20-year loans.",
+   "para": 21,
+   "parts": [
+    {
+     "spoken": "They were rolling ninety-day paper against twenty-year loans.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "And Kokapet resale is down 30% from prices that were, frankly, silly.\"",
+   "para": 21,
+   "parts": [
+    {
+     "spoken": "And Kokapet resale is down thirty percent from prices that were, frankly, silly.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "The national figures have not caught up yet.",
+   "para": 22,
+   "spoken": "The national figures have not caught up yet.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Reported software exports for the first half of the fiscal year were down only 6%, because old contracts are still running to term.",
+   "para": 22,
+   "spoken": "Reported software exports for the first half of the fiscal year were down only six percent, because old contracts are still running to term.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Most of the repriced bank contracts start in January.",
+   "para": 22,
+   "spoken": "Most of the repriced bank contracts start in January.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "The industry association expects revenue for the year ending March 2029, the first full year at the new prices, to fall 27% in dollar terms.",
+   "para": 22,
+   "spoken": "The industry association expects revenue for the year ending March twenty twenty-nine, the first full year at the new prices, to fall twenty-seven percent in dollar terms.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Billable: yes/no.",
+   "para": 23,
+   "spoken": "Billable: yes/no.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "In October two of the large matrimonial sites added a profile filter: \"Billable: yes/no.\"",
+   "para": 24,
+   "spoken": "In October two of the large matrimonial sites added a profile filter: \"Billable: yes/no.\"",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Lenders now ask a version of the same question.",
+   "para": 25,
+   "spoken": "Lenders now ask a version of the same question.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Several buy what vendors call attendance scores, built from office badge-swipe data that employees agreed to share somewhere in the terms of a salary-account app.",
+   "para": 25,
+   "spoken": "Several buy what vendors call attendance scores, built from office badge-swipe data that employees agreed to share somewhere in the terms of a salary-account app.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "A borrower who badges onto a project floor four days a week scores better than one who does not.",
+   "para": 25,
+   "spoken": "A borrower who badges onto a project floor four days a week scores better than one who does not.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Sahyadri's benchwalas learned of the scores in the autumn and began commuting in just to swipe.",
+   "para": 26,
+   "spoken": "Sahyadri's benchwalas learned of the scores in the autumn and began commuting in just to swipe.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "In November the company reprogrammed its turnstiles so that only swipes on project floors are counted.",
+   "para": 26,
+   "spoken": "In November the company reprogrammed its turnstiles so that only swipes on project floors are counted.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "A benched employee's badge does not open those floors.",
+   "para": 26,
+   "spoken": "A benched employee's badge does not open those floors.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "The firms say the bench was the kinder option.",
+   "para": 27,
+   "spoken": "The firms say the bench was the kinder option.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "\"Four and a half lakh families have a salary, health cover and a place to retrain,\" a Sahyadri spokesperson said in a written reply.",
+   "para": 27,
+   "spoken": "\"Four and a half lakh families have a salary, health cover and a place to retrain,\" a Sahyadri spokesperson said in a written reply.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "\"Without the bench, most of these roles would have been retrenched.\"",
+   "para": 27,
+   "spoken": "\"Without the bench, most of these roles would have been retrenched.\"",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Last month Telangana and Karnataka passed rival \"bench protection\" bills.",
+   "para": 28,
+   "spoken": "Last month Telangana and Karnataka passed rival \"bench protection\" bills.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Telangana's would let a firm hold variable pay at zero for no more than six months.",
+   "para": 28,
+   "spoken": "Telangana's would let a firm hold variable pay at zero for no more than six months.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Karnataka's would require firms to keep benched staff at 70% of their average pay over the previous year.",
+   "para": 28,
+   "spoken": "Karnataka's would require firms to keep benched staff at seventy percent of their average pay over the previous year.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Industry lawyers expect both to be challenged in court, and say either law would push the firms into the layoffs the bench was meant to avoid.",
+   "para": 28,
+   "spoken": "Industry lawyers expect both to be challenged in court, and say either law would push the firms into the layoffs the bench was meant to avoid.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Malladi has had eleven calls about the banner.",
+   "para": 29,
+   "spoken": "Malladi has had eleven calls about the banner.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Nine were from brokers.",
+   "para": 29,
+   "spoken": "Nine were from brokers.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "The other two were from benchwalas who wanted to know what the printing had cost.",
+   "para": 29,
+   "spoken": "The other two were from benchwalas who wanted to know what the printing had cost.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "On Monday he starts a mandatory four-day course at the campus on supervising the software agents that now do his old job.",
+   "para": 30,
+   "spoken": "On Monday he starts a mandatory four-day course at the campus on supervising the software agents that now do his old job.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "He will badge in at the lobby, where the swipe no longer counts.",
+   "para": 30,
+   "spoken": "He will badge in at the lobby, where the swipe no longer counts.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "His next instalment is due on January 5.",
+   "para": 30,
+   "spoken": "His next instalment is due on January five.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "The Rs 6 lakh on his banner would cover a little more than six of them.",
+   "para": 30,
+   "spoken": "The six lakh rupees on his banner would cover a little more than six of them.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "He would rather hand it to a stranger and be done.",
+   "para": 30,
+   "spoken": "He would rather hand it to a stranger and be done.",
+   "voice": "indic:Siddhant"
+  }
+ ]
+}

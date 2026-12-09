@@ -25,7 +25,7 @@
   "why": "A matrimonial site's 'Billable: yes/no' filter and lenders scoring borrowers by badge swipes, until the company quietly locks benched staff out, is a surprising escalation, and the cut on 'The firms say the…' leaves the companies' defence unheard.",
   "from": "large matrimonial sites added a profile filter: \"Billable: ...",
   "until": "... The firms say the",
-  "seconds": 41.7
+  "seconds": 41.0
  },
  "unrecorded": {
   "start": [
@@ -40,5 +40,33 @@
   "from": "Leipzig pianist, Henrike Vogt, played the same programme ...",
   "until": "... A mistake in a live one,",
   "seconds": 46.7
+ },
+ "predicted-republic": {
+  "start": [
+   43,
+   3
+  ],
+  "end": [
+   53,
+   4
+  ],
+  "why": "It explains that anyone can get a government forecast of their own next year, then tells of a man whose proposal felt 'late' because his file had already predicted it, and the clip fades as he and his girlfriend compare files, before the reveal.",
+  "from": "request a ficha, the model's twelve-month forecast for ...",
+  "until": "... Then they compared files,",
+  "seconds": 45.8
+ },
+ "version-schism": {
+  "start": [
+   77,
+   4
+  ],
+  "end": [
+   85,
+   0
+  ],
+  "why": "An engineer explains that a court order freezes an AI model with a known self-harm fault. A week of work would fix it, but any change breaks the court-mandated checksum, and the clip fades on the unresolved \"I asked legal.\"",
+  "from": "about 1.1 terabytes and holds the model's weights, ...",
+  "until": "... I asked legal.\"",
+  "seconds": 46.3
  }
 }
