@@ -54,8 +54,10 @@
     if (!W) return;
     const sr = svg.getBoundingClientRect(), narrow = W < 600, barTop = bar.getBoundingClientRect().top - sr.top, band = H - barTop + (narrow ? 16 : 24), E = edgeAt(W, H, band), zt = TNOW - span;
     const xl = Math.max(W * 0.04, 20);
-    const top = narrow ? head.getBoundingClientRect().bottom - sr.top + 28 : Math.max(head.getBoundingClientRect().top - sr.top, 120);
-    const xr = Math.min(E.xAtY(top) + 14 * E.s, W - 10);
+    // The newest project sits high up the ribbon, just under the site header, and on the paper.
+    const nav = document.querySelector(".home-header"), navBottom = nav ? nav.getBoundingClientRect().bottom - sr.top : 80;
+    const top = Math.max(navBottom + (narrow ? 22 : 28), 60);
+    const xr = Math.min(E.xAtY(top) + 22 * E.s, W - 8);
     // Start the curve on the paper: about halfway into the ribbon's width, not on its top edge.
     const yb = Math.min(E.yAtX(xl) + 38 * E.s, barTop - picker.offsetHeight - 84);
     picker.style.top = yb + 46 + "px";
