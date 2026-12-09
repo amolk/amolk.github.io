@@ -10,15 +10,6 @@
   background: #9fb0bc;
   touch-action: pan-y;
 }
-.knee::after {
-  content: "";
-  position: absolute;
-  inset: auto 0 0;
-  height: 56px;
-  z-index: 1;
-  pointer-events: none;
-  background: linear-gradient(transparent, var(--home-surface));
-}
 .knee-chart {
   position: absolute;
   inset: 0;
