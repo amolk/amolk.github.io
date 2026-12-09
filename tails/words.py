@@ -1,13 +1,19 @@
 """Word start times for a dispatch's narration, for the cinematic listen mode.
 
-usage: uv run --project ~/work/tts python tails/words.py ID [MP3]
+usage: uv run --project ~/work/tts python tails/words.py ID [MP3] [--marks MARKS.json] [--out OUT.json]
+
+--diff PATH writes each place where the transcript differs from the text.
+--marks reads the sentence marks from a narrate.py-style record ({"marks": [...]})
+instead of data/audio.json, and --out writes somewhere other than data/words/,
+for a draft render that is not live yet.
 
 Transcribes the MP3 with Parakeet (mlx-audio, on this Mac), lines the transcript up
 with the story's own words, and writes data/words/<id>.json:
 
-    {"id": ..., "s": [[["Before", 115.32], ["dawn", 115.8], ...], ...]}
+    {"id": ..., "pre": [[["North", 0.4], ...], [["By", 8.1], ...]], "s": [[["Before", 115.32], ...], ...]}
 
-one list per body sentence, in the same order as the marks in data/audio.json.
+"pre" is the headline and byline, which narrate.py reads before the body; "s" has one
+list per body sentence, in the same order as the marks in data/audio.json.
 Words are the story's text split on spaces, so captions show the story's spelling
 ("twenty", "1,190"), not the transcript's. A word the transcript has no match for
 gets a time spread evenly between its neighbours.
@@ -25,11 +31,14 @@ def norm(w):
 
 
 def story_sentences(sid):
+    """(prelude, body): the headline and byline as narrate.py reads them, then the body sentences."""
     path = next(os.path.join(HERE, "stories", f) for f in sorted(os.listdir(os.path.join(HERE, "stories")))
                 if f.endswith(".md") and f.split("-", 1)[1][:-3] == sid)
-    body = open(path, encoding="utf-8").read().split("---", 2)[2]
+    _, front, body = open(path, encoding="utf-8").read().split("---", 2)
+    meta = dict((k.strip(), v.strip()) for k, v in (l.split(":", 1) for l in front.splitlines() if ":" in l))
     body = re.split(r"^### ", body, flags=re.M)[0]
-    return [re.sub(r"\*\*?|\[|\]\([^)]*\)", "", s) for _, ss in blocks(body) for s in ss]
+    pre = [meta["headline"] + ".", "By " + meta["byline"] + "."]
+    return pre, [re.sub(r"\*\*?|\[|\]\([^)]*\)", "", s) for _, ss in blocks(body) for s in ss]
 
 
 def transcribe(mp3):
@@ -48,13 +57,18 @@ def transcribe(mp3):
 
 
 def main():
-    sid = sys.argv[1]
-    mp3 = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, "..", "public", "singularity", "dispatches-from-the-tails", "audio", sid + ".mp3")
-    marks = json.load(open(os.path.join(HERE, "data", "audio.json")))[sid]["marks"]
-    sents = story_sentences(sid)
+    args = sys.argv[1:]
+    opt = {}
+    for k in ("--marks", "--out", "--diff"):
+        if k in args:
+            i = args.index(k); opt[k] = args[i + 1]; del args[i:i + 2]
+    sid = args[0]
+    mp3 = args[1] if len(args) > 1 else os.path.join(HERE, "..", "public", "singularity", "dispatches-from-the-tails", "audio", sid + ".mp3")
+    marks = json.load(open(opt["--marks"]))["marks"] if "--marks" in opt else json.load(open(os.path.join(HERE, "data", "audio.json")))[sid]["marks"]
+    pre, sents = story_sentences(sid)
     if len(sents) != len(marks):
         sys.exit(f"{sid}: {len(sents)} sentences but {len(marks)} marks; re-run narrate.py first")
-    words = [[w, i, None] for i, s in enumerate(sents) for w in s.split()]
+    words = [[w, i - len(pre), None] for i, s in enumerate(pre + sents) for w in s.split()]
     asr = transcribe(mp3)
     sm = difflib.SequenceMatcher(None, [norm(w[0]) for w in words], [norm(w[0]) for w in asr], autojunk=False)
     for op, a1, a2, b1, b2 in sm.get_opcodes():
@@ -65,6 +79,8 @@ def main():
             t0, t1 = asr[b1][1], asr[b2 - 1][2]
             for k in range(a2 - a1):
                 words[a1 + k][2] = t0 + (t1 - t0) * k / (a2 - a1)
+    if words[0][2] is None:
+        words[0][2] = 0.0
     for i, t in enumerate(marks):   # a sentence starts at its mark if the transcript missed its first word
         first = next(w for w in words if w[1] == i)
         if first[2] is None or abs(first[2] - t) > 1.0:
@@ -76,13 +92,21 @@ def main():
             w[2] = words[i - 1][2] + (nxt - words[i - 1][2]) / (j - i + 1) if j is not None else nxt
     for i in range(1, len(words)):  # never go backwards
         words[i][2] = max(words[i][2], words[i - 1][2])
-    out = [[] for _ in sents]
+    out = [[] for _ in pre + sents]
     for w, i, t in words:
-        out[i].append([w, round(t, 2)])
+        out[i + len(pre)].append([w, round(t, 2)])
     missed = sum(a2 - a1 for op, a1, a2, _, _ in sm.get_opcodes() if op != "equal")
-    os.makedirs(os.path.join(HERE, "data", "words"), exist_ok=True)
-    with open(os.path.join(HERE, "data", "words", sid + ".json"), "w", encoding="utf-8") as f:
-        json.dump({"id": sid, "s": out}, f, ensure_ascii=False, separators=(",", ":"))
+    out_path = opt.get("--out") or os.path.join(HERE, "data", "words", sid + ".json")
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    with open(out_path, "w", encoding="utf-8") as f:
+        json.dump({"id": sid, "pre": out[:len(pre)], "s": out[len(pre):]}, f, ensure_ascii=False, separators=(",", ":"))
+    if "--diff" in opt:             # what was heard where it differs from the text, to check the narration by eye
+        with open(opt["--diff"], "w", encoding="utf-8") as f:
+            for op, a1, a2, b1, b2 in sm.get_opcodes():
+                if op != "equal":
+                    t = asr[b1][1] if b1 < len(asr) else asr[-1][2]
+                    f.write(f"{int(t // 60)}:{t % 60:04.1f}  text: {' '.join(w[0] for w in words[a1:a2]) or '-'}"
+                            f"  |  heard: {' '.join(w[0] for w in asr[b1:b2]) or '-'}\n")
     print(f"{sid}: {len(words)} words, {missed} not matched exactly", file=sys.stderr)
 
 
