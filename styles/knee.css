@@ -4,7 +4,6 @@
   --knee-line: rgb(34 51 65 / 0.22);
   --knee-label-font: 14px "Source Sans Pro", system-ui, sans-serif;
   position: relative;
-  isolation: isolate;
   overflow: hidden;
   height: max(100svh, 600px);
   background: #9fb0bc;
@@ -139,9 +138,10 @@
   font-size: 13px;
   fill: var(--home-muted);
 }
+/* Above the site header, which floats over the hero. */
 .knee-tip {
   position: absolute;
-  z-index: 4;
+  z-index: 30;
   max-width: 260px;
   padding: 6px 10px;
   border-radius: 8px;
