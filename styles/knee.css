@@ -82,7 +82,11 @@
   outline-offset: 2px;
 }
 .knee-hint {
-  font-size: 14px;
+  flex-basis: 100%;
+  margin: 0;
+  padding-left: 6px;
+  font-size: 13px;
+  line-height: 18px;
   color: var(--home-muted);
 }
 .knee-legend {
@@ -169,9 +173,15 @@
     filter: brightness(0.42) saturate(0.85);
   }
 }
-@media (max-width: 1000px) {
-  .knee-hint {
-    display: none;
+@media (max-width: 1100px) {
+  .knee-window button {
+    padding: 0 10px;
+    font-size: 13px;
+  }
+  .knee-legend {
+    gap: 9px;
+    padding: 6px 10px;
+    font-size: 13px;
   }
 }
 @media (max-width: 767px) {
@@ -187,6 +197,10 @@
 @media (max-width: 600px) {
   .knee-legend {
     display: none;
+  }
+  .knee-hint {
+    text-align: center;
+    padding-left: 0;
   }
   .knee-window {
     width: 100%;
