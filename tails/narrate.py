@@ -29,6 +29,7 @@ Usage (from the repo root; needs `tts` on PATH, see ~/work/tts/README.md):
   python3 tails/narrate.py            # dispatches with no audio yet
   python3 tails/narrate.py flatline   # one dispatch, re-rendered
   python3 tails/narrate.py --voices standard:uk-man,standard:irish-woman flatline   # cast from these voices only
+  python3 tails/narrate.py --sounds standard,indic,elevenlabs flatline   # characters may use these models/services
 Then run: python3 tails/build.py
 
 Writes public/singularity/dispatches-from-the-tails/audio/<id>.mp3 (kept out of
@@ -53,6 +54,7 @@ QUOTES = os.path.join(ROOT, "data", "quote_voices.json")
 CASTS = os.path.join(ROOT, "data", "casts")         # tts cast output per story, reviewable
 CAST = True                                          # False: use QUOTES (--gender-tags)
 VOICES = None                                        # allow list for casting; None: tts's default
+CAST_SOUNDS = None                                   # models/services characters may use; None: local ones
 # Engine name recorded in audio.json (build.py picks the credit from it) -> tts sound.
 SOUNDS = {"maya2": "indic", "drama3": "standard"}
 BUCKET = "dispatch-audio"
@@ -121,7 +123,8 @@ def cast_file(story_id, units, transcript, sound):
         keep = ["--assign", path + ".old"]
         os.replace(path, path + ".old")
     subprocess.run(["tts", "cast", transcript, "--sound", sound, "-o", path] + keep
-                   + (["--voices", ",".join(VOICES)] if VOICES else []), check=True)
+                   + (["--voices", ",".join(VOICES)] if VOICES else [])
+                   + (["--sounds", ",".join(CAST_SOUNDS)] if CAST_SOUNDS else []), check=True)
     if keep:
         os.remove(path + ".old")
     return path
@@ -178,4 +181,6 @@ if __name__ == "__main__":
         args.remove("--gender-tags"); CAST = False
     if "--voices" in args:
         i = args.index("--voices"); VOICES = args[i + 1].split(","); del args[i:i + 2]
+    if "--sounds" in args:
+        i = args.index("--sounds"); CAST_SOUNDS = args[i + 1].split(","); del args[i:i + 2]
     main(args)
