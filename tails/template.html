@@ -97,6 +97,25 @@ a{color:inherit}button{font:inherit;color:inherit}
 .mp input[type=range]{flex:1;accent-color:var(--c,var(--ink));min-width:60px}
 .mp .rate{font:700 13px/1 "Archivo Narrow",sans-serif;border:1px solid var(--hair)!important;border-radius:14px!important;min-width:48px!important;min-height:30px!important}
 .mp .x{font-size:20px;color:var(--mute)}
+/* Cinematic listen mode: the hero art full screen, with the words captioned as they are read */
+.cin{position:fixed;inset:0;z-index:1000;background:#000;color:#fff;overflow:hidden;cursor:pointer;-webkit-user-select:none;user-select:none;--hl:#ffc440}
+.cin[hidden]{display:none}
+.cin .art{position:absolute;inset:-6%;background:#000 center/cover no-repeat;animation:kb 80s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.02) translate(-2.5%,0)}to{transform:scale(1.16) translate(3%,-1.5%)}}
+.cin .shade{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.6),transparent 20%,transparent 42%,rgba(0,0,0,.88) 82%)}
+.cin .hd{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:12px;padding:18px max(4vw,16px);font:700 12px/1.2 Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.cin .hd .o{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;opacity:.9}
+.cin button{border:0;background:none;color:#fff;cursor:pointer;min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%}
+.cin .hd .x{font-size:28px;font-weight:400;background:rgba(0,0,0,.35)}
+.cin .cap{position:absolute;left:0;right:0;bottom:calc(14% + 40px);margin:0 auto;max-width:1100px;padding:0 max(6vw,20px);text-align:center;font:800 clamp(26px,4.4vw,54px)/1.2 Archivo,sans-serif;text-shadow:0 2px 14px rgba(0,0,0,.7);transition:opacity .25s}
+.cin .cap span{color:rgba(255,255,255,.42)}.cin .cap .sd{color:#fff}.cin .cap .on{color:var(--hl)}
+.cin .sec{position:absolute;left:0;right:0;top:38%;text-align:center;padding:0 6vw;font:600 clamp(34px,6.5vw,86px)/1.05 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.03em;text-shadow:0 3px 20px rgba(0,0,0,.7);opacity:0;transition:opacity .6s}
+.cin .sec.on{opacity:1}
+.cin .ft{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:12px;padding:12px max(4vw,16px) max(16px,env(safe-area-inset-bottom));font:700 13px/1 "Archivo Narrow",sans-serif;font-variant-numeric:tabular-nums}
+.cin .ft .pp{background:#fff;color:#000}.cin .ft .pp svg{width:16px;height:16px;fill:currentColor}
+.cin .bar{flex:1;height:4px;background:rgba(255,255,255,.25);border-radius:2px;overflow:hidden}.cin .bar i{display:block;height:100%;width:0;background:var(--hl)}
+.cin.paused .cap{opacity:.75}
+@media(prefers-reduced-motion:reduce){.cin .art{animation:none}}
 .front .foot .hp{display:inline-flex;align-items:center;gap:4px}.front .foot .hp svg{width:13px;height:13px;fill:currentColor}
 .body{max-width:66ch;font-size:18.5px;line-height:1.65}.body p{margin:0 0 1.05em}
 .body .s{border-radius:3px;transition:background-color .25s,box-shadow .25s;-webkit-box-decoration-break:clone;box-decoration-break:clone}.body.follow .s{cursor:pointer}.body.follow .s:hover{background:color-mix(in srgb,var(--c) 7%,transparent)}
@@ -183,6 +202,7 @@ details.floor summary{cursor:pointer;font:800 26px/1.2 Newsreader,serif;min-heig
  <div class="top"><div class="in"><button class="btn" id="back">All dispatches</button><span class="t lab" id="tt"></span><button class="btn" id="prev" aria-label="Previous tale">←</button><button class="btn" id="next" aria-label="Next tale">→</button></div><div class="mp" id="mp" role="region" aria-label="Audio player"><button class="pp" id="mpp" aria-label="Play"></button><span class="ttl" id="mpt"></span><span class="tm" id="mpc">0:00</span><input type="range" id="mps" min="0" max="1000" value="0" aria-label="Seek"><span class="tm" id="mpl">-0:00</span><button class="rate" id="mpr" aria-label="Playback speed">1×</button><button class="x" id="mpx" aria-label="Close player">×</button></div><div class="prog" id="prog"></div></div>
  <div class="band"><div class="wrap" id="art"></div></div>
 </div>
+<div class="cin" id="cin" hidden role="dialog" aria-label="Cinematic listening"><div class="art" id="cinart"></div><div class="shade"></div><div class="hd"><span class="o" id="cino"></span><button class="x" id="cinx" aria-label="Close cinematic view">×</button></div><div class="sec" id="cinsec"></div><div class="cap" id="cincap" aria-live="off"></div><div class="ft"><button class="pp" id="cinpp" aria-label="Pause"></button><span id="cinc">0:00</span><div class="bar"><i id="cinbar"></i></div><span id="cinl">-0:00</span></div></div>
 <script>
 {
 const D=/*DATA*/null, S=D.stories, M=D.meta;
@@ -258,7 +278,7 @@ function open_(){const id=decodeURIComponent(location.hash.slice(1));idx=S.findI
  const s=S[idx],v=vk(s.valence),nx=S[idx+1];document.body.classList.add('reading');document.body.className='reading '+v;
  const ps=s.body.split('</p>'),n=ps.length;if(s.pull)ps.splice(Math.max(3,Math.floor(n*.62)),0,`<blockquote class="pq">"${esc(s.pull)}"</blockquote>`);if(s.chart)ps.splice(Math.max(2,Math.floor(n*.32)),0,'<figure class="gfx" id="gfx"></figure>');const body=ps.join('</p>');
  art.innerHTML=`<div class="omh f-${FACE[s.id]||'news'}">${esc(s.outlet)}</div><div class="oline lab"><span>${esc(long(s.report_date))}</span><span>${esc(ago(s.report_date,s.published))}</span><span>${esc(s.section)}</span></div>
- <div class="rgrid"><article><div class="rh">${stampH(s,'big')}<h1>${esc(s.headline)}</h1><p class="dek">${esc(s.dek)}</p><div class="by lab"><span>By ${esc(s.byline)}</span><span>${esc(s.dateline)}</span><span>${esc(s.mins)} min read</span></div>${s.audio?`<div class="listen"><button class="btn" data-listen="${esc(s.id)}"></button><button class="info" title="${esc(s.credit)}" aria-label="About the audio: ${esc(s.credit)}" onclick="this.nextElementSibling.hidden=!this.nextElementSibling.hidden">ⓘ</button><span class="lab" hidden>${esc(s.credit)}</span></div>`:''}</div>
+ <div class="rgrid"><article><div class="rh">${stampH(s,'big')}<h1>${esc(s.headline)}</h1><p class="dek">${esc(s.dek)}</p><div class="by lab"><span>By ${esc(s.byline)}</span><span>${esc(s.dateline)}</span><span>${esc(s.mins)} min read</span></div>${s.audio?`<div class="listen"><button class="btn" data-listen="${esc(s.id)}"></button>${s.words?`<button class="btn" data-watch="${esc(s.id)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm6 4v6l5-3z"/></svg>Watch</button>`:''}<button class="info" title="${esc(s.credit)}" aria-label="About the audio: ${esc(s.credit)}" onclick="this.nextElementSibling.hidden=!this.nextElementSibling.hidden">ⓘ</button><span class="lab" hidden>${esc(s.credit)}</span></div>`:''}</div>
  ${s.img?`<figure class="lead"><img onerror="this.parentNode.remove()" alt="${esc(s.caption)}" src="${M.base}images/${esc(s.id)}.jpg"><figcaption class="lab">${esc(s.caption)}</figcaption></figure>`:''}<div class="body">${body}</div>
  ${s.numsL?`<section class="nums"><h4>By the numbers</h4><div class="tiles">${s.numsL.map(n=>`<div class="tile"><b>${esc(n.n)}</b><span>${esc(n.t)}</span></div>`).join('')}</div></section>`:''}
  ${s.wrongT?`<section class="wrong"><h4>What 2026 got wrong</h4><p>${esc(s.wrongT)}</p></section>`:''}
@@ -303,7 +323,7 @@ function follow(){
  const on=!!(aCur&&aCur.id==s.id&&s.marks&&s.marks.length==ss.length);el.classList.toggle('follow',on);
  let i=-1;if(on&&au.currentTime>0){const m=s.marks,t=au.currentTime+.15;let lo=0,hi=m.length-1;while(lo<=hi){const k=(lo+hi)>>1;if(m[k]<=t){i=k;lo=k+1}else hi=k-1}}
  if(i==aMark)return;if(ss[aMark])ss[aMark].classList.remove('now');aMark=i;if(i<0)return;const n=ss[i];n.classList.add('now');
- if(!au.paused&&Date.now()-userScroll>5000){const r=n.getBoundingClientRect();if(r.top<90||r.bottom>innerHeight-40)n.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+ if(!au.paused&&cin.hidden&&Date.now()-userScroll>5000){const r=n.getBoundingClientRect();if(r.top<90||r.bottom>innerHeight-40)n.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
 }
 function start(s){
  if(aCur&&aCur.id==s.id){au.paused?au.play():au.pause();return}
@@ -344,5 +364,46 @@ au.addEventListener('pause',()=>{if(!au.ended)heardFlush()});
 au.addEventListener('ended',()=>{heardFlush();track('audio_complete',{})});
 addEventListener('pagehide',heardFlush);document.addEventListener('visibilitychange',()=>{if(document.visibilityState=='hidden')heardFlush()});
 if(M.story&&!location.hash)history.replaceState('','','#'+M.story);open_();
+
+// Cinematic listen mode: the hero art fills the screen and the words are captioned as they are read,
+// from the word start times words.py recorded. Audio stays in the shared player; closing keeps it playing.
+const cin=document.getElementById('cin'),cincap=document.getElementById('cincap'),cinsec=document.getElementById('cinsec'),cinbar=document.getElementById('cinbar'),cinpp=document.getElementById('cinpp');
+let cinPages=[],cinPg=-1,cinSpans=[],cinRaf=0;
+function cinBuild(data){
+ const heads=[...sents()].map(n=>!!n.closest('h3')),max=innerWidth<640?38:62,P=[];
+ data.s.forEach((ws,i)=>{
+  if(heads[i]){P.push({head:ws.map(w=>w[0]).join(' '),t0:ws[0][1],w:[]});return}
+  let cur=[],len=0;const push=()=>{if(cur.length)P.push({t0:cur[0][1],w:cur});cur=[];len=0};
+  ws.forEach((w,k)=>{if(cur.length&&len+w[0].length+1>max)push();cur.push(w);len+=w[0].length+1;
+   if(/,["\u201d]?$/.test(w[0])&&cur.length>=4&&len>max*.45&&k<ws.length-2)push()});push()});
+ P.forEach((p,i)=>p.t1=i+1<P.length?P[i+1].t0:Infinity);cinPages=P;cinPg=-1;
+}
+function cinTick(){
+ const t=au.currentTime,d=au.duration||(aCur&&aCur.audio)||1;
+ let lo=0,hi=cinPages.length-1,i=-1;while(lo<=hi){const k=(lo+hi)>>1;if(cinPages[k].t0<=t+.05){i=k;lo=k+1}else hi=k-1}
+ if(i!=cinPg){cinPg=i;const p=cinPages[i];
+  if(p&&p.head){cinsec.textContent=p.head;cinsec.classList.add('on');cincap.innerHTML='';cinSpans=[]}
+  else{cinsec.classList.remove('on');cincap.innerHTML=p?p.w.map(w=>'<span>'+esc(w[0].replace(/^"/,'\u201c').replace(/"/g,'\u201d').replace(/'/g,'\u2019'))+'</span>').join(' '):'';cinSpans=[...cincap.children]}}
+ const p=cinPages[cinPg];
+ if(p&&!p.head)p.w.forEach((w,k)=>{const said=w[1]<=t+.05,on=said&&(k+1>=p.w.length?t<p.t1:p.w[k+1][1]>t+.05);cinSpans[k].className=on?'on':said?'sd':''});
+ cinbar.style.width=(100*t/d)+'%';document.getElementById('cinc').textContent=aClock(t);document.getElementById('cinl').textContent='-'+aClock(d-t);
+ cinpp.innerHTML=au.paused?PLAY:PAUSE;cinpp.setAttribute('aria-label',au.paused?'Play':'Pause');cin.classList.toggle('paused',au.paused);
+ cinRaf=cin.hidden?0:requestAnimationFrame(cinTick);
+}
+async function cinOpen(s){
+ try{const r=await fetch(M.base+'words/'+s.id+'.json');if(!r.ok)throw 0;cinBuild(await r.json())}catch(e){start(s);return}
+ if(!aCur||aCur.id!=s.id)start(s);else if(au.paused)au.play();
+ document.getElementById('cinart').style.backgroundImage=s.img?`url("${M.base}images/${s.id}.jpg")`:'none';
+ document.getElementById('cino').textContent=s.outlet+' · '+s.dateline.split(',')[0]+' · Dispatches from the Tails';
+ cin.hidden=false;document.documentElement.style.overflow='hidden';if(!cinRaf)cinRaf=requestAnimationFrame(cinTick);
+}
+function cinClose(){cin.hidden=true;document.documentElement.style.overflow='';cancelAnimationFrame(cinRaf);cinRaf=0;const n=art.querySelector('.body .s.now');if(n)n.scrollIntoView({block:'center'})}
+art.addEventListener('click',e=>{const b=e.target.closest('[data-watch]');if(b)cinOpen(S.find(x=>x.id==b.dataset.watch))});
+document.getElementById('cinx').onclick=e=>{e.stopPropagation();cinClose()};
+cinpp.onclick=e=>{e.stopPropagation();au.paused?au.play():au.pause()};
+cin.addEventListener('click',e=>{if(e.target.closest('.ft'))return;au.paused?au.play():au.pause()});
+document.querySelector('#cin .bar').addEventListener('click',e=>{e.stopPropagation();const r=e.currentTarget.getBoundingClientRect(),d=au.duration||aCur.audio;au.currentTime=d*(e.clientX-r.left)/r.width});
+addEventListener('keydown',e=>{if(cin.hidden)return;if(e.key=='Escape')cinClose();else if(e.key==' '){e.preventDefault();au.paused?au.play():au.pause()}
+ else if(e.key=='ArrowLeft')au.currentTime-=10;else if(e.key=='ArrowRight')au.currentTime+=10});
 }
 </script></body></html>

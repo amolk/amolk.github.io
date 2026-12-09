@@ -28,4 +28,15 @@ Quotes are read in the speaker's gender. `data/quote_voices.json` maps each stor
 
 While audio plays, the page highlights the sentence being read, and clicking a sentence jumps the audio there. `narrate.py` renders one sentence at a time and records each body sentence's start time as `marks` in `data/audio.json`. `build.py` and `narrate.py` share `sentences.py`, so the page's sentence spans and the timings always match; if their counts differ, the page turns the highlight off for that dispatch.
 
+### Cinematic listen mode
+
+A dispatch with word timings also gets a **Watch** button next to Listen. It plays the same MP3 in a full-screen view: the hero art with a slow pan, captions that light up word by word, and section headings as title cards. Space pauses, the arrow keys skip 10 seconds, and Escape (or ×) closes the view while the audio keeps playing. The page then scrolls to the sentence being read.
+
+Word timings come from `words.py`, which transcribes the MP3 with Parakeet on this Mac and lines the transcript up with the story's own words. Run it after `narrate.py` and before `build.py`:
+
+```bash
+uv run --project ~/work/tts python tails/words.py <id>    # writes data/words/<id>.json
+python3 tails/build.py                                    # copies it to words/<id>.json, fetched only when Watch is pressed
+```
+
 The MP3s live in the `dispatch-audio` R2 bucket, not in git. `narrate.py` writes each file to `public/singularity/dispatches-from-the-tails/audio/` (ignored by git), uploads it with `wrangler r2 object put`, and records its length and size in `data/audio.json`, which is what `build.py` reads. The site worker (`worker.mjs`) serves `/singularity/dispatches-from-the-tails/audio/<id>.mp3` from the bucket, with byte ranges for seeking. To serve the files from another host instead, set `"audio_base": "https://audio.example.com/"` in `config.json`; the player and the RSS enclosures use it.
