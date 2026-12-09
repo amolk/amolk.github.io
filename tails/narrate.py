@@ -126,7 +126,8 @@ def cast_file(story_id, units, transcript, sound):
         os.replace(path, path + ".old")
     subprocess.run(["tts", "cast", transcript, "--sound", sound, "-o", path] + keep
                    + (["--voices", ",".join(VOICES)] if VOICES else [])
-                   + (["--sounds", ",".join(CAST_SOUNDS)] if CAST_SOUNDS else []), check=True)
+                   + (["--sounds", ",".join(CAST_SOUNDS)] if CAST_SOUNDS else [])
+                   + (["--narrators", ",".join(NARRATORS)] if NARRATORS else []), check=True)
     if keep:
         os.remove(path + ".old")
     return path
