@@ -1,6 +1,6 @@
 {% set timeline = projects.timeline %}
-<section class="knee" data-knee aria-labelledby="knee-title">
-  <svg class="knee-chart" data-knee-svg role="img" aria-label="Running count of {{ timeline.rows.length }} projects over time, drawn over a paper ribbon that bends into an exponential curve"><image class="knee-art" href="/images/artwork/singularity.webp" width="100%" height="100%" preserveAspectRatio="xMaxYMax slice"/></svg>
+<section class="knee" id="timeline" data-knee aria-labelledby="knee-title">
+  <svg class="knee-chart" data-knee-svg role="img" aria-label="Running count of {{ timeline.rows.length }} projects over time, drawn over a paper ribbon that bends into an exponential curve"><image class="knee-art" href="/images/artwork/singularity-tall.webp" width="100%" height="100%" preserveAspectRatio="xMaxYMax slice"/></svg>
   <div class="home-container knee-head"><div class="page-masthead-copy">
     <p class="home-eyebrow">Projects</p>
     <h1 id="knee-title">Living the Exponential.</h1>
@@ -13,5 +13,6 @@
   <div class="knee-tip" data-knee-tip></div>
   <div class="knee-bloom" data-knee-bloom aria-hidden="true"></div>
   <script type="application/json" data-knee-data>[{% for row in timeline.rows %}{"title":{{ row.project.title | dump | safe }},"url":{{ row.project.url | dump | safe }},"status":{{ row.project.status | dump | safe }},"start":{{ row.ranges[0].start | dump | safe }},"end":{{ (row.ranges | last).end | dump | safe }},"ranges":[{% for r in row.ranges %}[{{ r.start | dump | safe }},{{ r.end | dump | safe }}]{% if not loop.last %},{% endif %}{% endfor %}]}{% if not loop.last %},{% endif %}{% endfor %}]</script>
+  <noscript><ul class="knee-noscript">{% for row in timeline.rows %}<li><a href="{{ row.project.url }}">{{ row.project.title }}</a></li>{% endfor %}</ul></noscript>
 </section>
 <script src="/assets/knee.js" defer></script>

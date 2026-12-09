@@ -4,7 +4,7 @@
   if (!root) return;
   const svg = root.querySelector("[data-knee-svg]"), bar = root.querySelector("[data-knee-bar]"), tip = root.querySelector("[data-knee-tip]"), bloom = root.querySelector("[data-knee-bloom]"), head = root.querySelector(".knee-head h1");
   const raw = JSON.parse(root.querySelector("[data-knee-data]").textContent);
-  const IMG = { w: 1536, h: 1024 };
+  const IMG = { w: 1536, h: 1024, ext: 320 }; // singularity-tall.webp = the 1536x1024 artwork plus 320px of extended table below
   // Top edge of the paper ribbon in singularity.webp, traced from its pixels.
   const EDGE = [[0,887],[200,870],[400,857],[600,845],[800,826],[950,806],[1050,786],[1150,752],[1200,730],[1250,694],[1300,629],[1340,560],[1380,488],[1420,371],[1450,232],[1470,101],[1479,0]];
   const STATUS = { active: ["Active", "#2f7d4f"], shipped: ["Shipped", "#2f5fae"], paused: ["Paused", "#c47a12"], archived: ["Archived", "#7d8a95"], exploration: ["Exploration", "#7a4fb0"] };
@@ -20,7 +20,7 @@
     return { ...p, end, start, t: yf(end) };
   }).sort((a, b) => a.end - b.end || a.start - b.start);
   P.forEach((p, i) => (p.rank = i + 1));
-  const N = P.length, T0 = Math.min(2000, Math.floor(yf(P[0].start))), TNOW = Math.max(yf(new Date()), P[N - 1].t) + 0.03;
+  const N = P.length, T0 = Math.min(2000, Math.floor(yf(P[0].start))), TNOW = Math.max(yf(new Date()), P[N - 1].t) + 0.01;
   const col = (p) => (STATUS[p.status] || ["", "#667"])[1];
   root.querySelector("[data-knee-legend]").innerHTML = Object.values(STATUS).map(([l, c]) => `<span><i style="background:${c}"></i>${l}</span>`).join("");
   const PRE = [["25 years", TNOW - T0], ["10 years", 10], ["2 years", 2], ["1 year", 1], ["90 days", 0.25]];
@@ -30,12 +30,14 @@
   const MINS = 0.15, MAXS = TNOW - T0, clampS = (s) => Math.min(Math.max(s, MINS), MAXS);
   let span = MAXS, anim = 0, geom = [];
   const art = svg.querySelector(".knee-art");
-  function edgeAt(W, H) {
-    const s = Math.max(W / IMG.w, H / IMG.h), ox = W - IMG.w * s, oy = H - IMG.h * s;
+  // The original artwork fills the hero above a band for the controls; the extended table fills the band.
+  function edgeAt(W, H, band) {
+    const s = Math.max(W / IMG.w, (H - band) / IMG.h), ox = W - IMG.w * s, oy = H - band - IMG.h * s;
+    art.setAttribute("x", ox); art.setAttribute("y", oy); art.setAttribute("width", IMG.w * s); art.setAttribute("height", (IMG.h + IMG.ext) * s); art.setAttribute("preserveAspectRatio", "none");
     const pts = EDGE.map(([x, y]) => [ox + x * s, oy + y * s]);
     const yAtX = (X) => { for (let i = 1; i < pts.length; i++) if (pts[i][0] >= X) { const a = pts[i - 1], b = pts[i]; return a[1] + ((b[1] - a[1]) * (X - a[0])) / (b[0] - a[0] || 1); } return pts[pts.length - 1][1]; };
     const xAtY = (Y) => { for (let i = pts.length - 1; i > 0; i--) if (pts[i - 1][1] >= Y) { const a = pts[i - 1], b = pts[i]; return a[0] + ((b[0] - a[0]) * (a[1] - Y)) / (a[1] - b[1] || 1); } return pts[0][0]; };
-    return { yAtX, xAtY };
+    return { s, yAtX, xAtY };
   }
   function tickPlan(sp) {
     if (sp > 12) return { st: 5, f: (t) => String(Math.round(t)) };
@@ -49,11 +51,11 @@
   function draw() {
     const W = svg.clientWidth, H = svg.clientHeight;
     if (!W) return;
-    const sr = svg.getBoundingClientRect(), narrow = W < 600, E = edgeAt(W, H), zt = TNOW - span;
+    const sr = svg.getBoundingClientRect(), narrow = W < 600, band = sr.bottom - bar.getBoundingClientRect().top + (narrow ? 24 : 40), E = edgeAt(W, H, band), zt = TNOW - span;
     const xl = Math.max(W * 0.04, 20);
     const top = narrow ? head.getBoundingClientRect().bottom - sr.top + 28 : Math.max(head.getBoundingClientRect().top - sr.top, 120);
-    const xr = Math.min(E.xAtY(top), W - 24);
-    const yb = Math.min(E.yAtX(xl), bar.getBoundingClientRect().top - sr.top - 44);
+    const xr = Math.min(E.xAtY(top) + 14 * E.s, W - 10);
+    const yb = Math.min(E.yAtX(xl), H - band - 30);
     const vis = P.filter((p) => p.t >= zt), k0 = N - vis.length;
     const x = (t) => xl + ((t - zt) / span) * (xr - xl);
     const y = (k) => yb - ((k - k0) / Math.max(N - k0, 1)) * (yb - top);
@@ -67,10 +69,11 @@
     if (geom.length) d += `H${xr.toFixed(1)}`;
     let lastY = -1e9;
     const labels = [];
+    const hrg = document.createRange(); hrg.selectNodeContents(head); const hr = hrg.getBoundingClientRect(), hx1 = hr.right - sr.left, hy1 = hr.bottom - sr.top;
     measure.font = getComputedStyle(svg).getPropertyValue("--knee-label-font") || "14px sans-serif";
     [...geom].reverse().forEach((g) => {
       const x1 = g.x - 11, x0 = x1 - measure.measureText(g.p.title).width;
-      const blocked = x0 < 6 || g.y - lastY < 19 || geom.some((o) => o !== g && o.x > x0 - 8 && o.x < x1 + 4 && Math.abs(o.y - g.y) < 14);
+      const blocked = x0 < 6 || (x0 < hx1 && g.y - 8 < hy1) || g.y - lastY < 19 || geom.some((o) => o !== g && o.x > x0 - 8 && o.x < x1 + 4 && Math.abs(o.y - g.y) < 14);
       if (!blocked) { labels.push(g); lastY = g.y; }
     });
     layer.innerHTML = ticks.map((t, i) => (i % every ? "" : `<line x1="${x(t)}" x2="${x(t)}" y1="${top - 12}" y2="${yb}" stroke="var(--knee-line)" stroke-dasharray="2 5"/><text class="knee-tick" x="${x(t)}" y="${yb + 22}" text-anchor="middle">${f(t)}</text>`)).join("") +
@@ -116,5 +119,4 @@
   ro.observe(svg);
   ro.observe(bar);
   document.fonts?.ready.then(draw);
-  art.setAttribute("preserveAspectRatio", "xMaxYMax slice");
 })();

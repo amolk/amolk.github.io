@@ -1,0 +1,6 @@
+{
+  "intent": "Taller version of the /singularity/ hero artwork for the /projects/ page: 320px of extra table surface below the ribbon, where the zoom controls and legend sit.",
+  "asset": "public/images/artwork/singularity-tall.webp",
+  "method": "Procedural extension of public/images/artwork/singularity.webp: the bottom 90px are feathered into a column-wise blur of the bottom band, which fades to the table tone with light grain. knee.js assumes the original 1536x1024 frame sits on top of a 320px extension.",
+  "codexPrompt": "Extend this image downward only, by 320 pixels, to 1536x1344. Continue the pale blue-grey table surface and the soft shadow under the paper ribbon naturally; keep everything above the original bottom edge pixel-identical. No new objects, text or lines."
+}

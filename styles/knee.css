@@ -6,8 +6,8 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  height: clamp(560px, 92svh, 900px);
-  background: #c9d5df;
+  height: max(100svh, 600px);
+  background: #9fb0bc;
   touch-action: pan-y;
 }
 .knee::after {
@@ -38,10 +38,14 @@
 .knee-head .home-eyebrow {
   margin-bottom: 24px;
 }
+.knee-head .page-masthead-copy {
+  max-width: none;
+}
 .knee-head h1 {
   font-family: var(--home-display);
-  font-size: 72px;
-  line-height: 72px;
+  font-size: clamp(48px, 5.4vw, 72px);
+  line-height: 1;
+  white-space: nowrap;
   font-weight: 500;
   letter-spacing: -0.055em;
   color: var(--home-text);
@@ -51,7 +55,7 @@
   z-index: 3;
   left: 0;
   right: 0;
-  bottom: 24px;
+  bottom: 28px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -186,6 +190,7 @@
   .knee-head h1 {
     font-size: 48px;
     line-height: 50px;
+    white-space: normal;
   }
 }
 @media (max-width: 600px) {
@@ -205,4 +210,11 @@
   .knee-bloom {
     transition: none;
   }
+}
+.knee-noscript {
+  position: relative;
+  z-index: 2;
+  columns: 3 14em;
+  margin-top: 32px;
+  font-size: 15px;
 }
