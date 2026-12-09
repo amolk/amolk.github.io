@@ -28,9 +28,11 @@ Quotes are read in the speaker's gender. `data/quote_voices.json` maps each stor
 
 While audio plays, the page highlights the sentence being read, and clicking a sentence jumps the audio there. `narrate.py` renders one sentence at a time and records each body sentence's start time as `marks` in `data/audio.json`. `build.py` and `narrate.py` share `sentences.py`, so the page's sentence spans and the timings always match; if their counts differ, the page turns the highlight off for that dispatch.
 
-### Cinematic listen mode
+### The hero image is the player
 
-A dispatch with word timings also gets a **Watch** button next to Listen. It plays the same MP3 in a full-screen view: the hero art with a slow pan, captions that light up word by word, and section headings as title cards. Space pauses, the arrow keys skip 10 seconds, and Escape (or ×) closes the view while the audio keeps playing. The page then scrolls to the sentence being read.
+On a dispatch with audio, the hero image carries a **Listen** button, and there is no separate Listen or Watch button. Pressing it plays the narration in the image itself. The image pans slowly, and captions light up word by word, with section headings shown as title cards. Clicking the image pauses or resumes, and the bar along its bottom seeks. While it plays, hovering shows a button in the top-right corner that toggles full screen. On touch screens that button is always shown. Where the browser can't put an element in full screen (iPhone Safari), the image fills the window instead. In full screen, Space pauses and the arrow keys skip 10 seconds. The top-bar mini player appears only when the image is scrolled out of view, or on the index page.
+
+Captions use word timings when the dispatch has them. Otherwise they are spread across each sentence from its start mark, so every dispatch with audio gets captions, but less precise ones.
 
 Word timings come from `words.py`, which transcribes the MP3 with Parakeet on this Mac and lines the transcript up with the story's own words. Run it after `narrate.py` and before `build.py`:
 
