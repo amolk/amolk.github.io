@@ -299,5 +299,107 @@
   },
   "speed": 0,
   "outcome": -0.5
+ },
+ "unrecorded": {
+  "caption": "An attendant takes a phone at the lockers in the foyer of the Théâtre des Salins in Marseille before an unrecorded performance. (Illustration)",
+  "chart": {
+   "type": "line",
+   "title": "Europe's export receipts from unrecorded performance and from recorded music, film and games, 2031 to 2039 (€ billion)",
+   "unit": "EUR bn, export receipts",
+   "series": [
+    {
+     "label": "Unrecorded performance",
+     "points": [
+      [
+       2031,
+       2.6
+      ],
+      [
+       2032,
+       3.4
+      ],
+      [
+       2033,
+       4.6
+      ],
+      [
+       2034,
+       6.3
+      ],
+      [
+       2035,
+       9.0
+      ],
+      [
+       2036,
+       12.4
+      ],
+      [
+       2037,
+       16.0
+      ],
+      [
+       2038,
+       19.9
+      ],
+      [
+       2039,
+       23.4
+      ]
+     ]
+    },
+    {
+     "label": "Recorded music, film, games",
+     "points": [
+      [
+       2031,
+       42.0
+      ],
+      [
+       2032,
+       38.5
+      ],
+      [
+       2033,
+       35.0
+      ],
+      [
+       2034,
+       31.6
+      ],
+      [
+       2035,
+       28.4
+      ],
+      [
+       2036,
+       25.6
+      ],
+      [
+       2037,
+       23.2
+      ],
+      [
+       2038,
+       21.3
+      ],
+      [
+       2039,
+       19.8
+      ]
+     ]
+    }
+   ],
+   "x_label": "Year",
+   "note": "Source: Eurostat cultural trade series; 2032-38 interpolated (fictional)",
+   "annotations": [
+    {
+     "x": 2035,
+     "label": "Recording ban upheld"
+    }
+   ]
+  },
+  "speed": 0,
+  "outcome": 1
  }
 }
