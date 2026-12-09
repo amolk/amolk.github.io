@@ -2,7 +2,7 @@
 (() => {
   const root = document.querySelector("[data-knee]");
   if (!root) return;
-  const svg = root.querySelector("[data-knee-svg]"), bar = root.querySelector("[data-knee-bar]"), tip = root.querySelector("[data-knee-tip]"), bloom = root.querySelector("[data-knee-bloom]"), head = root.querySelector(".knee-head h1");
+  const svg = root.querySelector("[data-knee-svg]"), bar = root.querySelector("[data-knee-bar]"), picker = root.querySelector("[data-knee-picker]"), tip = root.querySelector("[data-knee-tip]"), bloom = root.querySelector("[data-knee-bloom]"), head = root.querySelector(".knee-head h1");
   const raw = JSON.parse(root.querySelector("[data-knee-data]").textContent);
   const IMG = { w: 1536, h: 1024, ext: 320 }; // singularity-tall.webp = the 1536x1024 artwork plus 320px of extended table below
   // Top edge of the paper ribbon in singularity.webp, traced from its pixels.
@@ -27,6 +27,7 @@
   const win = root.querySelector("[data-knee-window]");
   win.innerHTML = PRE.map(([l], i) => `<button type="button" data-z="${i}" aria-pressed="${i === 0}">${l}</button>`).join("");
   bar.hidden = false;
+  picker.hidden = false;
   const MINS = 0.15, MAXS = TNOW - T0, clampS = (s) => Math.min(Math.max(s, MINS), MAXS);
   let span = MAXS, anim = 0, geom = [];
   const art = svg.querySelector(".knee-art");
@@ -51,11 +52,12 @@
   function draw() {
     const W = svg.clientWidth, H = svg.clientHeight;
     if (!W) return;
-    const sr = svg.getBoundingClientRect(), narrow = W < 600, band = sr.bottom - bar.getBoundingClientRect().top + (narrow ? 24 : 40), E = edgeAt(W, H, band), zt = TNOW - span;
+    const sr = svg.getBoundingClientRect(), narrow = W < 600, barTop = bar.getBoundingClientRect().top - sr.top, band = H - barTop + (narrow ? 16 : 24), E = edgeAt(W, H, band), zt = TNOW - span;
     const xl = Math.max(W * 0.04, 20);
     const top = narrow ? head.getBoundingClientRect().bottom - sr.top + 28 : Math.max(head.getBoundingClientRect().top - sr.top, 120);
     const xr = Math.min(E.xAtY(top) + 14 * E.s, W - 10);
-    const yb = Math.min(E.yAtX(xl), H - band - 30);
+    const yb = Math.min(E.yAtX(xl), barTop - picker.offsetHeight - 76);
+    picker.style.top = yb + 40 + "px";
     const vis = P.filter((p) => p.t >= zt), k0 = N - vis.length;
     const x = (t) => xl + ((t - zt) / span) * (xr - xl);
     const y = (k) => yb - ((k - k0) / Math.max(N - k0, 1)) * (yb - top);
