@@ -3,16 +3,9 @@ layout: layout.njk
 title: Projects
 description: All projects, grouped by category, with a timeline across 25+ years of building.
 permalink: /projects/
-pageArtwork: /images/artwork/paper-paths.webp
+pageArtwork: /images/artwork/singularity.webp
 ---
-<header class="page-masthead page-masthead-illustrated projects-masthead">
-  {% include "page-artwork.njk" %}
-  <div class="home-container"><div class="page-masthead-copy">
-    <p class="home-eyebrow">{{ projects.visible.length }} projects, and counting</p>
-    <h1>Projects</h1>
-    <p class="page-masthead-description">Products, research, and tools.<br>A collection of ideas made real.</p>
-  </div></div>
-</header>
+{% include "knee.njk" %}
 <div class="home-container portfolio-main" data-project-index>
   <details class="portfolio-timeline" id="timeline" open>
     <summary><span>Living the exponential</span><span>{{ projects.timeline.minYear }} to today</span></summary>

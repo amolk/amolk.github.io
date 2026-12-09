@@ -3,6 +3,7 @@
 @import "./home.css";
 @import "./portfolio.css";
 @import "./timeline.css";
+@import "./knee.css";
 @import "./case-study.css";
 @tailwind base;
 @tailwind components;
