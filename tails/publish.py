@@ -40,7 +40,7 @@ REPO = os.path.dirname(ROOT)
 SITE = os.path.join(REPO, "public", "singularity", "dispatches-from-the-tails")
 BUNDLES = os.path.join(ROOT, "bundles")
 MAX_TEASER = 60.0            # seconds; longer is no longer a teaser
-MAX_MB = 20.0                # the project library's file limit
+MAX_MB = 9.5                 # Claude in Chrome's file_upload takes under 10 MB a call
 
 
 def run(cmd, **kw):
