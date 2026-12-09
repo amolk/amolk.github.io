@@ -10,9 +10,34 @@ Served at https://amolkelkar.me/singularity/dispatches-from-the-tails/ (one page
 Unreleased tales are not in this repository. A daily scheduled job adds the day's tale and rebuilds:
 `python3 release.py --repo <this checkout>` then commit and push to `main`.
 
+## Publishing a dispatch
+
+After the daily release puts a story in `stories/`, one command on the Mac makes everything it goes out with, in `tails/bundles/<id>/` (not in git): the text, the multi-voice narration, word timings, a transcript diff to check the narration against, a 30 to 50 second social teaser video, and the X post, LinkedIn post and LinkedIn first comment.
+
+```bash
+python3 tails/publish.py <id> --schedule <press folder>/schedule.json   # stage and check; uploads nothing
+python3 tails/publish.py <id> --live                                     # upload the MP3 to R2, then commit and push at once
+```
+
+Staging runs `narrate.py --no-upload`, `words.py`, `teaser.py` and `build.py`, and lists any problems: sentence counts that disagree, a teaser over 60 s or 20 MB, an X post over 280 characters, or post text missing. `--live` refuses a bundle with problems. Upload and push together, so the live MP3 never runs against old timings. Nothing already made is made again: the narration is kept while the story text is unchanged (`audio.json` records a hash of it), the timings while they are newer than the MP3, the hook once chosen, and the teaser while its MP3, timings, hook and `teaser.py` are unchanged. `--redo narration|words|hook|teaser|all` makes a step again, and a new narration also redoes the timings and the teaser.
+
+The post text is copied from the press schedule (`x3`, `li_post`, `li_comment`, matched by slug). The schedule lists every unreleased dispatch, so it stays out of this public repo.
+
+### The teaser
+
+`teaser.py` renders a 1:1 clip that looks cut from a full-length video: the hero art pans under word-by-word captions, the voice fades in over 3 s mid-sentence with the words before it already lit, fades out over 6 s, and an end card gives the link, the series line and the voice credit. The excerpt should be a strong hook from the middle of the story that ends on a line that is hard to stop at.
+
+`data/teasers.json` holds each dispatch's excerpt as word positions (`start` is the first word heard, `end` the first word not heard; sentence and word count from 0), so it survives a new narration. When a dispatch has none, `teaser.py <id> --pick` asks Claude (`claude -p`) for one and checks it: 30 to 50 s, starting at word 3 or later of a sentence, past the opening of the story. Edit `start` and `end` by hand to change it; `from` and `until` show the words they point at.
+
+```bash
+python3 tails/teaser.py <id> --pick              # choose and save a hook
+python3 tails/teaser.py <id> out.mp4             # render it
+python3 tails/teaser.py <id> out.png --still 5   # one frame, at 5 s
+```
+
 ## Read-aloud audio
 
-Each dispatch page shows a Listen button, which opens a mini player docked in the top bar, when `audio/<id>.mp3` exists. Two AI voices, one male and one female, take turns every 3 to 7 sentences. `narrate.py` renders the audio locally on an Apple Silicon Mac with the shared [`tts` CLI](../../tts/README.md) (`~/work/tts`, installed with `uv tool install --editable .`), and the sound depends on the country in the dispatch's dateline:
+Each dispatch page with `audio/<id>.mp3` plays its narration in the hero image (see below). Two narrators, one male and one female, take turns every 3 to 7 sentences, and quoted words are read in a voice cast for the character who speaks them (`data/casts/<id>.json`). `narrate.py` renders the audio locally on an Apple Silicon Mac with the shared [`tts` CLI](../../tts/README.md) (`~/work/tts`, installed with `uv tool install --editable .`), and the sound depends on the country in the dispatch's dateline:
 
 - **India:** `tts --sound indic`, Maya2 (`maya-research/maya2-native`, Apache 2.0), an Indic-aware model, with its built-in Siddhant and Vaidehi voices.
 - **Everywhere else:** `tts --sound standard`, Fish Audio Drama 3, with voices cloned from reference clips in `~/work/tts/voices/`. Its licence requires the "Fish Audio" credit shown under the Listen button.
@@ -38,7 +63,7 @@ Word timings come from `words.py`, which transcribes the MP3 with Parakeet on th
 
 ```bash
 uv run --project ~/work/tts python tails/words.py <id>    # writes data/words/<id>.json
-python3 tails/build.py                                    # copies it to words/<id>.json, fetched only when Watch is pressed
+python3 tails/build.py                                    # copies it to words/<id>.json, fetched when the player starts
 ```
 
 The MP3s live in the `dispatch-audio` R2 bucket, not in git. `narrate.py` writes each file to `public/singularity/dispatches-from-the-tails/audio/` (ignored by git), uploads it with `wrangler r2 object put`, and records its length and size in `data/audio.json`, which is what `build.py` reads. The site worker (`worker.mjs`) serves `/singularity/dispatches-from-the-tails/audio/<id>.mp3` from the bucket, with byte ranges for seeking. To serve the files from another host instead, set `"audio_base": "https://audio.example.com/"` in `config.json`; the player and the RSS enclosures use it.

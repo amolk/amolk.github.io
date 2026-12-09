@@ -1,0 +1,30 @@
+{
+ "flatline": {
+  "start": [
+   85,
+   7
+  ],
+  "end": [
+   92,
+   11
+  ],
+  "why": "A believer explains, on almost no evidence, why he bought in; then the line about the quarter closing fades out unresolved.",
+  "from": "said he had no information the public lacks. ...",
+  "until": "... June 30, and as a private company Halden",
+  "seconds": 37.2
+ },
+ "bench": {
+  "start": [
+   85,
+   5
+  ],
+  "end": [
+   92,
+   4
+  ],
+  "why": "A matrimonial site's 'Billable: yes/no' filter and lenders scoring borrowers by badge swipes, until the company quietly locks benched staff out, is a surprising escalation, and the cut on 'The firms say the…' leaves the companies' defence unheard.",
+  "from": "large matrimonial sites added a profile filter: \"Billable: ...",
+  "until": "... The firms say the",
+  "seconds": 41.7
+ }
+}

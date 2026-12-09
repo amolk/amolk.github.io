@@ -1,6 +1,11 @@
 """Word start times for a dispatch's narration, for the cinematic listen mode.
 
-usage: uv run --project ~/work/tts python tails/words.py ID [MP3]
+usage: uv run --project ~/work/tts python tails/words.py ID [MP3] [--marks MARKS.json] [--out OUT.json]
+
+--diff PATH writes each place where the transcript differs from the text.
+--marks reads the sentence marks from a narrate.py-style record ({"marks": [...]})
+instead of data/audio.json, and --out writes somewhere other than data/words/,
+for a draft render that is not live yet.
 
 Transcribes the MP3 with Parakeet (mlx-audio, on this Mac), lines the transcript up
 with the story's own words, and writes data/words/<id>.json:
@@ -52,9 +57,14 @@ def transcribe(mp3):
 
 
 def main():
-    sid = sys.argv[1]
-    mp3 = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, "..", "public", "singularity", "dispatches-from-the-tails", "audio", sid + ".mp3")
-    marks = json.load(open(os.path.join(HERE, "data", "audio.json")))[sid]["marks"]
+    args = sys.argv[1:]
+    opt = {}
+    for k in ("--marks", "--out", "--diff"):
+        if k in args:
+            i = args.index(k); opt[k] = args[i + 1]; del args[i:i + 2]
+    sid = args[0]
+    mp3 = args[1] if len(args) > 1 else os.path.join(HERE, "..", "public", "singularity", "dispatches-from-the-tails", "audio", sid + ".mp3")
+    marks = json.load(open(opt["--marks"]))["marks"] if "--marks" in opt else json.load(open(os.path.join(HERE, "data", "audio.json")))[sid]["marks"]
     pre, sents = story_sentences(sid)
     if len(sents) != len(marks):
         sys.exit(f"{sid}: {len(sents)} sentences but {len(marks)} marks; re-run narrate.py first")
@@ -86,9 +96,17 @@ def main():
     for w, i, t in words:
         out[i + len(pre)].append([w, round(t, 2)])
     missed = sum(a2 - a1 for op, a1, a2, _, _ in sm.get_opcodes() if op != "equal")
-    os.makedirs(os.path.join(HERE, "data", "words"), exist_ok=True)
-    with open(os.path.join(HERE, "data", "words", sid + ".json"), "w", encoding="utf-8") as f:
+    out_path = opt.get("--out") or os.path.join(HERE, "data", "words", sid + ".json")
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    with open(out_path, "w", encoding="utf-8") as f:
         json.dump({"id": sid, "pre": out[:len(pre)], "s": out[len(pre):]}, f, ensure_ascii=False, separators=(",", ":"))
+    if "--diff" in opt:             # what was heard where it differs from the text, to check the narration by eye
+        with open(opt["--diff"], "w", encoding="utf-8") as f:
+            for op, a1, a2, b1, b2 in sm.get_opcodes():
+                if op != "equal":
+                    t = asr[b1][1] if b1 < len(asr) else asr[-1][2]
+                    f.write(f"{int(t // 60)}:{t % 60:04.1f}  text: {' '.join(w[0] for w in words[a1:a2]) or '-'}"
+                            f"  |  heard: {' '.join(w[0] for w in asr[b1:b2]) or '-'}\n")
     print(f"{sid}: {len(words)} words, {missed} not matched exactly", file=sys.stderr)
 
 

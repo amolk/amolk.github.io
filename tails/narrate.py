@@ -32,6 +32,7 @@ Usage (from the repo root; needs `tts` on PATH, see ~/work/tts/README.md):
   python3 tails/narrate.py --voices standard:uk-man,standard:irish-woman flatline   # cast from these voices only
   python3 tails/narrate.py --sounds standard,indic,elevenlabs flatline   # characters may use these models/services
   python3 tails/narrate.py --narrators standard:story-female flatline    # one narrator instead of the pair
+  python3 tails/narrate.py --no-upload flatline   # render and index only (tails/publish.py uploads at go-live)
 Then run: python3 tails/build.py
 
 Writes public/singularity/dispatches-from-the-tails/audio/<id>.mp3 (kept out of
@@ -58,6 +59,7 @@ CAST = True                                          # False: use QUOTES (--gend
 VOICES = None                                        # allow list for casting; None: tts's default
 CAST_SOUNDS = None                                   # models/services characters may use; None: local ones
 NARRATORS = None                                     # one or two narrator voice ids; None: the sound's pair
+UPLOAD = True                                        # False (--no-upload): render and index only; publish.py uploads later
 # Engine name recorded in audio.json (build.py picks the credit from it) -> tts sound.
 SOUNDS = {"maya2": "indic", "drama3": "standard"}
 BUCKET = "dispatch-audio"
@@ -159,6 +161,12 @@ def render(engine, story_id, paras):
     return mp3, round(report["seconds"]), starts
 
 
+def upload(sid):
+    """Put the rendered MP3 in the R2 bucket the site serves audio from."""
+    subprocess.run(["npx", "wrangler", "r2", "object", "put", f"{BUCKET}/{sid}.mp3", "--file", os.path.join(OUT, sid + ".mp3"),
+                    "--content-type", "audio/mpeg", "--remote"], check=True, cwd=os.path.dirname(ROOT))
+
+
 def main(ids):
     index = json.load(open(INDEX)) if os.path.exists(INDEX) else {}
     stories = dict(script(p) for p in sorted(glob.glob(os.path.join(ROOT, "stories", "*.md"))))
@@ -172,8 +180,8 @@ def main(ids):
         engine, paras = stories[sid]
         t0 = time.time()
         mp3, seconds, marks = render(engine, sid, paras)
-        subprocess.run(["npx", "wrangler", "r2", "object", "put", f"{BUCKET}/{sid}.mp3", "--file", mp3,
-                        "--content-type", "audio/mpeg", "--remote"], check=True, cwd=os.path.dirname(ROOT))
+        if UPLOAD:
+            upload(sid)
         index[sid] = {"seconds": seconds, "marks": marks, "engine": engine, "bytes": os.path.getsize(mp3)}
         json.dump(index, open(INDEX, "w"), indent=1, sort_keys=True)
         print(f"{sid}: {seconds // 60}:{seconds % 60:02d} of audio read by {engine}, {len(marks)} sentences, "
@@ -182,6 +190,8 @@ def main(ids):
 
 if __name__ == "__main__":
     args = sys.argv[1:]
+    if "--no-upload" in args:
+        args.remove("--no-upload"); UPLOAD = False
     if "--gender-tags" in args:
         args.remove("--gender-tags"); CAST = False
     if "--voices" in args:

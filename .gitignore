@@ -16,3 +16,6 @@ output/
 
 # Dispatch read-aloud MP3s live in the dispatch-audio R2 bucket (see tails/README.md)
 public/singularity/dispatches-from-the-tails/audio/
+
+# Per-dispatch publish bundles (tails/publish.py): MP3s and teaser videos, not for git
+tails/bundles/
