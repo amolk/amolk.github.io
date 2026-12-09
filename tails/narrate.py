@@ -136,6 +136,53 @@ def cast_file(story_id, units, transcript, sound):
     return path
 
 
+REGISTRY = os.path.expanduser("~/work/tts/voices/registry.json")
+
+
+def contrast(units, cast_path, story_id):
+    """Narrate each quoted paragraph in the narrator of the other gender to the voice that speaks the quote.
+
+    Amol's rule: a character's quote must sound clearly different from the narration around it, so a
+    paragraph where a woman is quoted is narrated by the male narrator, and the other way round. Turns
+    still alternate every 3 to 7 sentences; a quoted paragraph that needs the other narrator switches
+    early, at its own start, and the narration carries on in that voice until the next turn ends."""
+    c = json.load(open(cast_path, encoding="utf-8"))
+    gender = {v["id"]: v["gender"] for v in json.load(open(REGISTRY, encoding="utf-8"))["voices"]}
+    narr = c.get("narrators") or {}
+    if NARRATORS or "Narrator 2" not in narr:
+        return units                                  # one narrator: nothing to choose
+    letter_of = {gender.get(narr["Narrator 1"]): "M", gender.get(narr["Narrator 2"]): "F"}   # tts: M is Narrator 1
+    if len(letter_of) < 2 or None in letter_of:
+        return units
+    voice = {ch["name"]: ch["voice"] for ch in c.get("characters", [])}
+    quoted = {}                                       # paragraph -> genders of the voices quoted in it
+    for sp in c.get("spans", []):
+        g = gender.get(voice.get(sp.get("character")))
+        for r in sp.get("ranges", []):
+            if g:
+                quoted.setdefault(units[r["unit"]]["para"], set()).add(g)
+    need = {}
+    for p, gs in quoted.items():
+        if len(gs) == 1:
+            other = next(x for x in letter_of if x not in gs)
+            need[p] = letter_of[other]
+        else:
+            print(f"warning: {story_id}: paragraph {p} quotes both a man and a woman; its narrator is left as is",
+                  file=sys.stderr)
+    cur, prev_turn, prev_para, moved = None, None, None, 0
+    for u in units:
+        if u["para"] != prev_para:
+            if u["speaker"] != prev_turn:             # a planned turn starts: alternate
+                cur = u["speaker"] if cur is None else ("F" if cur == "M" else "M")
+                prev_turn = u["speaker"]
+            if need.get(u["para"], cur) != cur:
+                cur, moved = need[u["para"]], moved + 1
+            prev_para = u["para"]
+        u["speaker"] = cur
+    print(f"{story_id}: {len(need)} quoted paragraphs, narrator switched early for {moved}", file=sys.stderr)
+    return units
+
+
 def render(engine, story_id, paras):
     """Speak the dispatch with tts. Returns the MP3 path, its length and each body sentence's start time."""
     lists = json.load(open(PRONOUNCE, encoding="utf-8"))
@@ -152,6 +199,9 @@ def render(engine, story_id, paras):
         json.dump({"units": units}, open(transcript, "w", encoding="utf-8"), ensure_ascii=False)
         json.dump(lexicon, open(lex, "w", encoding="utf-8"), ensure_ascii=False)
         cast = ["--config", cast_file(story_id, units, transcript, SOUNDS[engine])] if CAST else []
+        if CAST:                                      # the cast says who is quoted; pick narrators to contrast
+            units = contrast(units, cast[1], story_id)
+            json.dump({"units": units}, open(transcript, "w", encoding="utf-8"), ensure_ascii=False)
         cast += ["--narrators", ",".join(NARRATORS)] if NARRATORS else []
         subprocess.run(["tts", "render", transcript, "--sound", SOUNDS[engine], "--lang", "en",
                         "--lexicon", lex, "-o", mp3] + cast, check=True)
