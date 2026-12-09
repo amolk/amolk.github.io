@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Render a dispatch's social teaser: a 30 to 50 second excerpt of its narration as a 1:1 video.
 
-The video looks like a cut from a full-length video of the story. The hero art pans
+The video looks like a cut from a full-length video of the story, labelled with its dispatch number. The hero art pans
 slowly under word-by-word captions, the voice fades in mid-sentence (the words before
 it already lit) and fades out on a line that leaves the listener wanting the rest,
 then an end card points to the full story.
@@ -24,7 +24,7 @@ Needs: data/words/<id>.json (words.py), the MP3 (narrate.py writes it to
 public/.../audio/<id>.mp3), the hero art at public/.../images/<id>.jpg, ffmpeg, and
 macOS's Avenir Next. `--pick` needs the `claude` CLI.
 """
-import json, os, re, subprocess, sys, tempfile
+import glob, json, os, re, subprocess, sys, tempfile
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
@@ -221,7 +221,7 @@ def end_card(url, credit):
     return im
 
 
-def frames(hero, words, t_audio, url, credit):
+def frames(hero, words, t_audio, url, credit, label):
     """frame(t) for the video: hero art panning under captions, fade to black, end card."""
     t_end, card_in = t_audio + HOLD, t_audio - 2.6
     src = Image.open(hero).convert("RGB")
@@ -250,7 +250,7 @@ def frames(hero, words, t_audio, url, credit):
         im = darken(kenburns(t), 0.3 + 0.7 * ease(t / FADE_IN))        # rise from dim with the voice
         im = Image.composite(black, im, grad); im = Image.composite(black, im, topg)
         d = ImageDraw.Draw(im)
-        pill(d, (44, 40), "EXCERPT", lab, (10, 10, 10), AMBER)
+        pill(d, (44, 40), label, lab, (10, 10, 10), AMBER)
         tracked(d, (W - 44, 47), SERIES, lab, (240, 240, 240), 0.12, anchor_right=True)
         p = next((p for t0, t1, p in pg if t0 <= t < t1), None)
         if p:
@@ -277,7 +277,9 @@ def render(sid, out, mp3=None, words_path=None, still=None):
     for w in words: w["w"] = curly(w["w"])
     engine = json.load(open(os.path.join(ROOT, "data", "audio.json")))[sid]["engine"]
     url = re.sub(r"^https?://(www\.)?", "", CONFIG["url"]).rstrip("/") + "/" + sid      # shown without https://
-    frame, t_end = frames(os.path.join(SITE, "images", sid + ".jpg"), words, b - a, url, CREDITS[engine])
+    story = open(glob.glob(os.path.join(ROOT, "stories", f"*-{sid}.md"))[0], encoding="utf-8").read()
+    label = "DISPATCH " + re.search(r"^tale:\s*(\d+)", story, re.M).group(1)          # the number it went out as
+    frame, t_end = frames(os.path.join(SITE, "images", sid + ".jpg"), words, b - a, url, CREDITS[engine], label)
     if still is not None:
         frame(still).save(out); return t_end
     mp3 = mp3 or os.path.join(SITE, "audio", sid + ".mp3")
