@@ -16,9 +16,22 @@ data/pronounce.json (keyed by story id; "*" applies to every story). It is
 passed to tts as the lexicon, and tts spells out numbers, currencies and
 shouted runs.
 
+Quotes are read in the speaker's own voice. `tts cast` lists the characters
+who speak, says who says each quote, and gives each character a voice from the
+voice registry in ~/work/tts (approved voices only, once any are approved). The
+cast is saved in data/casts/<id>.json, a tts job config; edit a narrator's or
+character's voice there to change it. It is reused
+until the story's text changes; then the story is cast again, keeping each
+character's voice. The narrator still reads "she said".
+With --gender-tags, quotes are instead read by the narrators' M or F voice from
+the hand-written tags in data/quote_voices.json.
+
 Usage (from the repo root; needs `tts` on PATH, see ~/work/tts/README.md):
   python3 tails/narrate.py            # dispatches with no audio yet
   python3 tails/narrate.py flatline   # one dispatch, re-rendered
+  python3 tails/narrate.py --voices standard:uk-man,standard:irish-woman flatline   # cast from these voices only
+  python3 tails/narrate.py --sounds standard,indic,elevenlabs flatline   # characters may use these models/services
+  python3 tails/narrate.py --narrators standard:story-female flatline    # one narrator instead of the pair
 Then run: python3 tails/build.py
 
 Writes public/singularity/dispatches-from-the-tails/audio/<id>.mp3 (kept out of
@@ -26,7 +39,7 @@ git), uploads it to the dispatch-audio R2 bucket with wrangler, and records its
 length, size and sentence start times in tails/data/audio.json. The site's worker
 serves the MP3s from the bucket. Needs a wrangler login.
 """
-import glob, json, os, re, subprocess, sys, tempfile, time
+import glob, hashlib, json, os, re, subprocess, sys, tempfile, time
 
 from sentences import blocks
 
@@ -35,10 +48,16 @@ OUT = os.path.join(os.path.dirname(ROOT), "public", "singularity", "dispatches-f
 INDEX = os.path.join(ROOT, "data", "audio.json")
 PRONOUNCE = os.path.join(ROOT, "data", "pronounce.json")
 # Who speaks each quoted paragraph: story id -> {first 48 characters of the paragraph: "M" or "F"}.
-# Quoted sentences in a tagged paragraph are read by the voice of the speaker's gender in the
-# story, whatever the turn. Untagged quotes (scare quotes, written statements, speakers whose
-# gender the story doesn't give) stay with the narrating voice.
+# In a tagged paragraph the narrating voice of the turn still reads the paragraph, and only the
+# words inside quotation marks are read by the voice of the speaker's gender (tts's "quote"
+# field). Untagged quotes (scare quotes, written statements, speakers whose gender the story
+# doesn't give) stay with the narrating voice.
 QUOTES = os.path.join(ROOT, "data", "quote_voices.json")
+CASTS = os.path.join(ROOT, "data", "casts")         # tts cast output per story, reviewable
+CAST = True                                          # False: use QUOTES (--gender-tags)
+VOICES = None                                        # allow list for casting; None: tts's default
+CAST_SOUNDS = None                                   # models/services characters may use; None: local ones
+NARRATORS = None                                     # one or two narrator voice ids; None: the sound's pair
 # Engine name recorded in audio.json (build.py picks the credit from it) -> tts sound.
 SOUNDS = {"maya2": "indic", "drama3": "standard"}
 BUCKET = "dispatch-audio"
@@ -78,45 +97,62 @@ def turns(paras):
 
 
 def quote_voices(story_id, paras):
-    """{(paragraph, sentence): "M"|"F"} for quoted sentences in tagged paragraphs.
+    """{paragraph: "M"|"F"}: the voice for the quoted words of each tagged paragraph.
 
-    A sentence counts as quoted if it has a quotation mark or falls inside a quote
-    left open by an earlier sentence of the same paragraph."""
+    tts splits each sentence at its quotation marks, so the narrator keeps "she
+    said" and a quote left open carries on into the next sentence."""
     tags = json.load(open(QUOTES, encoding="utf-8")).get(story_id, {}) if os.path.exists(QUOTES) else {}
     out, used = {}, set()
     for p, sents in enumerate(paras[2:], 2):
-        voice = tags.get(sents[0][:48])
-        if not voice:
-            continue
-        used.add(sents[0][:48])
-        inside = False
-        for i, s in enumerate(sents):
-            t = s.replace("\u201c", '"').replace("\u201d", '"')
-            if '"' in t or inside:
-                out[(p, i)] = voice
-            if t.count('"') % 2:
-                inside = not inside
+        # A key is the paragraph's first 48 characters, which may run past its first sentence.
+        key = next((k for k in tags if " ".join(sents).startswith(k)), None)
+        if key:
+            out[p] = tags[key]
+            used.add(key)
     for key in set(tags) - used:
         print(f"warning: {story_id}: no paragraph starts with {key!r}; its quote voice is unused", file=sys.stderr)
     return out
+
+
+def cast_file(story_id, units, transcript, sound):
+    """The story's cast, made with `tts cast` when missing or made for other text."""
+    path = os.path.join(CASTS, story_id + ".json")
+    want = hashlib.sha256("\n".join(u["text"] for u in units).encode()).hexdigest()[:16]   # tts cast.fingerprint
+    if os.path.exists(path) and json.load(open(path, encoding="utf-8")).get("transcript") == want:
+        return path
+    os.makedirs(CASTS, exist_ok=True)
+    keep = []
+    if os.path.exists(path):              # text changed: re-cast, but keep each character's voice
+        keep = ["--config", path + ".old"]
+        os.replace(path, path + ".old")
+    subprocess.run(["tts", "cast", transcript, "--sound", sound, "-o", path] + keep
+                   + (["--voices", ",".join(VOICES)] if VOICES else [])
+                   + (["--sounds", ",".join(CAST_SOUNDS)] if CAST_SOUNDS else [])
+                   + (["--narrators", ",".join(NARRATORS)] if NARRATORS else []), check=True)
+    if keep:
+        os.remove(path + ".old")
+    return path
 
 
 def render(engine, story_id, paras):
     """Speak the dispatch with tts. Returns the MP3 path, its length and each body sentence's start time."""
     lists = json.load(open(PRONOUNCE, encoding="utf-8"))
     lexicon = {**lists.get("*", {}), **lists.get(story_id, {})}
-    quoted = quote_voices(story_id, paras)
-    units = [{"text": sentence, "speaker": quoted.get((para_no, i), "MF"[turn_no % 2]), "para": para_no}
+    quoted = {} if CAST else quote_voices(story_id, paras)
+    units = [{"text": sentence, "speaker": "MF"[turn_no % 2], "para": para_no,
+              **({"quote": quoted[para_no]} if para_no in quoted else {})}
              for turn_no, turn in enumerate(turns(paras)) for para_no in turn
-             for i, sentence in enumerate(paras[para_no])]
+             for sentence in paras[para_no]]
     os.makedirs(OUT, exist_ok=True)
     mp3 = os.path.join(OUT, story_id + ".mp3")
     with tempfile.TemporaryDirectory() as tmp:
         transcript, lex = os.path.join(tmp, "units.json"), os.path.join(tmp, "lexicon.json")
         json.dump({"units": units}, open(transcript, "w", encoding="utf-8"), ensure_ascii=False)
         json.dump(lexicon, open(lex, "w", encoding="utf-8"), ensure_ascii=False)
+        cast = ["--config", cast_file(story_id, units, transcript, SOUNDS[engine])] if CAST else []
+        cast += ["--narrators", ",".join(NARRATORS)] if NARRATORS else []
         subprocess.run(["tts", "render", transcript, "--sound", SOUNDS[engine], "--lang", "en",
-                        "--lexicon", lex, "-o", mp3], check=True)
+                        "--lexicon", lex, "-o", mp3] + cast, check=True)
     report = json.load(open(os.path.splitext(mp3)[0] + ".json", encoding="utf-8"))
     # Marks are the body's sentences only (headline and byline are paragraphs 0 and 1).
     starts = [t["start"] for u, t in zip(units, report["units"]) if u["para"] >= 2]
@@ -145,4 +181,13 @@ def main(ids):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:])
+    args = sys.argv[1:]
+    if "--gender-tags" in args:
+        args.remove("--gender-tags"); CAST = False
+    if "--voices" in args:
+        i = args.index("--voices"); VOICES = args[i + 1].split(","); del args[i:i + 2]
+    if "--narrators" in args:
+        i = args.index("--narrators"); NARRATORS = args[i + 1].split(","); del args[i:i + 2]
+    if "--sounds" in args:
+        i = args.index("--sounds"); CAST_SOUNDS = args[i + 1].split(","); del args[i:i + 2]
+    main(args)
