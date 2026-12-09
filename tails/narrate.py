@@ -30,6 +30,7 @@ Usage (from the repo root; needs `tts` on PATH, see ~/work/tts/README.md):
   python3 tails/narrate.py flatline   # one dispatch, re-rendered
   python3 tails/narrate.py --voices standard:uk-man,standard:irish-woman flatline   # cast from these voices only
   python3 tails/narrate.py --sounds standard,indic,elevenlabs flatline   # characters may use these models/services
+  python3 tails/narrate.py --narrators standard:story-female flatline    # one narrator instead of the pair
 Then run: python3 tails/build.py
 
 Writes public/singularity/dispatches-from-the-tails/audio/<id>.mp3 (kept out of
@@ -55,6 +56,7 @@ CASTS = os.path.join(ROOT, "data", "casts")         # tts cast output per story,
 CAST = True                                          # False: use QUOTES (--gender-tags)
 VOICES = None                                        # allow list for casting; None: tts's default
 CAST_SOUNDS = None                                   # models/services characters may use; None: local ones
+NARRATORS = None                                     # one or two narrator voice ids; None: the sound's pair
 # Engine name recorded in audio.json (build.py picks the credit from it) -> tts sound.
 SOUNDS = {"maya2": "indic", "drama3": "standard"}
 BUCKET = "dispatch-audio"
@@ -146,6 +148,7 @@ def render(engine, story_id, paras):
         json.dump({"units": units}, open(transcript, "w", encoding="utf-8"), ensure_ascii=False)
         json.dump(lexicon, open(lex, "w", encoding="utf-8"), ensure_ascii=False)
         cast = ["--cast", cast_file(story_id, units, transcript, SOUNDS[engine])] if CAST else []
+        cast += ["--narrators", ",".join(NARRATORS)] if NARRATORS else []
         subprocess.run(["tts", "render", transcript, "--sound", SOUNDS[engine], "--lang", "en",
                         "--lexicon", lex, "-o", mp3] + cast, check=True)
     report = json.load(open(os.path.splitext(mp3)[0] + ".json", encoding="utf-8"))
@@ -181,6 +184,8 @@ if __name__ == "__main__":
         args.remove("--gender-tags"); CAST = False
     if "--voices" in args:
         i = args.index("--voices"); VOICES = args[i + 1].split(","); del args[i:i + 2]
+    if "--narrators" in args:
+        i = args.index("--narrators"); NARRATORS = args[i + 1].split(","); del args[i:i + 2]
     if "--sounds" in args:
         i = args.index("--sounds"); CAST_SOUNDS = args[i + 1].split(","); del args[i:i + 2]
     main(args)
