@@ -1,0 +1,2351 @@
+{
+ "tts_job": 1,
+ "sound": "standard",
+ "lang": "en",
+ "locale": null,
+ "sounds": [
+  "standard",
+  "indic"
+ ],
+ "voices": null,
+ "cast": true,
+ "narrators": {
+  "Narrator 1": "standard:radio-male",
+  "Narrator 2": "standard:radio-female-british"
+ },
+ "characters": [
+  {
+   "name": "Camila Ferreiro",
+   "gender": "female",
+   "age": "22",
+   "accent": "Uruguayan (Rioplatense Spanish-accented English)",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "name": "Rodolfo Bentancur",
+   "gender": "male",
+   "age": "61",
+   "accent": "Uruguayan (Rioplatense Spanish-accented English)",
+   "voice": "standard:us-man-southern"
+  },
+  {
+   "name": "Valeria Piñeyro",
+   "gender": "female",
+   "age": "47",
+   "accent": "Uruguayan (Rioplatense Spanish-accented English)",
+   "voice": "standard:radio-female"
+  },
+  {
+   "name": "Aurelio Bergara",
+   "gender": "male",
+   "age": "71",
+   "accent": "Uruguayan (Rioplatense Spanish-accented English)",
+   "voice": "standard:story-male-elder"
+  },
+  {
+   "name": "Leandro Olivera",
+   "gender": "male",
+   "age": "52",
+   "accent": "Uruguayan (Rioplatense Spanish-accented English)",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "name": "Inés Cabrera",
+   "gender": "female",
+   "age": "42",
+   "accent": "Uruguayan (Rioplatense Spanish-accented English)",
+   "voice": "standard:mexican-woman"
+  }
+ ],
+ "transcript": "1f1e0959c816bf78",
+ "spans": [
+  {
+   "id": 1,
+   "units": [
+    6
+   ],
+   "text": "enrol again.",
+   "ranges": [
+    {
+     "unit": 6,
+     "start": 10,
+     "end": 22
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 2,
+   "units": [
+    7
+   ],
+   "text": "walk north until the street ends.",
+   "ranges": [
+    {
+     "unit": 7,
+     "start": 32,
+     "end": 65
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 3,
+   "units": [
+    9
+   ],
+   "text": "If I throw it in a bin somebody can read it, a camera, whatever,",
+   "ranges": [
+    {
+     "unit": 9,
+     "start": 1,
+     "end": 65
+    }
+   ],
+   "character": "Camila Ferreiro"
+  },
+  {
+   "id": 4,
+   "units": [
+    10
+   ],
+   "text": "My friend burns hers but I don't carry a lighter.",
+   "ranges": [
+    {
+     "unit": 10,
+     "start": 1,
+     "end": 50
+    }
+   ],
+   "character": "Camila Ferreiro"
+  },
+  {
+   "id": 5,
+   "units": [
+    11
+   ],
+   "text": "mirror,",
+   "ranges": [
+    {
+     "unit": 11,
+     "start": 39,
+     "end": 46
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 6,
+   "units": [
+    17
+   ],
+   "text": "the foreknown,",
+   "ranges": [
+    {
+     "unit": 17,
+     "start": 48,
+     "end": 62
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 7,
+   "units": [
+    36
+   ],
+   "text": "consulta simulada,",
+   "ranges": [
+    {
+     "unit": 36,
+     "start": 11,
+     "end": 29
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 8,
+   "units": [
+    42
+   ],
+   "text": "The presidential vote is still there, the two close plebiscites went to a real ballot,",
+   "ranges": [
+    {
+     "unit": 42,
+     "start": 1,
+     "end": 87
+    }
+   ],
+   "character": "Rodolfo Bentancur"
+  },
+  {
+   "id": 9,
+   "units": [
+    43
+   ],
+   "text": "What we stopped doing is spending three weeks on posters and loudspeaker trucks, on a question where we already knew the answer to within a point or two.",
+   "ranges": [
+    {
+     "unit": 43,
+     "start": 1,
+     "end": 154
+    }
+   ],
+   "character": "Rodolfo Bentancur"
+  },
+  {
+   "id": 10,
+   "units": [
+    53
+   ],
+   "text": "I had a man who proposed to his girlfriend in October, and his ficha had it at 88% for the spring,",
+   "ranges": [
+    {
+     "unit": 53,
+     "start": 1,
+     "end": 99
+    }
+   ],
+   "character": "Valeria Piñeyro"
+  },
+  {
+   "id": 11,
+   "units": [
+    54,
+    55
+   ],
+   "text": "He said it felt like he was late for something. Then they compared files, which I tell people not to do, and hers had it as well.",
+   "ranges": [
+    {
+     "unit": 54,
+     "start": 1,
+     "end": 48
+    },
+    {
+     "unit": 55,
+     "start": 0,
+     "end": 81
+    }
+   ],
+   "character": "Valeria Piñeyro"
+  },
+  {
+   "id": 12,
+   "units": [
+    69
+   ],
+   "text": "constancy bonus,",
+   "ranges": [
+    {
+     "unit": 69,
+     "start": 12,
+     "end": 28
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 13,
+   "units": [
+    76
+   ],
+   "text": "If someone writes seven options out of twelve that end up at home, that is not difficult for us, that is seven in twelve,",
+   "ranges": [
+    {
+     "unit": 76,
+     "start": 1,
+     "end": 122
+    }
+   ],
+   "character": "Rodolfo Bentancur"
+  },
+  {
+   "id": 14,
+   "units": [
+    77
+   ],
+   "text": "Frankly the dice people are easier than my brother-in-law.",
+   "ranges": [
+    {
+     "unit": 77,
+     "start": 1,
+     "end": 59
+    }
+   ],
+   "character": "Rodolfo Bentancur"
+  },
+  {
+   "id": 15,
+   "units": [
+    78
+   ],
+   "text": "ruido hondo,",
+   "ranges": [
+    {
+     "unit": 78,
+     "start": 30,
+     "end": 42
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 16,
+   "units": [
+    84
+   ],
+   "text": "If I know my sister will forgive me, and she does, nobody says she didn't choose it.",
+   "ranges": [
+    {
+     "unit": 84,
+     "start": 1,
+     "end": 85
+    }
+   ],
+   "character": "Aurelio Bergara"
+  },
+  {
+   "id": 17,
+   "units": [
+    86
+   ],
+   "text": "I've taught for twenty years that being free and being random are different things, it's week two of the course,",
+   "ranges": [
+    {
+     "unit": 86,
+     "start": 1,
+     "end": 113
+    }
+   ],
+   "character": "Leandro Olivera"
+  },
+  {
+   "id": 18,
+   "units": [
+    87,
+    88
+   ],
+   "text": "My own daughter has a cascabel. So I'm obviously not teaching it very well.",
+   "ranges": [
+    {
+     "unit": 87,
+     "start": 1,
+     "end": 32
+    },
+    {
+     "unit": 88,
+     "start": 0,
+     "end": 43
+    }
+   ],
+   "character": "Leandro Olivera"
+  },
+  {
+   "id": 19,
+   "units": [
+    97
+   ],
+   "text": "You need the odd ones, statistically, the ones who quit a good job for no reason, or you can't estimate anything off the usual path,",
+   "ranges": [
+    {
+     "unit": 97,
+     "start": 1,
+     "end": 133
+    }
+   ],
+   "character": "Inés Cabrera"
+  },
+  {
+   "id": 20,
+   "units": [
+    98,
+    99
+   ],
+   "text": "And those are the ones on the ferry to Buenos Aires. I raised it in 2037.",
+   "ranges": [
+    {
+     "unit": 98,
+     "start": 1,
+     "end": 53
+    },
+    {
+     "unit": 99,
+     "start": 0,
+     "end": 20
+    }
+   ],
+   "character": "Inés Cabrera"
+  },
+  {
+   "id": 21,
+   "units": [
+    108
+   ],
+   "text": "beca de ruido,",
+   "ranges": [
+    {
+     "unit": 108,
+     "start": 35,
+     "end": 49
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 22,
+   "units": [
+    115,
+    116
+   ],
+   "text": "Then I go back, I suppose. I'd have to redo third year,",
+   "ranges": [
+    {
+     "unit": 115,
+     "start": 1,
+     "end": 27
+    },
+    {
+     "unit": 116,
+     "start": 0,
+     "end": 28
+    }
+   ],
+   "character": "Camila Ferreiro"
+  }
+ ],
+ "ranges": [
+  {
+   "unit": 0,
+   "start": 0,
+   "end": 100,
+   "text": "Uruguay Tests Every Law on a Model of Its 3.5 Million People. Some of Its Young Now Decide by Dice..",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 1,
+   "start": 0,
+   "end": 22,
+   "text": "By Marisol Etcheverry.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 2,
+   "start": 0,
+   "end": 224,
+   "text": "On Sunday morning at the Tristán Narvaja street market, between a stall of used gramophone needles and a man selling caged finches, Camila Ferreiro borrowed a mate tray from a stallholder and rolled a twelve-sided die on it.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 3,
+   "start": 0,
+   "end": 86,
+   "text": "Ferreiro, 22, had written twelve options on the back of a bus ticket the night before.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 4,
+   "start": 0,
+   "end": 20,
+   "text": "Seven sent her home.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 5,
+   "start": 0,
+   "end": 27,
+   "text": "Three sent her to the port.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 6,
+   "start": 0,
+   "end": 8,
+   "text": "One said",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 6,
+   "start": 10,
+   "end": 22,
+   "text": "enrol again.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 7,
+   "start": 0,
+   "end": 30,
+   "text": "The die showed nine, which was",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 7,
+   "start": 32,
+   "end": 65,
+   "text": "walk north until the street ends.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 8,
+   "start": 0,
+   "end": 63,
+   "text": "She put the ticket in her mouth, chewed it and started walking.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 9,
+   "start": 1,
+   "end": 65,
+   "text": "If I throw it in a bin somebody can read it, a camera, whatever,",
+   "speaker": "Camila Ferreiro",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 9,
+   "start": 67,
+   "end": 76,
+   "text": "she said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 10,
+   "start": 1,
+   "end": 50,
+   "text": "My friend burns hers but I don't carry a lighter.",
+   "speaker": "Camila Ferreiro",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 11,
+   "start": 0,
+   "end": 37,
+   "text": "The reader she had in mind is Espejo,",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 11,
+   "start": 39,
+   "end": 46,
+   "text": "mirror,",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 11,
+   "start": 48,
+   "end": 99,
+   "text": "a computer model of the whole Uruguayan population.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 12,
+   "start": 0,
+   "end": 84,
+   "text": "Since 2032 the government has run every bill through it before the bill becomes law.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 13,
+   "start": 0,
+   "end": 129,
+   "text": "A tax change, a school timetable or a bus route is tried first on the simulated 3.5 million and withdrawn if it goes badly there.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 14,
+   "start": 0,
+   "end": 68,
+   "text": "To do this the model has to forecast what individual people will do.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 15,
+   "start": 0,
+   "end": 217,
+   "text": "The National Institute of Counterfactuals, which operates it, says Espejo correctly predicts 94% of what it calls major individual choices a year ahead: who will move, change jobs, marry, default on a loan or relapse.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 16,
+   "start": 0,
+   "end": 69,
+   "text": "By most measures Uruguay is now the best-run country in the Americas.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 17,
+   "start": 0,
+   "end": 46,
+   "text": "It also has a clinical diagnosis, lo previsto,",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 17,
+   "start": 48,
+   "end": 62,
+   "text": "the foreknown,",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 17,
+   "start": 64,
+   "end": 109,
+   "text": "for people distressed by their own forecasts.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 18,
+   "start": 0,
+   "end": 101,
+   "text": "And it has a youth movement whose members make decisions by dice so that the model has less to go on.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 19,
+   "start": 0,
+   "end": 41,
+   "text": "They call what they produce ruido, noise.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 20,
+   "start": 0,
+   "end": 9,
+   "text": "The copy.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 21,
+   "start": 0,
+   "end": 70,
+   "text": "Espejo exists because Uruguay was easier to model than most countries.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 22,
+   "start": 0,
+   "end": 164,
+   "text": "By late 2026 it had a single national health record, a digital identity for nearly every adult and a school programme that had given each child a laptop since 2007.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 23,
+   "start": 0,
+   "end": 80,
+   "text": "It had 3.4 million people, who by regional standards trusted their institutions.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 24,
+   "start": 0,
+   "end": 46,
+   "text": "AI systems were improving quickly that winter.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 25,
+   "start": 0,
+   "end": 145,
+   "text": "The length of task they could finish unaided was doubling every 3.6 months, and the best models had become cheap enough for a mid-sized ministry.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 26,
+   "start": 0,
+   "end": 81,
+   "text": "In December the planning office began linking the health, school and tax records.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 27,
+   "start": 0,
+   "end": 117,
+   "text": "The first version, in 2029, answered one question: what would happen to hospital waiting lists if clinic hours moved.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 28,
+   "start": 0,
+   "end": 29,
+   "text": "It was right to within a day.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 29,
+   "start": 0,
+   "end": 44,
+   "text": "By 2031 it was being asked about sentencing.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 30,
+   "start": 0,
+   "end": 57,
+   "text": "A year later every bill had to carry a simulation report.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 31,
+   "start": 0,
+   "end": 64,
+   "text": "The homicide rate has fallen from 11 per 100,000 in 2026 to 1.9.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 32,
+   "start": 0,
+   "end": 40,
+   "text": "Life expectancy has risen from 78 to 84.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 33,
+   "start": 0,
+   "end": 48,
+   "text": "Growth has averaged 5.6% a year for eight years.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 34,
+   "start": 0,
+   "end": 92,
+   "text": "The institute attributes much of this to bills that failed in simulation and were withdrawn.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 35,
+   "start": 0,
+   "end": 67,
+   "text": "In 2033 a constitutional reform extended the method to referendums.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 36,
+   "start": 0,
+   "end": 9,
+   "text": "Under the",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 36,
+   "start": 11,
+   "end": 29,
+   "text": "consulta simulada,",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 36,
+   "start": 31,
+   "end": 162,
+   "text": "the Electoral Court asks Espejo how the country would vote after a full campaign and publishes the answer with its margin of error.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 37,
+   "start": 0,
+   "end": 72,
+   "text": "A real ballot is held only if the forecast margin is under three points.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 38,
+   "start": 0,
+   "end": 74,
+   "text": "There have been 31 simulated plebiscites in seven years and two real ones.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 39,
+   "start": 0,
+   "end": 56,
+   "text": "The constitution still requires a presidential election.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 40,
+   "start": 0,
+   "end": 85,
+   "text": "Before the 2039 vote the Court sealed Espejo's forecast in an envelope a month ahead.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 41,
+   "start": 0,
+   "end": 43,
+   "text": "It missed the winner's share by 0.3 points.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 42,
+   "start": 1,
+   "end": 87,
+   "text": "The presidential vote is still there, the two close plebiscites went to a real ballot,",
+   "speaker": "Rodolfo Bentancur",
+   "voice": "standard:us-man-southern"
+  },
+  {
+   "unit": 42,
+   "start": 89,
+   "end": 142,
+   "text": "said Rodolfo Bentancur, 61, the institute's director.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 43,
+   "start": 1,
+   "end": 154,
+   "text": "What we stopped doing is spending three weeks on posters and loudspeaker trucks, on a question where we already knew the answer to within a point or two.",
+   "speaker": "Rodolfo Bentancur",
+   "voice": "standard:us-man-southern"
+  },
+  {
+   "unit": 44,
+   "start": 0,
+   "end": 10,
+   "text": "The ficha.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 45,
+   "start": 0,
+   "end": 83,
+   "text": "Any citizen can request a ficha, the model's twelve-month forecast for that person.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 46,
+   "start": 0,
+   "end": 19,
+   "text": "About 600,000 have.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 47,
+   "start": 0,
+   "end": 3,
+   "text": "Dr.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 48,
+   "start": 0,
+   "end": 74,
+   "text": "Valeria Piñeyro, 47, runs a clinic for lo previsto at the Hospital Maciel.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 49,
+   "start": 0,
+   "end": 48,
+   "text": "She has treated 2,300 patients there since 2036.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 50,
+   "start": 0,
+   "end": 52,
+   "text": "They are not depressed in the usual sense, she said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 51,
+   "start": 0,
+   "end": 25,
+   "text": "They sleep and they work.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 52,
+   "start": 0,
+   "end": 132,
+   "text": "Many describe standing in a supermarket aisle unable to pick a yoghurt, and say they feel the choice was made before they got there.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 53,
+   "start": 1,
+   "end": 99,
+   "text": "I had a man who proposed to his girlfriend in October, and his ficha had it at 88% for the spring,",
+   "speaker": "Valeria Piñeyro",
+   "voice": "standard:radio-female"
+  },
+  {
+   "unit": 53,
+   "start": 101,
+   "end": 114,
+   "text": "Piñeyro said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 54,
+   "start": 1,
+   "end": 48,
+   "text": "He said it felt like he was late for something.",
+   "speaker": "Valeria Piñeyro",
+   "voice": "standard:radio-female"
+  },
+  {
+   "unit": 55,
+   "start": 0,
+   "end": 81,
+   "text": "Then they compared files, which I tell people not to do, and hers had it as well.",
+   "speaker": "Valeria Piñeyro",
+   "voice": "standard:radio-female"
+  },
+  {
+   "unit": 56,
+   "start": 0,
+   "end": 85,
+   "text": "The Ministry of Public Health estimates that 9% of adults under 35 meet the criteria.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 57,
+   "start": 0,
+   "end": 57,
+   "text": "The institute now advises people not to read their files.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 58,
+   "start": 0,
+   "end": 66,
+   "text": "Its leaflets are modelled on the ministry's campaign against salt.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 59,
+   "start": 0,
+   "end": 5,
+   "text": "Dice.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 60,
+   "start": 0,
+   "end": 75,
+   "text": "Ruido began around 2035 as a party game in the bars of the Cordón district.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 61,
+   "start": 0,
+   "end": 63,
+   "text": "Within a couple of years people were running their lives by it.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 62,
+   "start": 0,
+   "end": 133,
+   "text": "Ruidistas carry dice, or a pendant called a cascabel, which draws random numbers from a decaying isotope the size of a grain of rice.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 63,
+   "start": 0,
+   "end": 63,
+   "text": "They let it choose a route or a dinner, and sometimes a degree.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 64,
+   "start": 0,
+   "end": 127,
+   "text": "There are ruido concerts in which the audience's rolls set the score, and a gallery on Calle Durazno that opens on random days.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 65,
+   "start": 0,
+   "end": 92,
+   "text": "Ferreiro left a nursing course in her third year on a roll she had promised herself to obey.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 66,
+   "start": 0,
+   "end": 18,
+   "text": "Noise has a price.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 67,
+   "start": 0,
+   "end": 96,
+   "text": "Emergency wards log a category of injury, mostly to cyclists, that staff call a tirada, a throw.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 68,
+   "start": 0,
+   "end": 151,
+   "text": "Since 2037 employers have been allowed to buy an applicant's legibility index, a score of how forecastable the person is, with the applicant's consent.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 69,
+   "start": 0,
+   "end": 10,
+   "text": "Most pay a",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 69,
+   "start": 12,
+   "end": 28,
+   "text": "constancy bonus,",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 69,
+   "start": 30,
+   "end": 80,
+   "text": "typically 12% of salary, to staff in the top band.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 70,
+   "start": 0,
+   "end": 43,
+   "text": "Lenders and health mutuals price by it too.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 71,
+   "start": 0,
+   "end": 54,
+   "text": "A ruidista pays more for a flat, a loan and a dentist.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 72,
+   "start": 0,
+   "end": 42,
+   "text": "Espejo has been changed to deal with them.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 73,
+   "start": 0,
+   "end": 105,
+   "text": "The die is random, but a person chooses the options on the bus ticket, and those choices can be forecast.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 74,
+   "start": 0,
+   "end": 80,
+   "text": "The model now predicts each ruidista as a spread of outcomes with odds attached.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 75,
+   "start": 0,
+   "end": 105,
+   "text": "The institute says it also identifies who will take up ruido two years before they do, with 91% accuracy.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 76,
+   "start": 1,
+   "end": 122,
+   "text": "If someone writes seven options out of twelve that end up at home, that is not difficult for us, that is seven in twelve,",
+   "speaker": "Rodolfo Bentancur",
+   "voice": "standard:us-man-southern"
+  },
+  {
+   "unit": 76,
+   "start": 124,
+   "end": 139,
+   "text": "Bentancur said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 77,
+   "start": 1,
+   "end": 59,
+   "text": "Frankly the dice people are easier than my brother-in-law.",
+   "speaker": "Rodolfo Bentancur",
+   "voice": "standard:us-man-southern"
+  },
+  {
+   "unit": 78,
+   "start": 0,
+   "end": 28,
+   "text": "Some ruidistas have moved to",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 78,
+   "start": 30,
+   "end": 42,
+   "text": "ruido hondo,",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 78,
+   "start": 44,
+   "end": 111,
+   "text": "deep noise, in which a second device generates the options as well.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 79,
+   "start": 0,
+   "end": 85,
+   "text": "The institute's reply was to stop forecasting them one by one and forecast the group.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 80,
+   "start": 0,
+   "end": 32,
+   "text": "Both sides publish their scores.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 81,
+   "start": 0,
+   "end": 113,
+   "text": "In the most secular country in Latin America, Sunday attendance at Montevideo's cathedral has tripled since 2036.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 82,
+   "start": 0,
+   "end": 131,
+   "text": "Monsignor Aurelio Bergara, 71, the auxiliary bishop, wrote a pastoral letter on the subject in June, and the kiosks sold out of it.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 83,
+   "start": 0,
+   "end": 128,
+   "text": "He said in an interview that God's foreknowledge has never cancelled anyone's freedom and he did not see how a ministry's could.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 84,
+   "start": 1,
+   "end": 85,
+   "text": "If I know my sister will forgive me, and she does, nobody says she didn't choose it.",
+   "speaker": "Aurelio Bergara",
+   "voice": "standard:story-male-elder"
+  },
+  {
+   "unit": 85,
+   "start": 0,
+   "end": 93,
+   "text": "Leandro Olivera, 52, a philosopher at the University of the Republic, has a ruidista at home.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 86,
+   "start": 1,
+   "end": 113,
+   "text": "I've taught for twenty years that being free and being random are different things, it's week two of the course,",
+   "speaker": "Leandro Olivera",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "unit": 86,
+   "start": 115,
+   "end": 123,
+   "text": "he said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 87,
+   "start": 1,
+   "end": 32,
+   "text": "My own daughter has a cascabel.",
+   "speaker": "Leandro Olivera",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "unit": 88,
+   "start": 0,
+   "end": 43,
+   "text": "So I'm obviously not teaching it very well.",
+   "speaker": "Leandro Olivera",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "unit": 89,
+   "start": 0,
+   "end": 10,
+   "text": "The ferry.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 90,
+   "start": 0,
+   "end": 71,
+   "text": "An estimated 46,000 Uruguayans aged 18 to 35 have emigrated since 2036.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 91,
+   "start": 0,
+   "end": 141,
+   "text": "Most went across the river to Buenos Aires, where one street in the San Telmo district is lined with Uruguayan bars that keep no fixed hours.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 92,
+   "start": 0,
+   "end": 107,
+   "text": "The institute's own figures show the emigrants come heavily from the least legible tenth of the population.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 93,
+   "start": 0,
+   "end": 118,
+   "text": "Each departure makes Espejo's accuracy figure a little better, and the engineers who built it count that as a problem.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 94,
+   "start": 0,
+   "end": 75,
+   "text": "The model is asked what would happen under a law that has never been tried.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 95,
+   "start": 0,
+   "end": 193,
+   "text": "It can answer only because some people have already done things their circumstances did not predict, such as quitting a secure job or moving for no clear gain, and it has watched what followed.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 96,
+   "start": 0,
+   "end": 77,
+   "text": "With fewer of them, its answers about untried policies rest on less evidence.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 97,
+   "start": 1,
+   "end": 133,
+   "text": "You need the odd ones, statistically, the ones who quit a good job for no reason, or you can't estimate anything off the usual path,",
+   "speaker": "Inés Cabrera",
+   "voice": "standard:mexican-woman"
+  },
+  {
+   "unit": 97,
+   "start": 135,
+   "end": 196,
+   "text": "said Inés Cabrera, 42, a statistician who left the institute.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 98,
+   "start": 1,
+   "end": 53,
+   "text": "And those are the ones on the ferry to Buenos Aires.",
+   "speaker": "Inés Cabrera",
+   "voice": "standard:mexican-woman"
+  },
+  {
+   "unit": 99,
+   "start": 0,
+   "end": 20,
+   "text": "I raised it in 2037.",
+   "speaker": "Inés Cabrera",
+   "voice": "standard:mexican-woman"
+  },
+  {
+   "unit": 100,
+   "start": 0,
+   "end": 33,
+   "text": "Cabrera has also audited the 94%.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 101,
+   "start": 0,
+   "end": 61,
+   "text": "The institute scores Espejo on its own list of major choices.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 102,
+   "start": 0,
+   "end": 100,
+   "text": "She asked citizens which of their decisions they considered important and scored the model on those.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 103,
+   "start": 0,
+   "end": 11,
+   "text": "It got 71%.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 104,
+   "start": 0,
+   "end": 36,
+   "text": "Paraguay licensed the model in 2038.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 105,
+   "start": 0,
+   "end": 63,
+   "text": "An Argentine province and two Chilean regions signed last year.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 106,
+   "start": 0,
+   "end": 52,
+   "text": "Early results in all four are weaker than Uruguay's.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 107,
+   "start": 0,
+   "end": 65,
+   "text": "Their records are thinner, Cabrera said, and go back fewer years.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 108,
+   "start": 0,
+   "end": 33,
+   "text": "In March the institute proposed a",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 108,
+   "start": 35,
+   "end": 49,
+   "text": "beca de ruido,",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 108,
+   "start": 51,
+   "end": 132,
+   "text": "a noise grant: a monthly payment to 5,000 citizens to go on deciding by cascabel.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 109,
+   "start": 0,
+   "end": 57,
+   "text": "The ruidistas' assemblies voted it down by show of hands.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 110,
+   "start": 0,
+   "end": 46,
+   "text": "Espejo had put the chance of a refusal at 97%.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 111,
+   "start": 0,
+   "end": 116,
+   "text": "Three of the twelve options on Ferreiro's bus ticket sent her to the port, where the ferries leave for Buenos Aires.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 112,
+   "start": 0,
+   "end": 121,
+   "text": "On Sunday the die sent her north instead, and her street ended at a railway yard in Bella Vista, an hour from the market.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 113,
+   "start": 0,
+   "end": 21,
+   "text": "She sat on a sleeper.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 114,
+   "start": 0,
+   "end": 78,
+   "text": "Asked what she would do if a roll ever sent her back to nursing, she shrugged.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 115,
+   "start": 1,
+   "end": 27,
+   "text": "Then I go back, I suppose.",
+   "speaker": "Camila Ferreiro",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 116,
+   "start": 0,
+   "end": 28,
+   "text": "I'd have to redo third year,",
+   "speaker": "Camila Ferreiro",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 116,
+   "start": 30,
+   "end": 39,
+   "text": "she said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 117,
+   "start": 0,
+   "end": 32,
+   "text": "Then she took the die out again.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  }
+ ],
+ "estimate": {
+  "characters": 9733,
+  "by_sound": {
+   "standard": {
+    "characters": 9733,
+    "usd": 0.0
+   }
+  },
+  "usd": 0.0
+ },
+ "units": [
+  {
+   "text": "Uruguay Tests Every Law on a Model of Its 3.5 Million People. Some of Its Young Now Decide by Dice..",
+   "para": 0,
+   "spoken": "Uruguay Tests Every Law on a Model of Its three point five Million People. Some of Its Young Now Decide by Dice..",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "By Marisol Etcheverry.",
+   "para": 1,
+   "spoken": "By Marisol Etcheverry.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "On Sunday morning at the Tristán Narvaja street market, between a stall of used gramophone needles and a man selling caged finches, Camila Ferreiro borrowed a mate tray from a stallholder and rolled a twelve-sided die on it.",
+   "para": 2,
+   "spoken": "On Sunday morning at the Tristán Narvaja street market, between a stall of used gramophone needles and a man selling caged finches, Camila Ferreiro borrowed a mate tray from a stallholder and rolled a twelve-sided die on it.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Ferreiro, 22, had written twelve options on the back of a bus ticket the night before.",
+   "para": 3,
+   "spoken": "Ferreiro, twenty-two, had written twelve options on the back of a bus ticket the night before.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Seven sent her home.",
+   "para": 3,
+   "spoken": "Seven sent her home.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Three sent her to the port.",
+   "para": 3,
+   "spoken": "Three sent her to the port.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "One said \"enrol again.\"",
+   "para": 3,
+   "spoken": "One said \"enrol again.\"",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The die showed nine, which was \"walk north until the street ends.\"",
+   "para": 3,
+   "spoken": "The die showed nine, which was \"walk north until the street ends.\"",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "She put the ticket in her mouth, chewed it and started walking.",
+   "para": 3,
+   "spoken": "She put the ticket in her mouth, chewed it and started walking.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"If I throw it in a bin somebody can read it, a camera, whatever,\" she said.",
+   "para": 4,
+   "parts": [
+    {
+     "spoken": "If I throw it in a bin somebody can read it, a camera, whatever,",
+     "voice": "standard:us-woman-young"
+    },
+    {
+     "spoken": "she said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"My friend burns hers but I don't carry a lighter.\"",
+   "para": 4,
+   "parts": [
+    {
+     "spoken": "My friend burns hers but I don't carry a lighter.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "The reader she had in mind is Espejo, \"mirror,\" a computer model of the whole Uruguayan population.",
+   "para": 5,
+   "spoken": "The reader she had in mind is Espejo, \"mirror,\" a computer model of the whole Uruguayan population.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Since 2032 the government has run every bill through it before the bill becomes law.",
+   "para": 5,
+   "spoken": "Since twenty thirty-two the government has run every bill through it before the bill becomes law.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "A tax change, a school timetable or a bus route is tried first on the simulated 3.5 million and withdrawn if it goes badly there.",
+   "para": 5,
+   "spoken": "A tax change, a school timetable or a bus route is tried first on the simulated three point five million and withdrawn if it goes badly there.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "To do this the model has to forecast what individual people will do.",
+   "para": 5,
+   "spoken": "To do this the model has to forecast what individual people will do.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The National Institute of Counterfactuals, which operates it, says Espejo correctly predicts 94% of what it calls major individual choices a year ahead: who will move, change jobs, marry, default on a loan or relapse.",
+   "para": 5,
+   "spoken": "The National Institute of Counterfactuals, which operates it, says Espejo correctly predicts ninety-four percent of what it calls major individual choices a year ahead: who will move, change jobs, marry, default on a loan or relapse.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "By most measures Uruguay is now the best-run country in the Americas.",
+   "para": 6,
+   "spoken": "By most measures Uruguay is now the best-run country in the Americas.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "It also has a clinical diagnosis, lo previsto, \"the foreknown,\" for people distressed by their own forecasts.",
+   "para": 6,
+   "spoken": "It also has a clinical diagnosis, lo previsto, \"the foreknown,\" for people distressed by their own forecasts.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "And it has a youth movement whose members make decisions by dice so that the model has less to go on.",
+   "para": 6,
+   "spoken": "And it has a youth movement whose members make decisions by dice so that the model has less to go on.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "They call what they produce ruido, noise.",
+   "para": 6,
+   "spoken": "They call what they produce ruido, noise.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The copy.",
+   "para": 7,
+   "spoken": "The copy.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Espejo exists because Uruguay was easier to model than most countries.",
+   "para": 8,
+   "spoken": "Espejo exists because Uruguay was easier to model than most countries.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "By late 2026 it had a single national health record, a digital identity for nearly every adult and a school programme that had given each child a laptop since 2007.",
+   "para": 8,
+   "spoken": "By late twenty twenty-six it had a single national health record, a digital identity for nearly every adult and a school programme that had given each child a laptop since two thousand and seven.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "It had 3.4 million people, who by regional standards trusted their institutions.",
+   "para": 8,
+   "spoken": "It had three point four million people, who by regional standards trusted their institutions.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "AI systems were improving quickly that winter.",
+   "para": 8,
+   "spoken": "AI systems were improving quickly that winter.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The length of task they could finish unaided was doubling every 3.6 months, and the best models had become cheap enough for a mid-sized ministry.",
+   "para": 8,
+   "spoken": "The length of task they could finish unaided was doubling every three point six months, and the best models had become cheap enough for a mid-sized ministry.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "In December the planning office began linking the health, school and tax records.",
+   "para": 8,
+   "spoken": "In December the planning office began linking the health, school and tax records.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The first version, in 2029, answered one question: what would happen to hospital waiting lists if clinic hours moved.",
+   "para": 9,
+   "spoken": "The first version, in twenty twenty-nine, answered one question: what would happen to hospital waiting lists if clinic hours moved.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "It was right to within a day.",
+   "para": 9,
+   "spoken": "It was right to within a day.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "By 2031 it was being asked about sentencing.",
+   "para": 9,
+   "spoken": "By twenty thirty-one it was being asked about sentencing.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "A year later every bill had to carry a simulation report.",
+   "para": 9,
+   "spoken": "A year later every bill had to carry a simulation report.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The homicide rate has fallen from 11 per 100,000 in 2026 to 1.9.",
+   "para": 10,
+   "spoken": "The homicide rate has fallen from eleven per one hundred thousand in twenty twenty-six to one point nine.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Life expectancy has risen from 78 to 84.",
+   "para": 10,
+   "spoken": "Life expectancy has risen from seventy-eight to eighty-four.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Growth has averaged 5.6% a year for eight years.",
+   "para": 10,
+   "spoken": "Growth has averaged five point six percent a year for eight years.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The institute attributes much of this to bills that failed in simulation and were withdrawn.",
+   "para": 10,
+   "spoken": "The institute attributes much of this to bills that failed in simulation and were withdrawn.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "In 2033 a constitutional reform extended the method to referendums.",
+   "para": 11,
+   "spoken": "In twenty thirty-three a constitutional reform extended the method to referendums.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Under the \"consulta simulada,\" the Electoral Court asks Espejo how the country would vote after a full campaign and publishes the answer with its margin of error.",
+   "para": 11,
+   "spoken": "Under the \"consulta simulada,\" the Electoral Court asks Espejo how the country would vote after a full campaign and publishes the answer with its margin of error.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "A real ballot is held only if the forecast margin is under three points.",
+   "para": 11,
+   "spoken": "A real ballot is held only if the forecast margin is under three points.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "There have been 31 simulated plebiscites in seven years and two real ones.",
+   "para": 11,
+   "spoken": "There have been thirty-one simulated plebiscites in seven years and two real ones.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The constitution still requires a presidential election.",
+   "para": 11,
+   "spoken": "The constitution still requires a presidential election.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Before the 2039 vote the Court sealed Espejo's forecast in an envelope a month ahead.",
+   "para": 11,
+   "spoken": "Before the twenty thirty-nine vote the Court sealed Espejo's forecast in an envelope a month ahead.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "It missed the winner's share by 0.3 points.",
+   "para": 11,
+   "spoken": "It missed the winner's share by zero point three points.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"The presidential vote is still there, the two close plebiscites went to a real ballot,\" said Rodolfo Bentancur, 61, the institute's director.",
+   "para": 12,
+   "parts": [
+    {
+     "spoken": "The presidential vote is still there, the two close plebiscites went to a real ballot,",
+     "voice": "standard:us-man-southern"
+    },
+    {
+     "spoken": "said Rodolfo Bentancur, sixty-one, the institute's director.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"What we stopped doing is spending three weeks on posters and loudspeaker trucks, on a question where we already knew the answer to within a point or two.\"",
+   "para": 12,
+   "parts": [
+    {
+     "spoken": "What we stopped doing is spending three weeks on posters and loudspeaker trucks, on a question where we already knew the answer to within a point or two.",
+     "voice": "standard:us-man-southern"
+    }
+   ]
+  },
+  {
+   "text": "The ficha.",
+   "para": 13,
+   "spoken": "The ficha.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Any citizen can request a ficha, the model's twelve-month forecast for that person.",
+   "para": 14,
+   "spoken": "Any citizen can request a ficha, the model's twelve-month forecast for that person.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "About 600,000 have.",
+   "para": 14,
+   "spoken": "About six hundred thousand have.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Dr.",
+   "para": 15,
+   "spoken": "Dr.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Valeria Piñeyro, 47, runs a clinic for lo previsto at the Hospital Maciel.",
+   "para": 15,
+   "spoken": "Valeria Piñeyro, forty-seven, runs a clinic for lo previsto at the Hospital Maciel.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "She has treated 2,300 patients there since 2036.",
+   "para": 15,
+   "spoken": "She has treated two thousand three hundred patients there since twenty thirty-six.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "They are not depressed in the usual sense, she said.",
+   "para": 15,
+   "spoken": "They are not depressed in the usual sense, she said.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "They sleep and they work.",
+   "para": 15,
+   "spoken": "They sleep and they work.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Many describe standing in a supermarket aisle unable to pick a yoghurt, and say they feel the choice was made before they got there.",
+   "para": 15,
+   "spoken": "Many describe standing in a supermarket aisle unable to pick a yoghurt, and say they feel the choice was made before they got there.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"I had a man who proposed to his girlfriend in October, and his ficha had it at 88% for the spring,\" Piñeyro said.",
+   "para": 16,
+   "parts": [
+    {
+     "spoken": "I had a man who proposed to his girlfriend in October, and his ficha had it at eighty-eight percent for the spring,",
+     "voice": "standard:radio-female"
+    },
+    {
+     "spoken": "Piñeyro said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"He said it felt like he was late for something.",
+   "para": 16,
+   "parts": [
+    {
+     "spoken": "He said it felt like he was late for something.",
+     "voice": "standard:radio-female"
+    }
+   ]
+  },
+  {
+   "text": "Then they compared files, which I tell people not to do, and hers had it as well.\"",
+   "para": 16,
+   "parts": [
+    {
+     "spoken": "Then they compared files, which I tell people not to do, and hers had it as well.",
+     "voice": "standard:radio-female"
+    }
+   ]
+  },
+  {
+   "text": "The Ministry of Public Health estimates that 9% of adults under 35 meet the criteria.",
+   "para": 17,
+   "spoken": "The Ministry of Public Health estimates that nine percent of adults under thirty-five meet the criteria.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The institute now advises people not to read their files.",
+   "para": 17,
+   "spoken": "The institute now advises people not to read their files.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Its leaflets are modelled on the ministry's campaign against salt.",
+   "para": 17,
+   "spoken": "Its leaflets are modelled on the ministry's campaign against salt.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Dice.",
+   "para": 18,
+   "spoken": "Dice.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Ruido began around 2035 as a party game in the bars of the Cordón district.",
+   "para": 19,
+   "spoken": "Ruido began around twenty thirty-five as a party game in the bars of the Cordón district.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Within a couple of years people were running their lives by it.",
+   "para": 19,
+   "spoken": "Within a couple of years people were running their lives by it.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Ruidistas carry dice, or a pendant called a cascabel, which draws random numbers from a decaying isotope the size of a grain of rice.",
+   "para": 19,
+   "spoken": "Ruidistas carry dice, or a pendant called a cascabel, which draws random numbers from a decaying isotope the size of a grain of rice.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "They let it choose a route or a dinner, and sometimes a degree.",
+   "para": 19,
+   "spoken": "They let it choose a route or a dinner, and sometimes a degree.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "There are ruido concerts in which the audience's rolls set the score, and a gallery on Calle Durazno that opens on random days.",
+   "para": 19,
+   "spoken": "There are ruido concerts in which the audience's rolls set the score, and a gallery on Calle Durazno that opens on random days.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Ferreiro left a nursing course in her third year on a roll she had promised herself to obey.",
+   "para": 20,
+   "spoken": "Ferreiro left a nursing course in her third year on a roll she had promised herself to obey.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Noise has a price.",
+   "para": 21,
+   "spoken": "Noise has a price.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Emergency wards log a category of injury, mostly to cyclists, that staff call a tirada, a throw.",
+   "para": 21,
+   "spoken": "Emergency wards log a category of injury, mostly to cyclists, that staff call a tirada, a throw.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Since 2037 employers have been allowed to buy an applicant's legibility index, a score of how forecastable the person is, with the applicant's consent.",
+   "para": 21,
+   "spoken": "Since twenty thirty-seven employers have been allowed to buy an applicant's legibility index, a score of how forecastable the person is, with the applicant's consent.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Most pay a \"constancy bonus,\" typically 12% of salary, to staff in the top band.",
+   "para": 21,
+   "spoken": "Most pay a \"constancy bonus,\" typically twelve percent of salary, to staff in the top band.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Lenders and health mutuals price by it too.",
+   "para": 21,
+   "spoken": "Lenders and health mutuals price by it too.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "A ruidista pays more for a flat, a loan and a dentist.",
+   "para": 21,
+   "spoken": "A ruidista pays more for a flat, a loan and a dentist.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Espejo has been changed to deal with them.",
+   "para": 22,
+   "spoken": "Espejo has been changed to deal with them.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The die is random, but a person chooses the options on the bus ticket, and those choices can be forecast.",
+   "para": 22,
+   "spoken": "The die is random, but a person chooses the options on the bus ticket, and those choices can be forecast.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The model now predicts each ruidista as a spread of outcomes with odds attached.",
+   "para": 22,
+   "spoken": "The model now predicts each ruidista as a spread of outcomes with odds attached.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The institute says it also identifies who will take up ruido two years before they do, with 91% accuracy.",
+   "para": 22,
+   "spoken": "The institute says it also identifies who will take up ruido two years before they do, with ninety-one percent accuracy.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"If someone writes seven options out of twelve that end up at home, that is not difficult for us, that is seven in twelve,\" Bentancur said.",
+   "para": 23,
+   "parts": [
+    {
+     "spoken": "If someone writes seven options out of twelve that end up at home, that is not difficult for us, that is seven in twelve,",
+     "voice": "standard:us-man-southern"
+    },
+    {
+     "spoken": "Bentancur said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"Frankly the dice people are easier than my brother-in-law.\"",
+   "para": 23,
+   "parts": [
+    {
+     "spoken": "Frankly the dice people are easier than my brother-in-law.",
+     "voice": "standard:us-man-southern"
+    }
+   ]
+  },
+  {
+   "text": "Some ruidistas have moved to \"ruido hondo,\" deep noise, in which a second device generates the options as well.",
+   "para": 24,
+   "spoken": "Some ruidistas have moved to \"ruido hondo,\" deep noise, in which a second device generates the options as well.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The institute's reply was to stop forecasting them one by one and forecast the group.",
+   "para": 24,
+   "spoken": "The institute's reply was to stop forecasting them one by one and forecast the group.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Both sides publish their scores.",
+   "para": 24,
+   "spoken": "Both sides publish their scores.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "In the most secular country in Latin America, Sunday attendance at Montevideo's cathedral has tripled since 2036.",
+   "para": 25,
+   "spoken": "In the most secular country in Latin America, Sunday attendance at Montevideo's cathedral has tripled since twenty thirty-six.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Monsignor Aurelio Bergara, 71, the auxiliary bishop, wrote a pastoral letter on the subject in June, and the kiosks sold out of it.",
+   "para": 25,
+   "spoken": "Monsignor Aurelio Bergara, seventy-one, the auxiliary bishop, wrote a pastoral letter on the subject in June, and the kiosks sold out of it.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "He said in an interview that God's foreknowledge has never cancelled anyone's freedom and he did not see how a ministry's could.",
+   "para": 25,
+   "spoken": "He said in an interview that God's foreknowledge has never cancelled anyone's freedom and he did not see how a ministry's could.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"If I know my sister will forgive me, and she does, nobody says she didn't choose it.\"",
+   "para": 25,
+   "parts": [
+    {
+     "spoken": "If I know my sister will forgive me, and she does, nobody says she didn't choose it.",
+     "voice": "standard:story-male-elder"
+    }
+   ]
+  },
+  {
+   "text": "Leandro Olivera, 52, a philosopher at the University of the Republic, has a ruidista at home.",
+   "para": 26,
+   "spoken": "Leandro Olivera, fifty-two, a philosopher at the University of the Republic, has a ruidista at home.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"I've taught for twenty years that being free and being random are different things, it's week two of the course,\" he said.",
+   "para": 26,
+   "parts": [
+    {
+     "spoken": "I've taught for twenty years that being free and being random are different things, it's week two of the course,",
+     "voice": "standard:story-male-noir"
+    },
+    {
+     "spoken": "he said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"My own daughter has a cascabel.",
+   "para": 26,
+   "parts": [
+    {
+     "spoken": "My own daughter has a cascabel.",
+     "voice": "standard:story-male-noir"
+    }
+   ]
+  },
+  {
+   "text": "So I'm obviously not teaching it very well.\"",
+   "para": 26,
+   "parts": [
+    {
+     "spoken": "So I'm obviously not teaching it very well.",
+     "voice": "standard:story-male-noir"
+    }
+   ]
+  },
+  {
+   "text": "The ferry.",
+   "para": 27,
+   "spoken": "The ferry.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "An estimated 46,000 Uruguayans aged 18 to 35 have emigrated since 2036.",
+   "para": 28,
+   "spoken": "An estimated forty-six thousand Uruguayans aged eighteen to thirty-five have emigrated since twenty thirty-six.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Most went across the river to Buenos Aires, where one street in the San Telmo district is lined with Uruguayan bars that keep no fixed hours.",
+   "para": 28,
+   "spoken": "Most went across the river to Buenos Aires, where one street in the San Telmo district is lined with Uruguayan bars that keep no fixed hours.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The institute's own figures show the emigrants come heavily from the least legible tenth of the population.",
+   "para": 28,
+   "spoken": "The institute's own figures show the emigrants come heavily from the least legible tenth of the population.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Each departure makes Espejo's accuracy figure a little better, and the engineers who built it count that as a problem.",
+   "para": 29,
+   "spoken": "Each departure makes Espejo's accuracy figure a little better, and the engineers who built it count that as a problem.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The model is asked what would happen under a law that has never been tried.",
+   "para": 29,
+   "spoken": "The model is asked what would happen under a law that has never been tried.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "It can answer only because some people have already done things their circumstances did not predict, such as quitting a secure job or moving for no clear gain, and it has watched what followed.",
+   "para": 29,
+   "spoken": "It can answer only because some people have already done things their circumstances did not predict, such as quitting a secure job or moving for no clear gain, and it has watched what followed.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "With fewer of them, its answers about untried policies rest on less evidence.",
+   "para": 29,
+   "spoken": "With fewer of them, its answers about untried policies rest on less evidence.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"You need the odd ones, statistically, the ones who quit a good job for no reason, or you can't estimate anything off the usual path,\" said Inés Cabrera, 42, a statistician who left the institute.",
+   "para": 30,
+   "parts": [
+    {
+     "spoken": "You need the odd ones, statistically, the ones who quit a good job for no reason, or you can't estimate anything off the usual path,",
+     "voice": "standard:mexican-woman"
+    },
+    {
+     "spoken": "said Inés Cabrera, forty-two, a statistician who left the institute.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"And those are the ones on the ferry to Buenos Aires.",
+   "para": 30,
+   "parts": [
+    {
+     "spoken": "And those are the ones on the ferry to Buenos Aires.",
+     "voice": "standard:mexican-woman"
+    }
+   ]
+  },
+  {
+   "text": "I raised it in 2037.\"",
+   "para": 30,
+   "parts": [
+    {
+     "spoken": "I raised it in twenty thirty-seven.",
+     "voice": "standard:mexican-woman"
+    }
+   ]
+  },
+  {
+   "text": "Cabrera has also audited the 94%.",
+   "para": 31,
+   "spoken": "Cabrera has also audited the ninety-four percent.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The institute scores Espejo on its own list of major choices.",
+   "para": 31,
+   "spoken": "The institute scores Espejo on its own list of major choices.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "She asked citizens which of their decisions they considered important and scored the model on those.",
+   "para": 31,
+   "spoken": "She asked citizens which of their decisions they considered important and scored the model on those.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "It got 71%.",
+   "para": 31,
+   "spoken": "It got seventy-one percent.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Paraguay licensed the model in 2038.",
+   "para": 32,
+   "spoken": "Paraguay licensed the model in twenty thirty-eight.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "An Argentine province and two Chilean regions signed last year.",
+   "para": 32,
+   "spoken": "An Argentine province and two Chilean regions signed last year.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Early results in all four are weaker than Uruguay's.",
+   "para": 32,
+   "spoken": "Early results in all four are weaker than Uruguay's.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Their records are thinner, Cabrera said, and go back fewer years.",
+   "para": 32,
+   "spoken": "Their records are thinner, Cabrera said, and go back fewer years.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "In March the institute proposed a \"beca de ruido,\" a noise grant: a monthly payment to 5,000 citizens to go on deciding by cascabel.",
+   "para": 33,
+   "spoken": "In March the institute proposed a \"beca de ruido,\" a noise grant: a monthly payment to five thousand citizens to go on deciding by cascabel.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The ruidistas' assemblies voted it down by show of hands.",
+   "para": 33,
+   "spoken": "The ruidistas' assemblies voted it down by show of hands.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Espejo had put the chance of a refusal at 97%.",
+   "para": 33,
+   "spoken": "Espejo had put the chance of a refusal at ninety-seven percent.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Three of the twelve options on Ferreiro's bus ticket sent her to the port, where the ferries leave for Buenos Aires.",
+   "para": 34,
+   "spoken": "Three of the twelve options on Ferreiro's bus ticket sent her to the port, where the ferries leave for Buenos Aires.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "On Sunday the die sent her north instead, and her street ended at a railway yard in Bella Vista, an hour from the market.",
+   "para": 34,
+   "spoken": "On Sunday the die sent her north instead, and her street ended at a railway yard in Bella Vista, an hour from the market.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "She sat on a sleeper.",
+   "para": 34,
+   "spoken": "She sat on a sleeper.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Asked what she would do if a roll ever sent her back to nursing, she shrugged.",
+   "para": 34,
+   "spoken": "Asked what she would do if a roll ever sent her back to nursing, she shrugged.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"Then I go back, I suppose.",
+   "para": 35,
+   "parts": [
+    {
+     "spoken": "Then I go back, I suppose.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "I'd have to redo third year,\" she said.",
+   "para": 35,
+   "parts": [
+    {
+     "spoken": "I'd have to redo third year,",
+     "voice": "standard:us-woman-young"
+    },
+    {
+     "spoken": "she said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "Then she took the die out again.",
+   "para": 35,
+   "spoken": "Then she took the die out again.",
+   "voice": "standard:radio-female-british"
+  }
+ ]
+}
