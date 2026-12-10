@@ -4,12 +4,14 @@ All three must cut a paragraph into the same sentences, or the read-along highli
 """
 import re
 
+_TITLE = re.compile(r"\b(Mr|Mrs|Ms|Dr|Prof|St|Lic|Gen|Sen|Rep|Gov|Capt|Sgt|Lt|Col)\.(?=\s)")
 _SPLIT = re.compile(r'(?:(?<=[.?!])|(?<=[.?!]["”]))\s+(?=["“A-Z])')
 
 
 def split(p):
     """Split a paragraph of plain or lightly marked-up text into sentences."""
     p = p.replace("a.m.", "a․m․").replace("p.m.", "p․m․")      # keep times in one sentence
+    p = _TITLE.sub(lambda m: m.group(1) + "․", p)             # "Dr. Name" is one sentence, read without a pause
     return [s.replace("․", ".") for s in _SPLIT.split(p) if s.strip()]
 
 
