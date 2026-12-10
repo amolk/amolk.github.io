@@ -401,5 +401,74 @@
   },
   "speed": 0,
   "outcome": 1
+ },
+ "radio-yoruba": {
+  "caption": "A father in Ibadan holds up his phone at dinner to get a translation of his children's Yoruba. (Illustration)",
+  "chart": {
+   "type": "line",
+   "title": "Share of children aged 10 to 16 in Ibadan's middle-income districts who use Yoruba as their main home language, 2026 to 2035",
+   "unit": "% of children aged 10-16",
+   "series": [
+    {
+     "label": "Yoruba main home language",
+     "points": [
+      [
+       2026,
+       38
+      ],
+      [
+       2027,
+       38
+      ],
+      [
+       2028,
+       40
+      ],
+      [
+       2029,
+       44
+      ],
+      [
+       2030,
+       49
+      ],
+      [
+       2031,
+       55
+      ],
+      [
+       2032,
+       60
+      ],
+      [
+       2033,
+       64
+      ],
+      [
+       2034,
+       68
+      ],
+      [
+       2035,
+       71
+      ]
+     ]
+    }
+   ],
+   "x_label": "Year",
+   "note": "Source: University of Ibadan household surveys, 2026 and 2035; intermediate years interpolated (fictional)",
+   "annotations": [
+    {
+     "x": 2028,
+     "label": "Oyo pilot, 180 schools"
+    },
+    {
+     "x": 2030,
+     "label": "Federal policy returns"
+    }
+   ]
+  },
+  "speed": -1,
+  "outcome": 1.5
  }
 }
