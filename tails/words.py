@@ -10,9 +10,9 @@ for a draft render that is not live yet.
 Transcribes the MP3 with Parakeet (mlx-audio, on this Mac), lines the transcript up
 with the story's own words, and writes data/words/<id>.json:
 
-    {"id": ..., "pre": [[["North", 0.4], ...], [["By", 8.1], ...]], "s": [[["Before", 115.32], ...], ...]}
+    {"id": ..., "pre": [[["Des", 0.2], ...], [["North", 2.4], ...], [["By", 8.1], ...]], "s": [[["Before", 115.32], ...], ...]}
 
-"pre" is the headline and byline, which narrate.py reads before the body; "s" has one
+"pre" is the place and date, the headline and the byline, which narrate.py reads before the body; "s" has one
 list per body sentence, in the same order as the marks in data/audio.json.
 Words are the story's text split on spaces, so captions show the story's spelling
 ("twenty", "1,190"), not the transcript's. A word the transcript has no match for
@@ -31,13 +31,14 @@ def norm(w):
 
 
 def story_sentences(sid):
-    """(prelude, body): the headline and byline as narrate.py reads them, then the body sentences."""
+    """(prelude, body): the place and date, headline and byline as narrate.py reads them, then the body sentences."""
     path = next(os.path.join(HERE, "stories", f) for f in sorted(os.listdir(os.path.join(HERE, "stories")))
                 if f.endswith(".md") and f.split("-", 1)[1][:-3] == sid)
     _, front, body = open(path, encoding="utf-8").read().split("---", 2)
     meta = dict((k.strip(), v.strip()) for k, v in (l.split(":", 1) for l in front.splitlines() if ":" in l))
     body = re.split(r"^### ", body, flags=re.M)[0]
-    pre = [meta["headline"] + ".", "By " + meta["byline"] + "."]
+    from narrate import opener
+    pre = [opener(meta), meta["headline"] + ".", "By " + meta["byline"] + "."]
     return pre, [re.sub(r"\*\*?|\[|\]\([^)]*\)", "", s) for _, ss in blocks(body) for s in ss]
 
 

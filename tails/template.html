@@ -376,8 +376,11 @@ const agEl=()=>art.querySelector('.ag'),agMine=g=>!!(g&&aCur&&aCur.id==g.dataset
 const agBig=()=>{const g=agEl();return !!(g&&(g.classList.contains('fs')||document.fullscreenElement==g))};
 function agSpread(s){const ss=[...sents()];if(ss.length!=s.marks.length)return{s:[]};
  const spread=(txt,t0,t1)=>{const ws=txt.trim().split(/\s+/),tot=ws.reduce((a,w)=>a+w.length+1,0);let c=0;return ws.map(w=>{const t=t0+(t1-t0)*.92*c/tot;c+=w.length+1;return[w,t]})};
- const m0=s.marks[0]||0,hl=s.headline+'.',by='By '+s.byline+'.',cut=m0*hl.length/(hl.length+by.length);
- return{pre:m0>1?[spread(hl,.2,cut),spread(by,cut,m0-.3)]:[],s:ss.map((n,i)=>{const ws=n.textContent.trim().split(/\s+/),t0=s.marks[i],t1=i+1<s.marks.length?s.marks[i+1]:s.audio,tot=ws.reduce((a,w)=>a+w.length+1,0);let c=0;
+ const MO=['January','February','March','April','May','June','July','August','September','October','November','December'],
+  pl=s.dateline.split(',')[0].trim().toLowerCase().replace(/(^|\s)\S/g,c=>c.toUpperCase()),dt=s.report_date.split('-').map(Number),
+  op=(pl?pl+', ':'')+MO[dt[1]-1]+' '+dt[2]+', '+dt[0]+'.';
+ const m0=s.marks[0]||0,hl=s.headline+'.',by='By '+s.byline+'.',L=op.length+hl.length+by.length,c1=m0*op.length/L,c2=m0*(op.length+hl.length)/L;
+ return{pre:m0>1?[spread(op,.2,c1),spread(hl,c1,c2),spread(by,c2,m0-.3)]:[],s:ss.map((n,i)=>{const ws=n.textContent.trim().split(/\s+/),t0=s.marks[i],t1=i+1<s.marks.length?s.marks[i+1]:s.audio,tot=ws.reduce((a,w)=>a+w.length+1,0);let c=0;
   return ws.map(w=>{const t=t0+(t1-t0)*.92*c/tot;c+=w.length+1;return[w,t]})})}}
 async function agLoad(s){if(agFor==s.id)return;agFor=s.id;let d=null;
  if(s.words)try{const r=await fetch(M.base+'words/'+s.id+'.json');if(r.ok)d=await r.json()}catch(e){}

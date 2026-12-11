@@ -67,6 +67,14 @@ BUCKET = "dispatch-audio"
 INDIC = {"India"}                     # countries whose dispatches Maya2 reads
 TURN_MIN, TURN_MAX = 3, 7
 
+def opener(meta):
+    """Where and when the dispatch is set ("Des Moines, June 18, 2027."), read before the headline so a
+    listener knows the year. words.py and the page's fallback captions use the same sentence."""
+    place = meta.get("dateline", "").split(",")[0].strip().strip("\"'").title()
+    when = datetime.date.fromisoformat(meta["report_date"].strip("\"'"))
+    return (f"{place}, " if place else "") + f"{when:%B} {when.day}, {when.year}."
+
+
 def script(path):
     """The dispatch as spoken paragraphs of sentences: headline, byline, then the body.
 
@@ -78,11 +86,7 @@ def script(path):
     meta = {k.strip(): v.strip().strip("\"'") for k, v in meta.items()}
     body = re.split(r"^### ", body, flags=re.M)[0]
     engine = "maya2" if meta.get("dateline", "").split(",")[-1].strip() in INDIC else "drama3"
-    # Open with where and when the dispatch is set, so a listener knows the year before the headline.
-    place = meta.get("dateline", "").split(",")[0].strip().title()
-    when = datetime.date.fromisoformat(meta["report_date"])
-    opener = [f"{place}, {when:%B} {when.day}, {when.year}."] if place else [f"{when:%B} {when.day}, {when.year}."]
-    paras = [opener + [meta["headline"] + "."], ["By " + meta["byline"] + "."]]
+    paras = [[opener(meta), meta["headline"] + "."], ["By " + meta["byline"] + "."]]
     for kind, ss in blocks(body):
         ss = [re.sub(r"(?<!\w)[*_](\S.*?\S|\S)[*_](?!\w)", r"\1", s) for s in ss]   # drop emphasis marks
         paras.append([ss[0] + "."] if kind == "h3" else ss)                           # a heading is a short sentence
