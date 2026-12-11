@@ -12,7 +12,7 @@ with the story's own words, and writes data/words/<id>.json:
 
     {"id": ..., "pre": [[["North", 0.4], ...], [["By", 8.1], ...]], "s": [[["Before", 115.32], ...], ...]}
 
-"pre" is the headline and byline, which narrate.py reads before the body; "s" has one
+"pre" is the opening question (if the narration has one), the headline and the byline; "s" has one
 list per body sentence, in the same order as the marks in data/audio.json.
 Words are the story's text split on spaces, so captions show the story's spelling
 ("twenty", "1,190"), not the transcript's. A word the transcript has no match for
@@ -64,8 +64,11 @@ def main():
             i = args.index(k); opt[k] = args[i + 1]; del args[i:i + 2]
     sid = args[0]
     mp3 = args[1] if len(args) > 1 else os.path.join(HERE, "..", "public", "singularity", "dispatches-from-the-tails", "audio", sid + ".mp3")
-    marks = json.load(open(opt["--marks"]))["marks"] if "--marks" in opt else json.load(open(os.path.join(HERE, "data", "audio.json")))[sid]["marks"]
+    entry = json.load(open(opt["--marks"])) if "--marks" in opt else json.load(open(os.path.join(HERE, "data", "audio.json")))[sid]
+    marks = entry["marks"]
     pre, sents = story_sentences(sid)
+    if entry.get("opening"):        # the question spoken before the headline (opening.py)
+        pre.insert(0, entry["opening"]["question"])
     if len(sents) != len(marks):
         sys.exit(f"{sid}: {len(sents)} sentences but {len(marks)} marks; re-run narrate.py first")
     words = [[w, i - len(pre), None] for i, s in enumerate(pre + sents) for w in s.split()]

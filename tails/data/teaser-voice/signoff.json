@@ -1,0 +1,47 @@
+{
+ "text": "See the full story at the link below.",
+ "say": "See the full story at the link below.",
+ "voice": "standard:irish-woman",
+ "words": [
+  [
+   "See",
+   0.0,
+   0.32
+  ],
+  [
+   "the",
+   0.32,
+   0.48
+  ],
+  [
+   "full",
+   0.48,
+   0.72
+  ],
+  [
+   "story",
+   0.72,
+   1.12
+  ],
+  [
+   "at",
+   1.12,
+   1.28
+  ],
+  [
+   "the",
+   1.28,
+   1.44
+  ],
+  [
+   "link",
+   1.44,
+   1.76
+  ],
+  [
+   "below.",
+   1.76,
+   2.08
+  ]
+ ]
+}
