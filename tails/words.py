@@ -10,9 +10,10 @@ for a draft render that is not live yet.
 Transcribes the MP3 with Parakeet (mlx-audio, on this Mac), lines the transcript up
 with the story's own words, and writes data/words/<id>.json:
 
-    {"id": ..., "pre": [[["Des", 0.2], ...], [["North", 2.4], ...], [["By", 8.1], ...]], "s": [[["Before", 115.32], ...], ...]}
+    {"id": ..., "pre": [[["North", 0.4], ...], [["By", 8.1], ...]], "s": [[["Before", 115.32], ...], ...]}
 
-"pre" is the place and date, the headline and the byline, which narrate.py reads before the body; "s" has one
+"pre" is the opening question and the place and date (each if the narration has one), the headline
+and the byline; "s" has one
 list per body sentence, in the same order as the marks in data/audio.json.
 Words are the story's text split on spaces, so captions show the story's spelling
 ("twenty", "1,190"), not the transcript's. A word the transcript has no match for
@@ -31,14 +32,13 @@ def norm(w):
 
 
 def story_sentences(sid):
-    """(prelude, body): the place and date, headline and byline as narrate.py reads them, then the body sentences."""
+    """(prelude, body): the headline and byline as narrate.py reads them, then the body sentences."""
     path = next(os.path.join(HERE, "stories", f) for f in sorted(os.listdir(os.path.join(HERE, "stories")))
                 if f.endswith(".md") and f.split("-", 1)[1][:-3] == sid)
     _, front, body = open(path, encoding="utf-8").read().split("---", 2)
     meta = dict((k.strip(), v.strip()) for k, v in (l.split(":", 1) for l in front.splitlines() if ":" in l))
     body = re.split(r"^### ", body, flags=re.M)[0]
-    from narrate import opener
-    pre = [opener(meta), meta["headline"] + ".", "By " + meta["byline"] + "."]
+    pre = [meta["headline"] + ".", "By " + meta["byline"] + "."]
     return pre, [re.sub(r"\*\*?|\[|\]\([^)]*\)", "", s) for _, ss in blocks(body) for s in ss]
 
 
@@ -65,8 +65,13 @@ def main():
             i = args.index(k); opt[k] = args[i + 1]; del args[i:i + 2]
     sid = args[0]
     mp3 = args[1] if len(args) > 1 else os.path.join(HERE, "..", "public", "singularity", "dispatches-from-the-tails", "audio", sid + ".mp3")
-    marks = json.load(open(opt["--marks"]))["marks"] if "--marks" in opt else json.load(open(os.path.join(HERE, "data", "audio.json")))[sid]["marks"]
+    entry = json.load(open(opt["--marks"])) if "--marks" in opt else json.load(open(os.path.join(HERE, "data", "audio.json")))[sid]
+    marks = entry["marks"]
     pre, sents = story_sentences(sid)
+    if entry.get("place_date"):     # "Des Moines, June 18, 2027." read before the headline (narrate.py)
+        pre.insert(0, entry["place_date"])
+    if entry.get("opening"):        # the question spoken before the headline (opening.py)
+        pre.insert(0, entry["opening"]["question"])
     if len(sents) != len(marks):
         sys.exit(f"{sid}: {len(sents)} sentences but {len(marks)} marks; re-run narrate.py first")
     words = [[w, i - len(pre), None] for i, s in enumerate(pre + sents) for w in s.split()]

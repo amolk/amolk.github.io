@@ -1,0 +1,47 @@
+{
+ "text": "This story explores that question. Here's an excerpt.",
+ "say": "This story explores that question. Here's an excerpt.",
+ "voice": "standard:irish-woman",
+ "words": [
+  [
+   "This",
+   0.0,
+   0.32
+  ],
+  [
+   "story",
+   0.32,
+   0.72
+  ],
+  [
+   "explores",
+   0.72,
+   1.6
+  ],
+  [
+   "that",
+   1.6,
+   1.84
+  ],
+  [
+   "question.",
+   1.84,
+   2.08
+  ],
+  [
+   "Here's",
+   2.4,
+   2.72
+  ],
+  [
+   "an",
+   2.72,
+   2.8
+  ],
+  [
+   "excerpt.",
+   2.8,
+   3.28
+  ]
+ ]
+}

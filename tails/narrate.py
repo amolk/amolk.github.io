@@ -241,7 +241,8 @@ def main(ids):
         mp3, seconds, marks = render(engine, sid, paras)
         if UPLOAD:
             upload(sid)
-        index[sid] = {"seconds": seconds, "marks": marks, "engine": engine, "bytes": os.path.getsize(mp3)}
+        index[sid] = {"seconds": seconds, "marks": marks, "engine": engine, "bytes": os.path.getsize(mp3),
+                      "place_date": paras[0][0]}       # spoken before the headline; words.py captions it
         json.dump(index, open(INDEX, "w"), indent=1, sort_keys=True)
         print(f"{sid}: {seconds // 60}:{seconds % 60:02d} of audio read by {engine}, {len(marks)} sentences, "
               f"{os.path.getsize(mp3) / 1e6:.1f} MB, rendered in {time.time() - t0:.0f} s")

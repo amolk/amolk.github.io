@@ -3,10 +3,11 @@
 
 A dispatch goes out as one bundle, in tails/bundles/<id>/ (kept out of git):
   story.md               the text, as released in tails/stories/
-  <id>.mp3               the multi-voice narration (narrate.py)
+  <id>.mp3               the multi-voice narration (narrate.py), opening on a spoken question (opening.py)
+  question.wav           that question, also used in the teaser; narration.mp3 is the narration without it
   words.json             word-by-word timings (words.py)
   asr-diff.txt           where a transcript of the MP3 differs from the text: read it before going live
-  teaser.mp4             the 30 to 50 second social teaser (teaser.py), 1:1
+  teaser.mp4             the social teaser (teaser.py), 1:1 and under 1 minute: the question, then an excerpt
   x.txt                  the X post, with the link
   linkedin.txt           the LinkedIn post
   linkedin_comment.txt   the LinkedIn first comment, with the link
@@ -22,11 +23,13 @@ timings must go live together: run --live right before pushing, never days ahead
 
 Nothing already made is made again. Each step is skipped when its output exists and is current:
   narration      the MP3 and its audio.json entry exist, and the story text is the one they were made from
+  question       data/teasers.json has one, its recording exists, and the MP3 opens on it
   word timings   data/words/<id>.json is newer than the MP3 and has one entry per sentence
-  teaser hook    data/teasers.json has one
-  teaser video   the bundle's teaser.mp4 was rendered from the same MP3, timings, hook and teaser.py
-To make one again anyway: --redo narration|words|hook|teaser|all (comma-separated). A new narration
-makes the timings and the teaser out of date, so they are made again too.
+  teaser hook    data/teasers.json has an excerpt that fits the length limits
+  teaser video   the bundle's teaser.mp4 was rendered from the same MP3, timings, question, hook and code
+To make one again anyway: --redo narration|question|words|hook|teaser|all (comma-separated). A new narration
+or question makes the timings and the teaser out of date, so they are made again too. --redo question chooses
+and records a new one; to set the wording yourself, edit "question" and "say" in data/teasers.json and stage again.
   narrate.py's --voices, --sounds and --narrators are passed through.
 
 The post text comes from the press schedule (schedule.json: x3, li_post and li_comment, matched by slug).
@@ -62,7 +65,7 @@ def sha(*paths):
 
 def stage(sid, schedule, redo, passthrough):
     sys.path.insert(0, ROOT)
-    import sentences, teaser
+    import opening, sentences, teaser
     story = glob.glob(os.path.join(ROOT, "stories", f"*-{sid}.md"))
     if not story:
         sys.exit(f"{sid}: no released story in tails/stories/")
@@ -91,9 +94,27 @@ def stage(sid, schedule, redo, passthrough):
     idx[sid]["text"] = text_sha                    # what the narration was made from
     with open(audio, "w") as f:
         json.dump(idx, f, indent=1, sort_keys=True)
+
+    # 2. the opening question: choose it, record it, and put it in front of the narration
+    entry = None
+    if schedule:
+        entry = next((e for e in json.load(open(schedule, encoding="utf-8")) if e.get("slug") == sid), None)
+    if "question" in redo or not opening.entries().get(sid, {}).get("question"):
+        opening.save(sid, **opening.choose(sid, entry and entry["li_post"]))
+        redo |= {"hook"}                           # the excerpt has to speak to the question
+    q_wav, q_words = opening.record(sid, again="question" in redo)
+    if q_words[-1][2] > opening.MAX_SECONDS:
+        problems.append(f"the question takes {q_words[-1][2]:.1f} s to say, over {opening.MAX_SECONDS} s")
+    q_sha = sha(q_wav)
+    if idx[sid].get("opening", {}).get("recording") != q_sha:
+        idx[sid] = opening.add(sid, mp3, idx[sid])
+        idx[sid]["opening"]["recording"] = q_sha
+        with open(audio, "w") as f:
+            json.dump(idx, f, indent=1, sort_keys=True)
+        redo |= {"words", "teaser"}
     index = idx[sid]
 
-    # 2. word timings, and a transcript diff to check the narration against the text
+    # 3. word timings, and a transcript diff to check the narration against the text
     diff = os.path.join(out, "asr-diff.txt")
     wpath = os.path.join(ROOT, "data", "words", sid + ".json")
     fresh = (os.path.exists(wpath) and os.path.exists(diff) and os.path.getmtime(wpath) > os.path.getmtime(mp3)
@@ -108,21 +129,20 @@ def stage(sid, schedule, redo, passthrough):
         print(f"{sid}: word timings exist, kept")
     print(asr_line)
 
-    # 3. sentence counts: the page's highlight spans, the narration's marks and the word timings must agree
+    # 4. sentence counts: the page's highlight spans, the narration's marks and the word timings must agree
     words = teaser.load_words(sid)
     if not n_page == len(index["marks"]) == len(words):
         problems.append(f"sentence counts differ: page {n_page}, marks {len(index['marks'])}, words {len(words)}")
 
-    # 4. teaser: pick the hook (or keep the saved one), then render
-    hooks = json.load(open(teaser.TEASERS, encoding="utf-8")) if os.path.exists(teaser.TEASERS) else {}
-    if "hook" in redo or sid not in hooks:
+    # 5. teaser: pick the hook (or keep the saved one), then render
+    if "hook" in redo or teaser.check(words, opening.entries()[sid]):
         teaser.save_hook(sid, teaser.pick(sid, words), words)
     hook = json.load(open(teaser.TEASERS, encoding="utf-8"))[sid]
     hook.update(teaser.describe(words, hook))          # the text it points at may have moved with a new render
     teaser.save_hook(sid, hook, words)
     mp4 = os.path.join(out, "teaser.mp4")
-    made_from = {"mp3": sha(mp3), "words": sha(wpath), "hook": [hook["start"], hook["end"]],
-                 "code": sha(os.path.join(ROOT, "teaser.py"))}
+    made_from = {"mp3": sha(mp3), "words": sha(wpath), "question": q_sha, "hook": [hook["start"], hook["end"]],
+                 "code": sha(os.path.join(ROOT, "teaser.py"), *sorted(glob.glob(os.path.join(teaser.LINES, "*"))))}
     if "teaser" not in redo and os.path.exists(mp4) and old.get("teaser", {}).get("made_from") == made_from:
         seconds = old["teaser"]["seconds"]
         print(f"{sid}: teaser exists, kept")
@@ -134,10 +154,9 @@ def stage(sid, schedule, redo, passthrough):
     if mb > MAX_MB:
         problems.append(f"teaser is {mb:.1f} MB, over {MAX_MB:.0f} MB")
 
-    # 5. post text for this dispatch only
+    # 6. post text for this dispatch only
     posts = {}
     if schedule:
-        entry = next((e for e in json.load(open(schedule, encoding="utf-8")) if e.get("slug") == sid), None)
         if not entry:
             problems.append(f"no entry with slug {sid!r} in {schedule}")
         else:
@@ -152,7 +171,7 @@ def stage(sid, schedule, redo, passthrough):
     else:
         problems.append("no --schedule given, so the bundle has no post text")
 
-    # 6. the rest of the bundle, and the site rebuilt with the new timings
+    # 7. the rest of the bundle, and the site rebuilt with the new timings
     shutil.copy(story[0], os.path.join(out, "story.md"))
     shutil.copy(mp3, os.path.join(out, sid + ".mp3"))
     shutil.copy(os.path.join(ROOT, "data", "words", sid + ".json"), os.path.join(out, "words.json"))
@@ -170,6 +189,7 @@ def stage(sid, schedule, redo, passthrough):
         json.dump(manifest, f, indent=1, ensure_ascii=False)
     print(f"\n{sid}: bundle in {os.path.relpath(out, REPO)}/")
     print(f"  narration {index['seconds'] // 60}:{index['seconds'] % 60:02d}, {asr_line.split(': ', 1)[-1]} (see asr-diff.txt)")
+    print(f"  question: {hook['question']}")
     print(f"  teaser {seconds:.1f} s, {mb:.1f} MB: {hook['from']} {hook['until']}")
     for p in problems:
         print(f"  PROBLEM: {p}")
@@ -204,8 +224,8 @@ def main():
     ids = [a for a in args if not a.startswith("--")]
     redo = set(opt.get("--redo", "").split(",")) - {""}
     if "all" in redo:
-        redo = {"narration", "words", "hook", "teaser"}
-    if len(ids) != 1 or flags - {"--live"} or redo - {"narration", "words", "hook", "teaser"}:
+        redo = {"narration", "question", "words", "hook", "teaser"}
+    if len(ids) != 1 or flags - {"--live"} or redo - {"narration", "question", "words", "hook", "teaser"}:
         sys.exit(__doc__)
     if "--live" in flags:
         live(ids[0])
