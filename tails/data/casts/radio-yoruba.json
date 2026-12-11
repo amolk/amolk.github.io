@@ -1,0 +1,2003 @@
+{
+ "tts_job": 1,
+ "sound": "standard",
+ "lang": "en",
+ "locale": null,
+ "sounds": [
+  "standard",
+  "indic"
+ ],
+ "voices": null,
+ "cast": true,
+ "narrators": {
+  "Narrator 1": "standard:radio-male",
+  "Narrator 2": "standard:radio-female-british"
+ },
+ "characters": [
+  {
+   "name": "Kunle Ogunbanjo",
+   "gender": "male",
+   "age": "44",
+   "accent": "Nigerian English (Yoruba, Lagos)",
+   "voice": "standard:nigerian-man",
+   "assigned": true
+  },
+  {
+   "name": "Segun Alabi",
+   "gender": "male",
+   "age": "39",
+   "accent": "Nigerian English (Yoruba, Ibadan)",
+   "voice": "standard:uk-man",
+   "assigned": true
+  },
+  {
+   "name": "Sidikat Lawal",
+   "gender": "female",
+   "age": "78",
+   "accent": "Nigerian English (Yoruba, Ibadan)",
+   "voice": "standard:us-woman-elder",
+   "assigned": true
+  },
+  {
+   "name": "Bisi Fakunle",
+   "gender": "female",
+   "age": "52",
+   "accent": "Nigerian English (Yoruba)",
+   "voice": "standard:uk-woman-northern",
+   "assigned": true
+  },
+  {
+   "name": "Tomiwa Salako's father",
+   "gender": "male",
+   "age": "adult",
+   "accent": "Nigerian English (Yoruba, Lagos)",
+   "voice": "standard:story-male-noir",
+   "assigned": true
+  }
+ ],
+ "transcript": "962c39cc7732c0b5",
+ "spans": [
+  {
+   "id": 1,
+   "units": [
+    9
+   ],
+   "text": "It's the one about an elder in the market not letting a baby's head hang crooked,",
+   "ranges": [
+    {
+     "unit": 9,
+     "start": 1,
+     "end": 82
+    }
+   ],
+   "character": "Kunle Ogunbanjo"
+  },
+  {
+   "id": 2,
+   "units": [
+    10,
+    11,
+    12
+   ],
+   "text": "Which, fine, I know that one, my grandmother used it. But she means somebody should have fixed my tones years ago. So in this house I am the baby, apparently.",
+   "ranges": [
+    {
+     "unit": 10,
+     "start": 1,
+     "end": 54
+    },
+    {
+     "unit": 11,
+     "start": 0,
+     "end": 60
+    },
+    {
+     "unit": 12,
+     "start": 0,
+     "end": 43
+    }
+   ],
+   "character": "Kunle Ogunbanjo"
+  },
+  {
+   "id": 3,
+   "units": [
+    16
+   ],
+   "text": "radio Yoruba",
+   "ranges": [
+    {
+     "unit": 16,
+     "start": 27,
+     "end": 39
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 4,
+   "units": [
+    20
+   ],
+   "text": "with difficulty or not at all",
+   "ranges": [
+    {
+     "unit": 20,
+     "start": 74,
+     "end": 103
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 5,
+   "units": [
+    30,
+    31
+   ],
+   "text": "Online there was almost no Yoruba with the tones written. People type without the marks,",
+   "ranges": [
+    {
+     "unit": 30,
+     "start": 1,
+     "end": 58
+    },
+    {
+     "unit": 31,
+     "start": 0,
+     "end": 30
+    }
+   ],
+   "character": "Segun Alabi"
+  },
+  {
+   "id": 6,
+   "units": [
+    32,
+    33,
+    34
+   ],
+   "text": "The archive had forty years of newsreaders who were paid to speak it properly, so that is what the tutor learned from. We did not sit down and choose a register. We used the tapes we could clean up.",
+   "ranges": [
+    {
+     "unit": 32,
+     "start": 1,
+     "end": 119
+    },
+    {
+     "unit": 33,
+     "start": 0,
+     "end": 42
+    },
+    {
+     "unit": 34,
+     "start": 0,
+     "end": 36
+    }
+   ],
+   "character": "Segun Alabi"
+  },
+  {
+   "id": 7,
+   "units": [
+    44,
+    45
+   ],
+   "text": "My father would switch to English the moment I walked in. He thought he was doing me a favour, and at that time he was,",
+   "ranges": [
+    {
+     "unit": 44,
+     "start": 1,
+     "end": 58
+    },
+    {
+     "unit": 45,
+     "start": 0,
+     "end": 61
+    }
+   ],
+   "character": "Kunle Ogunbanjo"
+  },
+  {
+   "id": 8,
+   "units": [
+    46,
+    47
+   ],
+   "text": "My children get English from the phone whenever they need it. Nobody had to sit down and choose for them.",
+   "ranges": [
+    {
+     "unit": 46,
+     "start": 1,
+     "end": 62
+    },
+    {
+     "unit": 47,
+     "start": 0,
+     "end": 43
+    }
+   ],
+   "character": "Kunle Ogunbanjo"
+  },
+  {
+   "id": 9,
+   "units": [
+    57
+   ],
+   "text": "My grandchildren used to answer me in English,",
+   "ranges": [
+    {
+     "unit": 57,
+     "start": 1,
+     "end": 47
+    }
+   ],
+   "character": "Sidikat Lawal"
+  },
+  {
+   "id": 10,
+   "units": [
+    58,
+    59,
+    60
+   ],
+   "text": "Now they ask me if I am sure of my tones. Me! I tell them the phone learned it from my age-mates, from people I sold lace to.",
+   "ranges": [
+    {
+     "unit": 58,
+     "start": 1,
+     "end": 42
+    },
+    {
+     "unit": 59,
+     "start": 0,
+     "end": 3
+    },
+    {
+     "unit": 60,
+     "start": 0,
+     "end": 79
+    }
+   ],
+   "character": "Sidikat Lawal"
+  },
+  {
+   "id": 11,
+   "units": [
+    68
+   ],
+   "text": "A child in Ekiti says a word the way her grandmother says it, and the tutor marks it wrong,",
+   "ranges": [
+    {
+     "unit": 68,
+     "start": 1,
+     "end": 92
+    }
+   ],
+   "character": "Bisi Fakunle"
+  },
+  {
+   "id": 12,
+   "units": [
+    69,
+    70,
+    71
+   ],
+   "text": "And for the small languages it is worse. One tutor I looked at was built from eleven voice donors, most of them recorded in the same month. If one of those eleven had a lisp, the children have it now.",
+   "ranges": [
+    {
+     "unit": 69,
+     "start": 1,
+     "end": 41
+    },
+    {
+     "unit": 70,
+     "start": 0,
+     "end": 98
+    },
+    {
+     "unit": 71,
+     "start": 0,
+     "end": 60
+    }
+   ],
+   "character": "Bisi Fakunle"
+  },
+  {
+   "id": 13,
+   "units": [
+    76
+   ],
+   "text": "The child asks the phone what to cook for a naming ceremony, and the phone knows,",
+   "ranges": [
+    {
+     "unit": 76,
+     "start": 1,
+     "end": 82
+    }
+   ],
+   "character": "Bisi Fakunle"
+  },
+  {
+   "id": 14,
+   "units": [
+    77,
+    78
+   ],
+   "text": "The mother is in the next room. I do not know yet what that does to a family, and I do not think anybody does.",
+   "ranges": [
+    {
+     "unit": 77,
+     "start": 1,
+     "end": 32
+    },
+    {
+     "unit": 78,
+     "start": 0,
+     "end": 78
+    }
+   ],
+   "character": "Bisi Fakunle"
+  },
+  {
+   "id": 15,
+   "units": [
+    95
+   ],
+   "text": "Something about Ikeja, and my mother, I think,",
+   "ranges": [
+    {
+     "unit": 95,
+     "start": 1,
+     "end": 47
+    }
+   ],
+   "character": "Tomiwa Salako's father"
+  },
+  {
+   "id": 16,
+   "units": [
+    96,
+    97
+   ],
+   "text": "It's behind. It is still coming, ask me in a minute.",
+   "ranges": [
+    {
+     "unit": 96,
+     "start": 1,
+     "end": 13
+    },
+    {
+     "unit": 97,
+     "start": 0,
+     "end": 39
+    }
+   ],
+   "character": "Tomiwa Salako's father"
+  }
+ ],
+ "ranges": [
+  {
+   "unit": 0,
+   "start": 0,
+   "end": 127,
+   "text": "In Ibadan's Middle-Class Homes, 71 Percent of Children Now Speak Yoruba, in a Formal Style Many of Their Parents Cannot Follow.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 1,
+   "start": 0,
+   "end": 18,
+   "text": "By Folasade Aremu.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 2,
+   "start": 0,
+   "end": 143,
+   "text": "Over amala one evening last week, at his house in Bodija, Kunle Ogunbanjo told his family he would take the car to the mechanic in the morning.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 3,
+   "start": 0,
+   "end": 44,
+   "text": "His daughter Morayo, 15, put down her spoon.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 4,
+   "start": 0,
+   "end": 65,
+   "text": "He had said ọkọ́, she told him, with the voice rising at the end.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 5,
+   "start": 0,
+   "end": 74,
+   "text": "In Yoruba the pitch of a syllable changes the word, and that one is a hoe.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 6,
+   "start": 0,
+   "end": 40,
+   "text": "The car is ọkọ̀, with the voice falling.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 7,
+   "start": 0,
+   "end": 88,
+   "text": "Then she turned to her brother and said something long and even that made the boy laugh.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 8,
+   "start": 0,
+   "end": 137,
+   "text": "Mr. Ogunbanjo, 44, a logistics manager who grew up in Surulere, Lagos, picked up his phone and held it toward her to get the translation.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 9,
+   "start": 1,
+   "end": 82,
+   "text": "It's the one about an elder in the market not letting a baby's head hang crooked,",
+   "speaker": "Kunle Ogunbanjo",
+   "voice": "standard:nigerian-man"
+  },
+  {
+   "unit": 9,
+   "start": 84,
+   "end": 92,
+   "text": "he said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 10,
+   "start": 1,
+   "end": 54,
+   "text": "Which, fine, I know that one, my grandmother used it.",
+   "speaker": "Kunle Ogunbanjo",
+   "voice": "standard:nigerian-man"
+  },
+  {
+   "unit": 11,
+   "start": 0,
+   "end": 60,
+   "text": "But she means somebody should have fixed my tones years ago.",
+   "speaker": "Kunle Ogunbanjo",
+   "voice": "standard:nigerian-man"
+  },
+  {
+   "unit": 12,
+   "start": 0,
+   "end": 43,
+   "text": "So in this house I am the baby, apparently.",
+   "speaker": "Kunle Ogunbanjo",
+   "voice": "standard:nigerian-man"
+  },
+  {
+   "unit": 13,
+   "start": 0,
+   "end": 70,
+   "text": "Mr. Ogunbanjo's parents spoke Yoruba to each other and English to him.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 14,
+   "start": 0,
+   "end": 159,
+   "text": "His two children learned to read from Yoruba tutors that ran on cheap phones, and the eldest of that group of children start senior secondary school this term.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 15,
+   "start": 0,
+   "end": 70,
+   "text": "Their Yoruba is formal and full of proverbs, with every tone in place.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 16,
+   "start": 0,
+   "end": 25,
+   "text": "Parents in Ibadan call it",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 16,
+   "start": 27,
+   "end": 39,
+   "text": "radio Yoruba",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 16,
+   "start": 41,
+   "end": 144,
+   "text": "because it sounds like the newsreaders of the 1960s, and old broadcasts are where much of it came from.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 17,
+   "start": 0,
+   "end": 207,
+   "text": "In a household survey the University of Ibadan published in June, 71 percent of children aged 10 to 16 in Ibadan's middle-income neighbourhoods, Bodija among them, used Yoruba as their main language at home.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 18,
+   "start": 0,
+   "end": 76,
+   "text": "In a comparable 2026 sample of the same districts the figure was 38 percent.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 19,
+   "start": 0,
+   "end": 70,
+   "text": "In the older, poorer quarters of the city Yoruba never lost its place.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 20,
+   "start": 0,
+   "end": 72,
+   "text": "Among the parents, 44 percent said they followed their children's speech",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 20,
+   "start": 74,
+   "end": 103,
+   "text": "with difficulty or not at all",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 20,
+   "start": 105,
+   "end": 136,
+   "text": "once it left everyday subjects.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 21,
+   "start": 0,
+   "end": 27,
+   "text": "Forty years of newsreaders.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 22,
+   "start": 0,
+   "end": 34,
+   "text": "The radio came first, by accident.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 23,
+   "start": 0,
+   "end": 191,
+   "text": "By early 2027 a dozen laboratories were selling AI models that buyers could not tell apart, and the cost of running one had fallen far enough that a patient tutor could live on a $40 handset.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 24,
+   "start": 0,
+   "end": 30,
+   "text": "The models spoke English best.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 25,
+   "start": 0,
+   "end": 62,
+   "text": "Nigerian developers started retraining them on local material.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 26,
+   "start": 0,
+   "end": 33,
+   "text": "Segun Alabi, 39, was one of them.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 27,
+   "start": 0,
+   "end": 99,
+   "text": "His Ibadan company, Ohùn Labs, spent 2027 digitising reels from the state broadcaster's storerooms.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 28,
+   "start": 0,
+   "end": 105,
+   "text": "Some were programmes first shown by Western Nigeria Television in the years after it went on air in 1959.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 29,
+   "start": 0,
+   "end": 82,
+   "text": "The company added Bible translations, school readers and recordings of oral poets.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 30,
+   "start": 1,
+   "end": 58,
+   "text": "Online there was almost no Yoruba with the tones written.",
+   "speaker": "Segun Alabi",
+   "voice": "standard:uk-man"
+  },
+  {
+   "unit": 31,
+   "start": 0,
+   "end": 30,
+   "text": "People type without the marks,",
+   "speaker": "Segun Alabi",
+   "voice": "standard:uk-man"
+  },
+  {
+   "unit": 31,
+   "start": 32,
+   "end": 47,
+   "text": "Mr. Alabi said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 32,
+   "start": 1,
+   "end": 119,
+   "text": "The archive had forty years of newsreaders who were paid to speak it properly, so that is what the tutor learned from.",
+   "speaker": "Segun Alabi",
+   "voice": "standard:uk-man"
+  },
+  {
+   "unit": 33,
+   "start": 0,
+   "end": 42,
+   "text": "We did not sit down and choose a register.",
+   "speaker": "Segun Alabi",
+   "voice": "standard:uk-man"
+  },
+  {
+   "unit": 34,
+   "start": 0,
+   "end": 36,
+   "text": "We used the tapes we could clean up.",
+   "speaker": "Segun Alabi",
+   "voice": "standard:uk-man"
+  },
+  {
+   "unit": 35,
+   "start": 0,
+   "end": 108,
+   "text": "In 2028 Oyo State put the tutors into 180 public primary schools, where they taught reading in Yoruba first.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 36,
+   "start": 0,
+   "end": 117,
+   "text": "At the end of the trial, 47 percent of eight-year-olds in tutor classrooms could read a passage at their grade level.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 37,
+   "start": 0,
+   "end": 53,
+   "text": "In English-only classrooms the figure was 23 percent.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 38,
+   "start": 0,
+   "end": 91,
+   "text": "Those numbers were the state's own, and critics pointed out how low the starting point was.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 39,
+   "start": 0,
+   "end": 130,
+   "text": "A University of Ibadan follow-up in 2033 found that the gap had held and that the tutor children's English at age 11 was no worse.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 40,
+   "start": 0,
+   "end": 83,
+   "text": "Nigeria had told schools since 1977 to teach young children in their home language.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 41,
+   "start": 0,
+   "end": 118,
+   "text": "The rule was restated in 2022 and dropped in 2025, largely because there had never been enough teachers able to do it.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 42,
+   "start": 0,
+   "end": 98,
+   "text": "In 2030 Abuja brought it back with an enforcement clause, since a phone could now do the teaching.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 43,
+   "start": 0,
+   "end": 122,
+   "text": "Mr. Ogunbanjo said his parents chose English for him on purpose, because English was the interview, the bank and the visa.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 44,
+   "start": 1,
+   "end": 58,
+   "text": "My father would switch to English the moment I walked in.",
+   "speaker": "Kunle Ogunbanjo",
+   "voice": "standard:nigerian-man"
+  },
+  {
+   "unit": 45,
+   "start": 0,
+   "end": 61,
+   "text": "He thought he was doing me a favour, and at that time he was,",
+   "speaker": "Kunle Ogunbanjo",
+   "voice": "standard:nigerian-man"
+  },
+  {
+   "unit": 45,
+   "start": 63,
+   "end": 71,
+   "text": "he said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 46,
+   "start": 1,
+   "end": 62,
+   "text": "My children get English from the phone whenever they need it.",
+   "speaker": "Kunle Ogunbanjo",
+   "voice": "standard:nigerian-man"
+  },
+  {
+   "unit": 47,
+   "start": 0,
+   "end": 43,
+   "text": "Nobody had to sit down and choose for them.",
+   "speaker": "Kunle Ogunbanjo",
+   "voice": "standard:nigerian-man"
+  },
+  {
+   "unit": 48,
+   "start": 0,
+   "end": 28,
+   "text": "Nine thousand naira an hour.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 49,
+   "start": 0,
+   "end": 32,
+   "text": "Yoruba had forty years of tapes.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 50,
+   "start": 0,
+   "end": 37,
+   "text": "Most of Nigeria's languages had none.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 51,
+   "start": 0,
+   "end": 94,
+   "text": "By 2032 there were tutors for 140 of them, several of them spoken by fewer than 20,000 people.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 52,
+   "start": 0,
+   "end": 56,
+   "text": "The small ones were built from new recordings of elders.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 53,
+   "start": 0,
+   "end": 114,
+   "text": "On the upper floor of a cloth arcade in Dugbe market there are 16 padded booths, each with a microphone and a fan.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 54,
+   "start": 0,
+   "end": 51,
+   "text": "The people who sit in them are called voice donors.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 55,
+   "start": 0,
+   "end": 62,
+   "text": "Alhaja Sidikat Lawal, 78, sold lace in Dugbe for five decades.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 56,
+   "start": 0,
+   "end": 118,
+   "text": "Now she records three mornings a week: market prices, insults, lullabies, how to greet a woman who has just had twins.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 57,
+   "start": 1,
+   "end": 47,
+   "text": "My grandchildren used to answer me in English,",
+   "speaker": "Sidikat Lawal",
+   "voice": "standard:us-woman-elder"
+  },
+  {
+   "unit": 57,
+   "start": 49,
+   "end": 58,
+   "text": "she said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 58,
+   "start": 1,
+   "end": 42,
+   "text": "Now they ask me if I am sure of my tones.",
+   "speaker": "Sidikat Lawal",
+   "voice": "standard:us-woman-elder"
+  },
+  {
+   "unit": 59,
+   "start": 0,
+   "end": 3,
+   "text": "Me!",
+   "speaker": "Sidikat Lawal",
+   "voice": "standard:us-woman-elder"
+  },
+  {
+   "unit": 60,
+   "start": 0,
+   "end": 79,
+   "text": "I tell them the phone learned it from my age-mates, from people I sold lace to.",
+   "speaker": "Sidikat Lawal",
+   "voice": "standard:us-woman-elder"
+  },
+  {
+   "unit": 61,
+   "start": 0,
+   "end": 62,
+   "text": "The standard rate is about 9,000 naira for each recorded hour.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 62,
+   "start": 0,
+   "end": 55,
+   "text": "For a dialect with no existing recordings it is 27,000.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 63,
+   "start": 0,
+   "end": 168,
+   "text": "A booth supervisor said that about one applicant in ten who claims a rare dialect is turned away, after a second elder from the town they name fails to understand them.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 64,
+   "start": 0,
+   "end": 25,
+   "text": "The grandmother in Ekiti.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 65,
+   "start": 0,
+   "end": 52,
+   "text": "Not everyone hears the radio Yoruba as a homecoming.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 66,
+   "start": 0,
+   "end": 102,
+   "text": "Dr. Bisi Fakunle, 52, a linguist at the University of Ibadan, does not call any of this a restoration.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 67,
+   "start": 0,
+   "end": 123,
+   "text": "She says the children speak a broadcast standard built on the speech of Oyo, and that no grandmother ever spoke it at home.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 68,
+   "start": 1,
+   "end": 92,
+   "text": "A child in Ekiti says a word the way her grandmother says it, and the tutor marks it wrong,",
+   "speaker": "Bisi Fakunle",
+   "voice": "standard:uk-woman-northern"
+  },
+  {
+   "unit": 68,
+   "start": 94,
+   "end": 111,
+   "text": "Dr. Fakunle said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 69,
+   "start": 1,
+   "end": 41,
+   "text": "And for the small languages it is worse.",
+   "speaker": "Bisi Fakunle",
+   "voice": "standard:uk-woman-northern"
+  },
+  {
+   "unit": 70,
+   "start": 0,
+   "end": 98,
+   "text": "One tutor I looked at was built from eleven voice donors, most of them recorded in the same month.",
+   "speaker": "Bisi Fakunle",
+   "voice": "standard:uk-woman-northern"
+  },
+  {
+   "unit": 71,
+   "start": 0,
+   "end": 60,
+   "text": "If one of those eleven had a lisp, the children have it now.",
+   "speaker": "Bisi Fakunle",
+   "voice": "standard:uk-woman-northern"
+  },
+  {
+   "unit": 72,
+   "start": 0,
+   "end": 172,
+   "text": "The Oyo education ministry said in a written reply that dialect packs for Ekiti, Ijebu and Ondo speech were added in 2034 and that tutors no longer penalise regional forms.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 73,
+   "start": 0,
+   "end": 55,
+   "text": "Dr. Fakunle said her team tested the Ekiti pack in May.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 74,
+   "start": 0,
+   "end": 58,
+   "text": "It accepted 61 percent of the local forms they offered it.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 75,
+   "start": 0,
+   "end": 140,
+   "text": "Her surveys also find that children take questions about custom, medicine and family history to the tutor before they take them to a parent.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 76,
+   "start": 1,
+   "end": 82,
+   "text": "The child asks the phone what to cook for a naming ceremony, and the phone knows,",
+   "speaker": "Bisi Fakunle",
+   "voice": "standard:uk-woman-northern"
+  },
+  {
+   "unit": 76,
+   "start": 84,
+   "end": 93,
+   "text": "she said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 77,
+   "start": 1,
+   "end": 32,
+   "text": "The mother is in the next room.",
+   "speaker": "Bisi Fakunle",
+   "voice": "standard:uk-woman-northern"
+  },
+  {
+   "unit": 78,
+   "start": 0,
+   "end": 78,
+   "text": "I do not know yet what that does to a family, and I do not think anybody does.",
+   "speaker": "Bisi Fakunle",
+   "voice": "standard:uk-woman-northern"
+  },
+  {
+   "unit": 79,
+   "start": 0,
+   "end": 180,
+   "text": "Since 2033 the large Lagos studios have released their Yoruba-language films for teenagers with English subtitles switched on by default for accounts registered to viewers over 35.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 80,
+   "start": 0,
+   "end": 79,
+   "text": "One distributor said older viewers had been giving up on films halfway through.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 81,
+   "start": 0,
+   "end": 78,
+   "text": "Mr. Ogunbanjo leaves the subtitles on, and says Morayo pretends not to notice.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 82,
+   "start": 0,
+   "end": 83,
+   "text": "Some parents have enrolled in evening classes, which are taught by the same tutors.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 83,
+   "start": 0,
+   "end": 20,
+   "text": "Others have refused.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 84,
+   "start": 0,
+   "end": 146,
+   "text": "A mother in Mokola said she would not be taught her own language by her daughter's phone, and that the children could subtitle her if they wished.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 85,
+   "start": 0,
+   "end": 12,
+   "text": "Adamasingba.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 86,
+   "start": 0,
+   "end": 63,
+   "text": "The children have also built something their parents never had.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 87,
+   "start": 0,
+   "end": 172,
+   "text": "Last Saturday the stadium at Adamasingba sold all 12,000 seats for the final of the teenage ewì league, a contest in chanted Yoruba verse that did not exist five years ago.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 88,
+   "start": 0,
+   "end": 131,
+   "text": "Eight finalists, none older than 17, performed poems they had composed themselves before three judges, the youngest of whom was 69.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 89,
+   "start": 0,
+   "end": 218,
+   "text": "Bookmakers outside the gates posted odds on each reciter and on side questions, among them whether any finalist would say a syllable at the wrong pitch in the closing praise chant, the slip that turns a car into a hoe.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 90,
+   "start": 0,
+   "end": 78,
+   "text": "Stewards said the betting windows were busier than at the last football derby.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 91,
+   "start": 0,
+   "end": 47,
+   "text": "Tomiwa Salako, 16, from Oje, took second place.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 92,
+   "start": 0,
+   "end": 26,
+   "text": "Her poem ran nine minutes.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 93,
+   "start": 0,
+   "end": 113,
+   "text": "Its last passage was addressed to her father, who grew up in Ikeja and sat in the fourth row wearing an earpiece.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 94,
+   "start": 0,
+   "end": 71,
+   "text": "When she left the stage the English was still scrolling on his handset.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 95,
+   "start": 1,
+   "end": 47,
+   "text": "Something about Ikeja, and my mother, I think,",
+   "speaker": "Tomiwa Salako's father",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "unit": 95,
+   "start": 49,
+   "end": 57,
+   "text": "he said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 96,
+   "start": 1,
+   "end": 13,
+   "text": "It's behind.",
+   "speaker": "Tomiwa Salako's father",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "unit": 97,
+   "start": 0,
+   "end": 39,
+   "text": "It is still coming, ask me in a minute.",
+   "speaker": "Tomiwa Salako's father",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "unit": 98,
+   "start": 0,
+   "end": 85,
+   "text": "The judges ruled that none of the eight had put a single syllable at the wrong pitch.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  }
+ ],
+ "estimate": {
+  "characters": 8438,
+  "by_sound": {
+   "standard": {
+    "characters": 8438,
+    "usd": 0.0
+   }
+  },
+  "usd": 0.0
+ },
+ "units": [
+  {
+   "text": "In Ibadan's Middle-Class Homes, 71 Percent of Children Now Speak Yoruba, in a Formal Style Many of Their Parents Cannot Follow.",
+   "para": 0,
+   "spoken": "In Ibadan's Middle-Class Homes, seventy-one Percent of Children Now Speak Yoruba, in a Formal Style Many of Their Parents Cannot Follow.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "By Folasade Aremu.",
+   "para": 1,
+   "spoken": "By Folasade Aremu.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Over amala one evening last week, at his house in Bodija, Kunle Ogunbanjo told his family he would take the car to the mechanic in the morning.",
+   "para": 2,
+   "spoken": "Over amala one evening last week, at his house in Bodija, Kunle Ogunbanjo told his family he would take the car to the mechanic in the morning.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "His daughter Morayo, 15, put down her spoon.",
+   "para": 2,
+   "spoken": "His daughter Morayo, fifteen, put down her spoon.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "He had said ọkọ́, she told him, with the voice rising at the end.",
+   "para": 3,
+   "spoken": "He had said ọkọ́, she told him, with the voice rising at the end.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "In Yoruba the pitch of a syllable changes the word, and that one is a hoe.",
+   "para": 3,
+   "spoken": "In Yoruba the pitch of a syllable changes the word, and that one is a hoe.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The car is ọkọ̀, with the voice falling.",
+   "para": 3,
+   "spoken": "The car is ọkọ̀, with the voice falling.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Then she turned to her brother and said something long and even that made the boy laugh.",
+   "para": 3,
+   "spoken": "Then she turned to her brother and said something long and even that made the boy laugh.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Mr. Ogunbanjo, 44, a logistics manager who grew up in Surulere, Lagos, picked up his phone and held it toward her to get the translation.",
+   "para": 3,
+   "spoken": "Mr. Ogunbanjo, forty-four, a logistics manager who grew up in Surulere, Lagos, picked up his phone and held it toward her to get the translation.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"It's the one about an elder in the market not letting a baby's head hang crooked,\" he said.",
+   "para": 4,
+   "parts": [
+    {
+     "spoken": "It's the one about an elder in the market not letting a baby's head hang crooked,",
+     "voice": "standard:nigerian-man"
+    },
+    {
+     "spoken": "he said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"Which, fine, I know that one, my grandmother used it.",
+   "para": 4,
+   "parts": [
+    {
+     "spoken": "Which, fine, I know that one, my grandmother used it.",
+     "voice": "standard:nigerian-man"
+    }
+   ]
+  },
+  {
+   "text": "But she means somebody should have fixed my tones years ago.",
+   "para": 4,
+   "parts": [
+    {
+     "spoken": "But she means somebody should have fixed my tones years ago.",
+     "voice": "standard:nigerian-man"
+    }
+   ]
+  },
+  {
+   "text": "So in this house I am the baby, apparently.\"",
+   "para": 4,
+   "parts": [
+    {
+     "spoken": "So in this house I am the baby, apparently.",
+     "voice": "standard:nigerian-man"
+    }
+   ]
+  },
+  {
+   "text": "Mr. Ogunbanjo's parents spoke Yoruba to each other and English to him.",
+   "para": 5,
+   "spoken": "Mr. Ogunbanjo's parents spoke Yoruba to each other and English to him.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "His two children learned to read from Yoruba tutors that ran on cheap phones, and the eldest of that group of children start senior secondary school this term.",
+   "para": 5,
+   "spoken": "His two children learned to read from Yoruba tutors that ran on cheap phones, and the eldest of that group of children start senior secondary school this term.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Their Yoruba is formal and full of proverbs, with every tone in place.",
+   "para": 5,
+   "spoken": "Their Yoruba is formal and full of proverbs, with every tone in place.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Parents in Ibadan call it \"radio Yoruba\" because it sounds like the newsreaders of the 1960s, and old broadcasts are where much of it came from.",
+   "para": 5,
+   "spoken": "Parents in Ibadan call it \"radio Yoruba\" because it sounds like the newsreaders of the nineteen sixtys, and old broadcasts are where much of it came from.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "In a household survey the University of Ibadan published in June, 71 percent of children aged 10 to 16 in Ibadan's middle-income neighbourhoods, Bodija among them, used Yoruba as their main language at home.",
+   "para": 6,
+   "spoken": "In a household survey the University of Ibadan published in June, seventy-one percent of children aged ten to sixteen in Ibadan's middle-income neighbourhoods, Bodija among them, used Yoruba as their main language at home.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "In a comparable 2026 sample of the same districts the figure was 38 percent.",
+   "para": 6,
+   "spoken": "In a comparable twenty twenty-six sample of the same districts the figure was thirty-eight percent.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "In the older, poorer quarters of the city Yoruba never lost its place.",
+   "para": 6,
+   "spoken": "In the older, poorer quarters of the city Yoruba never lost its place.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Among the parents, 44 percent said they followed their children's speech \"with difficulty or not at all\" once it left everyday subjects.",
+   "para": 6,
+   "spoken": "Among the parents, forty-four percent said they followed their children's speech \"with difficulty or not at all\" once it left everyday subjects.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Forty years of newsreaders.",
+   "para": 7,
+   "spoken": "Forty years of newsreaders.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The radio came first, by accident.",
+   "para": 8,
+   "spoken": "The radio came first, by accident.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "By early 2027 a dozen laboratories were selling AI models that buyers could not tell apart, and the cost of running one had fallen far enough that a patient tutor could live on a $40 handset.",
+   "para": 8,
+   "spoken": "By early twenty twenty-seven a dozen laboratories were selling AI models that buyers could not tell apart, and the cost of running one had fallen far enough that a patient tutor could live on a forty dollars handset.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The models spoke English best.",
+   "para": 8,
+   "spoken": "The models spoke English best.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Nigerian developers started retraining them on local material.",
+   "para": 8,
+   "spoken": "Nigerian developers started retraining them on local material.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Segun Alabi, 39, was one of them.",
+   "para": 9,
+   "spoken": "Segun Alabi, thirty-nine, was one of them.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "His Ibadan company, Ohùn Labs, spent 2027 digitising reels from the state broadcaster's storerooms.",
+   "para": 9,
+   "spoken": "His Ibadan company, Ohùn Labs, spent twenty twenty-seven digitising reels from the state broadcaster's storerooms.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Some were programmes first shown by Western Nigeria Television in the years after it went on air in 1959.",
+   "para": 9,
+   "spoken": "Some were programmes first shown by Western Nigeria Television in the years after it went on air in nineteen fifty-nine.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The company added Bible translations, school readers and recordings of oral poets.",
+   "para": 9,
+   "spoken": "The company added Bible translations, school readers and recordings of oral poets.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"Online there was almost no Yoruba with the tones written.",
+   "para": 10,
+   "parts": [
+    {
+     "spoken": "Online there was almost no Yoruba with the tones written.",
+     "voice": "standard:uk-man"
+    }
+   ]
+  },
+  {
+   "text": "People type without the marks,\" Mr. Alabi said.",
+   "para": 10,
+   "parts": [
+    {
+     "spoken": "People type without the marks,",
+     "voice": "standard:uk-man"
+    },
+    {
+     "spoken": "Mr. Alabi said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"The archive had forty years of newsreaders who were paid to speak it properly, so that is what the tutor learned from.",
+   "para": 10,
+   "parts": [
+    {
+     "spoken": "The archive had forty years of newsreaders who were paid to speak it properly, so that is what the tutor learned from.",
+     "voice": "standard:uk-man"
+    }
+   ]
+  },
+  {
+   "text": "We did not sit down and choose a register.",
+   "para": 10,
+   "parts": [
+    {
+     "spoken": "We did not sit down and choose a register.",
+     "voice": "standard:uk-man"
+    }
+   ]
+  },
+  {
+   "text": "We used the tapes we could clean up.\"",
+   "para": 10,
+   "parts": [
+    {
+     "spoken": "We used the tapes we could clean up.",
+     "voice": "standard:uk-man"
+    }
+   ]
+  },
+  {
+   "text": "In 2028 Oyo State put the tutors into 180 public primary schools, where they taught reading in Yoruba first.",
+   "para": 11,
+   "spoken": "In twenty twenty-eight Oyo State put the tutors into one hundred eighty public primary schools, where they taught reading in Yoruba first.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "At the end of the trial, 47 percent of eight-year-olds in tutor classrooms could read a passage at their grade level.",
+   "para": 11,
+   "spoken": "At the end of the trial, forty-seven percent of eight-year-olds in tutor classrooms could read a passage at their grade level.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "In English-only classrooms the figure was 23 percent.",
+   "para": 11,
+   "spoken": "In English-only classrooms the figure was twenty-three percent.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Those numbers were the state's own, and critics pointed out how low the starting point was.",
+   "para": 11,
+   "spoken": "Those numbers were the state's own, and critics pointed out how low the starting point was.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "A University of Ibadan follow-up in 2033 found that the gap had held and that the tutor children's English at age 11 was no worse.",
+   "para": 11,
+   "spoken": "A University of Ibadan follow-up in twenty thirty-three found that the gap had held and that the tutor children's English at age eleven was no worse.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Nigeria had told schools since 1977 to teach young children in their home language.",
+   "para": 12,
+   "spoken": "Nigeria had told schools since nineteen seventy-seven to teach young children in their home language.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The rule was restated in 2022 and dropped in 2025, largely because there had never been enough teachers able to do it.",
+   "para": 12,
+   "spoken": "The rule was restated in twenty twenty-two and dropped in twenty twenty-five, largely because there had never been enough teachers able to do it.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "In 2030 Abuja brought it back with an enforcement clause, since a phone could now do the teaching.",
+   "para": 12,
+   "spoken": "In twenty thirty Abuja brought it back with an enforcement clause, since a phone could now do the teaching.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Mr. Ogunbanjo said his parents chose English for him on purpose, because English was the interview, the bank and the visa.",
+   "para": 13,
+   "spoken": "Mr. Ogunbanjo said his parents chose English for him on purpose, because English was the interview, the bank and the visa.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"My father would switch to English the moment I walked in.",
+   "para": 13,
+   "parts": [
+    {
+     "spoken": "My father would switch to English the moment I walked in.",
+     "voice": "standard:nigerian-man"
+    }
+   ]
+  },
+  {
+   "text": "He thought he was doing me a favour, and at that time he was,\" he said.",
+   "para": 13,
+   "parts": [
+    {
+     "spoken": "He thought he was doing me a favour, and at that time he was,",
+     "voice": "standard:nigerian-man"
+    },
+    {
+     "spoken": "he said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"My children get English from the phone whenever they need it.",
+   "para": 13,
+   "parts": [
+    {
+     "spoken": "My children get English from the phone whenever they need it.",
+     "voice": "standard:nigerian-man"
+    }
+   ]
+  },
+  {
+   "text": "Nobody had to sit down and choose for them.\"",
+   "para": 13,
+   "parts": [
+    {
+     "spoken": "Nobody had to sit down and choose for them.",
+     "voice": "standard:nigerian-man"
+    }
+   ]
+  },
+  {
+   "text": "Nine thousand naira an hour.",
+   "para": 14,
+   "spoken": "Nine thousand naira an hour.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Yoruba had forty years of tapes.",
+   "para": 15,
+   "spoken": "Yoruba had forty years of tapes.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Most of Nigeria's languages had none.",
+   "para": 15,
+   "spoken": "Most of Nigeria's languages had none.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "By 2032 there were tutors for 140 of them, several of them spoken by fewer than 20,000 people.",
+   "para": 15,
+   "spoken": "By twenty thirty-two there were tutors for one hundred forty of them, several of them spoken by fewer than twenty thousand people.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The small ones were built from new recordings of elders.",
+   "para": 15,
+   "spoken": "The small ones were built from new recordings of elders.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "On the upper floor of a cloth arcade in Dugbe market there are 16 padded booths, each with a microphone and a fan.",
+   "para": 16,
+   "spoken": "On the upper floor of a cloth arcade in Dugbe market there are sixteen padded booths, each with a microphone and a fan.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The people who sit in them are called voice donors.",
+   "para": 16,
+   "spoken": "The people who sit in them are called voice donors.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Alhaja Sidikat Lawal, 78, sold lace in Dugbe for five decades.",
+   "para": 16,
+   "spoken": "Alhaja Sidikat Lawal, seventy-eight, sold lace in Dugbe for five decades.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Now she records three mornings a week: market prices, insults, lullabies, how to greet a woman who has just had twins.",
+   "para": 16,
+   "spoken": "Now she records three mornings a week: market prices, insults, lullabies, how to greet a woman who has just had twins.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"My grandchildren used to answer me in English,\" she said.",
+   "para": 17,
+   "parts": [
+    {
+     "spoken": "My grandchildren used to answer me in English,",
+     "voice": "standard:us-woman-elder"
+    },
+    {
+     "spoken": "she said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"Now they ask me if I am sure of my tones.",
+   "para": 17,
+   "parts": [
+    {
+     "spoken": "Now they ask me if I am sure of my tones.",
+     "voice": "standard:us-woman-elder"
+    }
+   ]
+  },
+  {
+   "text": "Me!",
+   "para": 17,
+   "parts": [
+    {
+     "spoken": "Me!",
+     "voice": "standard:us-woman-elder"
+    }
+   ]
+  },
+  {
+   "text": "I tell them the phone learned it from my age-mates, from people I sold lace to.\"",
+   "para": 17,
+   "parts": [
+    {
+     "spoken": "I tell them the phone learned it from my age-mates, from people I sold lace to.",
+     "voice": "standard:us-woman-elder"
+    }
+   ]
+  },
+  {
+   "text": "The standard rate is about 9,000 naira for each recorded hour.",
+   "para": 18,
+   "spoken": "The standard rate is about nine thousand naira for each recorded hour.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "For a dialect with no existing recordings it is 27,000.",
+   "para": 18,
+   "spoken": "For a dialect with no existing recordings it is twenty-seven thousand.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "A booth supervisor said that about one applicant in ten who claims a rare dialect is turned away, after a second elder from the town they name fails to understand them.",
+   "para": 18,
+   "spoken": "A booth supervisor said that about one applicant in ten who claims a rare dialect is turned away, after a second elder from the town they name fails to understand them.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The grandmother in Ekiti.",
+   "para": 19,
+   "spoken": "The grandmother in Ekiti.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Not everyone hears the radio Yoruba as a homecoming.",
+   "para": 20,
+   "spoken": "Not everyone hears the radio Yoruba as a homecoming.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Dr. Bisi Fakunle, 52, a linguist at the University of Ibadan, does not call any of this a restoration.",
+   "para": 20,
+   "spoken": "Dr. Bisi Fakunle, fifty-two, a linguist at the University of Ibadan, does not call any of this a restoration.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "She says the children speak a broadcast standard built on the speech of Oyo, and that no grandmother ever spoke it at home.",
+   "para": 20,
+   "spoken": "She says the children speak a broadcast standard built on the speech of Oyo, and that no grandmother ever spoke it at home.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"A child in Ekiti says a word the way her grandmother says it, and the tutor marks it wrong,\" Dr. Fakunle said.",
+   "para": 21,
+   "parts": [
+    {
+     "spoken": "A child in Ekiti says a word the way her grandmother says it, and the tutor marks it wrong,",
+     "voice": "standard:uk-woman-northern"
+    },
+    {
+     "spoken": "Dr. Fakunle said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"And for the small languages it is worse.",
+   "para": 21,
+   "parts": [
+    {
+     "spoken": "And for the small languages it is worse.",
+     "voice": "standard:uk-woman-northern"
+    }
+   ]
+  },
+  {
+   "text": "One tutor I looked at was built from eleven voice donors, most of them recorded in the same month.",
+   "para": 21,
+   "parts": [
+    {
+     "spoken": "One tutor I looked at was built from eleven voice donors, most of them recorded in the same month.",
+     "voice": "standard:uk-woman-northern"
+    }
+   ]
+  },
+  {
+   "text": "If one of those eleven had a lisp, the children have it now.\"",
+   "para": 21,
+   "parts": [
+    {
+     "spoken": "If one of those eleven had a lisp, the children have it now.",
+     "voice": "standard:uk-woman-northern"
+    }
+   ]
+  },
+  {
+   "text": "The Oyo education ministry said in a written reply that dialect packs for Ekiti, Ijebu and Ondo speech were added in 2034 and that tutors no longer penalise regional forms.",
+   "para": 22,
+   "spoken": "The Oyo education ministry said in a written reply that dialect packs for Ekiti, Ijebu and Ondo speech were added in twenty thirty-four and that tutors no longer penalise regional forms.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Dr. Fakunle said her team tested the Ekiti pack in May.",
+   "para": 22,
+   "spoken": "Dr. Fakunle said her team tested the Ekiti pack in May.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "It accepted 61 percent of the local forms they offered it.",
+   "para": 22,
+   "spoken": "It accepted sixty-one percent of the local forms they offered it.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Her surveys also find that children take questions about custom, medicine and family history to the tutor before they take them to a parent.",
+   "para": 23,
+   "spoken": "Her surveys also find that children take questions about custom, medicine and family history to the tutor before they take them to a parent.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"The child asks the phone what to cook for a naming ceremony, and the phone knows,\" she said.",
+   "para": 23,
+   "parts": [
+    {
+     "spoken": "The child asks the phone what to cook for a naming ceremony, and the phone knows,",
+     "voice": "standard:uk-woman-northern"
+    },
+    {
+     "spoken": "she said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"The mother is in the next room.",
+   "para": 23,
+   "parts": [
+    {
+     "spoken": "The mother is in the next room.",
+     "voice": "standard:uk-woman-northern"
+    }
+   ]
+  },
+  {
+   "text": "I do not know yet what that does to a family, and I do not think anybody does.\"",
+   "para": 23,
+   "parts": [
+    {
+     "spoken": "I do not know yet what that does to a family, and I do not think anybody does.",
+     "voice": "standard:uk-woman-northern"
+    }
+   ]
+  },
+  {
+   "text": "Since 2033 the large Lagos studios have released their Yoruba-language films for teenagers with English subtitles switched on by default for accounts registered to viewers over 35.",
+   "para": 24,
+   "spoken": "Since twenty thirty-three the large Lagos studios have released their Yoruba-language films for teenagers with English subtitles switched on by default for accounts registered to viewers over thirty-five.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "One distributor said older viewers had been giving up on films halfway through.",
+   "para": 24,
+   "spoken": "One distributor said older viewers had been giving up on films halfway through.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Mr. Ogunbanjo leaves the subtitles on, and says Morayo pretends not to notice.",
+   "para": 24,
+   "spoken": "Mr. Ogunbanjo leaves the subtitles on, and says Morayo pretends not to notice.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Some parents have enrolled in evening classes, which are taught by the same tutors.",
+   "para": 25,
+   "spoken": "Some parents have enrolled in evening classes, which are taught by the same tutors.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Others have refused.",
+   "para": 25,
+   "spoken": "Others have refused.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "A mother in Mokola said she would not be taught her own language by her daughter's phone, and that the children could subtitle her if they wished.",
+   "para": 25,
+   "spoken": "A mother in Mokola said she would not be taught her own language by her daughter's phone, and that the children could subtitle her if they wished.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Adamasingba.",
+   "para": 26,
+   "spoken": "Adamasingba.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The children have also built something their parents never had.",
+   "para": 27,
+   "spoken": "The children have also built something their parents never had.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Last Saturday the stadium at Adamasingba sold all 12,000 seats for the final of the teenage ewì league, a contest in chanted Yoruba verse that did not exist five years ago.",
+   "para": 27,
+   "spoken": "Last Saturday the stadium at Adamasingba sold all twelve thousand seats for the final of the teenage ewì league, a contest in chanted Yoruba verse that did not exist five years ago.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Eight finalists, none older than 17, performed poems they had composed themselves before three judges, the youngest of whom was 69.",
+   "para": 27,
+   "spoken": "Eight finalists, none older than seventeen, performed poems they had composed themselves before three judges, the youngest of whom was sixty-nine.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Bookmakers outside the gates posted odds on each reciter and on side questions, among them whether any finalist would say a syllable at the wrong pitch in the closing praise chant, the slip that turns a car into a hoe.",
+   "para": 28,
+   "spoken": "Bookmakers outside the gates posted odds on each reciter and on side questions, among them whether any finalist would say a syllable at the wrong pitch in the closing praise chant, the slip that turns a car into a hoe.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Stewards said the betting windows were busier than at the last football derby.",
+   "para": 28,
+   "spoken": "Stewards said the betting windows were busier than at the last football derby.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Tomiwa Salako, 16, from Oje, took second place.",
+   "para": 29,
+   "spoken": "Tomiwa Salako, sixteen, from Oje, took second place.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Her poem ran nine minutes.",
+   "para": 29,
+   "spoken": "Her poem ran nine minutes.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Its last passage was addressed to her father, who grew up in Ikeja and sat in the fourth row wearing an earpiece.",
+   "para": 29,
+   "spoken": "Its last passage was addressed to her father, who grew up in Ikeja and sat in the fourth row wearing an earpiece.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "When she left the stage the English was still scrolling on his handset.",
+   "para": 29,
+   "spoken": "When she left the stage the English was still scrolling on his handset.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"Something about Ikeja, and my mother, I think,\" he said.",
+   "para": 30,
+   "parts": [
+    {
+     "spoken": "Something about Ikeja, and my mother, I think,",
+     "voice": "standard:story-male-noir"
+    },
+    {
+     "spoken": "he said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"It's behind.",
+   "para": 30,
+   "parts": [
+    {
+     "spoken": "It's behind.",
+     "voice": "standard:story-male-noir"
+    }
+   ]
+  },
+  {
+   "text": "It is still coming, ask me in a minute.\"",
+   "para": 30,
+   "parts": [
+    {
+     "spoken": "It is still coming, ask me in a minute.",
+     "voice": "standard:story-male-noir"
+    }
+   ]
+  },
+  {
+   "text": "The judges ruled that none of the eight had put a single syllable at the wrong pitch.",
+   "para": 31,
+   "spoken": "The judges ruled that none of the eight had put a single syllable at the wrong pitch.",
+   "voice": "standard:radio-male"
+  }
+ ]
+}

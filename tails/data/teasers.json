@@ -68,5 +68,19 @@
   "from": "about 1.1 terabytes and holds the model's weights, ...",
   "until": "... I asked legal.\"",
   "seconds": 46.3
+ },
+ "radio-yoruba": {
+  "start": [
+   73,
+   3
+  ],
+  "end": [
+   77,
+   25
+  ],
+  "why": "Children ask the phone about family customs while their mother is in the next room, an expert admits nobody knows what that does to a family, and the clip fades mid-sentence just before revealing which viewers now get English subtitles by default.",
+  "from": "find that children take questions about custom, medicine ...",
+  "until": "... on by default for accounts registered to viewers",
+  "seconds": 31.4
  }
 }
