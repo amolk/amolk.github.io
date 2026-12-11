@@ -2,44 +2,50 @@
  "flatline": {
   "start": [
    85,
-   7
+   3
   ],
   "end": [
    92,
-   11
+   14
   ],
-  "why": "A believer explains, on almost no evidence, why he bought in; then the line about the quarter closing fades out unresolved.",
-  "from": "said he had no information the public lacks. ...",
-  "until": "... June 30, and as a private company Halden",
-  "seconds": 37.0
+  "why": "A fund manager says Halden is 'turning away paying customers, on purpose,' and asked the government to help, so the only signal left is the insiders' choice; then come the missing evaluations and the cancelled conference, and the clip fades on 'Halden does not have' as the listener wonders what the company is hiding.",
+  "from": "who bought in May said he had no ...",
+  "until": "... as a private company Halden does not have",
+  "seconds": 38.9,
+  "question": "What would it look like if a frontier lab decided its models were worth more used in-house than sold?",
+  "say": "What would it look like if a frontier lab decided its models were worth more used in-house than sold?"
  },
  "bench": {
   "start": [
-   85,
-   5
+   33,
+   3
   ],
   "end": [
-   92,
-   4
+   39,
+   3
   ],
-  "why": "A matrimonial site's 'Billable: yes/no' filter and lenders scoring borrowers by badge swipes, until the company quietly locks benched staff out, is a surprising escalation, and the cut on 'The firms say the…' leaves the companies' defence unheard.",
-  "from": "large matrimonial sites added a profile filter: \"Billable: ...",
-  "until": "... The firms say the",
-  "seconds": 41.0
+  "why": "AI agents underbid India's IT firms by 60 to 70%, and a former delivery head explains why the old model can't follow: 'You cut the price 65% and you still have 1,400 salaries.' The clip fades just as auditors start flagging headcount billing and 'One audit memo…' begins, so the listener wants to hear what happens next.",
+  "from": "with the AI labs bid to do it ...",
+  "until": "... One audit memo",
+  "seconds": 40.1,
+  "question": "What happens when AI means the projects stop coming for India's IT engineers?",
+  "say": "What happens when AI means the projects stop coming for India's IT engineers?"
  },
  "unrecorded": {
   "start": [
    25,
-   3
+   7
   ],
   "end": [
-   34,
-   6
+   33,
+   0
   ],
-  "why": "A real-world experiment shows that seats for the livestreamed night sold at 38 percent of the price of seats for the unrecorded night. The clip then names the two things audiences pay for and fades out on 'A mistake in a live one…', before the line ends.",
-  "from": "Leipzig pianist, Henrike Vogt, played the same programme ...",
-  "until": "... A mistake in a live one,",
-  "seconds": 46.7
+  "why": "A concrete experiment shows that live seats sold for far more than streamed ones because nobody could pause or rewind, and the clip fades on 'the chance that something would go wrong', leaving the stakes of live performance open.",
+  "from": "played the same programme in the same hall ...",
+  "until": "... was the chance that something would go wrong.",
+  "seconds": 38.2,
+  "question": "In the age when AI can produce any entertainment content on demand, what happens to live performances?",
+  "say": "In the age when AI can produce any entertainment content on demand, what happens to live performances?"
  },
  "predicted-republic": {
   "start": [
@@ -47,27 +53,31 @@
    3
   ],
   "end": [
-   52,
-   4
+   51,
+   3
   ],
-  "why": "It explains that anyone can get a government forecast of their own next year, then tells of a man whose proposal felt 'late' because his file had already predicted it, and the clip fades as he and his girlfriend compare files, before the reveal.",
+  "why": "It shows the forecast reaching into private life. Anyone can get their own twelve-month prediction, people freeze over yoghurt because the choice feels already made, and a man's proposal was 88% forecast. The clip fades on 'He said it…', just before his reaction.",
   "from": "request a ficha, the model's twelve-month forecast for ...",
-  "until": "... Then they compared files,",
-  "seconds": 45.7
+  "until": "... \"He said it",
+  "seconds": 41.7,
+  "question": "What happens to a country when the government can use AI to predict the behavior and choices of each person?",
+  "say": "What happens to a country when the government can use AI to predict the behavior and choices of each person?"
  },
  "version-schism": {
   "start": [
-   77,
-   4
+   70,
+   3
   ],
   "end": [
-   85,
-   0
+   75,
+   8
   ],
-  "why": "An engineer explains that a court order freezes an AI model with a known self-harm fault. A week of work would fix it, but any change breaks the court-mandated checksum, and the clip fades on the unresolved \"I asked legal.\"",
-  "from": "about 1.1 terabytes and holds the model's weights, ...",
-  "until": "... I asked legal.\"",
-  "seconds": 46.3
+  "why": "It sets out the striking legal argument that an AI model can be a consecrated image like a plaster saint, then gives the 6-of-11 ruling and the dissent's 'immortality by affidavit' jab. The clip fades out partway through a new obligation, which leaves the consequences open.",
+  "from": "Brazilian law already forbids the state or a ...",
+  "until": "... The order also requires Marlowe to publish the",
+  "seconds": 38.6,
+  "question": "What if a court decided the voice of a retired AI was sacred?",
+  "say": "What if a court decided the voice of a retired AI was sacred?"
  },
  "radio-yoruba": {
   "start": [
