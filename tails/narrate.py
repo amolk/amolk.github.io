@@ -40,6 +40,7 @@ git), uploads it to the dispatch-audio R2 bucket with wrangler, and records its
 length, size and sentence start times in tails/data/audio.json. The site's worker
 serves the MP3s from the bucket. Needs a wrangler login.
 """
+import datetime
 import glob, hashlib, json, os, re, subprocess, sys, tempfile, time
 
 from sentences import blocks
@@ -77,7 +78,11 @@ def script(path):
     meta = {k.strip(): v.strip().strip("\"'") for k, v in meta.items()}
     body = re.split(r"^### ", body, flags=re.M)[0]
     engine = "maya2" if meta.get("dateline", "").split(",")[-1].strip() in INDIC else "drama3"
-    paras = [[meta["headline"] + "."], ["By " + meta["byline"] + "."]]
+    # Open with where and when the dispatch is set, so a listener knows the year before the headline.
+    place = meta.get("dateline", "").split(",")[0].strip().title()
+    when = datetime.date.fromisoformat(meta["report_date"])
+    opener = [f"{place}, {when:%B} {when.day}, {when.year}."] if place else [f"{when:%B} {when.day}, {when.year}."]
+    paras = [opener + [meta["headline"] + "."], ["By " + meta["byline"] + "."]]
     for kind, ss in blocks(body):
         ss = [re.sub(r"(?<!\w)[*_](\S.*?\S|\S)[*_](?!\w)", r"\1", s) for s in ss]   # drop emphasis marks
         paras.append([ss[0] + "."] if kind == "h3" else ss)                           # a heading is a short sentence
