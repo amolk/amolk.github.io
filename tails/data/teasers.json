@@ -94,5 +94,21 @@
   "seconds": 34.4,
   "question": "What happens when AI tutors teach a generation of kids to speak like 1960s newsreaders?",
   "say": "What happens when AI tutors teach a generation of kids to speak like nineteen-sixties newsreaders?"
+ },
+ "chipwrecked": {
+  "question": "When AI models get cheaper and better, who's holding the risk on money lent against yesterday's chips?",
+  "say": "When AI models get cheaper and better, who's holding the risk on money lent against yesterday's chips?",
+  "start": [
+   81,
+   3
+  ],
+  "end": [
+   87,
+   21
+  ],
+  "why": "Lenders now assume AI chips will be worth nothing in 30 months, and an analyst admits nobody knows what the next models will do to this year's chips. The fade lands on that open admission, which keeps the question of who holds the risk unsettled.",
+  "from": "developers are still spending. ...",
+  "until": "... what they do to this year's chips, and",
+  "seconds": 33.4
  }
 }

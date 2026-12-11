@@ -1,0 +1,1840 @@
+{
+ "tts_job": 1,
+ "sound": "standard",
+ "lang": "en",
+ "locale": null,
+ "sounds": [
+  "standard",
+  "indic"
+ ],
+ "voices": null,
+ "cast": true,
+ "narrators": {
+  "Narrator 1": "standard:radio-male",
+  "Narrator 2": "standard:radio-female-british"
+ },
+ "characters": [
+  {
+   "name": "Marlene Vosburg",
+   "gender": "female",
+   "age": "71",
+   "accent": "American (Midwestern)",
+   "voice": "standard:us-woman-elder",
+   "assigned": true
+  },
+  {
+   "name": "Priya Ramaswamy",
+   "gender": "female",
+   "age": "47",
+   "accent": "American",
+   "voice": "standard:radio-female",
+   "assigned": true
+  },
+  {
+   "name": "Henrik Aslaksen",
+   "gender": "male",
+   "age": "58",
+   "accent": "American (Midwestern)",
+   "voice": "standard:story-male-noir",
+   "assigned": true
+  },
+  {
+   "name": "Wendell Tsosie",
+   "gender": "male",
+   "age": "29",
+   "accent": "American",
+   "voice": "standard:us-man-young",
+   "assigned": true
+  }
+ ],
+ "transcript": "e12fd0ab86d48c17",
+ "spans": [
+  {
+   "id": 1,
+   "units": [
+    13
+   ],
+   "text": "I split it in two on purpose,",
+   "ranges": [
+    {
+     "unit": 13,
+     "start": 1,
+     "end": 30
+    }
+   ],
+   "character": "Marlene Vosburg"
+  },
+  {
+   "id": 2,
+   "units": [
+    14,
+    15,
+    16
+   ],
+   "text": "The agent told me two contracts was the safe way to do it. I don't think he was lying to me. I think he didn't know either.",
+   "ranges": [
+    {
+     "unit": 14,
+     "start": 1,
+     "end": 59
+    },
+    {
+     "unit": 15,
+     "start": 0,
+     "end": 33
+    },
+    {
+     "unit": 16,
+     "start": 0,
+     "end": 30
+    }
+   ],
+   "character": "Marlene Vosburg"
+  },
+  {
+   "id": 3,
+   "units": [
+    45
+   ],
+   "text": "The whole analysis was the tenant's credit, and the tenant was double-A, so fine,",
+   "ranges": [
+    {
+     "unit": 45,
+     "start": 1,
+     "end": 82
+    }
+   ],
+   "character": "Priya Ramaswamy"
+  },
+  {
+   "id": 4,
+   "units": [
+    46,
+    47,
+    48
+   ],
+   "text": "Nobody put a case in the deck where the lease just doesn't get renewed. And it's a three-year lease on a seven-year bond. That was on the first page.",
+   "ranges": [
+    {
+     "unit": 46,
+     "start": 1,
+     "end": 72
+    },
+    {
+     "unit": 47,
+     "start": 0,
+     "end": 49
+    },
+    {
+     "unit": 48,
+     "start": 0,
+     "end": 27
+    }
+   ],
+   "character": "Priya Ramaswamy"
+  },
+  {
+   "id": 5,
+   "units": [
+    62
+   ],
+   "text": "On the marks alone it's 3.7 against 6.1, so they're still solvent,",
+   "ranges": [
+    {
+     "unit": 62,
+     "start": 1,
+     "end": 67
+    }
+   ],
+   "character": "Henrik Aslaksen"
+  },
+  {
+   "id": 6,
+   "units": [
+    63,
+    64,
+    65
+   ],
+   "text": "The surrenders did it. And I'll be honest, some of that is on people like me. I went on the radio in April and explained the Bermuda reinsurance, and the agents told me their phones didn't stop for a week.",
+   "ranges": [
+    {
+     "unit": 63,
+     "start": 1,
+     "end": 23
+    },
+    {
+     "unit": 64,
+     "start": 0,
+     "end": 54
+    },
+    {
+     "unit": 65,
+     "start": 0,
+     "end": 127
+    }
+   ],
+   "character": "Henrik Aslaksen"
+  },
+  {
+   "id": 7,
+   "units": [
+    72
+   ],
+   "text": "the cheap exit.",
+   "ranges": [
+    {
+     "unit": 72,
+     "start": 122,
+     "end": 137
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 8,
+   "units": [
+    80,
+    81
+   ],
+   "text": "My mom has one of those annuities, actually. Not these three companies, a different one, but she's been calling me about it,",
+   "ranges": [
+    {
+     "unit": 80,
+     "start": 1,
+     "end": 45
+    },
+    {
+     "unit": 81,
+     "start": 0,
+     "end": 79
+    }
+   ],
+   "character": "Wendell Tsosie"
+  },
+  {
+   "id": 9,
+   "units": [
+    82,
+    83
+   ],
+   "text": "I didn't tell her where I was driving today. I'll tell her, just not this week.",
+   "ranges": [
+    {
+     "unit": 82,
+     "start": 1,
+     "end": 45
+    },
+    {
+     "unit": 83,
+     "start": 0,
+     "end": 34
+    }
+   ],
+   "character": "Wendell Tsosie"
+  },
+  {
+   "id": 10,
+   "units": [
+    87,
+    88
+   ],
+   "text": "Thirty months, zero residual. Two years ago you'd have been laughed out of the room with that,",
+   "ranges": [
+    {
+     "unit": 87,
+     "start": 1,
+     "end": 30
+    },
+    {
+     "unit": 88,
+     "start": 0,
+     "end": 64
+    }
+   ],
+   "character": "Priya Ramaswamy"
+  },
+  {
+   "id": 11,
+   "units": [
+    89,
+    90
+   ],
+   "text": "People are signing it. The next models are in training right now, and I can't tell you what they do to this year's chips, and neither can the borrower.",
+   "ranges": [
+    {
+     "unit": 89,
+     "start": 1,
+     "end": 23
+    },
+    {
+     "unit": 90,
+     "start": 0,
+     "end": 128
+    }
+   ],
+   "character": "Priya Ramaswamy"
+  }
+ ],
+ "ranges": [
+  {
+   "unit": 0,
+   "start": 0,
+   "end": 26,
+   "text": "Des Moines, June 18, 2027.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 1,
+   "start": 0,
+   "end": 100,
+   "text": "Iowa Takes Over a Third Annuity Company as Bonds Backed by AI Chips Trade at 31 Cents on the Dollar.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 2,
+   "start": 0,
+   "end": 19,
+   "text": "By Corinne Haldane.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 3,
+   "start": 0,
+   "end": 64,
+   "text": "Marlene Vosburg, 71, taught fourth grade in Ankeny for 33 years.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 4,
+   "start": 0,
+   "end": 108,
+   "text": "On Thursday morning she stood in a line that ran out the door of the Iowa Insurance Division on Bell Avenue.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 5,
+   "start": 0,
+   "end": 82,
+   "text": "She carried a manila folder with two annuity contracts from Prairie Covenant Life.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 6,
+   "start": 0,
+   "end": 147,
+   "text": "An annuity works like a private pension: you give an insurance company a lump of savings, and it pays you back as income for the rest of your life.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 7,
+   "start": 0,
+   "end": 46,
+   "text": "Her two contracts are worth $410,000 together.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 8,
+   "start": 0,
+   "end": 84,
+   "text": "On the back of an envelope she had written one question: per person or per contract?",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 9,
+   "start": 0,
+   "end": 107,
+   "text": "Forty minutes later, at a folding table, a division examiner named Dale Nwankwo told her it was per person.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 10,
+   "start": 0,
+   "end": 155,
+   "text": "When an insurer fails, Iowa's guaranty association covers $250,000 of annuity value for each owner at that company, however many contracts the owner holds.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 11,
+   "start": 0,
+   "end": 48,
+   "text": "Vosburg asked him to write that on the envelope.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 12,
+   "start": 0,
+   "end": 26,
+   "text": "He did, and initialled it.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 13,
+   "start": 1,
+   "end": 30,
+   "text": "I split it in two on purpose,",
+   "speaker": "Marlene Vosburg",
+   "voice": "standard:us-woman-elder"
+  },
+  {
+   "unit": 13,
+   "start": 32,
+   "end": 41,
+   "text": "she said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 14,
+   "start": 1,
+   "end": 59,
+   "text": "The agent told me two contracts was the safe way to do it.",
+   "speaker": "Marlene Vosburg",
+   "voice": "standard:us-woman-elder"
+  },
+  {
+   "unit": 15,
+   "start": 0,
+   "end": 33,
+   "text": "I don't think he was lying to me.",
+   "speaker": "Marlene Vosburg",
+   "voice": "standard:us-woman-elder"
+  },
+  {
+   "unit": 16,
+   "start": 0,
+   "end": 30,
+   "text": "I think he didn't know either.",
+   "speaker": "Marlene Vosburg",
+   "voice": "standard:us-woman-elder"
+  },
+  {
+   "unit": 17,
+   "start": 0,
+   "end": 158,
+   "text": "Two days earlier the state had placed Prairie Covenant into court-supervised rehabilitation, in which the insurance commissioner runs a company under a judge.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 18,
+   "start": 0,
+   "end": 140,
+   "text": "It was the third Iowa annuity writer taken over in five weeks, after Tallgrass Fidelity Life on May 12 and Midland Harbor Annuity on May 27.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 19,
+   "start": 0,
+   "end": 162,
+   "text": "The three hold about $61 billion in annuity reserves across roughly 540,000 contracts, most of them sold to teachers, farmers and county employees in the Midwest.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 20,
+   "start": 0,
+   "end": 151,
+   "text": "All three had put policyholders' money into notes secured by graphics processors, or GPUs, the chips that train and run artificial intelligence models.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 21,
+   "start": 0,
+   "end": 84,
+   "text": "The most widely quoted of those bonds was issued in 2025 at 100 cents on the dollar.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 22,
+   "start": 0,
+   "end": 32,
+   "text": "On Thursday it was quoted at 31.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 23,
+   "start": 0,
+   "end": 50,
+   "text": "The chips lost value because AI software improved.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 24,
+   "start": 0,
+   "end": 183,
+   "text": "On June 9 the evaluation group METR reported that the length of task the leading models can complete is still doubling about every 3.6 months, the same pace it measured last November.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 25,
+   "start": 0,
+   "end": 70,
+   "text": "The newer models also need far less computing power for the same work.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 26,
+   "start": 0,
+   "end": 34,
+   "text": "Three-year lease, seven-year bond.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 27,
+   "start": 0,
+   "end": 113,
+   "text": "The loans were made to smaller cloud companies known as neoclouds, which buy chips and rent them out by the hour.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 28,
+   "start": 0,
+   "end": 45,
+   "text": "The pitch to a lender went roughly like this.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 29,
+   "start": 0,
+   "end": 28,
+   "text": "The chips cost $25,000 each.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 30,
+   "start": 0,
+   "end": 142,
+   "text": "A giant cloud company with a double-A credit rating has signed a take-or-pay lease, meaning it pays the rent whether it uses the chips or not.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 31,
+   "start": 0,
+   "end": 99,
+   "text": "Lend us 70 to 80 percent of the appraised value, and we will pay you back over five to seven years.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 32,
+   "start": 0,
+   "end": 84,
+   "text": "Neoclouds borrowed about $45 billion that way, in term loans and asset-backed bonds.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 33,
+   "start": 0,
+   "end": 122,
+   "text": "In January several open-weight models, which anyone may download and run, were published within three weeks of each other.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 34,
+   "start": 0,
+   "end": 67,
+   "text": "They had been distilled from the frontier systems of November 2026.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 35,
+   "start": 0,
+   "end": 149,
+   "text": "They did most of what the big models did for paying customers with about a fifth of the computation, and they ran acceptably on chips as old as 2021.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 36,
+   "start": 0,
+   "end": 75,
+   "text": "Demand for AI work kept growing, but it did not grow fivefold in a quarter.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 37,
+   "start": 0,
+   "end": 99,
+   "text": "The largest cloud companies cut prices to keep their newer hardware busy, and older chips sat idle.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 38,
+   "start": 0,
+   "end": 131,
+   "text": "The spot price to rent an Nvidia H100, the workhorse chip of 2023, fell from about $1.90 an hour in December to $0.55 by mid-March.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 39,
+   "start": 0,
+   "end": 100,
+   "text": "In February appraisers cut their estimates of what the chips would be worth at the end of the loans.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 40,
+   "start": 0,
+   "end": 130,
+   "text": "Within days, borrowers across the sector owed more than their loan terms allowed against what the chips were now said to be worth.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 41,
+   "start": 0,
+   "end": 96,
+   "text": "In March two of the largest, Lumenforge Compute and Northstack, filed for Chapter 11 bankruptcy.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 42,
+   "start": 0,
+   "end": 71,
+   "text": "Their take-or-pay leases had been signed in early 2024 for three years.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 43,
+   "start": 0,
+   "end": 20,
+   "text": "The bonds ran seven.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 44,
+   "start": 0,
+   "end": 54,
+   "text": "When the leases expired, the tenant declined to renew.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 45,
+   "start": 1,
+   "end": 82,
+   "text": "The whole analysis was the tenant's credit, and the tenant was double-A, so fine,",
+   "speaker": "Priya Ramaswamy",
+   "voice": "standard:radio-female"
+  },
+  {
+   "unit": 45,
+   "start": 84,
+   "end": 197,
+   "text": "said Priya Ramaswamy, 47, a former structured-credit analyst who now advises the Lumenforge creditors' committee.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 46,
+   "start": 1,
+   "end": 72,
+   "text": "Nobody put a case in the deck where the lease just doesn't get renewed.",
+   "speaker": "Priya Ramaswamy",
+   "voice": "standard:radio-female"
+  },
+  {
+   "unit": 47,
+   "start": 0,
+   "end": 49,
+   "text": "And it's a three-year lease on a seven-year bond.",
+   "speaker": "Priya Ramaswamy",
+   "voice": "standard:radio-female"
+  },
+  {
+   "unit": 48,
+   "start": 0,
+   "end": 27,
+   "text": "That was on the first page.",
+   "speaker": "Priya Ramaswamy",
+   "voice": "standard:radio-female"
+  },
+  {
+   "unit": 49,
+   "start": 0,
+   "end": 21,
+   "text": "Who bought the notes.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 50,
+   "start": 0,
+   "end": 85,
+   "text": "Vosburg's savings reached the chips by a route most of her fellow teachers never saw.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 51,
+   "start": 0,
+   "end": 31,
+   "text": "Banks held little of this debt.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 52,
+   "start": 0,
+   "end": 168,
+   "text": "Private-credit managers arranged the notes, smaller rating agencies graded them investment grade, and the managers placed them with life insurers they owned or advised.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 53,
+   "start": 0,
+   "end": 101,
+   "text": "Aldermoor Capital, the New York firm that controls Prairie Covenant, also ran a reinsurer in Bermuda.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 54,
+   "start": 0,
+   "end": 36,
+   "text": "A reinsurer is an insurer's insurer.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 55,
+   "start": 0,
+   "end": 130,
+   "text": "Prairie Covenant had paid this one to take over 60 percent of its promises to annuity holders, and it held the same kind of notes.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 56,
+   "start": 0,
+   "end": 137,
+   "text": "In April the managers marked their data-center notes down 40 percent, which means they now valued them at 40 percent less on their books.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 57,
+   "start": 0,
+   "end": 133,
+   "text": "Lending funds sold to wealthy individuals limited withdrawals to 5 percent a quarter, and financial advisers started calling clients.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 58,
+   "start": 0,
+   "end": 57,
+   "text": "A 40 percent markdown does not by itself sink an insurer.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 59,
+   "start": 0,
+   "end": 163,
+   "text": "According to first-quarter filings reviewed by The Prairie Standard, GPU-secured and related notes made up 9.2 percent of the three carriers' combined investments.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 60,
+   "start": 0,
+   "end": 63,
+   "text": "Forty percent of that is a loss of about 3.7 percent of assets.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 61,
+   "start": 0,
+   "end": 97,
+   "text": "Their capital cushion, the money an insurer holds beyond what it owes customers, was 6.1 percent.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 62,
+   "start": 1,
+   "end": 67,
+   "text": "On the marks alone it's 3.7 against 6.1, so they're still solvent,",
+   "speaker": "Henrik Aslaksen",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "unit": 62,
+   "start": 69,
+   "end": 190,
+   "text": "said Henrik Aslaksen, 58, a consulting actuary in West Des Moines who spent two decades examining insurers for the state.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 63,
+   "start": 1,
+   "end": 23,
+   "text": "The surrenders did it.",
+   "speaker": "Henrik Aslaksen",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "unit": 64,
+   "start": 0,
+   "end": 54,
+   "text": "And I'll be honest, some of that is on people like me.",
+   "speaker": "Henrik Aslaksen",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "unit": 65,
+   "start": 0,
+   "end": 127,
+   "text": "I went on the radio in April and explained the Bermuda reinsurance, and the agents told me their phones didn't stop for a week.",
+   "speaker": "Henrik Aslaksen",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "unit": 66,
+   "start": 0,
+   "end": 183,
+   "text": "In May customers at the three carriers cashed out their contracts early, which the industry calls surrendering, at four times the normal rate, the division said in its court petition.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 67,
+   "start": 0,
+   "end": 82,
+   "text": "An insurer, like a bank, can pay everyone back over time but not everyone at once.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 68,
+   "start": 0,
+   "end": 121,
+   "text": "To pay the customers who were leaving, the insurers sold the assets that had buyers, which were ordinary corporate bonds.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 69,
+   "start": 0,
+   "end": 116,
+   "text": "Other annuity writers owned by private-credit firms were getting the same calls and selling the same kinds of bonds.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 70,
+   "start": 0,
+   "end": 151,
+   "text": "With so many sellers, those bonds fetched less: buyers demanded 0.6 percentage points more interest than six weeks before, and each sale booked a loss.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 71,
+   "start": 0,
+   "end": 101,
+   "text": "The Bermuda reinsurers were supposed to set aside cash as a guarantee for their share, and could not.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 72,
+   "start": 0,
+   "end": 120,
+   "text": "Agents at Iowa carriers that are still open now call a 7 percent surrender charge, the fee for leaving a contract early,",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 72,
+   "start": 122,
+   "end": 137,
+   "text": "the cheap exit.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 73,
+   "start": 0,
+   "end": 81,
+   "text": "At a Hy-Vee in Urbandale, a cashier said her mother-in-law had been chip-wrecked.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 74,
+   "start": 0,
+   "end": 15,
+   "text": "Council Bluffs.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 75,
+   "start": 0,
+   "end": 131,
+   "text": "What Vosburg and the other policyholders eventually recover depends partly on what the chips sell for, and they are being sold now.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 76,
+   "start": 0,
+   "end": 211,
+   "text": "In a warehouse off Interstate 29 in Council Bluffs, a court-appointed liquidator is disposing of 16,000 H100s from a Northstack data hall, still mounted eight to a server, two servers to a shrink-wrapped pallet.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 77,
+   "start": 0,
+   "end": 42,
+   "text": "Lots this week cleared near $2,900 a chip.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 78,
+   "start": 0,
+   "end": 186,
+   "text": "One buyer on Wednesday was Wendell Tsosie, 29, a research engineer who had driven a rented box truck from a state university in Nebraska with a purchase order for four pallets, 64 chips.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 79,
+   "start": 0,
+   "end": 74,
+   "text": "His lab had waited two years for that much computing on a federal cluster.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 80,
+   "start": 1,
+   "end": 45,
+   "text": "My mom has one of those annuities, actually.",
+   "speaker": "Wendell Tsosie",
+   "voice": "standard:us-man-young"
+  },
+  {
+   "unit": 81,
+   "start": 0,
+   "end": 79,
+   "text": "Not these three companies, a different one, but she's been calling me about it,",
+   "speaker": "Wendell Tsosie",
+   "voice": "standard:us-man-young"
+  },
+  {
+   "unit": 81,
+   "start": 81,
+   "end": 93,
+   "text": "Tsosie said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 82,
+   "start": 1,
+   "end": 45,
+   "text": "I didn't tell her where I was driving today.",
+   "speaker": "Wendell Tsosie",
+   "voice": "standard:us-man-young"
+  },
+  {
+   "unit": 83,
+   "start": 0,
+   "end": 34,
+   "text": "I'll tell her, just not this week.",
+   "speaker": "Wendell Tsosie",
+   "voice": "standard:us-man-young"
+  },
+  {
+   "unit": 84,
+   "start": 0,
+   "end": 45,
+   "text": "The largest AI developers are still spending.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 85,
+   "start": 0,
+   "end": 107,
+   "text": "The newest chips are sold out into 2028, and the developers said in May they would not cut capital budgets.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 86,
+   "start": 0,
+   "end": 123,
+   "text": "Ramaswamy said the new loans she has seen run no longer than 30 months and assume the hardware is worth nothing at the end.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 87,
+   "start": 1,
+   "end": 30,
+   "text": "Thirty months, zero residual.",
+   "speaker": "Priya Ramaswamy",
+   "voice": "standard:radio-female"
+  },
+  {
+   "unit": 88,
+   "start": 0,
+   "end": 64,
+   "text": "Two years ago you'd have been laughed out of the room with that,",
+   "speaker": "Priya Ramaswamy",
+   "voice": "standard:radio-female"
+  },
+  {
+   "unit": 88,
+   "start": 66,
+   "end": 75,
+   "text": "she said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 89,
+   "start": 1,
+   "end": 23,
+   "text": "People are signing it.",
+   "speaker": "Priya Ramaswamy",
+   "voice": "standard:radio-female"
+  },
+  {
+   "unit": 90,
+   "start": 0,
+   "end": 128,
+   "text": "The next models are in training right now, and I can't tell you what they do to this year's chips, and neither can the borrower.",
+   "speaker": "Priya Ramaswamy",
+   "voice": "standard:radio-female"
+  },
+  {
+   "unit": 91,
+   "start": 0,
+   "end": 86,
+   "text": "Back in Des Moines, the line at Bell Avenue is mostly people asking what happens next.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 92,
+   "start": 0,
+   "end": 34,
+   "text": "Rehabilitation is not liquidation.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 93,
+   "start": 0,
+   "end": 40,
+   "text": "Monthly annuity payments are continuing.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 94,
+   "start": 0,
+   "end": 140,
+   "text": "Lump-sum withdrawals are frozen except in cases of hardship, and the guaranty association pays only if a court declares a carrier insolvent.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 95,
+   "start": 0,
+   "end": 128,
+   "text": "Aslaksen estimates that policyholders above the $250,000 cap will eventually get back 85 to 90 cents on the dollar, after years.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 96,
+   "start": 0,
+   "end": 125,
+   "text": "The division has extended its walk-in hours to 7 p.m. and taped a printed sign to the door that says the limit is per person.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 97,
+   "start": 0,
+   "end": 30,
+   "text": "Vosburg has $160,000 above it.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 98,
+   "start": 0,
+   "end": 100,
+   "text": "On Aslaksen's estimate she would recover between $136,000 and $144,000 of that, some years from now.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 99,
+   "start": 0,
+   "end": 142,
+   "text": "She put the envelope with the examiner's initials into her folder, behind the two contracts the agent had told her were the safe way to do it.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  }
+ ],
+ "estimate": {
+  "characters": 9687,
+  "by_sound": {
+   "standard": {
+    "characters": 9687,
+    "usd": 0.0
+   }
+  },
+  "usd": 0.0
+ },
+ "units": [
+  {
+   "text": "Des Moines, June 18, 2027.",
+   "para": 0,
+   "spoken": "Des Moines, June eighteen, twenty twenty-seven.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Iowa Takes Over a Third Annuity Company as Bonds Backed by AI Chips Trade at 31 Cents on the Dollar.",
+   "para": 0,
+   "spoken": "Iowa Takes Over a Third Annuity Company as Bonds Backed by AI Chips Trade at thirty-one Cents on the Dollar.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "By Corinne Haldane.",
+   "para": 1,
+   "spoken": "By Corinne Haldane.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Marlene Vosburg, 71, taught fourth grade in Ankeny for 33 years.",
+   "para": 2,
+   "spoken": "Marlene Vosburg, seventy-one, taught fourth grade in Ankeny for thirty-three years.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "On Thursday morning she stood in a line that ran out the door of the Iowa Insurance Division on Bell Avenue.",
+   "para": 2,
+   "spoken": "On Thursday morning she stood in a line that ran out the door of the Iowa Insurance Division on Bell Avenue.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "She carried a manila folder with two annuity contracts from Prairie Covenant Life.",
+   "para": 2,
+   "spoken": "She carried a manila folder with two annuity contracts from Prairie Covenant Life.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "An annuity works like a private pension: you give an insurance company a lump of savings, and it pays you back as income for the rest of your life.",
+   "para": 2,
+   "spoken": "An annuity works like a private pension: you give an insurance company a lump of savings, and it pays you back as income for the rest of your life.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Her two contracts are worth $410,000 together.",
+   "para": 2,
+   "spoken": "Her two contracts are worth four hundred ten thousand dollars together.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "On the back of an envelope she had written one question: per person or per contract?",
+   "para": 2,
+   "spoken": "On the back of an envelope she had written one question: per person or per contract?",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Forty minutes later, at a folding table, a division examiner named Dale Nwankwo told her it was per person.",
+   "para": 3,
+   "spoken": "Forty minutes later, at a folding table, a division examiner named Dale Nwankwo told her it was per person.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "When an insurer fails, Iowa's guaranty association covers $250,000 of annuity value for each owner at that company, however many contracts the owner holds.",
+   "para": 3,
+   "spoken": "When an insurer fails, Iowa's guaranty association covers two hundred fifty thousand dollars of annuity value for each owner at that company, however many contracts the owner holds.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Vosburg asked him to write that on the envelope.",
+   "para": 3,
+   "spoken": "Vosburg asked him to write that on the envelope.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "He did, and initialled it.",
+   "para": 3,
+   "spoken": "He did, and initialled it.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"I split it in two on purpose,\" she said.",
+   "para": 4,
+   "parts": [
+    {
+     "spoken": "I split it in two on purpose,",
+     "voice": "standard:us-woman-elder"
+    },
+    {
+     "spoken": "she said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"The agent told me two contracts was the safe way to do it.",
+   "para": 4,
+   "parts": [
+    {
+     "spoken": "The agent told me two contracts was the safe way to do it.",
+     "voice": "standard:us-woman-elder"
+    }
+   ]
+  },
+  {
+   "text": "I don't think he was lying to me.",
+   "para": 4,
+   "parts": [
+    {
+     "spoken": "I don't think he was lying to me.",
+     "voice": "standard:us-woman-elder"
+    }
+   ]
+  },
+  {
+   "text": "I think he didn't know either.\"",
+   "para": 4,
+   "parts": [
+    {
+     "spoken": "I think he didn't know either.",
+     "voice": "standard:us-woman-elder"
+    }
+   ]
+  },
+  {
+   "text": "Two days earlier the state had placed Prairie Covenant into court-supervised rehabilitation, in which the insurance commissioner runs a company under a judge.",
+   "para": 5,
+   "spoken": "Two days earlier the state had placed Prairie Covenant into court-supervised rehabilitation, in which the insurance commissioner runs a company under a judge.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "It was the third Iowa annuity writer taken over in five weeks, after Tallgrass Fidelity Life on May 12 and Midland Harbor Annuity on May 27.",
+   "para": 5,
+   "spoken": "It was the third Iowa annuity writer taken over in five weeks, after Tallgrass Fidelity Life on May twelve and Midland Harbor Annuity on May twenty-seven.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The three hold about $61 billion in annuity reserves across roughly 540,000 contracts, most of them sold to teachers, farmers and county employees in the Midwest.",
+   "para": 5,
+   "spoken": "The three hold about sixty-one billion dollars in annuity reserves across roughly five hundred forty thousand contracts, most of them sold to teachers, farmers and county employees in the Midwest.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "All three had put policyholders' money into notes secured by graphics processors, or GPUs, the chips that train and run artificial intelligence models.",
+   "para": 6,
+   "spoken": "All three had put policyholders' money into notes secured by graphics processors, or GPUs, the chips that train and run artificial intelligence models.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The most widely quoted of those bonds was issued in 2025 at 100 cents on the dollar.",
+   "para": 6,
+   "spoken": "The most widely quoted of those bonds was issued in twenty twenty-five at one hundred cents on the dollar.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "On Thursday it was quoted at 31.",
+   "para": 6,
+   "spoken": "On Thursday it was quoted at thirty-one.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The chips lost value because AI software improved.",
+   "para": 7,
+   "spoken": "The chips lost value because AI software improved.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "On June 9 the evaluation group METR reported that the length of task the leading models can complete is still doubling about every 3.6 months, the same pace it measured last November.",
+   "para": 7,
+   "spoken": "On June nine the evaluation group METR reported that the length of task the leading models can complete is still doubling about every three point six months, the same pace it measured last November.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The newer models also need far less computing power for the same work.",
+   "para": 7,
+   "spoken": "The newer models also need far less computing power for the same work.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Three-year lease, seven-year bond.",
+   "para": 8,
+   "spoken": "Three-year lease, seven-year bond.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The loans were made to smaller cloud companies known as neoclouds, which buy chips and rent them out by the hour.",
+   "para": 9,
+   "spoken": "The loans were made to smaller cloud companies known as neoclouds, which buy chips and rent them out by the hour.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The pitch to a lender went roughly like this.",
+   "para": 9,
+   "spoken": "The pitch to a lender went roughly like this.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The chips cost $25,000 each.",
+   "para": 9,
+   "spoken": "The chips cost twenty-five thousand dollars each.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "A giant cloud company with a double-A credit rating has signed a take-or-pay lease, meaning it pays the rent whether it uses the chips or not.",
+   "para": 9,
+   "spoken": "A giant cloud company with a double-A credit rating has signed a take-or-pay lease, meaning it pays the rent whether it uses the chips or not.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Lend us 70 to 80 percent of the appraised value, and we will pay you back over five to seven years.",
+   "para": 9,
+   "spoken": "Lend us seventy to eighty percent of the appraised value, and we will pay you back over five to seven years.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Neoclouds borrowed about $45 billion that way, in term loans and asset-backed bonds.",
+   "para": 10,
+   "spoken": "Neoclouds borrowed about forty-five billion dollars that way, in term loans and asset-backed bonds.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "In January several open-weight models, which anyone may download and run, were published within three weeks of each other.",
+   "para": 11,
+   "spoken": "In January several open-weight models, which anyone may download and run, were published within three weeks of each other.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "They had been distilled from the frontier systems of November 2026.",
+   "para": 11,
+   "spoken": "They had been distilled from the frontier systems of November twenty twenty-six.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "They did most of what the big models did for paying customers with about a fifth of the computation, and they ran acceptably on chips as old as 2021.",
+   "para": 11,
+   "spoken": "They did most of what the big models did for paying customers with about a fifth of the computation, and they ran acceptably on chips as old as twenty twenty-one.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Demand for AI work kept growing, but it did not grow fivefold in a quarter.",
+   "para": 12,
+   "spoken": "Demand for AI work kept growing, but it did not grow fivefold in a quarter.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The largest cloud companies cut prices to keep their newer hardware busy, and older chips sat idle.",
+   "para": 12,
+   "spoken": "The largest cloud companies cut prices to keep their newer hardware busy, and older chips sat idle.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The spot price to rent an Nvidia H100, the workhorse chip of 2023, fell from about $1.90 an hour in December to $0.55 by mid-March.",
+   "para": 12,
+   "spoken": "The spot price to rent an Nvidia Hone hundred, the workhorse chip of twenty twenty-three, fell from about one point nine zero dollars an hour in December to zero point five five dollars by mid-March.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "In February appraisers cut their estimates of what the chips would be worth at the end of the loans.",
+   "para": 13,
+   "spoken": "In February appraisers cut their estimates of what the chips would be worth at the end of the loans.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Within days, borrowers across the sector owed more than their loan terms allowed against what the chips were now said to be worth.",
+   "para": 13,
+   "spoken": "Within days, borrowers across the sector owed more than their loan terms allowed against what the chips were now said to be worth.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "In March two of the largest, Lumenforge Compute and Northstack, filed for Chapter 11 bankruptcy.",
+   "para": 13,
+   "spoken": "In March two of the largest, Lumenforge Compute and Northstack, filed for Chapter eleven bankruptcy.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Their take-or-pay leases had been signed in early 2024 for three years.",
+   "para": 13,
+   "spoken": "Their take-or-pay leases had been signed in early twenty twenty-four for three years.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The bonds ran seven.",
+   "para": 13,
+   "spoken": "The bonds ran seven.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "When the leases expired, the tenant declined to renew.",
+   "para": 13,
+   "spoken": "When the leases expired, the tenant declined to renew.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"The whole analysis was the tenant's credit, and the tenant was double-A, so fine,\" said Priya Ramaswamy, 47, a former structured-credit analyst who now advises the Lumenforge creditors' committee.",
+   "para": 14,
+   "parts": [
+    {
+     "spoken": "The whole analysis was the tenant's credit, and the tenant was double-A, so fine,",
+     "voice": "standard:radio-female"
+    },
+    {
+     "spoken": "said Priya Ramaswamy, forty-seven, a former structured-credit analyst who now advises the Lumenforge creditors' committee.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"Nobody put a case in the deck where the lease just doesn't get renewed.",
+   "para": 14,
+   "parts": [
+    {
+     "spoken": "Nobody put a case in the deck where the lease just doesn't get renewed.",
+     "voice": "standard:radio-female"
+    }
+   ]
+  },
+  {
+   "text": "And it's a three-year lease on a seven-year bond.",
+   "para": 14,
+   "parts": [
+    {
+     "spoken": "And it's a three-year lease on a seven-year bond.",
+     "voice": "standard:radio-female"
+    }
+   ]
+  },
+  {
+   "text": "That was on the first page.\"",
+   "para": 14,
+   "parts": [
+    {
+     "spoken": "That was on the first page.",
+     "voice": "standard:radio-female"
+    }
+   ]
+  },
+  {
+   "text": "Who bought the notes.",
+   "para": 15,
+   "spoken": "Who bought the notes.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Vosburg's savings reached the chips by a route most of her fellow teachers never saw.",
+   "para": 16,
+   "spoken": "Vosburg's savings reached the chips by a route most of her fellow teachers never saw.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Banks held little of this debt.",
+   "para": 16,
+   "spoken": "Banks held little of this debt.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Private-credit managers arranged the notes, smaller rating agencies graded them investment grade, and the managers placed them with life insurers they owned or advised.",
+   "para": 16,
+   "spoken": "Private-credit managers arranged the notes, smaller rating agencies graded them investment grade, and the managers placed them with life insurers they owned or advised.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Aldermoor Capital, the New York firm that controls Prairie Covenant, also ran a reinsurer in Bermuda.",
+   "para": 16,
+   "spoken": "Aldermoor Capital, the New York firm that controls Prairie Covenant, also ran a reinsurer in Bermuda.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "A reinsurer is an insurer's insurer.",
+   "para": 16,
+   "spoken": "A reinsurer is an insurer's insurer.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Prairie Covenant had paid this one to take over 60 percent of its promises to annuity holders, and it held the same kind of notes.",
+   "para": 16,
+   "spoken": "Prairie Covenant had paid this one to take over sixty percent of its promises to annuity holders, and it held the same kind of notes.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "In April the managers marked their data-center notes down 40 percent, which means they now valued them at 40 percent less on their books.",
+   "para": 17,
+   "spoken": "In April the managers marked their data-center notes down forty percent, which means they now valued them at forty percent less on their books.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Lending funds sold to wealthy individuals limited withdrawals to 5 percent a quarter, and financial advisers started calling clients.",
+   "para": 17,
+   "spoken": "Lending funds sold to wealthy individuals limited withdrawals to five percent a quarter, and financial advisers started calling clients.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "A 40 percent markdown does not by itself sink an insurer.",
+   "para": 18,
+   "spoken": "A forty percent markdown does not by itself sink an insurer.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "According to first-quarter filings reviewed by The Prairie Standard, GPU-secured and related notes made up 9.2 percent of the three carriers' combined investments.",
+   "para": 18,
+   "spoken": "According to first-quarter filings reviewed by The Prairie Standard, GPU-secured and related notes made up nine point two percent of the three carriers' combined investments.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Forty percent of that is a loss of about 3.7 percent of assets.",
+   "para": 18,
+   "spoken": "Forty percent of that is a loss of about three point seven percent of assets.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Their capital cushion, the money an insurer holds beyond what it owes customers, was 6.1 percent.",
+   "para": 18,
+   "spoken": "Their capital cushion, the money an insurer holds beyond what it owes customers, was six point one percent.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"On the marks alone it's 3.7 against 6.1, so they're still solvent,\" said Henrik Aslaksen, 58, a consulting actuary in West Des Moines who spent two decades examining insurers for the state.",
+   "para": 19,
+   "parts": [
+    {
+     "spoken": "On the marks alone it's three point seven against six point one, so they're still solvent,",
+     "voice": "standard:story-male-noir"
+    },
+    {
+     "spoken": "said Henrik Aslaksen, fifty-eight, a consulting actuary in West Des Moines who spent two decades examining insurers for the state.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"The surrenders did it.",
+   "para": 19,
+   "parts": [
+    {
+     "spoken": "The surrenders did it.",
+     "voice": "standard:story-male-noir"
+    }
+   ]
+  },
+  {
+   "text": "And I'll be honest, some of that is on people like me.",
+   "para": 19,
+   "parts": [
+    {
+     "spoken": "And I'll be honest, some of that is on people like me.",
+     "voice": "standard:story-male-noir"
+    }
+   ]
+  },
+  {
+   "text": "I went on the radio in April and explained the Bermuda reinsurance, and the agents told me their phones didn't stop for a week.\"",
+   "para": 19,
+   "parts": [
+    {
+     "spoken": "I went on the radio in April and explained the Bermuda reinsurance, and the agents told me their phones didn't stop for a week.",
+     "voice": "standard:story-male-noir"
+    }
+   ]
+  },
+  {
+   "text": "In May customers at the three carriers cashed out their contracts early, which the industry calls surrendering, at four times the normal rate, the division said in its court petition.",
+   "para": 20,
+   "spoken": "In May customers at the three carriers cashed out their contracts early, which the industry calls surrendering, at four times the normal rate, the division said in its court petition.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "An insurer, like a bank, can pay everyone back over time but not everyone at once.",
+   "para": 20,
+   "spoken": "An insurer, like a bank, can pay everyone back over time but not everyone at once.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "To pay the customers who were leaving, the insurers sold the assets that had buyers, which were ordinary corporate bonds.",
+   "para": 20,
+   "spoken": "To pay the customers who were leaving, the insurers sold the assets that had buyers, which were ordinary corporate bonds.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Other annuity writers owned by private-credit firms were getting the same calls and selling the same kinds of bonds.",
+   "para": 20,
+   "spoken": "Other annuity writers owned by private-credit firms were getting the same calls and selling the same kinds of bonds.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "With so many sellers, those bonds fetched less: buyers demanded 0.6 percentage points more interest than six weeks before, and each sale booked a loss.",
+   "para": 20,
+   "spoken": "With so many sellers, those bonds fetched less: buyers demanded zero point six percentage points more interest than six weeks before, and each sale booked a loss.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The Bermuda reinsurers were supposed to set aside cash as a guarantee for their share, and could not.",
+   "para": 20,
+   "spoken": "The Bermuda reinsurers were supposed to set aside cash as a guarantee for their share, and could not.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Agents at Iowa carriers that are still open now call a 7 percent surrender charge, the fee for leaving a contract early, \"the cheap exit.\"",
+   "para": 21,
+   "spoken": "Agents at Iowa carriers that are still open now call a seven percent surrender charge, the fee for leaving a contract early, \"the cheap exit.\"",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "At a Hy-Vee in Urbandale, a cashier said her mother-in-law had been chip-wrecked.",
+   "para": 21,
+   "spoken": "At a Hy-Vee in Urbandale, a cashier said her mother-in-law had been chip-wrecked.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Council Bluffs.",
+   "para": 22,
+   "spoken": "Council Bluffs.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "What Vosburg and the other policyholders eventually recover depends partly on what the chips sell for, and they are being sold now.",
+   "para": 23,
+   "spoken": "What Vosburg and the other policyholders eventually recover depends partly on what the chips sell for, and they are being sold now.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "In a warehouse off Interstate 29 in Council Bluffs, a court-appointed liquidator is disposing of 16,000 H100s from a Northstack data hall, still mounted eight to a server, two servers to a shrink-wrapped pallet.",
+   "para": 23,
+   "spoken": "In a warehouse off Interstate twenty-nine in Council Bluffs, a court-appointed liquidator is disposing of sixteen thousand Hone hundreds from a Northstack data hall, still mounted eight to a server, two servers to a shrink-wrapped pallet.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Lots this week cleared near $2,900 a chip.",
+   "para": 23,
+   "spoken": "Lots this week cleared near two thousand nine hundred dollars a chip.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "One buyer on Wednesday was Wendell Tsosie, 29, a research engineer who had driven a rented box truck from a state university in Nebraska with a purchase order for four pallets, 64 chips.",
+   "para": 24,
+   "spoken": "One buyer on Wednesday was Wendell Tsosie, twenty-nine, a research engineer who had driven a rented box truck from a state university in Nebraska with a purchase order for four pallets, sixty-four chips.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "His lab had waited two years for that much computing on a federal cluster.",
+   "para": 24,
+   "spoken": "His lab had waited two years for that much computing on a federal cluster.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"My mom has one of those annuities, actually.",
+   "para": 25,
+   "parts": [
+    {
+     "spoken": "My mom has one of those annuities, actually.",
+     "voice": "standard:us-man-young"
+    }
+   ]
+  },
+  {
+   "text": "Not these three companies, a different one, but she's been calling me about it,\" Tsosie said.",
+   "para": 25,
+   "parts": [
+    {
+     "spoken": "Not these three companies, a different one, but she's been calling me about it,",
+     "voice": "standard:us-man-young"
+    },
+    {
+     "spoken": "Tsosie said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"I didn't tell her where I was driving today.",
+   "para": 25,
+   "parts": [
+    {
+     "spoken": "I didn't tell her where I was driving today.",
+     "voice": "standard:us-man-young"
+    }
+   ]
+  },
+  {
+   "text": "I'll tell her, just not this week.\"",
+   "para": 25,
+   "parts": [
+    {
+     "spoken": "I'll tell her, just not this week.",
+     "voice": "standard:us-man-young"
+    }
+   ]
+  },
+  {
+   "text": "The largest AI developers are still spending.",
+   "para": 26,
+   "spoken": "The largest AI developers are still spending.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The newest chips are sold out into 2028, and the developers said in May they would not cut capital budgets.",
+   "para": 26,
+   "spoken": "The newest chips are sold out into twenty twenty-eight, and the developers said in May they would not cut capital budgets.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Ramaswamy said the new loans she has seen run no longer than 30 months and assume the hardware is worth nothing at the end.",
+   "para": 26,
+   "spoken": "Ramaswamy said the new loans she has seen run no longer than thirty months and assume the hardware is worth nothing at the end.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"Thirty months, zero residual.",
+   "para": 27,
+   "parts": [
+    {
+     "spoken": "Thirty months, zero residual.",
+     "voice": "standard:radio-female"
+    }
+   ]
+  },
+  {
+   "text": "Two years ago you'd have been laughed out of the room with that,\" she said.",
+   "para": 27,
+   "parts": [
+    {
+     "spoken": "Two years ago you'd have been laughed out of the room with that,",
+     "voice": "standard:radio-female"
+    },
+    {
+     "spoken": "she said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"People are signing it.",
+   "para": 27,
+   "parts": [
+    {
+     "spoken": "People are signing it.",
+     "voice": "standard:radio-female"
+    }
+   ]
+  },
+  {
+   "text": "The next models are in training right now, and I can't tell you what they do to this year's chips, and neither can the borrower.\"",
+   "para": 27,
+   "parts": [
+    {
+     "spoken": "The next models are in training right now, and I can't tell you what they do to this year's chips, and neither can the borrower.",
+     "voice": "standard:radio-female"
+    }
+   ]
+  },
+  {
+   "text": "Back in Des Moines, the line at Bell Avenue is mostly people asking what happens next.",
+   "para": 28,
+   "spoken": "Back in Des Moines, the line at Bell Avenue is mostly people asking what happens next.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Rehabilitation is not liquidation.",
+   "para": 28,
+   "spoken": "Rehabilitation is not liquidation.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Monthly annuity payments are continuing.",
+   "para": 28,
+   "spoken": "Monthly annuity payments are continuing.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Lump-sum withdrawals are frozen except in cases of hardship, and the guaranty association pays only if a court declares a carrier insolvent.",
+   "para": 28,
+   "spoken": "Lump-sum withdrawals are frozen except in cases of hardship, and the guaranty association pays only if a court declares a carrier insolvent.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Aslaksen estimates that policyholders above the $250,000 cap will eventually get back 85 to 90 cents on the dollar, after years.",
+   "para": 28,
+   "spoken": "Aslaksen estimates that policyholders above the two hundred fifty thousand dollars cap will eventually get back eighty-five to ninety cents on the dollar, after years.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The division has extended its walk-in hours to 7 p.m. and taped a printed sign to the door that says the limit is per person.",
+   "para": 29,
+   "spoken": "The division has extended its walk-in hours to seven p.m. and taped a printed sign to the door that says the limit is per person.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Vosburg has $160,000 above it.",
+   "para": 29,
+   "spoken": "Vosburg has one hundred sixty thousand dollars above it.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "On Aslaksen's estimate she would recover between $136,000 and $144,000 of that, some years from now.",
+   "para": 29,
+   "spoken": "On Aslaksen's estimate she would recover between one hundred thirty-six thousand dollars and one hundred forty-four thousand dollars of that, some years from now.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "She put the envelope with the examiner's initials into her folder, behind the two contracts the agent had told her were the safe way to do it.",
+   "para": 29,
+   "spoken": "She put the envelope with the examiner's initials into her folder, behind the two contracts the agent had told her were the safe way to do it.",
+   "voice": "standard:radio-male"
+  }
+ ]
+}

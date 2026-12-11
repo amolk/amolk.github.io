@@ -1,6 +1,8 @@
 {
  "*": {
-  "METR": "Meter"
+  "METR": "Meter",
+  "H100s": "H one-hundreds",
+  "H100": "H one-hundred"
  },
  "bench": {
   "Ravi Teja": "रवि तेजा",
@@ -25,5 +27,16 @@
   "crore": "करोड़",
   "Farzana": "फ़रज़ाना",
   "Sheikh": "शेख़"
+ },
+ "chipwrecked": {
+  "annuity": "annuitee",
+  "Annuity": "annuitee",
+  "$1.90": "a dollar ninety",
+  "$0.55": "fifty-five cents",
+  "$250,000 cap": "two hundred fifty thousand dollar cap",
+  "June 18": "June eighteenth",
+  "June 9": "June ninth",
+  "May 12": "May twelfth",
+  "May 27": "May twenty-seventh"
  }
 }
