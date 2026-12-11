@@ -1,10 +1,5 @@
 [
  {
-  "teaser": "Iowa annuities backed by AI chips",
-  "report_date": "2027-06-18",
-  "valence": "bad"
- },
- {
   "teaser": "A prize proof too long to read",
   "report_date": "2027-12-09",
   "valence": "weird"
@@ -28,6 +23,11 @@
   "teaser": "Port Sudan after 22 days of drone strikes",
   "report_date": "2029-03-27",
   "valence": "bad"
+ },
+ {
+  "teaser": "Michigan clinics renting AI in Canada",
+  "report_date": "2030-06-19",
+  "valence": "weird"
  },
  {
   "teaser": "Monterrey's robot-run lines and busy notaries",
@@ -88,6 +88,11 @@
   "teaser": "British companies run for dead founders",
   "report_date": "2040-10-19",
   "valence": "weird"
+ },
+ {
+  "teaser": "A boy born 17 years after his twin",
+  "report_date": "2045-06-14",
+  "valence": "mixed"
  },
  {
   "teaser": "An AI that runs Central Asia's rivers",

@@ -470,5 +470,74 @@
   },
   "speed": -1,
   "outcome": 1.5
+ },
+ "chipwrecked": {
+  "caption": "Shrink-wrapped pallets of Nvidia H100 servers at a court-appointed liquidator's warehouse in Council Bluffs, Iowa, with a buyer's rented box truck at the loading door. (Illustration)",
+  "chart": {
+   "type": "line",
+   "title": "Spot price to rent an Nvidia H100 chip, December 2026 to June 2027 (dollars per hour)",
+   "unit": "$ per GPU-hour, spot",
+   "x_label": "Dec 2026 to Jun 2027",
+   "series": [
+    {
+     "label": "Nvidia H100 spot rental",
+     "points": [
+      [
+       2026.96,
+       1.9
+      ],
+      [
+       2027.04,
+       1.72
+      ],
+      [
+       2027.08,
+       1.45
+      ],
+      [
+       2027.12,
+       1.12
+      ],
+      [
+       2027.17,
+       0.8
+      ],
+      [
+       2027.21,
+       0.55
+      ],
+      [
+       2027.29,
+       0.52
+      ],
+      [
+       2027.37,
+       0.5
+      ],
+      [
+       2027.46,
+       0.48
+      ]
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "x": 2027.04,
+     "label": "Distilled models published"
+    },
+    {
+     "x": 2027.12,
+     "label": "Appraisers cut values"
+    },
+    {
+     "x": 2027.21,
+     "label": "Neoclouds file Ch. 11"
+    }
+   ],
+   "note": "Source: broker spot quotes compiled by The Prairie Standard; values after mid-March estimated (fictional)"
+  },
+  "speed": 1,
+  "outcome": -1.5
  }
 }
