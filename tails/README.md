@@ -12,25 +12,33 @@ Unreleased tales are not in this repository. A daily scheduled job adds the day'
 
 ## Publishing a dispatch
 
-After the daily release puts a story in `stories/`, one command on the Mac makes everything it goes out with, in `tails/bundles/<id>/` (not in git): the text, the multi-voice narration, word timings, a transcript diff to check the narration against, a 30 to 50 second social teaser video, and the X post, LinkedIn post and LinkedIn first comment.
+After the daily release puts a story in `stories/`, one command on the Mac makes everything it goes out with, in `tails/bundles/<id>/` (not in git): the text, the multi-voice narration, word timings, a transcript diff to check the narration against, a social teaser video under 1 minute, and the X post, LinkedIn post and LinkedIn first comment.
 
 ```bash
 python3 tails/publish.py <id> --schedule <press folder>/schedule.json   # stage and check; uploads nothing
 python3 tails/publish.py <id> --live                                     # upload the MP3 to R2, then commit and push at once
 ```
 
-Staging runs `narrate.py --no-upload`, `words.py`, `teaser.py` and `build.py`, and lists any problems: sentence counts that disagree, a teaser over 60 s or 9.5 MB (so it can be attached in Chrome), an X post over 280 characters, or post text missing. `--live` refuses a bundle with problems. Upload and push together, so the live MP3 never runs against old timings. Nothing already made is made again: the narration is kept while the story text is unchanged (`audio.json` records a hash of it), the timings while they are newer than the MP3, the hook once chosen, and the teaser while its MP3, timings, hook and `teaser.py` are unchanged. `--redo narration|words|hook|teaser|all` makes a step again, and a new narration also redoes the timings and the teaser.
+Staging runs `narrate.py --no-upload`, `opening.py`, `words.py`, `teaser.py` and `build.py`, and lists any problems: sentence counts that disagree, a teaser over 60 s or 9.5 MB (so it can be attached in Chrome), an X post over 280 characters, or post text missing. `--live` refuses a bundle with problems. Upload and push together, so the live MP3 never runs against old timings. Nothing already made is made again: the narration is kept while the story text is unchanged (`audio.json` records a hash of it), the question once chosen and recorded, the timings while they are newer than the MP3, the excerpt once chosen, and the teaser while everything it is made from is unchanged. `--redo narration|question|words|hook|teaser|all` makes a step again, and a new narration or question also redoes the timings and the teaser.
 
 The post text is copied from the press schedule (`x3`, `li_post`, `li_comment`, matched by slug). The schedule lists every unreleased dispatch, so it stays out of this public repo.
 
+### The opening question
+
+Each dispatch opens on one short question that makes people curious about the story, both in its teaser and before the headline on its page. `data/teasers.json` holds it as `question` (what the screen shows) and `say` (the same words for the voice, with numbers spelled out). When a dispatch has none, `publish.py` asks Claude (`claude -p`) for one, based on the question in the LinkedIn post.
+
+`teaser_voice.py` records it in a conversational voice (Fish Audio Drama 3, the Irish woman), because a newsreader's delivery is too flat for an invitation and an excited one is over the top. It keeps the first take with the right words and a natural pitch. `opening.py` then joins the recording to the front of the narration without rendering or encoding the narration again, moves the sentence marks to match, and keeps the narration without it as `bundles/<id>/narration.mp3`. To change the wording, edit `question` and `say` and stage again. Dispatches staged before this step existed have no opening question until they are staged again.
+
 ### The teaser
 
-`teaser.py` renders a 1:1 clip that looks cut from a full-length video: the hero art pans under word-by-word captions, the voice fades in over 3 s mid-sentence with the words before it already lit, fades out over 6 s, and an end card gives the link, the series line and the voice credit. The excerpt should be a strong hook from the middle of the story that ends on a line that is hard to stop at.
+`teaser.py` renders a 1:1 video in four parts: the question, on screen from the first frame; "This story explores that question. Here's an excerpt."; the excerpt; and an end card with the link, the series line and the voice credit, while the narrator says where to find the full story. The second and last lines are the same in every teaser, so their recordings are in `data/teaser-voice/`.
 
-`data/teasers.json` holds each dispatch's excerpt as word positions (`start` is the first word heard, `end` the first word not heard; sentence and word count from 0), so it survives a new narration. When a dispatch has none, `teaser.py <id> --pick` asks Claude (`claude -p`) for one and checks it: 30 to 50 s, starting at word 3 or later of a sentence, past the opening of the story. Edit `start` and `end` by hand to change it; `from` and `until` show the words they point at.
+The excerpt looks cut from a full-length video: the hero art pans under word-by-word captions, the voice fades in over 3 s mid-sentence with the words before it already lit, and fades out over 6 s. It should speak to the question, come from the middle of the story, and end on a line that is hard to stop at.
+
+`data/teasers.json` also holds each excerpt as word positions (`start` is the first word heard, `end` the first word not heard; sentence and word count from 0), so it survives a new narration. When a dispatch has none, `teaser.py <id> --pick` asks Claude for one and checks it: 30 to 42 s, starting at word 3 or later of a sentence, past the opening of the story. Edit `start` and `end` by hand to change it; `from` and `until` show the words they point at.
 
 ```bash
-python3 tails/teaser.py <id> --pick              # choose and save a hook
+python3 tails/teaser.py <id> --pick              # choose and save an excerpt
 python3 tails/teaser.py <id> out.mp4             # render it
 python3 tails/teaser.py <id> out.png --still 5   # one frame, at 5 s
 ```
@@ -57,7 +65,7 @@ While audio plays, the page highlights the sentence being read, and clicking a s
 
 On a dispatch with audio, the hero image carries a **Listen** button, and there is no separate Listen or Watch button. Pressing it plays the narration in the image itself, with a play/pause button beside the timeline. The image pans slowly, and captions light up word by word, with section headings shown as title cards. Clicking the image pauses or resumes, and the seek bar along its bottom has a handle you can drag (or click anywhere on the bar; the arrow keys move it 5 seconds when it has focus). While it plays, hovering shows two buttons in the top-right corner: a speed button that cycles 1×, 1.25× and 1.5× (shared with the mini player and remembered), and one that toggles full screen. On touch screens that button is always shown. Where the browser can't put an element in full screen (iPhone Safari), the image fills the window instead. In full screen, Space pauses and the arrow keys skip 10 seconds. The top-bar mini player appears only when the image is scrolled out of view, or on the index page.
 
-Captions start with the spoken headline and byline. They use word timings when the dispatch has them. Otherwise they are spread across each sentence from its start mark, so every dispatch with audio gets captions, but less precise ones.
+Captions start with the opening question, if there is one, and the spoken headline and byline. They use word timings when the dispatch has them. Otherwise they are spread across each sentence from its start mark, so every dispatch with audio gets captions, but less precise ones.
 
 Word timings come from `words.py`, which transcribes the MP3 with Parakeet on this Mac and lines the transcript up with the story's own words. Run it after `narrate.py` and before `build.py`:
 

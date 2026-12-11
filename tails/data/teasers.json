@@ -71,16 +71,18 @@
  },
  "radio-yoruba": {
   "start": [
-   73,
+   65,
    3
   ],
   "end": [
-   77,
-   25
+   70,
+   19
   ],
-  "why": "Children ask the phone about family customs while their mother is in the next room, an expert admits nobody knows what that does to a family, and the clip fades mid-sentence just before revealing which viewers now get English subtitles by default.",
-  "from": "find that children take questions about custom, medicine ...",
-  "until": "... on by default for accounts registered to viewers",
-  "seconds": 31.4
+  "why": "A linguist says the tutors mark a grandmother's word wrong and that one donor's lisp would now belong to every child; the clip fades as the ministry starts its defence.",
+  "from": "children speak a broadcast standard built on the ...",
+  "until": "... packs for Ekiti, Ijebu and Ondo speech were",
+  "seconds": 34.4,
+  "question": "What happens when AI tutors teach a generation of kids to speak like 1960s newsreaders?",
+  "say": "What happens when AI tutors teach a generation of kids to speak like nineteen-sixties newsreaders?"
  }
 }

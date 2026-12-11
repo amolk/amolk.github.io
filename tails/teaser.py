@@ -1,47 +1,54 @@
 #!/usr/bin/env python3
-"""Render a dispatch's social teaser: a 30 to 50 second excerpt of its narration as a 1:1 video.
+"""Render a dispatch's social teaser: a question, an excerpt of its narration and an end card, as a 1:1 video under 1 minute.
 
-The video looks like a cut from a full-length video of the story, labelled with its dispatch number. The hero art pans
-slowly under word-by-word captions, the voice fades in mid-sentence (the words before
-it already lit) and fades out on a line that leaves the listener wanting the rest,
-then an end card points to the full story.
+1. The question, on screen from the first frame and asked by a conversational narrator (opening.py).
+2. "This story explores that question. Here's an excerpt." with the year the story is set in.
+3. The excerpt, which looks like a cut from a full-length video of the story: the hero art pans slowly under
+   word-by-word captions, the voice fades in mid-sentence (the words before it already lit) and fades out
+   on a line that leaves the listener wanting the rest.
+4. The end card, with "See the full story at the link below."
+Lines 2 and 4 are the same in every teaser, so their recordings are in data/teaser-voice/.
 
 The excerpt is chosen by words, not seconds, so it survives a re-render of the audio.
 data/teasers.json maps each story id to:
-  {"start": [sentence, word], "end": [sentence, word], "why": "...",
+  {"question": "...?", "say": "the question, written for the voice",
+   "start": [sentence, word], "end": [sentence, word], "why": "...",
    "from": "first words heard ...", "until": "... last words heard"}
 Sentences count body sentences from 0, as in data/words/<id>.json; words count from 0
 within the sentence. The audio starts at the start word and stops where the end word
 begins, so the end word is the first word not heard. "from", "until" and "why" are
-for reading and editing by hand; only "start" and "end" are used.
+for reading and editing by hand.
 
 Usage (from the repo root):
-  python3 tails/teaser.py ID --pick          # ask Claude for a hook and save it in data/teasers.json
-  python3 tails/teaser.py ID OUT.mp4         # render the saved hook
+  python3 tails/teaser.py ID --pick          # ask Claude for an excerpt and save it in data/teasers.json
+  python3 tails/teaser.py ID OUT.mp4         # render the saved question and excerpt
 Options: --mp3 PATH and --words PATH render from a draft narration; --still T saves one frame.
 
 Needs: data/words/<id>.json (words.py), the MP3 (narrate.py writes it to
 public/.../audio/<id>.mp3), the hero art at public/.../images/<id>.jpg, ffmpeg, and
-macOS's Avenir Next. `--pick` needs the `claude` CLI.
+macOS's Avenir Next. A question with no recording yet needs ~/work/tts. `--pick` needs the `claude` CLI.
 """
 import glob, json, os, re, subprocess, sys, tempfile
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+import opening
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(os.path.dirname(ROOT), "public", "singularity", "dispatches-from-the-tails")
-TEASERS = os.path.join(ROOT, "data", "teasers.json")
+TEASERS = opening.TEASERS
+LINES = os.path.join(ROOT, "data", "teaser-voice")          # the recorded bridge and sign-off
 CONFIG = json.load(open(os.path.join(ROOT, "config.json")))
-FPS, W, H = 30, 1080, 1080
+FPS, W, H, SR = 30, 1080, 1080, 48000
 # Video capped at 1.4 Mb/s, so a 53 s teaser stays under the 10 MB a browser upload tool can attach.
 FADE_IN, FADE_OUT = 3.0, 6.0          # seconds of audio fade at each end of the excerpt
 HOLD = 3.4                            # end card shown after the audio ends
-MIN_LEN, MAX_LEN = 30.0, 50.0         # excerpt length, seconds (the whole video stays under 60 s)
+MIN_LEN, MAX_LEN = 30.0, 42.0         # excerpt length, seconds (the whole video stays under 60 s)
+LEAD, BEAT, CUT = 0.35, 0.45, 0.15    # silence before the question, after it, and before the excerpt
 
 SERIES = "DISPATCHES FROM THE TAILS"
 TAGLINE = "Fictional news stories from beyond the singularity"
 CREDITS = {"drama3": "Read by AI voices, built with Fish Audio",          # Fish Audio's licence asks for this
-           "maya2": "Read by AI voices from Maya Research (Maya2)"}
+           "maya2": "Read by AI voices from Maya Research (Maya2), built with Fish Audio"}   # the question's voice
 AMBER = (255, 196, 64)
 
 AV = "/System/Library/Fonts/Avenir Next.ttc"
@@ -95,13 +102,16 @@ def check(sents, hook):
 
 def pick(sid, sents):
     """Ask Claude for the hook and return it (not saved)."""
+    question = opening.entries().get(sid, {}).get("question", "")
     story = "\n".join(f"[{i}] ({ws[0][1]:.1f}s) " + " ".join(f"{j}:{w}" for j, (w, _) in enumerate(ws))
                       for i, ws in enumerate(sents))
     ask = f"""You are choosing the excerpt for a social-media teaser of a narrated fiction story.
 The teaser is a {MIN_LEN:.0f} to {MAX_LEN:.0f} second clip of the narration. Its audio fades in over
 {FADE_IN:.0f} s and fades out over the last {FADE_OUT:.0f} s, then an end card says where to find the full story.
+Just before the clip, a narrator asks: "{question}" and says the story explores that question.
 
 What makes a good excerpt:
+- It clearly speaks to that question, without settling it.
 - It is a strong hook: a surprising fact, a vivid quote or a turn in the story that makes people want the rest.
 - It ends on a line that is hard to stop at: forward-looking, unresolved, or a question left open,
   so the fade-out leaves the listener curious about what happens next. Fading out mid-sentence is good.
@@ -267,9 +277,58 @@ def frames(hero, words, t_audio, url, credit, label):
     return frame, t_end
 
 
+def intro(hero, question, bridge, setting, t_bridge, t_cut, label):
+    """frame(t) for the opening: the question, then the bridge line, large over the dimmed hero art."""
+    src = Image.open(hero).convert("RGB")
+    mx, my = int(src.width * 0.022), int(src.height * 0.022)
+    src = src.crop((mx, my, src.width - mx, src.height - my))
+    qf, bf, sf, lab = font(82, AV_HEAVY), font(62, AV_HEAVY), font(34, AV_DEMI), font(24, AV_BOLD)
+    while len(wrap(" ".join(w for w, _, _ in question), qf, W - 130)) > 6:      # a long question still fits
+        qf = font(qf.size - 4, AV_HEAVY)
+    first = next(i for i, w in enumerate(bridge) if w[0].endswith(".")) + 1       # words in the bridge's first sentence
+
+    def spoken(d, words, t0, t, f, cy, alpha):
+        """Centred lines, readable from the start, with the word being said in amber."""
+        p = [{"w": curly(w), "t0": s + t0, "t1": e + t0} for w, s, e in words]
+        lh = f.size * 1.22
+        pos, n = layout(p, f, W - 130, lh)
+        for x, y, w in pos:
+            c = AMBER if w["t0"] <= t < w["t1"] else (255, 255, 255)
+            d.text((65 + x, cy - n * lh / 2 + y), w["w"], font=f, fill=c + (int(255 * alpha),))
+
+    def frame(t):
+        cw = min(src.width, src.height) / (1 + 0.06 * t / t_cut)                  # drifts into the excerpt's first framing
+        x0 = max(min(0.30 * src.width - cw / 2, src.width - cw), 0)
+        y0 = max(min(0.52 * src.height - cw / 2, src.height - cw), 0)
+        im = darken(src.resize((W, H), Image.Resampling.BILINEAR, box=(x0, y0, x0 + cw, y0 + cw)), 0.36).convert("RGBA")
+        over = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(over)
+        pill(d, (44, 40), label, lab, (10, 10, 10), AMBER)
+        tracked(d, (W - 44, 47), SERIES, lab, (240, 240, 240), 0.12, anchor_right=True)
+        a = 1 - ease((t - t_bridge + 0.4) / 0.35)
+        if a > 0:
+            spoken(d, question, LEAD, t, qf, H * 0.5, a)
+        a = ease((t - t_bridge + 0.1) / 0.3) * (1 - ease((t - t_cut + 0.3) / 0.3))
+        if a > 0:
+            spoken(d, bridge[:first], t_bridge, t, bf, H * 0.44, a)
+            d.text(((W - sf.getlength(setting)) / 2, H * 0.44 + 100), setting, font=sf, fill=(215, 215, 215, int(255 * a)))
+            a *= ease((t - t_bridge - bridge[first][1] + 0.15) / 0.25)
+            if a > 0:
+                spoken(d, bridge[first:], t_bridge, t, bf, H * 0.64, a)
+        return Image.alpha_composite(im, over).convert("RGB")
+    return frame
+
+
+def pcm(path, *cut, af=None):
+    raw = subprocess.run(["ffmpeg", "-v", "error", *cut, "-i", path, *(["-af", af] if af else []), "-f", "s16le",
+                          "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.int16).astype(np.float32)
+
+
 def render(sid, out, mp3=None, words_path=None, still=None):
-    """Render the saved hook for sid to out (MP4). Returns its length in seconds."""
-    hook = json.load(open(TEASERS, encoding="utf-8"))[sid]
+    """Render the saved question and excerpt for sid to out (MP4). Returns its length in seconds."""
+    hook = opening.entries()[sid]
+    if not hook.get("question"):
+        sys.exit(f'{sid}: no "question" in {TEASERS}; run publish.py, or add "question" and "say" by hand')
     sents = load_words(sid, words_path)
     problems = check(sents, hook)
     if problems:
@@ -280,16 +339,33 @@ def render(sid, out, mp3=None, words_path=None, still=None):
     url = re.sub(r"^https?://(www\.)?", "", CONFIG["url"]).rstrip("/") + "/" + sid      # shown without https://
     story = open(glob.glob(os.path.join(ROOT, "stories", f"*-{sid}.md"))[0], encoding="utf-8").read()
     label = "DISPATCH " + re.search(r"^tale:\s*(\d+)", story, re.M).group(1)          # the number it went out as
-    frame, t_end = frames(os.path.join(SITE, "images", sid + ".jpg"), words, b - a, url, CREDITS[engine], label)
+    setting = "Fiction, set in " + re.search(r"^report_date:\s*(\d{4})", story, re.M).group(1)
+    hero = os.path.join(SITE, "images", sid + ".jpg")
+
+    question, q_words = opening.record(sid)
+    q_audio, bridge, signoff = pcm(question), *(pcm(os.path.join(LINES, n + ".mp3")) for n in ("bridge", "signoff"))
+    b_words = json.load(open(os.path.join(LINES, "bridge.json"), encoding="utf-8"))["words"]
+    t_bridge = LEAD + len(q_audio) / SR + BEAT
+    t_cut = t_bridge + len(bridge) / SR + CUT                                      # where the excerpt starts
+    open_frame = intro(hero, q_words, b_words, setting, t_bridge, t_cut, label)
+    clip_frame, clip_end = frames(hero, words, b - a, url, CREDITS[engine], label)
+    t_end = t_cut + clip_end
+    frame = lambda t: open_frame(t) if t < t_cut else clip_frame(t - t_cut)
     if still is not None:
         frame(still).save(out); return t_end
+
     mp3 = mp3 or os.path.join(SITE, "audio", sid + ".mp3")
+    track = np.zeros(int(t_end * SR), np.float32)
+    clip = pcm(mp3, "-ss", f"{a:.3f}", "-to", f"{b:.3f}",
+               af=f"afade=t=in:st=0:d={FADE_IN},afade=t=out:st={b - a - FADE_OUT:.3f}:d={FADE_OUT}")
+    for sound, at in ((q_audio, LEAD), (bridge, t_bridge), (clip, t_cut), (signoff, t_cut + b - a + 0.1)):
+        i = int(at * SR)
+        n = min(len(sound), len(track) - i)
+        track[i:i + n] += sound[:n]
     with tempfile.TemporaryDirectory() as tmp:
-        m4a = os.path.join(tmp, "clip.m4a")
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.3f}", "-to", f"{b:.3f}", "-i", mp3, "-af",
-                        f"afade=t=in:st=0:d={FADE_IN},afade=t=out:st={b - a - FADE_OUT:.3f}:d={FADE_OUT},"
-                        f"apad=whole_dur={t_end:.3f}", "-ac", "1", "-ar", "48000", "-c:a", "aac", "-b:a", "160k", m4a],
-                       check=True)
+        m4a = os.path.join(tmp, "sound.m4a")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ac", "1", "-ar", str(SR), "-i", "-", "-c:a", "aac",
+                        "-b:a", "160k", m4a], input=np.clip(track, -32768, 32767).astype(np.int16).tobytes(), check=True)
         ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                                "-r", str(FPS), "-i", "-", "-i", m4a, "-map", "0:v", "-map", "1:a", "-c:v", "libx264",
                                "-preset", "slow", "-crf", "23", "-maxrate", "1.4M", "-bufsize", "2.8M", "-pix_fmt", "yuv420p", "-c:a", "copy",
@@ -303,11 +379,7 @@ def render(sid, out, mp3=None, words_path=None, still=None):
 
 
 def save_hook(sid, hook, sents):
-    allh = json.load(open(TEASERS, encoding="utf-8")) if os.path.exists(TEASERS) else {}
-    allh[sid] = {"start": hook["start"], "end": hook["end"], "why": hook.get("why", ""), **describe(sents, hook)}
-    with open(TEASERS, "w", encoding="utf-8") as f:
-        json.dump(allh, f, indent=1, ensure_ascii=False); f.write("\n")
-    return allh[sid]
+    return opening.save(sid, start=hook["start"], end=hook["end"], why=hook.get("why", ""), **describe(sents, hook))
 
 
 def main():
