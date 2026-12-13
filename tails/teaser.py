@@ -48,7 +48,8 @@ LEAD, BEAT, CUT = 0.35, 0.45, 0.15    # silence before the question, after it, a
 SERIES = "DISPATCHES FROM THE TAILS"
 TAGLINE = "Fictional news stories from beyond the singularity"
 CREDITS = {"drama3": "Read by AI voices, built with Fish Audio",          # Fish Audio's licence asks for this
-           "maya2": "Read by AI voices from Maya Research (Maya2), built with Fish Audio"}   # the question's voice
+           "maya2": "Read by AI voices from Maya Research (Maya2), built with Fish Audio",   # the question's voice
+           "elevenlabs": "Read by AI voices from ElevenLabs, built with Fish Audio"}          # the question's voice
 AMBER = (255, 196, 64)
 
 AV = "/System/Library/Fonts/Avenir Next.ttc"
