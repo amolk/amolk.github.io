@@ -84,6 +84,8 @@ def age_band(age):
 ACCENTS = [("american", "american"), ("texas", "american"), ("southern", "american"), ("british", "british"),
            ("scottish", "scottish"), ("irish", "irish"), ("australian", "australian"), ("indian", "indian"),
            ("nigerian", "nigerian"), ("canadian", "canadian"), ("south african", "south african"),
+           ("korean", "korean"), ("japanese", "japanese"), ("chinese", "chinese"), ("french", "french"),
+           ("german", "german"), ("spanish", "spanish"), ("italian", "italian"), ("russian", "russian"),
            ("english", "british")]
 
 
@@ -108,7 +110,11 @@ def queries(ch):
         out.append({**base, "use_cases": "narrative_story"})
         for w in words[:3]:
             out.append({**base, "search": w})
+        out.append({k: v for k, v in base.items() if k != "age"})           # the library's age labels are sparse
     return out
+
+
+MIN_FOUND = 12     # fewer matches than this for a character: search again without the accent filter
 
 
 def search(params):
@@ -124,6 +130,11 @@ def candidates(c):
         for q in queries(ch):
             for v in search(q):
                 seen.setdefault(v["voice_id"], v)
+        if len(seen) < MIN_FOUND and accent_of(ch):
+            print(f"  {ch['name']}: only {len(seen)} {accent_of(ch)} voices, so also searching every accent", file=sys.stderr)
+            for q in queries({**ch, "accent": ""}):
+                for v in search(q):
+                    seen.setdefault(v["voice_id"], v)
         out[ch["name"]] = list(seen.values())
     return out
 
