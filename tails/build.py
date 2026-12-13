@@ -77,8 +77,9 @@ for p in sorted(glob.glob(os.path.join(ROOT,'stories','*.md'))):
     if s['words']:
         os.makedirs(os.path.join(OUT,'words'),exist_ok=True)
         open(os.path.join(OUT,'words',s['id']+'.json'),'w',encoding='utf-8').write(open(wf,encoding='utf-8').read())
-    s['credit']='Read by AI voices from Maya Research (Maya2)' if AUD.get(s['id'],{}).get('engine')=='maya2' else 'Read by AI voices on Fish Audio'
-    if AUD.get(s['id'],{}).get('engine')=='maya2' and AUD[s['id']].get('opening'):  # the question is read by a Fish Audio voice
+    eng=AUD.get(s['id'],{}).get('engine')
+    s['credit']={'maya2':'Read by AI voices from Maya Research (Maya2)','elevenlabs':'Read by AI voices from ElevenLabs'}.get(eng,'Read by AI voices on Fish Audio')
+    if eng in ('maya2','elevenlabs') and AUD[s['id']].get('opening'):  # the question is read by a Fish Audio voice
         s['credit']+=' and Fish Audio'
     stories.append(s)
 stories.sort(key=lambda s:s['tale'])
