@@ -174,18 +174,22 @@ def where_when(story):
     return place, f"{d:%A}, {d.day} {d:%B} {d.year}"
 
 
-def dateline(d, where, x=44, y=94):
-    """Where and when the story happens, top left under the dispatch label, in every frame (as on the site).
+def dateline(d, where, y=94):
+    """Where and when the story happens, centred under the top labels, in every frame (as on the site).
     d must draw in RGBA mode, for the translucent backing that keeps it readable over bright art."""
     place, when = where
     fb, fr = font(27, AV_DEMI), font(27, AV_MED)
     sep, px, py, lh = "  ·  ", 14, 9, 36
-    one = fb.getlength(place) + fr.getlength(sep + when) <= W - 2 * x - 2 * px   # else the date goes under the place
+    one = fb.getlength(place) + fr.getlength(sep + when) <= W - 88 - 2 * px     # else the date goes under the place
     w = fb.getlength(place) + fr.getlength(sep + when) if one else max(fb.getlength(place), fr.getlength(when))
-    d.rounded_rectangle((x, y, x + w + 2 * px, y + 2 * py + lh * (1 if one else 2) - 4), 6, fill=(0, 0, 0, 150))
-    d.text((x + px, y + py), place, font=fb, fill=(255, 255, 255))
-    if one: d.text((x + px + fb.getlength(place), y + py), sep + when, font=fr, fill=(222, 222, 222))
-    else: d.text((x + px, y + py + lh), when, font=fr, fill=(222, 222, 222))
+    x = (W - w) / 2
+    d.rounded_rectangle((x - px, y, x + w + px, y + 2 * py + lh * (1 if one else 2) - 4), 6, fill=(0, 0, 0, 150))
+    if one:
+        d.text((x, y + py), place, font=fb, fill=(255, 255, 255))
+        d.text((x + fb.getlength(place), y + py), sep + when, font=fr, fill=(222, 222, 222))
+    else:
+        d.text(((W - fb.getlength(place)) / 2, y + py), place, font=fb, fill=(255, 255, 255))
+        d.text(((W - fr.getlength(when)) / 2, y + py + lh), when, font=fr, fill=(222, 222, 222))
 
 
 def pill(d, xy, text, f, fg, bg, pad=(18, 9), track=0.16):

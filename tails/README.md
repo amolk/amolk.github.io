@@ -31,7 +31,7 @@ Each dispatch opens on one short question that makes people curious about the st
 
 ### The teaser
 
-`teaser.py` renders a 1:1 video in four parts, with where and when the story happens ("ABILENE, Texas, United States · Friday, 18 June 2027", from the story's `dateline` and `report_date`) on the top left throughout, as on the site's audiogram: the question, on screen from the first frame; "This story explores that question. Here's an excerpt."; the excerpt; and an end card with the link, the series line and the voice credit, while the narrator says where to find the full story. The second and last lines are the same in every teaser, so their recordings are in `data/teaser-voice/`.
+`teaser.py` renders a 1:1 video in four parts, with where and when the story happens ("ABILENE, Texas, United States · Friday, 18 June 2027", from the story's `dateline` and `report_date`) centred near the top throughout (the site's audiogram shows it top left): the question, on screen from the first frame; "This story explores that question. Here's an excerpt."; the excerpt; and an end card with the link, the series line and the voice credit, while the narrator says where to find the full story. The second and last lines are the same in every teaser, so their recordings are in `data/teaser-voice/`.
 
 The excerpt looks cut from a full-length video: the hero art pans under word-by-word captions, the voice fades in over 3 s mid-sentence with the words before it already lit, and fades out over 6 s. It should speak to the question, come from the middle of the story, and end on a line that is hard to stop at.
 
