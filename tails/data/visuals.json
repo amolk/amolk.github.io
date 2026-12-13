@@ -542,7 +542,80 @@
  },
  "the-line": {
   "caption": "A bedroom in Southwest Detroit at night, where one home graphics card trains its piece of the model. (Illustration)",
-  "outcome": 0,
-  "speed": 1
+  "speed": 1,
+  "outcome": 0
+ },
+ "sunpung": {
+  "caption": "Civil servants mark up paper memos with red pens at a Saturday class in Sejong, South Korea, taught by a retired finance ministry official who holds a wooden seal. (Illustration)",
+  "chart": {
+   "type": "line",
+   "title": "Formal budget disputes filed between South Korea's central ministries, 2026 to October 2035",
+   "unit": "formal disputes filed",
+   "series": [
+    {
+     "label": "Formal budget disputes",
+     "points": [
+      [
+       2026,
+       1385
+      ],
+      [
+       2027,
+       1412
+      ],
+      [
+       2028,
+       640
+      ],
+      [
+       2029,
+       41
+      ],
+      [
+       2030,
+       0
+      ],
+      [
+       2031,
+       0
+      ],
+      [
+       2032,
+       0
+      ],
+      [
+       2033,
+       0
+      ],
+      [
+       2034,
+       0
+      ],
+      [
+       2035,
+       1
+      ]
+     ]
+    }
+   ],
+   "x_label": "Year",
+   "note": "Source: inter-ministry budget coordination committee filings; 2026, 2028-29 estimated; 2035 to Oct (fictional)",
+   "annotations": [
+    {
+     "x": 2028,
+     "label": "Drafting agents deployed"
+    },
+    {
+     "x": 2029,
+     "label": "Last dispute, Sept"
+    },
+    {
+     "x": 2035,
+     "label": "First dispute in 6 years"
+    }
+   ]
+  },
+  "speed": 0,
+  "outcome": 0.5
  }
 }
