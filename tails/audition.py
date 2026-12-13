@@ -78,21 +78,30 @@ def age_band(age):
     return "young" if n < 35 else "middle_aged" if n < 60 else "old"
 
 
-ACCENTS = [("british", "british"), ("english", "british"), ("scottish", "scottish"), ("irish", "irish"),
-           ("australian", "australian"), ("indian", "indian"), ("nigerian", "nigerian"), ("canadian", "canadian"),
-           ("south african", "south african"), ("american", "american")]
+# Words in a cast's accent, in order, and the library accent each one means. The first match wins, so
+# "American (Michigan), possibly Indian English" is American and "Indian English" is Indian. An accent
+# with none of these words is searched without an accent filter.
+ACCENTS = [("american", "american"), ("texas", "american"), ("southern", "american"), ("british", "british"),
+           ("scottish", "scottish"), ("irish", "irish"), ("australian", "australian"), ("indian", "indian"),
+           ("nigerian", "nigerian"), ("canadian", "canadian"), ("south african", "south african"),
+           ("english", "british")]
+
+
+def accent_of(ch):
+    acc = (ch.get("accent") or "").lower()
+    return next((v for k, v in ACCENTS if k in acc), None)
 
 
 def queries(ch):
     """Library searches for one character: filters for gender, age and accent, plus words from the accent."""
     acc = (ch.get("accent") or "").lower()
-    accent = next((v for k, v in ACCENTS if k in acc), "american")
+    accent = accent_of(ch)
     genders = [ch["gender"]] if ch.get("gender") in ("male", "female") else ["female", "male"]
     band = age_band(ch.get("age"))
     words = [w for w in re.findall(r"[a-z]+", acc) if w not in {"american", "english", "british", "accent", "possibly", "standard", "general"}]
     out = []
     for g in genders:
-        base = {"gender": g, "accent": accent, "language": "en", "page_size": 30}
+        base = {"gender": g, "language": "en", "page_size": 30, **({"accent": accent} if accent else {})}
         if band:
             base["age"] = band
         out.append({**base, "use_cases": "conversational", "sort": "usage_character_count_1y"})
@@ -141,7 +150,13 @@ Answer with JSON only: {{"<character name>": ["<voice id>", "<voice id>", "<voic
 {json.dumps(brief, ensure_ascii=False)}"""
     r = subprocess.run(["claude", "-p", ask], capture_output=True, text=True)
     m = re.search(r"\{.*\}", r.stdout, re.S)
-    picks = json.loads(m.group(0)) if m else {}
+    try:
+        picks = json.loads(m.group(0)) if r.returncode == 0 and m else {}
+    except json.JSONDecodeError:
+        picks = {}
+    if not picks:
+        print(f"Claude didn't choose voices (exit {r.returncode}); every slot is filled with the most used match",
+              file=sys.stderr)
     used, out = set(), {}
     for ch in c["characters"]:
         ids = [i for i in picks.get(ch["name"], []) if i in {v["voice_id"] for v in found[ch["name"]]} and i not in used]
@@ -150,6 +165,9 @@ Answer with JSON only: {{"<character name>": ["<voice id>", "<voice id>", "<voic
                 break
             if v["voice_id"] not in used and v["voice_id"] not in ids:
                 ids.append(v["voice_id"])
+        by_claude = sum(i in picks.get(ch["name"], []) for i in ids[:3])
+        if by_claude < 3:
+            print(f"  {ch['name']}: {3 - by_claude} of 3 voices filled by use count, not chosen by Claude", file=sys.stderr)
         out[ch["name"]] = ids[:3]
         used |= set(ids[:3])
     return out
@@ -195,7 +213,7 @@ def audition(sid, options_file=None, dry=False):
     if dry:
         for ch in chars:
             by_id = {v["voice_id"]: v for v in found[ch["name"]]}
-            print(f"{ch['name']} ({len(said[ch['name']])} characters): " +
+            print(f"{ch['name']} ({accent_of(ch) or 'any'} accent, {len(said[ch['name']])} characters): " +
                   "; ".join(by_id.get(i, {"name": i})["name"] for i in chosen[ch["name"]]))
         print(f"{sid}: would send {3 * sum(len(said[ch['name']]) for ch in chars)} characters")
         return
