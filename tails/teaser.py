@@ -166,6 +166,28 @@ def tracked(d, xy, text, f, fill, track=0.12, anchor_right=False):
         d.text((x, y), c, font=f, fill=fill); x += cw
     return total
 
+def where_when(story):
+    """("ABILENE, Texas, United States", "Friday, 18 June 2027") from a story's dateline and report_date."""
+    import datetime
+    place = re.search(r"^dateline:\s*(.+)$", story, re.M).group(1).strip()
+    d = datetime.date.fromisoformat(re.search(r"^report_date:\s*(\S+)", story, re.M).group(1))
+    return place, f"{d:%A}, {d.day} {d:%B} {d.year}"
+
+
+def dateline(d, where, x=44, y=94):
+    """Where and when the story happens, top left under the dispatch label, in every frame (as on the site).
+    d must draw in RGBA mode, for the translucent backing that keeps it readable over bright art."""
+    place, when = where
+    fb, fr = font(27, AV_DEMI), font(27, AV_MED)
+    sep, px, py, lh = "  ·  ", 14, 9, 36
+    one = fb.getlength(place) + fr.getlength(sep + when) <= W - 2 * x - 2 * px   # else the date goes under the place
+    w = fb.getlength(place) + fr.getlength(sep + when) if one else max(fb.getlength(place), fr.getlength(when))
+    d.rounded_rectangle((x, y, x + w + 2 * px, y + 2 * py + lh * (1 if one else 2) - 4), 6, fill=(0, 0, 0, 150))
+    d.text((x + px, y + py), place, font=fb, fill=(255, 255, 255))
+    if one: d.text((x + px + fb.getlength(place), y + py), sep + when, font=fr, fill=(222, 222, 222))
+    else: d.text((x + px, y + py + lh), when, font=fr, fill=(222, 222, 222))
+
+
 def pill(d, xy, text, f, fg, bg, pad=(18, 9), track=0.16):
     w = sum(f.getlength(c) + f.size * track for c in text) - f.size * track
     x, y = xy
@@ -232,7 +254,7 @@ def end_card(url, credit):
     return im
 
 
-def frames(hero, words, t_audio, url, credit, label):
+def frames(hero, words, t_audio, url, credit, label, where):
     """frame(t) for the video: hero art panning under captions, fade to black, end card."""
     t_end, card_in = t_audio + HOLD, t_audio - 2.6
     src = Image.open(hero).convert("RGB")
@@ -260,9 +282,10 @@ def frames(hero, words, t_audio, url, credit, label):
     def frame(t):
         im = darken(kenburns(t), 0.3 + 0.7 * ease(t / FADE_IN))        # rise from dim with the voice
         im = Image.composite(black, im, grad); im = Image.composite(black, im, topg)
-        d = ImageDraw.Draw(im)
+        d = ImageDraw.Draw(im, "RGBA")
         pill(d, (44, 40), label, lab, (10, 10, 10), AMBER)
         tracked(d, (W - 44, 47), SERIES, lab, (240, 240, 240), 0.12, anchor_right=True)
+        dateline(d, where)
         p = next((p for t0, t1, p in pg if t0 <= t < t1), None)
         if p:
             pos, n = layout(p, cf, W - 140, 70)
@@ -277,7 +300,7 @@ def frames(hero, words, t_audio, url, credit, label):
     return frame, t_end
 
 
-def intro(hero, question, bridge, setting, t_bridge, t_cut, label):
+def intro(hero, question, bridge, setting, t_bridge, t_cut, label, where):
     """frame(t) for the opening: the question, then the bridge line, large over the dimmed hero art."""
     src = Image.open(hero).convert("RGB")
     mx, my = int(src.width * 0.022), int(src.height * 0.022)
@@ -304,6 +327,7 @@ def intro(hero, question, bridge, setting, t_bridge, t_cut, label):
         over = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(over)
         pill(d, (44, 40), label, lab, (10, 10, 10), AMBER)
         tracked(d, (W - 44, 47), SERIES, lab, (240, 240, 240), 0.12, anchor_right=True)
+        dateline(d, where)
         a = 1 - ease((t - t_bridge + 0.4) / 0.35)
         if a > 0:
             spoken(d, question, LEAD, t, qf, H * 0.5, a)
@@ -340,6 +364,7 @@ def render(sid, out, mp3=None, words_path=None, still=None):
     story = open(glob.glob(os.path.join(ROOT, "stories", f"*-{sid}.md"))[0], encoding="utf-8").read()
     label = "DISPATCH " + re.search(r"^tale:\s*(\d+)", story, re.M).group(1)          # the number it went out as
     setting = "Fiction, set in " + re.search(r"^report_date:\s*(\d{4})", story, re.M).group(1)
+    where = where_when(story)                                                       # shown top left throughout
     hero = os.path.join(SITE, "images", sid + ".jpg")
 
     question, q_words = opening.record(sid)
@@ -347,8 +372,8 @@ def render(sid, out, mp3=None, words_path=None, still=None):
     b_words = json.load(open(os.path.join(LINES, "bridge.json"), encoding="utf-8"))["words"]
     t_bridge = LEAD + len(q_audio) / SR + BEAT
     t_cut = t_bridge + len(bridge) / SR + CUT                                      # where the excerpt starts
-    open_frame = intro(hero, q_words, b_words, setting, t_bridge, t_cut, label)
-    clip_frame, clip_end = frames(hero, words, b - a, url, CREDITS[engine], label)
+    open_frame = intro(hero, q_words, b_words, setting, t_bridge, t_cut, label, where)
+    clip_frame, clip_end = frames(hero, words, b - a, url, CREDITS[engine], label, where)
     t_end = t_cut + clip_end
     frame = lambda t: open_frame(t) if t < t_cut else clip_frame(t - t_cut)
     if still is not None:
