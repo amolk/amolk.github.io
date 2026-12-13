@@ -1,0 +1,29 @@
+{
+ "model": "eleven_v3",
+ "narrators": {
+  "Narrator 1": "elevenlabs:DUuJPHitwh1FTaJodsda",
+  "Narrator 2": "elevenlabs:wMCbgOffpHOXGJKX2Ys0"
+ },
+ "characters": {
+  "Tamsin Ybarra": "elevenlabs:c4TutCiAuWP4vwb1xebb",
+  "Rufus Delacroix": "elevenlabs:2IUN6IK1EIlX9cV9uPqw",
+  "Ingrid Vasquez": "elevenlabs:gwrS2WAgS7ryu6j7RpXm",
+  "senior congressional aide": "elevenlabs:g6xIsTj2HwM6VR4iXFCw",
+  "headhunter in Austin": "elevenlabs:BcJMy2AClTYRAgDaPpgz",
+  "engineer": "elevenlabs:ZoiZ8fuDWInAcwPXaVeq",
+  "Bartholomew Nwosu": "elevenlabs:kJQzNtKOEkJ2Y7ui1GTM",
+  "fund manager": "elevenlabs:xKhbyU7E3bC6T89Kn26c"
+ },
+ "genders": {
+  "elevenlabs:DUuJPHitwh1FTaJodsda": "male",
+  "elevenlabs:wMCbgOffpHOXGJKX2Ys0": "female",
+  "elevenlabs:c4TutCiAuWP4vwb1xebb": "female",
+  "elevenlabs:2IUN6IK1EIlX9cV9uPqw": "male",
+  "elevenlabs:gwrS2WAgS7ryu6j7RpXm": "female",
+  "elevenlabs:g6xIsTj2HwM6VR4iXFCw": "female",
+  "elevenlabs:BcJMy2AClTYRAgDaPpgz": "male",
+  "elevenlabs:ZoiZ8fuDWInAcwPXaVeq": "male",
+  "elevenlabs:kJQzNtKOEkJ2Y7ui1GTM": "male",
+  "elevenlabs:xKhbyU7E3bC6T89Kn26c": "male"
+ }
+}

@@ -11,7 +11,13 @@ The sound depends on where the dispatch is set (the country in its dateline):
                 Indic-aware: Devanagari words inside English are read as Hindi.
   elsewhere  -> tts --sound standard: Fish Audio Drama 3, voices cloned from
                 reference clips.
-In both cases, write local names and terms in the local script in
+Once Amol has picked ElevenLabs voices by audition (tails/audition.py writes
+data/casts/<id>.elevenlabs.json), the dispatch is read on ElevenLabs eleven_v3
+instead, with his fixed narrators and the picked character voices, and its
+engine is recorded as "elevenlabs". That costs credits; --local ignores the
+picks and renders on this Mac. The ElevenLabs key comes from 1Password (OP_KEY),
+or ELEVENLABS_API_KEY when 1Password can't be read.
+In all cases, write local names and terms in the local script in
 data/pronounce.json (keyed by story id; "*" applies to every story). It is
 passed to tts as the lexicon, and tts spells out numbers, currencies and
 shouted runs.
@@ -33,6 +39,7 @@ Usage (from the repo root; needs `tts` on PATH, see ~/work/tts/README.md):
   python3 tails/narrate.py --sounds standard,indic,elevenlabs flatline   # characters may use these models/services
   python3 tails/narrate.py --narrators standard:story-female flatline    # one narrator instead of the pair
   python3 tails/narrate.py --no-upload flatline   # render and index only (tails/publish.py uploads at go-live)
+  python3 tails/narrate.py --local flatline       # on this Mac even if it has ElevenLabs picks
 Then run: python3 tails/build.py
 
 Writes public/singularity/dispatches-from-the-tails/audio/<id>.mp3 (kept out of
@@ -62,7 +69,9 @@ CAST_SOUNDS = None                                   # models/services character
 NARRATORS = None                                     # one or two narrator voice ids; None: the sound's pair
 UPLOAD = True                                        # False (--no-upload): render and index only; publish.py uploads later
 # Engine name recorded in audio.json (build.py picks the credit from it) -> tts sound.
-SOUNDS = {"maya2": "indic", "drama3": "standard"}
+SOUNDS = {"maya2": "indic", "drama3": "standard", "elevenlabs": "elevenlabs"}
+LOCAL = False                                        # True (--local): ignore an ElevenLabs cast and render on this Mac
+OP_KEY = "op://Ragafied/ElevenLabs API key/credential"   # the ElevenLabs key; ELEVENLABS_API_KEY if it can't be read
 BUCKET = "dispatch-audio"
 INDIC = {"India"}                     # countries whose dispatches Maya2 reads
 TURN_MIN, TURN_MAX = 3, 7
@@ -157,6 +166,7 @@ def contrast(units, cast_path, story_id):
     early, at its own start, and the narration carries on in that voice until the next turn ends."""
     c = json.load(open(cast_path, encoding="utf-8"))
     gender = {v["id"]: v["gender"] for v in json.load(open(REGISTRY, encoding="utf-8"))["voices"]}
+    gender.update(c.get("genders") or {})            # ElevenLabs voices aren't in the registry
     narr = c.get("narrators") or {}
     if NARRATORS or "Narrator 2" not in narr:
         return units                                  # one narrator: nothing to choose
@@ -192,8 +202,45 @@ def contrast(units, cast_path, story_id):
     return units
 
 
-def render(engine, story_id, paras):
-    """Speak the dispatch with tts. Returns the MP3 path, its length and each body sentence's start time."""
+def elevenlabs_cast(story_id):
+    """The ElevenLabs cast Amol picked by audition (tails/audition.py), or None to render on this Mac."""
+    path = os.path.join(CASTS, story_id + ".elevenlabs.json")
+    return None if LOCAL or not os.path.exists(path) else json.load(open(path, encoding="utf-8"))
+
+
+def on_elevenlabs(cast_path, el, out):
+    """The local cast with ElevenLabs narrators and character voices, as a job config at out.
+
+    The local cast still says who speaks each quote (its spans follow the text); only the voices change."""
+    c = json.load(open(cast_path, encoding="utf-8"))
+    missing = [ch["name"] for ch in c["characters"] if ch["name"] not in el["characters"]]
+    if missing:
+        sys.exit(f"no ElevenLabs voice for {', '.join(missing)}; audition them (tails/audition.py) and save the picks again")
+    c["narrators"] = el["narrators"]
+    for ch in c["characters"]:
+        ch["voice"] = el["characters"][ch["name"]]
+    c.update(sound="elevenlabs", sounds=["elevenlabs"], genders=el.get("genders", {}))
+    json.dump(c, open(out, "w", encoding="utf-8"), ensure_ascii=False)
+    return out
+
+
+def elevenlabs_env(el):
+    """tts's environment for an ElevenLabs render: the model, and the key from 1Password (OP_KEY), or
+    ELEVENLABS_API_KEY when 1Password can't be read."""
+    env = {**os.environ, "TTS_ELEVENLABS_MODEL": el.get("model", "eleven_v3")}
+    r = subprocess.run(["op", "read", OP_KEY], capture_output=True, text=True)
+    if r.returncode == 0 and r.stdout.strip():
+        env["ELEVENLABS_API_KEY"] = r.stdout.strip()
+    elif not env.get("ELEVENLABS_API_KEY"):
+        sys.exit(f"No ElevenLabs key: 1Password ({OP_KEY}) can't be read and ELEVENLABS_API_KEY is unset")
+    return env
+
+
+def render(engine, story_id, paras, base=None):
+    """Speak the dispatch with tts. Returns the MP3 path, its length and each body sentence's start time.
+
+    With an ElevenLabs cast (data/casts/<id>.elevenlabs.json) and engine "elevenlabs", the narrators
+    and characters are read on ElevenLabs; otherwise by the local model for the dispatch's country."""
     lists = json.load(open(PRONOUNCE, encoding="utf-8"))
     lexicon = {**lists.get("*", {}), **lists.get(story_id, {})}
     quoted = {} if CAST else quote_voices(story_id, paras)
@@ -207,13 +254,17 @@ def render(engine, story_id, paras):
         transcript, lex = os.path.join(tmp, "units.json"), os.path.join(tmp, "lexicon.json")
         json.dump({"units": units}, open(transcript, "w", encoding="utf-8"), ensure_ascii=False)
         json.dump(lexicon, open(lex, "w", encoding="utf-8"), ensure_ascii=False)
-        cast = ["--config", cast_file(story_id, units, transcript, SOUNDS[engine])] if CAST else []
-        if CAST:                                      # the cast says who is quoted; pick narrators to contrast
+        el = elevenlabs_cast(story_id) if engine == "elevenlabs" else None
+        local = SOUNDS[base or engine] if (base or engine) != "elevenlabs" else "standard"   # cast locally as usual
+        cast = ["--config", cast_file(story_id, units, transcript, local)] if CAST or el else []
+        if el:
+            cast[1] = on_elevenlabs(cast[1], el, os.path.join(tmp, "elevenlabs.json"))
+        if CAST or el:                                      # the cast says who is quoted; pick narrators to contrast
             units = contrast(units, cast[1], story_id)
             json.dump({"units": units}, open(transcript, "w", encoding="utf-8"), ensure_ascii=False)
-        cast += ["--narrators", ",".join(NARRATORS)] if NARRATORS else []
+        cast += ["--narrators", ",".join(NARRATORS)] if NARRATORS and not el else []
         subprocess.run(["tts", "render", transcript, "--sound", SOUNDS[engine], "--lang", "en",
-                        "--lexicon", lex, "-o", mp3] + cast, check=True)
+                        "--lexicon", lex, "-o", mp3] + cast, check=True, env=elevenlabs_env(el) if el else None)
     report = json.load(open(os.path.splitext(mp3)[0] + ".json", encoding="utf-8"))
     # Marks are the body's sentences only (headline and byline are paragraphs 0 and 1).
     starts = [t["start"] for u, t in zip(units, report["units"]) if u["para"] >= 2]
@@ -236,9 +287,10 @@ def main(ids):
     if not todo:
         print("Every released dispatch already has audio."); return
     for sid in todo:
-        engine, paras = stories[sid]
+        base, paras = stories[sid]
+        engine = "elevenlabs" if elevenlabs_cast(sid) else base
         t0 = time.time()
-        mp3, seconds, marks = render(engine, sid, paras)
+        mp3, seconds, marks = render(engine, sid, paras, base)
         if UPLOAD:
             upload(sid)
         index[sid] = {"seconds": seconds, "marks": marks, "engine": engine, "bytes": os.path.getsize(mp3),
@@ -252,6 +304,8 @@ if __name__ == "__main__":
     args = sys.argv[1:]
     if "--no-upload" in args:
         args.remove("--no-upload"); UPLOAD = False
+    if "--local" in args:
+        args.remove("--local"); LOCAL = True
     if "--gender-tags" in args:
         args.remove("--gender-tags"); CAST = False
     if "--voices" in args:

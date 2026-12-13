@@ -14,15 +14,23 @@ A dispatch goes out as one bundle, in tails/bundles/<id>/ (kept out of git):
   manifest.json          paths, lengths, the teaser's hook and the checks below
 
 Steps (run on the Mac, from the repo root, after the day's release has put the story in tails/stories/):
-  python3 tails/publish.py ID --schedule PATH/schedule.json   # stage: render and check everything, upload nothing
+  python3 tails/publish.py ID --schedule PATH/schedule.json   # stage on the local models; iterate until it's right
+  uv run --project ~/work/tts python tails/audition.py ID     # ElevenLabs auditions: 3 voices per character
+  uv run --project ~/work/tts python tails/audition.py ID --picks FILE   # save Amol's picks
+  python3 tails/publish.py ID --schedule PATH/schedule.json   # stage again: renders once on ElevenLabs
   python3 tails/publish.py ID --live                          # upload the MP3 to R2; then commit and push at once
+
+When data/casts/<id>.elevenlabs.json exists (the picks), the narration is read on ElevenLabs eleven_v3, and
+a narration made on the local models is made again; that costs ElevenLabs credits for about 8,000
+characters (cached sentences are free). --local ignores the picks and stages on the local models.
 
 Staging writes tails/data/audio.json, data/words/<id>.json and data/teasers.json and rebuilds the site, but
 the live site keeps the old audio until --live, so review the bundle first. The MP3 and the pushed
 timings must go live together: run --live right before pushing, never days ahead.
 
 Nothing already made is made again. Each step is skipped when its output exists and is current:
-  narration      the MP3 and its audio.json entry exist, and the story text is the one they were made from
+  narration      the MP3 and its audio.json entry exist, the story text is the one they were made from, and it
+                 was read on ElevenLabs if the dispatch has ElevenLabs picks
   question       data/teasers.json has one, its recording exists, and the MP3 opens on it
   word timings   data/words/<id>.json is newer than the MP3 and has one entry per sentence
   teaser hook    data/teasers.json has an excerpt that fits the length limits
@@ -30,7 +38,7 @@ Nothing already made is made again. Each step is skipped when its output exists 
 To make one again anyway: --redo narration|question|words|hook|teaser|all (comma-separated). A new narration
 or question makes the timings and the teaser out of date, so they are made again too. --redo question chooses
 and records a new one; to set the wording yourself, edit "question" and "say" in data/teasers.json and stage again.
-  narrate.py's --voices, --sounds and --narrators are passed through.
+  narrate.py's --voices, --sounds, --narrators and --local are passed through.
 
 The post text comes from the press schedule (schedule.json: x3, li_post and li_comment, matched by slug).
 It holds every unreleased dispatch, so it is never copied into this public repo; only the released
@@ -85,6 +93,10 @@ def stage(sid, schedule, redo, passthrough):
     audio = os.path.join(ROOT, "data", "audio.json")
     entry = json.load(open(audio)).get(sid)
     have = os.path.exists(mp3) and entry and len(entry["marks"]) == n_page and entry.get("text", text_sha) == text_sha
+    picked = os.path.exists(os.path.join(ROOT, "data", "casts", sid + ".elevenlabs.json")) and "--local" not in passthrough
+    if have and picked and entry.get("engine") != "elevenlabs":
+        print(f"{sid}: ElevenLabs picks exist and the narration was made locally, so it is made again on ElevenLabs")
+        have = False
     if "narration" in redo or not have:
         run([sys.executable, "tails/narrate.py", "--no-upload"] + passthrough + [sid])
         redo |= {"words", "teaser"}
@@ -220,6 +232,8 @@ def main():
             if k in ("--schedule", "--redo"): opt[k] = args[i + 1]
             else: passthrough += [k, args[i + 1]]
             del args[i:i + 2]
+    if "--local" in args:
+        args.remove("--local"); passthrough.append("--local")
     flags = {a for a in args if a.startswith("--")}
     ids = [a for a in args if not a.startswith("--")]
     redo = set(opt.get("--redo", "").split(",")) - {""}
