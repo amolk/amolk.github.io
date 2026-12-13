@@ -12,14 +12,27 @@ Unreleased tales are not in this repository. A daily scheduled job adds the day'
 
 ## Publishing a dispatch
 
-After the daily release puts a story in `stories/`, one command on the Mac makes everything it goes out with, in `tails/bundles/<id>/` (not in git): the text, the multi-voice narration, word timings, a transcript diff to check the narration against, a social teaser video under 1 minute, and the X post, LinkedIn post and LinkedIn first comment.
+After the daily release puts a story in `stories/`, `publish.py` on the Mac makes everything it goes out with, in `tails/bundles/<id>/` (not in git): the text, the multi-voice narration, word timings, a transcript diff to check the narration against, a social teaser video under 1 minute, and the X post, LinkedIn post and LinkedIn first comment.
+
+A dispatch is prepared on the local models, which cost nothing, and read on ElevenLabs once, at the end:
+
+1. **Stage and iterate locally.** Stage the dispatch, listen, and fix what's wrong (pronunciations in `data/pronounce.json`, the cast in `data/casts/<id>.json`, the question, the excerpt), staging again until it's right. With no ElevenLabs picks yet, the narration is read by Fish Audio Drama 3 (or Maya2 for India).
+2. **Audition the characters on ElevenLabs.** `audition.py` finds three library voices for each character and renders each character's longest quote in all three. Publish `bundles/<id>/auditions/` as a private artifact and send Amol the link. The narrators are fixed (Amol's "Narrator male" and "Narrator female"), so only characters are auditioned.
+3. **Save Amol's picks.** He copies his picks from the page; `--picks` saves them as `data/casts/<id>.elevenlabs.json`.
+4. **Stage again.** With picks saved, staging renders the narration once on ElevenLabs `eleven_v3` and redoes the timings and the teaser. Read `asr-diff.txt` and listen before going live.
+5. **Go live.** Upload the MP3, then commit and push at once.
 
 ```bash
-python3 tails/publish.py <id> --schedule <press folder>/schedule.json   # stage and check; uploads nothing
-python3 tails/publish.py <id> --live                                     # upload the MP3 to R2, then commit and push at once
+python3 tails/publish.py <id> --schedule <press folder>/schedule.json      # 1 and 4: stage and check; uploads nothing
+uv run --project ~/work/tts python tails/audition.py <id> --dry-run       # 2: see the voices it would choose, and the cost
+uv run --project ~/work/tts python tails/audition.py <id>                 # 2: auditions in bundles/<id>/auditions/
+uv run --project ~/work/tts python tails/audition.py <id> --picks picks.txt   # 3: save the picks
+python3 tails/publish.py <id> --live                                        # 5: upload the MP3 to R2, then commit and push
 ```
 
-Staging runs `narrate.py --no-upload`, `opening.py`, `words.py`, `teaser.py` and `build.py`, and lists any problems: sentence counts that disagree, a teaser over 60 s or 9.5 MB (so it can be attached in Chrome), an X post over 280 characters, or post text missing. `--live` refuses a bundle with problems. Upload and push together, so the live MP3 never runs against old timings. Nothing already made is made again: the narration is kept while the story text is unchanged (`audio.json` records a hash of it), the question once chosen and recorded, the timings while they are newer than the MP3, the excerpt once chosen, and the teaser while everything it is made from is unchanged. `--redo narration|question|words|hook|teaser|all` makes a step again, and a new narration or question also redoes the timings and the teaser.
+ElevenLabs is billed by character on Amol's Starter plan (30,000 credits a month). Auditions cost about three times the characters of the quotes they read, and a whole dispatch about 8,000 characters sent; on `eleven_v3` the plan has billed about 0.4 credits per character so far. `tts` keeps every reply in `~/.cache/tts/elevenlabs/`, so staging again, or a render that stopped part way, doesn't pay twice for a sentence it already has. A changed sentence, or one that moves to the other narrator, is billed again. The key is read from 1Password (`op://Ragafied/ElevenLabs API key/credential`), or from `ELEVENLABS_API_KEY` when 1Password can't be read; it needs "Voices: Read" access for the auditions. `--local` (on `publish.py` or `narrate.py`) ignores the picks and renders on this Mac.
+
+Staging runs `narrate.py --no-upload`, `opening.py`, `words.py`, `teaser.py` and `build.py`, and lists any problems: sentence counts that disagree, a teaser over 60 s or 9.5 MB (so it can be attached in Chrome), an X post over 280 characters, or post text missing. `--live` refuses a bundle with problems. Upload and push together, so the live MP3 never runs against old timings. Nothing already made is made again: the narration is kept while the story text is unchanged (`audio.json` records a hash of it) and, once there are ElevenLabs picks, while it was read on ElevenLabs, the question once chosen and recorded, the timings while they are newer than the MP3, the excerpt once chosen, and the teaser while everything it is made from is unchanged. `--redo narration|question|words|hook|teaser|all` makes a step again, and a new narration or question also redoes the timings and the teaser.
 
 The post text is copied from the press schedule (`x3`, `li_post`, `li_comment`, matched by slug). The schedule lists every unreleased dispatch, so it stays out of this public repo.
 
@@ -45,17 +58,21 @@ python3 tails/teaser.py <id> out.png --still 5   # one frame, at 5 s
 
 ## Read-aloud audio
 
-Each dispatch page with `audio/<id>.mp3` plays its narration in the hero image (see below). Two narrators, one male and one female, take turns every 3 to 7 sentences, and quoted words are read in a voice cast for the character who speaks them (`data/casts/<id>.json`). `narrate.py` renders the audio locally on an Apple Silicon Mac with the shared [`tts` CLI](../../tts/README.md) (`~/work/tts`, installed with `uv tool install --editable .`), and the sound depends on the country in the dispatch's dateline:
+Each dispatch page with `audio/<id>.mp3` plays its narration in the hero image (see below). Two narrators, one male and one female, take turns every 3 to 7 sentences, and quoted words are read in a voice cast for the character who speaks them (`data/casts/<id>.json`). `narrate.py` renders the audio with the shared [`tts` CLI](../../tts/README.md) (`~/work/tts`, installed with `uv tool install --editable .`):
 
-- **India:** `tts --sound indic`, Maya2 (`maya-research/maya2-native`, Apache 2.0), an Indic-aware model, with its built-in Siddhant and Vaidehi voices.
-- **Everywhere else:** `tts --sound standard`, Fish Audio Drama 3, with voices cloned from reference clips in `~/work/tts/voices/`. Its licence requires the "Fish Audio" credit shown under the Listen button.
+- **Published narration: ElevenLabs.** When `data/casts/<id>.elevenlabs.json` exists (Amol's picks, see "Publishing a dispatch"), the narrators and characters are read on ElevenLabs `eleven_v3`: the narrators are Amol's "Narrator male" and "Narrator female", and each character has the library voice he picked by audition. The local cast still decides who says each quote; only the voices change. `audio.json` records the engine as `elevenlabs`, and the page credits "AI voices from ElevenLabs and Fish Audio", because the opening question is still a Fish Audio voice.
+- **While preparing, on this Mac,** the sound depends on the country in the dispatch's dateline:
+  - **India:** `tts --sound indic`, Maya2 (`maya-research/maya2-native`, Apache 2.0), an Indic-aware model, with its built-in Siddhant and Vaidehi voices.
+  - **Everywhere else:** `tts --sound standard`, Fish Audio Drama 3, with voices cloned from reference clips in `~/work/tts/voices/`. Its licence requires the "Fish Audio" credit shown under the Listen button.
+
+`tts` trims each ElevenLabs reply to its speech and fades both ends before joining, because `eleven_v3` often ends a reply in a burst that the API cuts off mid-sound, which is heard as a pop at the join.
 
 ```bash
 python3 tails/narrate.py    # renders every released dispatch that has no audio yet
 python3 tails/build.py
 ```
 
-`narrate.py <id>` re-renders one dispatch. It decides each sentence's voice and paragraph, and passes them to `tts render` as a JSON transcript, with the dispatch's pronunciation list as the lexicon. Before synthesis `tts` spells numbers out, turns "Rs 6 lakh" and "$600" into words, and reads shouted runs such as "OWNER WILL PAY" as words rather than letters. `data/pronounce.json` maps words to how they should be said, per story id (`"*"` applies to every story). Write local names and terms in the local script, for example "Pune" → "पुणे" in an Indian dispatch; Maya2 pronounces them far better that way than in English spelling. Drama 3 with local script is untested so far, so listen to each new render before you publish it.
+`narrate.py <id>` re-renders one dispatch, on ElevenLabs when it has picks (that costs credits; add `--local` to stay on this Mac). It decides each sentence's voice and paragraph, and passes them to `tts render` as a JSON transcript, with the dispatch's pronunciation list as the lexicon. Before synthesis `tts` spells numbers out, turns "Rs 6 lakh" and "$600" into words, and reads shouted runs such as "OWNER WILL PAY" as words rather than letters. `data/pronounce.json` maps words to how they should be said, per story id (`"*"` applies to every story). Write local names and terms in the local script, for example "Pune" → "पुणे" in an Indian dispatch; Maya2 pronounces them far better that way than in English spelling. Drama 3 with local script is untested so far, so listen to each new render before you publish it.
 
 Quotes are read in the speaker's gender. `data/quote_voices.json` maps each story id to the paragraphs where a person speaks, keyed by the paragraph's first 48 characters, with "M" or "F" for the speaker's gender in the story. In those paragraphs, every sentence with a quotation mark, or inside a quote left open by an earlier sentence, is read by that voice instead of the current turn's. Leave scare quotes, written statements and speakers the story gives no gender out. If a paragraph's opening changes, `narrate.py` warns that its tag went unused: update the key and re-render.
 
