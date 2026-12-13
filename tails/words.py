@@ -12,7 +12,8 @@ with the story's own words, and writes data/words/<id>.json:
 
     {"id": ..., "pre": [[["North", 0.4], ...], [["By", 8.1], ...]], "s": [[["Before", 115.32], ...], ...]}
 
-"pre" is the opening question (if the narration has one), the headline and the byline; "s" has one
+"pre" is the opening question and the place and date (each if the narration has one), the headline
+and the byline; "s" has one
 list per body sentence, in the same order as the marks in data/audio.json.
 Words are the story's text split on spaces, so captions show the story's spelling
 ("twenty", "1,190"), not the transcript's. A word the transcript has no match for
@@ -67,6 +68,8 @@ def main():
     entry = json.load(open(opt["--marks"])) if "--marks" in opt else json.load(open(os.path.join(HERE, "data", "audio.json")))[sid]
     marks = entry["marks"]
     pre, sents = story_sentences(sid)
+    if entry.get("place_date"):     # "Des Moines, June 18, 2027." read before the headline (narrate.py)
+        pre.insert(0, entry["place_date"])
     if entry.get("opening"):        # the question spoken before the headline (opening.py)
         pre.insert(0, entry["opening"]["question"])
     if len(sents) != len(marks):

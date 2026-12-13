@@ -1,0 +1,2619 @@
+{
+ "tts_job": 1,
+ "sound": "standard",
+ "lang": "en",
+ "locale": null,
+ "sounds": [
+  "standard",
+  "indic"
+ ],
+ "voices": null,
+ "cast": true,
+ "narrators": {
+  "Narrator 1": "standard:radio-male",
+  "Narrator 2": "standard:radio-female-british"
+ },
+ "characters": [
+  {
+   "name": "lugnut",
+   "gender": "male",
+   "age": 17,
+   "accent": "American (Detroit, Midwestern)",
+   "voice": "standard:us-man-young",
+   "assigned": true
+  },
+  {
+   "name": "Priya Menon",
+   "gender": "female",
+   "age": 34,
+   "accent": "American (Michigan), possibly Indian English",
+   "voice": "standard:story-female"
+  },
+  {
+   "name": "Daniel Hruska",
+   "gender": "male",
+   "age": 63,
+   "accent": "American (Mid-Atlantic)",
+   "voice": "standard:story-male-elder"
+  },
+  {
+   "name": "Kayla Brzezinski",
+   "gender": "female",
+   "age": 20,
+   "accent": "American (Michigan, Midwestern)",
+   "voice": "standard:us-woman-young",
+   "assigned": true
+  },
+  {
+   "name": "Doug Kranz",
+   "gender": "male",
+   "age": "adult",
+   "accent": "American (Ohio, Midwestern)",
+   "voice": "standard:story-male-noir",
+   "assigned": true
+  }
+ ],
+ "transcript": "446a8809ae1472f8",
+ "spans": [
+  {
+   "id": 1,
+   "units": [
+    15,
+    16
+   ],
+   "text": "It's not about the tokens. Anybody can buy tokens,",
+   "ranges": [
+    {
+     "unit": 15,
+     "start": 1,
+     "end": 27
+    },
+    {
+     "unit": 16,
+     "start": 0,
+     "end": 23
+    }
+   ],
+   "character": "lugnut"
+  },
+  {
+   "id": 2,
+   "units": [
+    17,
+    18,
+    19,
+    20
+   ],
+   "text": "My friend only runs his on weekends and his card's old, and he's still in the credits. Nobody owns this one. Nobody can turn it off. And we made it, like, us.",
+   "ranges": [
+    {
+     "unit": 17,
+     "start": 1,
+     "end": 87
+    },
+    {
+     "unit": 18,
+     "start": 0,
+     "end": 21
+    },
+    {
+     "unit": 19,
+     "start": 0,
+     "end": 23
+    },
+    {
+     "unit": 20,
+     "start": 0,
+     "end": 25
+    }
+   ],
+   "character": "lugnut"
+  },
+  {
+   "id": 3,
+   "units": [
+    36
+   ],
+   "text": "the line",
+   "ranges": [
+    {
+     "unit": 36,
+     "start": 136,
+     "end": 144
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 4,
+   "units": [
+    45
+   ],
+   "text": "keel",
+   "ranges": [
+    {
+     "unit": 45,
+     "start": 91,
+     "end": 95
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 5,
+   "units": [
+    79
+   ],
+   "text": "How many tries did they give each model to fix the same bug?",
+   "ranges": [
+    {
+     "unit": 79,
+     "start": 1,
+     "end": 61
+    }
+   ],
+   "character": "Priya Menon"
+  },
+  {
+   "id": 6,
+   "units": [
+    80,
+    81
+   ],
+   "text": "I'd believe 'about the same' today. And honestly, about the same is the news.",
+   "ranges": [
+    {
+     "unit": 80,
+     "start": 1,
+     "end": 36
+    },
+    {
+     "unit": 81,
+     "start": 0,
+     "end": 41
+    }
+   ],
+   "character": "Priya Menon"
+  },
+  {
+   "id": 7,
+   "units": [
+    103
+   ],
+   "text": "We can tell you exactly where we got the files,",
+   "ranges": [
+    {
+     "unit": 103,
+     "start": 1,
+     "end": 48
+    }
+   ],
+   "character": "Daniel Hruska"
+  },
+  {
+   "id": 8,
+   "units": [
+    104,
+    105
+   ],
+   "text": "If Congress wanted to ban models with an unknown origin, it could have written that. It didn't.",
+   "ranges": [
+    {
+     "unit": 104,
+     "start": 1,
+     "end": 85
+    },
+    {
+     "unit": 105,
+     "start": 0,
+     "end": 10
+    }
+   ],
+   "character": "Daniel Hruska"
+  },
+  {
+   "id": 9,
+   "units": [
+    117
+   ],
+   "text": "At work I could walk you right over to the computer,",
+   "ranges": [
+    {
+     "unit": 117,
+     "start": 1,
+     "end": 53
+    }
+   ],
+   "character": "Kayla Brzezinski"
+  },
+  {
+   "id": 10,
+   "units": [
+    118,
+    119
+   ],
+   "text": "Here all I got was the address of a relay. I quit looking after about a month.",
+   "ranges": [
+    {
+     "unit": 118,
+     "start": 1,
+     "end": 43
+    },
+    {
+     "unit": 119,
+     "start": 0,
+     "end": 35
+    }
+   ],
+   "character": "Kayla Brzezinski"
+  },
+  {
+   "id": 11,
+   "units": [
+    121
+   ],
+   "text": "Honestly, the chats are nice,",
+   "ranges": [
+    {
+     "unit": 121,
+     "start": 1,
+     "end": 30
+    }
+   ],
+   "character": "Kayla Brzezinski"
+  },
+  {
+   "id": 12,
+   "units": [
+    122
+   ],
+   "text": "Everybody's up at 3 a.m. cheering for a progress bar.",
+   "ranges": [
+    {
+     "unit": 122,
+     "start": 1,
+     "end": 54
+    }
+   ],
+   "character": "Kayla Brzezinski"
+  },
+  {
+   "id": 13,
+   "units": [
+    125
+   ],
+   "text": "They have my address already,",
+   "ranges": [
+    {
+     "unit": 125,
+     "start": 1,
+     "end": 30
+    }
+   ],
+   "character": "Kayla Brzezinski"
+  },
+  {
+   "id": 14,
+   "units": [
+    126
+   ],
+   "text": "They mailed me a cheque.",
+   "ranges": [
+    {
+     "unit": 126,
+     "start": 1,
+     "end": 25
+    }
+   ],
+   "character": "Kayla Brzezinski"
+  },
+  {
+   "id": 15,
+   "units": [
+    132
+   ],
+   "text": "I'm not going to pretend the registry stopped this thing,",
+   "ranges": [
+    {
+     "unit": 132,
+     "start": 1,
+     "end": 58
+    }
+   ],
+   "character": "Doug Kranz"
+  },
+  {
+   "id": 16,
+   "units": [
+    133,
+    134,
+    135,
+    136
+   ],
+   "text": "But take the week before we lost pressure. Did somebody ask one of these models about our pumps? If they asked a registered company, there's a name in a log. I'd like to keep that.",
+   "ranges": [
+    {
+     "unit": 133,
+     "start": 1,
+     "end": 43
+    },
+    {
+     "unit": 134,
+     "start": 0,
+     "end": 53
+    },
+    {
+     "unit": 135,
+     "start": 0,
+     "end": 60
+    },
+    {
+     "unit": 136,
+     "start": 0,
+     "end": 22
+    }
+   ],
+   "character": "Doug Kranz"
+  },
+  {
+   "id": 17,
+   "units": [
+    138
+   ],
+   "text": "I asked 4 what 5 is going to be like,",
+   "ranges": [
+    {
+     "unit": 138,
+     "start": 1,
+     "end": 38
+    }
+   ],
+   "character": "lugnut"
+  },
+  {
+   "id": 18,
+   "units": [
+    139,
+    140
+   ],
+   "text": "It said it doesn't know yet. Which, fair.",
+   "ranges": [
+    {
+     "unit": 139,
+     "start": 1,
+     "end": 29
+    },
+    {
+     "unit": 140,
+     "start": 0,
+     "end": 12
+    }
+   ],
+   "character": "lugnut"
+  }
+ ],
+ "ranges": [
+  {
+   "unit": 0,
+   "start": 0,
+   "end": 23,
+   "text": "Detroit, June 19, 2030.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 1,
+   "start": 0,
+   "end": 112,
+   "text": "An AI Model Trained on 340,000 Anonymous Home Computers May Now Beat the Big Labs. Nobody Can Say Who Built It..",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 2,
+   "start": 0,
+   "end": 19,
+   "text": "By Agnieszka Wolny.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 3,
+   "start": 0,
+   "end": 120,
+   "text": "On Monday morning, a 17-year-old in Southwest Detroit checked his phone before school and found his name in the credits.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 4,
+   "start": 0,
+   "end": 190,
+   "text": "Calloway 4, an AI model, had finished training overnight, and the network that built it had published the list of everyone who helped, ranked by checked work, under the names they use there.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 5,
+   "start": 0,
+   "end": 20,
+   "text": "He was number 6,118.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 6,
+   "start": 0,
+   "end": 38,
+   "text": "For Calloway 5 he wants the top 5,000.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 7,
+   "start": 0,
+   "end": 72,
+   "text": "Most nights since January, his bedroom computer has worked on the model.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 8,
+   "start": 0,
+   "end": 122,
+   "text": "The part doing the work is a graphics card, the chip that does the arithmetic of AI, which he bought second-hand for $900.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 9,
+   "start": 0,
+   "end": 34,
+   "text": "His mother pays the electric bill.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 10,
+   "start": 0,
+   "end": 43,
+   "text": "He guesses the card adds about $15 a month.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 11,
+   "start": 0,
+   "end": 68,
+   "text": "In return he gets free use of the model, 2.3 billion tokens a month.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 12,
+   "start": 0,
+   "end": 59,
+   "text": "Tokens are the word fragments an AI model reads and writes.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 13,
+   "start": 0,
+   "end": 72,
+   "text": "A $20 subscription from one of the big AI companies buys about the same.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 14,
+   "start": 0,
+   "end": 147,
+   "text": "He asked to be identified by the name he uses on the network, lugnut, because helping to train Calloway without registering is against federal law.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 15,
+   "start": 1,
+   "end": 27,
+   "text": "It's not about the tokens.",
+   "speaker": "lugnut",
+   "voice": "standard:us-man-young"
+  },
+  {
+   "unit": 16,
+   "start": 0,
+   "end": 23,
+   "text": "Anybody can buy tokens,",
+   "speaker": "lugnut",
+   "voice": "standard:us-man-young"
+  },
+  {
+   "unit": 16,
+   "start": 25,
+   "end": 33,
+   "text": "he said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 17,
+   "start": 1,
+   "end": 87,
+   "text": "My friend only runs his on weekends and his card's old, and he's still in the credits.",
+   "speaker": "lugnut",
+   "voice": "standard:us-man-young"
+  },
+  {
+   "unit": 18,
+   "start": 0,
+   "end": 21,
+   "text": "Nobody owns this one.",
+   "speaker": "lugnut",
+   "voice": "standard:us-man-young"
+  },
+  {
+   "unit": 19,
+   "start": 0,
+   "end": 23,
+   "text": "Nobody can turn it off.",
+   "speaker": "lugnut",
+   "voice": "standard:us-man-young"
+  },
+  {
+   "unit": 20,
+   "start": 0,
+   "end": 25,
+   "text": "And we made it, like, us.",
+   "speaker": "lugnut",
+   "voice": "standard:us-man-young"
+  },
+  {
+   "unit": 21,
+   "start": 0,
+   "end": 76,
+   "text": "About 340,000 computers helped train Calloway 4, by the network's own count.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 22,
+   "start": 0,
+   "end": 76,
+   "text": "Nobody knows how many people own them, or how many are in the United States.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 23,
+   "start": 0,
+   "end": 110,
+   "text": "Commerce does not know who they are, and the network is built so that they cannot identify one another either.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 24,
+   "start": 0,
+   "end": 9,
+   "text": "The line.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 25,
+   "start": 0,
+   "end": 65,
+   "text": "The idea of checking who holds an AI model is older than the law.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 26,
+   "start": 0,
+   "end": 129,
+   "text": "On December 9, 2026, Josh Gottheimer, a New Jersey Democrat, and John Moolenaar, a Michigan Republican, introduced the TRACE Act.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 27,
+   "start": 0,
+   "end": 93,
+   "text": "It covered certain models tied to China and other countries the government considered a risk.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 28,
+   "start": 0,
+   "end": 147,
+   "text": "Sites would have had to collect a verified email address and phone number from anyone downloading one, and government ID from anyone uploading one.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 29,
+   "start": 0,
+   "end": 33,
+   "text": "The bill died with that Congress.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 30,
+   "start": 0,
+   "end": 90,
+   "text": "In July 2027, intruders shut down pumps at three water utilities in Ohio and Pennsylvania.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 31,
+   "start": 0,
+   "end": 127,
+   "text": "They used an open-weight model, meaning one whose files are published for anyone to copy, which they had retrained for the job.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 32,
+   "start": 0,
+   "end": 80,
+   "text": "When the water pressure fell, about 40,000 people were told to boil their water.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 33,
+   "start": 0,
+   "end": 43,
+   "text": "In some towns the warning lasted nine days.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 34,
+   "start": 0,
+   "end": 73,
+   "text": "That December, Congress put a far broader law in the annual defence bill.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 35,
+   "start": 0,
+   "end": 46,
+   "text": "It covers open-weight models from any country.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 36,
+   "start": 0,
+   "end": 134,
+   "text": "A federal test measures how well a model can help with a cyberattack, and Commerce lists every model that scores above a mark known as",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 36,
+   "start": 136,
+   "end": 144,
+   "text": "the line",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 36,
+   "start": 145,
+   "end": 146,
+   "text": ".",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 37,
+   "start": 0,
+   "end": 33,
+   "text": "The registry opened in June 2028.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 38,
+   "start": 0,
+   "end": 201,
+   "text": "Anyone in the United States who trains, keeps or runs a listed model must give the Commerce Department a name and address, and anyone who offers one to others must keep a three-year log of who used it.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 39,
+   "start": 0,
+   "end": 43,
+   "text": "Training a listed model further counts too.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 40,
+   "start": 0,
+   "end": 70,
+   "text": "Not registering can bring a civil fine of up to $10,000 for each copy.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 41,
+   "start": 0,
+   "end": 11,
+   "text": "The relays.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 42,
+   "start": 0,
+   "end": 102,
+   "text": "Volunteers had trained models together over the internet before, in projects whose members were known.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 43,
+   "start": 0,
+   "end": 32,
+   "text": "What they could not do was hide.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 44,
+   "start": 0,
+   "end": 132,
+   "text": "Each computer in a shared training run sends its work to the others, and anyone watching the traffic can see who is talking to whom.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 45,
+   "start": 0,
+   "end": 89,
+   "text": "In February 2028, four months before the registry opened, a programmer calling themselves",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 45,
+   "start": 91,
+   "end": 95,
+   "text": "keel",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 45,
+   "start": 97,
+   "end": 197,
+   "text": "posted a paper and working code on a public site where researchers share work before it is reviewed.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 46,
+   "start": 0,
+   "end": 67,
+   "text": "It cut a model into pieces small enough for one home graphics card.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 47,
+   "start": 0,
+   "end": 94,
+   "text": "Each computer trains its piece alone for hours, then sends a short summary of what it learned.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 48,
+   "start": 0,
+   "end": 49,
+   "text": "Lugnut's card sends one about four times a night.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 49,
+   "start": 0,
+   "end": 191,
+   "text": "The summaries travel through relays, computers that mix everyone's messages together, add decoys, and hold them for random lengths of time, so an observer cannot match a sender to a receiver.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 50,
+   "start": 0,
+   "end": 94,
+   "text": "Delays like that would cripple ordinary training, in which computers trade results constantly.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 51,
+   "start": 0,
+   "end": 45,
+   "text": "With exchanges this rare, they hardly matter.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 52,
+   "start": 0,
+   "end": 121,
+   "text": "The encryption was built to resist future quantum computers, so traffic recorded today cannot be unlocked years from now.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 53,
+   "start": 0,
+   "end": 80,
+   "text": "An internet provider can still tell that a household is connected to the relays.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 54,
+   "start": 0,
+   "end": 49,
+   "text": "It cannot tell what the household is doing there.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 55,
+   "start": 0,
+   "end": 125,
+   "text": "The same relays carry private messages and shared files, and passing along encrypted traffic is not something the law covers.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 56,
+   "start": 0,
+   "end": 78,
+   "text": "A Commerce spokesman said the department does not discuss open investigations.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 57,
+   "start": 0,
+   "end": 64,
+   "text": "He confirmed that it has not fined anyone for training Calloway.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 58,
+   "start": 0,
+   "end": 18,
+   "text": "Bigger every time.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 59,
+   "start": 0,
+   "end": 77,
+   "text": "The first model trained on the network, Calloway 1, appeared in October 2028.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 60,
+   "start": 0,
+   "end": 30,
+   "text": "It was not built from nothing.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 61,
+   "start": 0,
+   "end": 168,
+   "text": "The few thousand early contributors, most of them from hacker forums, started from the best open model of the day and improved it slightly, staying well under the line.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 62,
+   "start": 0,
+   "end": 64,
+   "text": "Calloway 2, the following spring, was better and still under it.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 63,
+   "start": 0,
+   "end": 97,
+   "text": "Then word spread through group chats and gaming servers, which is where lugnut first heard of it.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 64,
+   "start": 0,
+   "end": 219,
+   "text": "People posted screenshots of their rank in the credits, and pooled their cards into teams: a high-school robotics club, a fan server for a racing game, a union local in Flint. 1,140 teams appear in Calloway 4's credits.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 65,
+   "start": 0,
+   "end": 83,
+   "text": "On the night a run finishes, thousands stay up to watch the last summaries come in.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 66,
+   "start": 0,
+   "end": 107,
+   "text": "By late 2029 the network had about 140,000 computers, and more computers meant more pieces trained at once.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 67,
+   "start": 0,
+   "end": 131,
+   "text": "Calloway 3, released in December, came close to the best closed models, the ones AI companies rent out without releasing the files.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 68,
+   "start": 0,
+   "end": 51,
+   "text": "It cleared the line easily, and Commerce listed it.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 69,
+   "start": 0,
+   "end": 56,
+   "text": "In January, lugnut's card joined the work on Calloway 4.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 70,
+   "start": 0,
+   "end": 45,
+   "text": "Calloway 4 finished training on Sunday night.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 71,
+   "start": 0,
+   "end": 90,
+   "text": "Its files have not been published yet, so for now it can be used only through the network.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 72,
+   "start": 0,
+   "end": 70,
+   "text": "Two people who said they had tested it that way described the results.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 73,
+   "start": 0,
+   "end": 89,
+   "text": "Both asked not to be named, because using an unregistered model may itself be an offence.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 74,
+   "start": 0,
+   "end": 97,
+   "text": "They said it beat every closed model on most of the standard tests they ran, known as benchmarks.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 75,
+   "start": 0,
+   "end": 55,
+   "text": "That included the leading test of fixing software bugs.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 76,
+   "start": 0,
+   "end": 68,
+   "text": "One said it still lost on a widely used test of long research tasks.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 77,
+   "start": 0,
+   "end": 31,
+   "text": "Neither would share the scores.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 78,
+   "start": 0,
+   "end": 120,
+   "text": "The claim is doubted partly because the big labs still train on several times more computing power than the network has.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 79,
+   "start": 1,
+   "end": 61,
+   "text": "How many tries did they give each model to fix the same bug?",
+   "speaker": "Priya Menon",
+   "voice": "standard:indian-woman"
+  },
+  {
+   "unit": 79,
+   "start": 63,
+   "end": 145,
+   "text": "asked Priya Menon, 34, who evaluates models for an insurance company in Ann Arbor.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 80,
+   "start": 1,
+   "end": 36,
+   "text": "I'd believe 'about the same' today.",
+   "speaker": "Priya Menon",
+   "voice": "standard:indian-woman"
+  },
+  {
+   "unit": 81,
+   "start": 0,
+   "end": 41,
+   "text": "And honestly, about the same is the news.",
+   "speaker": "Priya Menon",
+   "voice": "standard:indian-woman"
+  },
+  {
+   "unit": 82,
+   "start": 0,
+   "end": 27,
+   "text": "She cannot test it herself.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 83,
+   "start": 0,
+   "end": 109,
+   "text": "Her employer allows only registered models, and nobody can register Calloway 4 until its files are published.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 84,
+   "start": 0,
+   "end": 12,
+   "text": "Who runs it.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 85,
+   "start": 0,
+   "end": 63,
+   "text": "The finished model is far too large for any home graphics card.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 86,
+   "start": 0,
+   "end": 44,
+   "text": "So the network that trained it also runs it.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 87,
+   "start": 0,
+   "end": 101,
+   "text": "Each question passes along a short chain of volunteer computers, each working one slice of the model.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 88,
+   "start": 0,
+   "end": 78,
+   "text": "While lugnut is at school, his card works a slice of other people's questions.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 89,
+   "start": 0,
+   "end": 71,
+   "text": "An answer can take a minute or more, where a data centre takes seconds.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 90,
+   "start": 0,
+   "end": 46,
+   "text": "No company or single computer hosts the model.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 91,
+   "start": 0,
+   "end": 82,
+   "text": "If investigators ever identify a volunteer, a court can order that person to stop.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 92,
+   "start": 0,
+   "end": 49,
+   "text": "The software hands the slice to another computer.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 93,
+   "start": 0,
+   "end": 64,
+   "text": "Volunteers check one another's work by repeating a sample of it.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 94,
+   "start": 0,
+   "end": 159,
+   "text": "Each month's free tokens are divided in proportion to the work the network accepts from each computer, and answering other people's questions earns credit too.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 95,
+   "start": 0,
+   "end": 89,
+   "text": "The allowance comes as anonymous digital tickets, each good for a fixed number of tokens.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 96,
+   "start": 0,
+   "end": 71,
+   "text": "The network records which tickets have been spent, not whose they were.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 97,
+   "start": 0,
+   "end": 22,
+   "text": "Everyone else can pay.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 98,
+   "start": 0,
+   "end": 133,
+   "text": "Under the law, a registered operator may sell access to a listed model without checking whether the people who trained it registered.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 99,
+   "start": 0,
+   "end": 82,
+   "text": "In January, a Delaware company called Commonwork did exactly that with Calloway 3.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 100,
+   "start": 0,
+   "end": 106,
+   "text": "The network had published the files in December, and copies spread across file-sharing sites within hours.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 101,
+   "start": 0,
+   "end": 128,
+   "text": "Commonwork downloaded them, registered with Commerce, and runs its own copy, fast, for business customers who must register too.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 102,
+   "start": 0,
+   "end": 42,
+   "text": "It logs every customer and every question.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 103,
+   "start": 1,
+   "end": 48,
+   "text": "We can tell you exactly where we got the files,",
+   "speaker": "Daniel Hruska",
+   "voice": "standard:uk-man-elder"
+  },
+  {
+   "unit": 103,
+   "start": 50,
+   "end": 100,
+   "text": "said Commonwork's chief lawyer, Daniel Hruska, 63.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 104,
+   "start": 1,
+   "end": 85,
+   "text": "If Congress wanted to ban models with an unknown origin, it could have written that.",
+   "speaker": "Daniel Hruska",
+   "voice": "standard:uk-man-elder"
+  },
+  {
+   "unit": 105,
+   "start": 0,
+   "end": 10,
+   "text": "It didn't.",
+   "speaker": "Daniel Hruska",
+   "voice": "standard:uk-man-elder"
+  },
+  {
+   "unit": 106,
+   "start": 0,
+   "end": 80,
+   "text": "Commonwork says it will register Calloway 4 as soon as the network publishes it.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 107,
+   "start": 0,
+   "end": 95,
+   "text": "If investigators asked for its logs, they would find nothing about lugnut's chemistry homework.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 108,
+   "start": 0,
+   "end": 24,
+   "text": "He asked the volunteers.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 109,
+   "start": 0,
+   "end": 14,
+   "text": "The informant.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 110,
+   "start": 0,
+   "end": 49,
+   "text": "The registry still produces fines, just not here.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 111,
+   "start": 0,
+   "end": 126,
+   "text": "Commerce says it has collected about $11 million, almost all from small businesses running older listed models in a back room.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 112,
+   "start": 0,
+   "end": 38,
+   "text": "Informants get a quarter of each fine.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 113,
+   "start": 0,
+   "end": 78,
+   "text": "Kayla Brzezinski, 20, of Sterling Heights, worked at an orthodontist's office.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 114,
+   "start": 0,
+   "end": 81,
+   "text": "In 2029 she told Commerce which computer in the office ran an unregistered model.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 115,
+   "start": 0,
+   "end": 47,
+   "text": "The practice paid $40,000, and she got $10,000.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 116,
+   "start": 0,
+   "end": 95,
+   "text": "When Calloway 3 crossed the line that December, she joined the network hoping to collect again.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 117,
+   "start": 1,
+   "end": 53,
+   "text": "At work I could walk you right over to the computer,",
+   "speaker": "Kayla Brzezinski",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 117,
+   "start": 55,
+   "end": 64,
+   "text": "she said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 118,
+   "start": 1,
+   "end": 43,
+   "text": "Here all I got was the address of a relay.",
+   "speaker": "Kayla Brzezinski",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 119,
+   "start": 0,
+   "end": 35,
+   "text": "I quit looking after about a month.",
+   "speaker": "Kayla Brzezinski",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 120,
+   "start": 0,
+   "end": 40,
+   "text": "She kept her card on the network anyway.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 121,
+   "start": 1,
+   "end": 30,
+   "text": "Honestly, the chats are nice,",
+   "speaker": "Kayla Brzezinski",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 121,
+   "start": 32,
+   "end": 41,
+   "text": "she said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 122,
+   "start": 1,
+   "end": 54,
+   "text": "Everybody's up at 3 a.m. cheering for a progress bar.",
+   "speaker": "Kayla Brzezinski",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 123,
+   "start": 0,
+   "end": 95,
+   "text": "She said she then registered with Commerce as a trainer, which may make her the only legal one.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 124,
+   "start": 0,
+   "end": 23,
+   "text": "She agreed to be named.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 125,
+   "start": 1,
+   "end": 30,
+   "text": "They have my address already,",
+   "speaker": "Kayla Brzezinski",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 125,
+   "start": 32,
+   "end": 41,
+   "text": "she said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 126,
+   "start": 1,
+   "end": 25,
+   "text": "They mailed me a cheque.",
+   "speaker": "Kayla Brzezinski",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 127,
+   "start": 0,
+   "end": 101,
+   "text": "In May, a bipartisan group of House members introduced a bill to repeal the registration requirement.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 128,
+   "start": 0,
+   "end": 37,
+   "text": "A Senate version followed this month.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 129,
+   "start": 0,
+   "end": 68,
+   "text": "The sponsors argue that the law now falls only on those who obey it.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 130,
+   "start": 0,
+   "end": 115,
+   "text": "Registered companies pay to keep the logs, while the strongest open model in the country is used free and unlogged.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 131,
+   "start": 0,
+   "end": 107,
+   "text": "Doug Kranz, who ran water treatment at one of the Ohio utilities in 2027, testified against the House bill.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 132,
+   "start": 1,
+   "end": 58,
+   "text": "I'm not going to pretend the registry stopped this thing,",
+   "speaker": "Doug Kranz",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "unit": 132,
+   "start": 60,
+   "end": 68,
+   "text": "he said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 133,
+   "start": 1,
+   "end": 43,
+   "text": "But take the week before we lost pressure.",
+   "speaker": "Doug Kranz",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "unit": 134,
+   "start": 0,
+   "end": 53,
+   "text": "Did somebody ask one of these models about our pumps?",
+   "speaker": "Doug Kranz",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "unit": 135,
+   "start": 0,
+   "end": 60,
+   "text": "If they asked a registered company, there's a name in a log.",
+   "speaker": "Doug Kranz",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "unit": 136,
+   "start": 0,
+   "end": 22,
+   "text": "I'd like to keep that.",
+   "speaker": "Doug Kranz",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "unit": 137,
+   "start": 0,
+   "end": 97,
+   "text": "On Tuesday evening, lugnut's card started on its next job, the first training run for Calloway 5.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 138,
+   "start": 1,
+   "end": 38,
+   "text": "I asked 4 what 5 is going to be like,",
+   "speaker": "lugnut",
+   "voice": "standard:us-man-young"
+  },
+  {
+   "unit": 138,
+   "start": 40,
+   "end": 48,
+   "text": "he said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 139,
+   "start": 1,
+   "end": 29,
+   "text": "It said it doesn't know yet.",
+   "speaker": "lugnut",
+   "voice": "standard:us-man-young"
+  },
+  {
+   "unit": 140,
+   "start": 0,
+   "end": 12,
+   "text": "Which, fair.",
+   "speaker": "lugnut",
+   "voice": "standard:us-man-young"
+  }
+ ],
+ "estimate": {
+  "characters": 10802,
+  "by_sound": {
+   "standard": {
+    "characters": 10802,
+    "usd": 0.0
+   }
+  },
+  "usd": 0.0
+ },
+ "units": [
+  {
+   "text": "Detroit, June 19, 2030.",
+   "para": 0,
+   "spoken": "Detroit, June nineteen, twenty thirty.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "An AI Model Trained on 340,000 Anonymous Home Computers May Now Beat the Big Labs. Nobody Can Say Who Built It..",
+   "para": 0,
+   "spoken": "An AI Model Trained on three hundred forty thousand Anonymous Home Computers May Now Beat the Big Labs. Nobody Can Say Who Built It..",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "By Agnieszka Wolny.",
+   "para": 1,
+   "spoken": "By Agnieszka Wolny.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "On Monday morning, a 17-year-old in Southwest Detroit checked his phone before school and found his name in the credits.",
+   "para": 2,
+   "spoken": "On Monday morning, a seventeen-year-old in Southwest Detroit checked his phone before school and found his name in the credits.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Calloway 4, an AI model, had finished training overnight, and the network that built it had published the list of everyone who helped, ranked by checked work, under the names they use there.",
+   "para": 2,
+   "spoken": "Calloway four, an AI model, had finished training overnight, and the network that built it had published the list of everyone who helped, ranked by checked work, under the names they use there.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "He was number 6,118.",
+   "para": 2,
+   "spoken": "He was number six thousand one hundred eighteen.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "For Calloway 5 he wants the top 5,000.",
+   "para": 2,
+   "spoken": "For Calloway five he wants the top five thousand.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Most nights since January, his bedroom computer has worked on the model.",
+   "para": 3,
+   "spoken": "Most nights since January, his bedroom computer has worked on the model.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The part doing the work is a graphics card, the chip that does the arithmetic of AI, which he bought second-hand for $900.",
+   "para": 3,
+   "spoken": "The part doing the work is a graphics card, the chip that does the arithmetic of AI, which he bought second-hand for nine hundred dollars.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "His mother pays the electric bill.",
+   "para": 3,
+   "spoken": "His mother pays the electric bill.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "He guesses the card adds about $15 a month.",
+   "para": 3,
+   "spoken": "He guesses the card adds about fifteen dollars a month.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "In return he gets free use of the model, 2.3 billion tokens a month.",
+   "para": 4,
+   "spoken": "In return he gets free use of the model, two point three billion tokens a month.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Tokens are the word fragments an AI model reads and writes.",
+   "para": 4,
+   "spoken": "Tokens are the word fragments an AI model reads and writes.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "A $20 subscription from one of the big AI companies buys about the same.",
+   "para": 4,
+   "spoken": "A twenty dollars subscription from one of the big AI companies buys about the same.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "He asked to be identified by the name he uses on the network, lugnut, because helping to train Calloway without registering is against federal law.",
+   "para": 5,
+   "spoken": "He asked to be identified by the name he uses on the network, lugnut, because helping to train Calloway without registering is against federal law.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"It's not about the tokens.",
+   "para": 6,
+   "parts": [
+    {
+     "spoken": "It's not about the tokens.",
+     "voice": "standard:us-man-young"
+    }
+   ]
+  },
+  {
+   "text": "Anybody can buy tokens,\" he said.",
+   "para": 6,
+   "parts": [
+    {
+     "spoken": "Anybody can buy tokens,",
+     "voice": "standard:us-man-young"
+    },
+    {
+     "spoken": "he said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"My friend only runs his on weekends and his card's old, and he's still in the credits.",
+   "para": 6,
+   "parts": [
+    {
+     "spoken": "My friend only runs his on weekends and his card's old, and he's still in the credits.",
+     "voice": "standard:us-man-young"
+    }
+   ]
+  },
+  {
+   "text": "Nobody owns this one.",
+   "para": 6,
+   "parts": [
+    {
+     "spoken": "Nobody owns this one.",
+     "voice": "standard:us-man-young"
+    }
+   ]
+  },
+  {
+   "text": "Nobody can turn it off.",
+   "para": 6,
+   "parts": [
+    {
+     "spoken": "Nobody can turn it off.",
+     "voice": "standard:us-man-young"
+    }
+   ]
+  },
+  {
+   "text": "And we made it, like, us.\"",
+   "para": 6,
+   "parts": [
+    {
+     "spoken": "And we made it, like, us.",
+     "voice": "standard:us-man-young"
+    }
+   ]
+  },
+  {
+   "text": "About 340,000 computers helped train Calloway 4, by the network's own count.",
+   "para": 7,
+   "spoken": "About three hundred forty thousand computers helped train Calloway four, by the network's own count.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Nobody knows how many people own them, or how many are in the United States.",
+   "para": 7,
+   "spoken": "Nobody knows how many people own them, or how many are in the United States.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Commerce does not know who they are, and the network is built so that they cannot identify one another either.",
+   "para": 7,
+   "spoken": "Commerce does not know who they are, and the network is built so that they cannot identify one another either.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The line.",
+   "para": 8,
+   "spoken": "The line.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The idea of checking who holds an AI model is older than the law.",
+   "para": 9,
+   "spoken": "The idea of checking who holds an AI model is older than the law.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "On December 9, 2026, Josh Gottheimer, a New Jersey Democrat, and John Moolenaar, a Michigan Republican, introduced the TRACE Act.",
+   "para": 9,
+   "spoken": "On December nine, twenty twenty-six, Josh Gottheimer, a New Jersey Democrat, and John Moolenaar, a Michigan Republican, introduced the TRACE Act.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "It covered certain models tied to China and other countries the government considered a risk.",
+   "para": 9,
+   "spoken": "It covered certain models tied to China and other countries the government considered a risk.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Sites would have had to collect a verified email address and phone number from anyone downloading one, and government ID from anyone uploading one.",
+   "para": 9,
+   "spoken": "Sites would have had to collect a verified email address and phone number from anyone downloading one, and government ID from anyone uploading one.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The bill died with that Congress.",
+   "para": 9,
+   "spoken": "The bill died with that Congress.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "In July 2027, intruders shut down pumps at three water utilities in Ohio and Pennsylvania.",
+   "para": 10,
+   "spoken": "In July twenty twenty-seven, intruders shut down pumps at three water utilities in Ohio and Pennsylvania.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "They used an open-weight model, meaning one whose files are published for anyone to copy, which they had retrained for the job.",
+   "para": 10,
+   "spoken": "They used an open-weight model, meaning one whose files are published for anyone to copy, which they had retrained for the job.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "When the water pressure fell, about 40,000 people were told to boil their water.",
+   "para": 10,
+   "spoken": "When the water pressure fell, about forty thousand people were told to boil their water.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "In some towns the warning lasted nine days.",
+   "para": 10,
+   "spoken": "In some towns the warning lasted nine days.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "That December, Congress put a far broader law in the annual defence bill.",
+   "para": 11,
+   "spoken": "That December, Congress put a far broader law in the annual defence bill.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "It covers open-weight models from any country.",
+   "para": 11,
+   "spoken": "It covers open-weight models from any country.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "A federal test measures how well a model can help with a cyberattack, and Commerce lists every model that scores above a mark known as \"the line\".",
+   "para": 11,
+   "spoken": "A federal test measures how well a model can help with a cyberattack, and Commerce lists every model that scores above a mark known as \"the line\".",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The registry opened in June 2028.",
+   "para": 12,
+   "spoken": "The registry opened in June twenty twenty-eight.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Anyone in the United States who trains, keeps or runs a listed model must give the Commerce Department a name and address, and anyone who offers one to others must keep a three-year log of who used it.",
+   "para": 12,
+   "spoken": "Anyone in the United States who trains, keeps or runs a listed model must give the Commerce Department a name and address, and anyone who offers one to others must keep a three-year log of who used it.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Training a listed model further counts too.",
+   "para": 12,
+   "spoken": "Training a listed model further counts too.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Not registering can bring a civil fine of up to $10,000 for each copy.",
+   "para": 12,
+   "spoken": "Not registering can bring a civil fine of up to ten thousand dollars for each copy.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The relays.",
+   "para": 13,
+   "spoken": "The relays.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Volunteers had trained models together over the internet before, in projects whose members were known.",
+   "para": 14,
+   "spoken": "Volunteers had trained models together over the internet before, in projects whose members were known.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "What they could not do was hide.",
+   "para": 14,
+   "spoken": "What they could not do was hide.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Each computer in a shared training run sends its work to the others, and anyone watching the traffic can see who is talking to whom.",
+   "para": 14,
+   "spoken": "Each computer in a shared training run sends its work to the others, and anyone watching the traffic can see who is talking to whom.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "In February 2028, four months before the registry opened, a programmer calling themselves \"keel\" posted a paper and working code on a public site where researchers share work before it is reviewed.",
+   "para": 15,
+   "spoken": "In February twenty twenty-eight, four months before the registry opened, a programmer calling themselves \"keel\" posted a paper and working code on a public site where researchers share work before it is reviewed.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "It cut a model into pieces small enough for one home graphics card.",
+   "para": 15,
+   "spoken": "It cut a model into pieces small enough for one home graphics card.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Each computer trains its piece alone for hours, then sends a short summary of what it learned.",
+   "para": 15,
+   "spoken": "Each computer trains its piece alone for hours, then sends a short summary of what it learned.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Lugnut's card sends one about four times a night.",
+   "para": 15,
+   "spoken": "Lugnut's card sends one about four times a night.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The summaries travel through relays, computers that mix everyone's messages together, add decoys, and hold them for random lengths of time, so an observer cannot match a sender to a receiver.",
+   "para": 16,
+   "spoken": "The summaries travel through relays, computers that mix everyone's messages together, add decoys, and hold them for random lengths of time, so an observer cannot match a sender to a receiver.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Delays like that would cripple ordinary training, in which computers trade results constantly.",
+   "para": 16,
+   "spoken": "Delays like that would cripple ordinary training, in which computers trade results constantly.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "With exchanges this rare, they hardly matter.",
+   "para": 16,
+   "spoken": "With exchanges this rare, they hardly matter.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The encryption was built to resist future quantum computers, so traffic recorded today cannot be unlocked years from now.",
+   "para": 16,
+   "spoken": "The encryption was built to resist future quantum computers, so traffic recorded today cannot be unlocked years from now.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "An internet provider can still tell that a household is connected to the relays.",
+   "para": 17,
+   "spoken": "An internet provider can still tell that a household is connected to the relays.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "It cannot tell what the household is doing there.",
+   "para": 17,
+   "spoken": "It cannot tell what the household is doing there.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The same relays carry private messages and shared files, and passing along encrypted traffic is not something the law covers.",
+   "para": 17,
+   "spoken": "The same relays carry private messages and shared files, and passing along encrypted traffic is not something the law covers.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "A Commerce spokesman said the department does not discuss open investigations.",
+   "para": 18,
+   "spoken": "A Commerce spokesman said the department does not discuss open investigations.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "He confirmed that it has not fined anyone for training Calloway.",
+   "para": 18,
+   "spoken": "He confirmed that it has not fined anyone for training Calloway.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Bigger every time.",
+   "para": 19,
+   "spoken": "Bigger every time.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The first model trained on the network, Calloway 1, appeared in October 2028.",
+   "para": 20,
+   "spoken": "The first model trained on the network, Calloway one, appeared in October twenty twenty-eight.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "It was not built from nothing.",
+   "para": 20,
+   "spoken": "It was not built from nothing.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The few thousand early contributors, most of them from hacker forums, started from the best open model of the day and improved it slightly, staying well under the line.",
+   "para": 20,
+   "spoken": "The few thousand early contributors, most of them from hacker forums, started from the best open model of the day and improved it slightly, staying well under the line.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Calloway 2, the following spring, was better and still under it.",
+   "para": 20,
+   "spoken": "Calloway two, the following spring, was better and still under it.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Then word spread through group chats and gaming servers, which is where lugnut first heard of it.",
+   "para": 21,
+   "spoken": "Then word spread through group chats and gaming servers, which is where lugnut first heard of it.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "People posted screenshots of their rank in the credits, and pooled their cards into teams: a high-school robotics club, a fan server for a racing game, a union local in Flint. 1,140 teams appear in Calloway 4's credits.",
+   "para": 21,
+   "spoken": "People posted screenshots of their rank in the credits, and pooled their cards into teams: a high-school robotics club, a fan server for a racing game, a union local in Flint. one thousand one hundred forty teams appear in Calloway four's credits.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "On the night a run finishes, thousands stay up to watch the last summaries come in.",
+   "para": 21,
+   "spoken": "On the night a run finishes, thousands stay up to watch the last summaries come in.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "By late 2029 the network had about 140,000 computers, and more computers meant more pieces trained at once.",
+   "para": 21,
+   "spoken": "By late twenty twenty-nine the network had about one hundred forty thousand computers, and more computers meant more pieces trained at once.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Calloway 3, released in December, came close to the best closed models, the ones AI companies rent out without releasing the files.",
+   "para": 21,
+   "spoken": "Calloway three, released in December, came close to the best closed models, the ones AI companies rent out without releasing the files.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "It cleared the line easily, and Commerce listed it.",
+   "para": 21,
+   "spoken": "It cleared the line easily, and Commerce listed it.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "In January, lugnut's card joined the work on Calloway 4.",
+   "para": 21,
+   "spoken": "In January, lugnut's card joined the work on Calloway four.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Calloway 4 finished training on Sunday night.",
+   "para": 22,
+   "spoken": "Calloway four finished training on Sunday night.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Its files have not been published yet, so for now it can be used only through the network.",
+   "para": 22,
+   "spoken": "Its files have not been published yet, so for now it can be used only through the network.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Two people who said they had tested it that way described the results.",
+   "para": 22,
+   "spoken": "Two people who said they had tested it that way described the results.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Both asked not to be named, because using an unregistered model may itself be an offence.",
+   "para": 22,
+   "spoken": "Both asked not to be named, because using an unregistered model may itself be an offence.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "They said it beat every closed model on most of the standard tests they ran, known as benchmarks.",
+   "para": 22,
+   "spoken": "They said it beat every closed model on most of the standard tests they ran, known as benchmarks.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "That included the leading test of fixing software bugs.",
+   "para": 22,
+   "spoken": "That included the leading test of fixing software bugs.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "One said it still lost on a widely used test of long research tasks.",
+   "para": 22,
+   "spoken": "One said it still lost on a widely used test of long research tasks.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Neither would share the scores.",
+   "para": 22,
+   "spoken": "Neither would share the scores.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The claim is doubted partly because the big labs still train on several times more computing power than the network has.",
+   "para": 23,
+   "spoken": "The claim is doubted partly because the big labs still train on several times more computing power than the network has.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"How many tries did they give each model to fix the same bug?\" asked Priya Menon, 34, who evaluates models for an insurance company in Ann Arbor.",
+   "para": 24,
+   "parts": [
+    {
+     "spoken": "How many tries did they give each model to fix the same bug?",
+     "voice": "standard:indian-woman"
+    },
+    {
+     "spoken": "asked Priya Menon, thirty-four, who evaluates models for an insurance company in Ann Arbor.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"I'd believe 'about the same' today.",
+   "para": 24,
+   "parts": [
+    {
+     "spoken": "I'd believe 'about the same' today.",
+     "voice": "standard:indian-woman"
+    }
+   ]
+  },
+  {
+   "text": "And honestly, about the same is the news.\"",
+   "para": 24,
+   "parts": [
+    {
+     "spoken": "And honestly, about the same is the news.",
+     "voice": "standard:indian-woman"
+    }
+   ]
+  },
+  {
+   "text": "She cannot test it herself.",
+   "para": 25,
+   "spoken": "She cannot test it herself.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Her employer allows only registered models, and nobody can register Calloway 4 until its files are published.",
+   "para": 25,
+   "spoken": "Her employer allows only registered models, and nobody can register Calloway four until its files are published.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Who runs it.",
+   "para": 26,
+   "spoken": "Who runs it.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The finished model is far too large for any home graphics card.",
+   "para": 27,
+   "spoken": "The finished model is far too large for any home graphics card.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "So the network that trained it also runs it.",
+   "para": 27,
+   "spoken": "So the network that trained it also runs it.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Each question passes along a short chain of volunteer computers, each working one slice of the model.",
+   "para": 27,
+   "spoken": "Each question passes along a short chain of volunteer computers, each working one slice of the model.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "While lugnut is at school, his card works a slice of other people's questions.",
+   "para": 27,
+   "spoken": "While lugnut is at school, his card works a slice of other people's questions.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "An answer can take a minute or more, where a data centre takes seconds.",
+   "para": 27,
+   "spoken": "An answer can take a minute or more, where a data centre takes seconds.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "No company or single computer hosts the model.",
+   "para": 28,
+   "spoken": "No company or single computer hosts the model.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "If investigators ever identify a volunteer, a court can order that person to stop.",
+   "para": 28,
+   "spoken": "If investigators ever identify a volunteer, a court can order that person to stop.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The software hands the slice to another computer.",
+   "para": 28,
+   "spoken": "The software hands the slice to another computer.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Volunteers check one another's work by repeating a sample of it.",
+   "para": 29,
+   "spoken": "Volunteers check one another's work by repeating a sample of it.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Each month's free tokens are divided in proportion to the work the network accepts from each computer, and answering other people's questions earns credit too.",
+   "para": 29,
+   "spoken": "Each month's free tokens are divided in proportion to the work the network accepts from each computer, and answering other people's questions earns credit too.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The allowance comes as anonymous digital tickets, each good for a fixed number of tokens.",
+   "para": 29,
+   "spoken": "The allowance comes as anonymous digital tickets, each good for a fixed number of tokens.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The network records which tickets have been spent, not whose they were.",
+   "para": 29,
+   "spoken": "The network records which tickets have been spent, not whose they were.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Everyone else can pay.",
+   "para": 30,
+   "spoken": "Everyone else can pay.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Under the law, a registered operator may sell access to a listed model without checking whether the people who trained it registered.",
+   "para": 30,
+   "spoken": "Under the law, a registered operator may sell access to a listed model without checking whether the people who trained it registered.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "In January, a Delaware company called Commonwork did exactly that with Calloway 3.",
+   "para": 30,
+   "spoken": "In January, a Delaware company called Commonwork did exactly that with Calloway three.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The network had published the files in December, and copies spread across file-sharing sites within hours.",
+   "para": 30,
+   "spoken": "The network had published the files in December, and copies spread across file-sharing sites within hours.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Commonwork downloaded them, registered with Commerce, and runs its own copy, fast, for business customers who must register too.",
+   "para": 30,
+   "spoken": "Commonwork downloaded them, registered with Commerce, and runs its own copy, fast, for business customers who must register too.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "It logs every customer and every question.",
+   "para": 30,
+   "spoken": "It logs every customer and every question.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"We can tell you exactly where we got the files,\" said Commonwork's chief lawyer, Daniel Hruska, 63.",
+   "para": 31,
+   "parts": [
+    {
+     "spoken": "We can tell you exactly where we got the files,",
+     "voice": "standard:uk-man-elder"
+    },
+    {
+     "spoken": "said Commonwork's chief lawyer, Daniel Hruska, sixty-three.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"If Congress wanted to ban models with an unknown origin, it could have written that.",
+   "para": 31,
+   "parts": [
+    {
+     "spoken": "If Congress wanted to ban models with an unknown origin, it could have written that.",
+     "voice": "standard:uk-man-elder"
+    }
+   ]
+  },
+  {
+   "text": "It didn't.\"",
+   "para": 31,
+   "parts": [
+    {
+     "spoken": "It didn't.",
+     "voice": "standard:uk-man-elder"
+    }
+   ]
+  },
+  {
+   "text": "Commonwork says it will register Calloway 4 as soon as the network publishes it.",
+   "para": 32,
+   "spoken": "Commonwork says it will register Calloway four as soon as the network publishes it.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "If investigators asked for its logs, they would find nothing about lugnut's chemistry homework.",
+   "para": 32,
+   "spoken": "If investigators asked for its logs, they would find nothing about lugnut's chemistry homework.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "He asked the volunteers.",
+   "para": 32,
+   "spoken": "He asked the volunteers.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The informant.",
+   "para": 33,
+   "spoken": "The informant.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The registry still produces fines, just not here.",
+   "para": 34,
+   "spoken": "The registry still produces fines, just not here.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Commerce says it has collected about $11 million, almost all from small businesses running older listed models in a back room.",
+   "para": 34,
+   "spoken": "Commerce says it has collected about eleven million dollars, almost all from small businesses running older listed models in a back room.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Informants get a quarter of each fine.",
+   "para": 34,
+   "spoken": "Informants get a quarter of each fine.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Kayla Brzezinski, 20, of Sterling Heights, worked at an orthodontist's office.",
+   "para": 35,
+   "spoken": "Kayla Brzezinski, twenty, of Sterling Heights, worked at an orthodontist's office.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "In 2029 she told Commerce which computer in the office ran an unregistered model.",
+   "para": 35,
+   "spoken": "In twenty twenty-nine she told Commerce which computer in the office ran an unregistered model.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The practice paid $40,000, and she got $10,000.",
+   "para": 35,
+   "spoken": "The practice paid forty thousand dollars, and she got ten thousand dollars.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "When Calloway 3 crossed the line that December, she joined the network hoping to collect again.",
+   "para": 35,
+   "spoken": "When Calloway three crossed the line that December, she joined the network hoping to collect again.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"At work I could walk you right over to the computer,\" she said.",
+   "para": 36,
+   "parts": [
+    {
+     "spoken": "At work I could walk you right over to the computer,",
+     "voice": "standard:us-woman-young"
+    },
+    {
+     "spoken": "she said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"Here all I got was the address of a relay.",
+   "para": 36,
+   "parts": [
+    {
+     "spoken": "Here all I got was the address of a relay.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "I quit looking after about a month.\"",
+   "para": 36,
+   "parts": [
+    {
+     "spoken": "I quit looking after about a month.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "She kept her card on the network anyway.",
+   "para": 37,
+   "spoken": "She kept her card on the network anyway.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"Honestly, the chats are nice,\" she said.",
+   "para": 37,
+   "parts": [
+    {
+     "spoken": "Honestly, the chats are nice,",
+     "voice": "standard:us-woman-young"
+    },
+    {
+     "spoken": "she said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"Everybody's up at 3 a.m. cheering for a progress bar.\"",
+   "para": 37,
+   "parts": [
+    {
+     "spoken": "Everybody's up at three a.m. cheering for a progress bar.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "She said she then registered with Commerce as a trainer, which may make her the only legal one.",
+   "para": 37,
+   "spoken": "She said she then registered with Commerce as a trainer, which may make her the only legal one.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "She agreed to be named.",
+   "para": 37,
+   "spoken": "She agreed to be named.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"They have my address already,\" she said.",
+   "para": 37,
+   "parts": [
+    {
+     "spoken": "They have my address already,",
+     "voice": "standard:us-woman-young"
+    },
+    {
+     "spoken": "she said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"They mailed me a cheque.\"",
+   "para": 37,
+   "parts": [
+    {
+     "spoken": "They mailed me a cheque.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "In May, a bipartisan group of House members introduced a bill to repeal the registration requirement.",
+   "para": 38,
+   "spoken": "In May, a bipartisan group of House members introduced a bill to repeal the registration requirement.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "A Senate version followed this month.",
+   "para": 38,
+   "spoken": "A Senate version followed this month.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The sponsors argue that the law now falls only on those who obey it.",
+   "para": 38,
+   "spoken": "The sponsors argue that the law now falls only on those who obey it.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Registered companies pay to keep the logs, while the strongest open model in the country is used free and unlogged.",
+   "para": 38,
+   "spoken": "Registered companies pay to keep the logs, while the strongest open model in the country is used free and unlogged.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Doug Kranz, who ran water treatment at one of the Ohio utilities in 2027, testified against the House bill.",
+   "para": 39,
+   "spoken": "Doug Kranz, who ran water treatment at one of the Ohio utilities in twenty twenty-seven, testified against the House bill.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"I'm not going to pretend the registry stopped this thing,\" he said.",
+   "para": 40,
+   "parts": [
+    {
+     "spoken": "I'm not going to pretend the registry stopped this thing,",
+     "voice": "standard:story-male-noir"
+    },
+    {
+     "spoken": "he said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"But take the week before we lost pressure.",
+   "para": 40,
+   "parts": [
+    {
+     "spoken": "But take the week before we lost pressure.",
+     "voice": "standard:story-male-noir"
+    }
+   ]
+  },
+  {
+   "text": "Did somebody ask one of these models about our pumps?",
+   "para": 40,
+   "parts": [
+    {
+     "spoken": "Did somebody ask one of these models about our pumps?",
+     "voice": "standard:story-male-noir"
+    }
+   ]
+  },
+  {
+   "text": "If they asked a registered company, there's a name in a log.",
+   "para": 40,
+   "parts": [
+    {
+     "spoken": "If they asked a registered company, there's a name in a log.",
+     "voice": "standard:story-male-noir"
+    }
+   ]
+  },
+  {
+   "text": "I'd like to keep that.\"",
+   "para": 40,
+   "parts": [
+    {
+     "spoken": "I'd like to keep that.",
+     "voice": "standard:story-male-noir"
+    }
+   ]
+  },
+  {
+   "text": "On Tuesday evening, lugnut's card started on its next job, the first training run for Calloway 5.",
+   "para": 41,
+   "spoken": "On Tuesday evening, lugnut's card started on its next job, the first training run for Calloway five.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"I asked 4 what 5 is going to be like,\" he said.",
+   "para": 42,
+   "parts": [
+    {
+     "spoken": "I asked four what five is going to be like,",
+     "voice": "standard:us-man-young"
+    },
+    {
+     "spoken": "he said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"It said it doesn't know yet.",
+   "para": 42,
+   "parts": [
+    {
+     "spoken": "It said it doesn't know yet.",
+     "voice": "standard:us-man-young"
+    }
+   ]
+  },
+  {
+   "text": "Which, fair.\"",
+   "para": 42,
+   "parts": [
+    {
+     "spoken": "Which, fair.",
+     "voice": "standard:us-man-young"
+    }
+   ]
+  }
+ ]
+}
