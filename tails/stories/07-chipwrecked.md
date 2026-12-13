@@ -3,7 +3,7 @@ id: chipwrecked
 tale: 7
 published: 2026-12-11
 report_date: 2027-06-18
-dateline: DES MOINES, United States
+dateline: DES MOINES, Iowa, United States
 outlet: The Prairie Standard
 byline: Corinne Haldane
 section: Business
