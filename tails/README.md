@@ -5,6 +5,7 @@ Served at https://amolkelkar.me/singularity/dispatches-from-the-tails/ (one page
 
 - `stories/` holds only the tales released so far. Each carries `tale` (its number) and `published` (the real date it went out), which the page shows as a permanent record.
 - `data/visuals.json` holds captions and chart data for released tales.
+- Each dispatch's address is its own path, `/singularity/dispatches-from-the-tails/<slug>/`, with its own title and preview tags. The reader moves between dispatches by changing the path without reloading, and old `#<slug>` links are rewritten to the path (query strings such as UTM tags are kept).
 - `build.py` + `template.html` + `config.json` generate the static site into `public/singularity/dispatches-from-the-tails/`. Eleventy copies it through untouched; `scripts/verify-build.mjs` skips `singularity/dispatches-from-the-tails/` routes.
 
 Unreleased tales are not in this repository. A daily scheduled job adds the day's tale and rebuilds:

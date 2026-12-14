@@ -233,6 +233,12 @@ const yf=d=>{const x=ld(d);return x.getFullYear()+(x.getMonth()+x.getDate()/31)/
 const pos=y=>{for(let i=1;i<KN.length;i++)if(y<=KN[i][0]){const[a,pa]=KN[i-1],[b,pb]=KN[i];return pa+(pb-pa)*(y-a)/(b-a)}return 1};
 const inv=p=>{for(let i=1;i<KN.length;i++)if(p<=KN[i][1]){const[a,pa]=KN[i-1],[b,pb]=KN[i];return a+(b-a)*(p-pa)/(pb-pa)}return 2046.6};
 const ago=(d,p)=>{const m=Math.round((ld(d)-ld(p))/2.63e9);return m<18?m+' months after publication':Math.round(m/12)+' years after publication'};
+const href=id=>M.base+(id?encodeURIComponent(id)+'/':'');
+// The dispatch in the address bar: the path segment after the series root ("" on the index page).
+const here=()=>{const p=location.pathname;return p.startsWith(M.base)?decodeURIComponent(p.slice(M.base.length).split('/')[0]):''};
+const go=id=>{if(id!=here())history.pushState(null,'',href(id));else if(location.hash)history.replaceState(null,'',href(id));open_()};
+// Links shared before dispatches had their own paths look like <base>#<id>: move them to <base><id>/, keeping any query (UTM tags).
+function legacy(){const id=decodeURIComponent(location.hash.slice(1));if(!id||!S.some(s=>s.id==id))return false;history.replaceState(null,'',href(id)+location.search);return true}
 let read={};try{read=JSON.parse(localStorage.getItem('tails-read')||'{}')}catch(e){}
 const saveRead=()=>{try{localStorage.setItem('tails-read',JSON.stringify(read))}catch(e){}};
 /* timeline */
@@ -244,7 +250,7 @@ const pins=S.concat(UPC).map(s=>{const v=vk(s.valence),p=pos(yf(s.report_date)),
  const st=document.createElement('div');st.className='stem';st.style.left=p*100+'%';st.style.top=`calc(50% + ${Math.min(0,off)}px)`;st.style.height=Math.abs(off)+'px';tl.appendChild(st);
  const b=document.createElement('button');b.className='pin '+(s.locked?'locked':v+' rev')+(!s.locked&&s.tale==LAST?' newest':'');if(s.locked){b.setAttribute('aria-disabled','true');b.tabIndex=-1}b.style.left=p*100+'%';b.style.top=`calc(50% + ${off}px)`;b.setAttribute('aria-label',s.locked?'Coming: '+(s.teaser||''):(s.tale==LAST?'Newest: ':'')+(SHORT[s.id]||s.headline));
  const showTip=()=>{if(s.locked){tip.className='tip show locked';tip.innerHTML=`<small>${esc(ld(s.report_date).toLocaleDateString('en-GB',{month:'short',year:'numeric'}))}</small>${esc(s.teaser||'Coming soon')}`}else{tip.className='tip show '+v;tip.innerHTML=`<small>Dispatch ${esc(s.tale)} · Revealed ${esc(sd(s.published))}${s.tale==LAST?' · newest':''}</small>`+`<small>${esc(s.dateline.split(',')[0])} · ${esc(ld(s.report_date).toLocaleDateString('en-GB',{month:'short',year:'numeric'}))}</small>${esc(s.headline)}`}const r=tl.getBoundingClientRect(),w=tip.offsetWidth;tip.style.left=Math.max(0,Math.min(r.width-w,p*r.width-w/2))+'px';tip.style.top=(off<0?`calc(50% + ${off+22}px)`:`calc(50% + ${off-22-tip.offsetHeight}px)`)};
- b.onmouseenter=showTip;b.onfocus=showTip;b.onmouseleave=b.onblur=()=>tip.className='tip';b.onclick=()=>{if(!s.locked)location.hash=s.id};tl.appendChild(b);return{b,p}});
+ b.onmouseenter=showTip;b.onfocus=showTip;b.onmouseleave=b.onblur=()=>tip.className='tip';b.onclick=()=>{if(!s.locked)go(s.id)};tl.appendChild(b);return{b,p}});
 const yr=document.getElementById('yr'),yn=document.getElementById('yrnote');
 const YMAX=Math.max(2026,...S.concat(UPC).map(s=>+s.report_date.slice(0,4)));
 function sweep(t){cur.style.left=t*100+'%';const y=inv(Math.max(t,.0001));yr.textContent=Math.min(Math.floor(y),YMAX);pins.forEach(o=>o.b.classList.toggle('on',o.p<=t+.003));
@@ -258,8 +264,8 @@ let fh=null,fv=null;
 function bar(){document.getElementById('bar').innerHTML=HZ.map(([l,i])=>`<button class="chipb" data-h="${i}" aria-pressed="${fh===i}">${esc(l)}</button>`).join('')+`<button class="chipb" id="rnd">Surprise me</button>`}
 function stand(){const L=S.filter(s=>(fh===null||hz(s.report_date)==fh)&&(fv===null||vk(s.valence)==fv)).slice().reverse();const last=S.length?S[S.length-1].tale:0;
  const sealed=(fh===null&&fv===null&&last<M.total)?`<div class="front sealed"><span class="lab">Dispatch ${last+1}</span><h3>Opens ${esc(lg(pub(last+1)))}</h3><p>A new dispatch from the tails every day.</p></div>`:'';
- document.getElementById('stand').innerHTML=sealed+(L.length?L.map(s=>{const v=vk(s.valence);return`<a class="front ${v}${s.tale==last?' new':''}" href="#${esc(s.id)}"><span class="no">Dispatch ${esc(s.tale)} · Revealed ${esc(ld(s.published).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}))}${s.tale==last?' · New':''}</span><div class="mh f-${FACE[s.id]||'news'}">${esc(s.outlet)}</div><div class="dl lab"><span>${esc(ld(s.report_date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}))}</span><span>${esc(s.dateline.split(',')[0])}</span></div>${s.img?`<img class="pic" loading="lazy" alt="" onerror="this.remove()" src="${M.base}images/${esc(s.id)}.jpg">`:''}<h3>${esc(s.headline)}</h3><p class="dk">${esc(s.dek)}</p><p class="ex">${esc(s.excerpt)}</p><div class="foot"><span class="tag">${esc(s.dateline.split(",")[0])}</span><span class="read">${s.audio?`<span class="hp" title="Has audio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-9 9v6a3 3 0 0 0 3 3h2v-8H5v-1a7 7 0 0 1 14 0v1h-3v8h2a3 3 0 0 0 3-3v-6a9 9 0 0 0-9-9z"/></svg><span class="vh">Has audio · </span></span> `:''}${read[s.id]?'Read ✓':esc(s.mins)+' min read'}</span></div></a>`}).join(''):'<p class="empty">No dispatches match. Clear a filter.</p>')}
-document.getElementById('bar').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id=='rnd'){const u=S.filter(s=>!read[s.id]),p=(u.length?u:S);location.hash=p[Math.floor(Math.random()*p.length)].id;return}
+ document.getElementById('stand').innerHTML=sealed+(L.length?L.map(s=>{const v=vk(s.valence);return`<a class="front ${v}${s.tale==last?' new':''}" href="${esc(href(s.id))}"><span class="no">Dispatch ${esc(s.tale)} · Revealed ${esc(ld(s.published).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}))}${s.tale==last?' · New':''}</span><div class="mh f-${FACE[s.id]||'news'}">${esc(s.outlet)}</div><div class="dl lab"><span>${esc(ld(s.report_date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}))}</span><span>${esc(s.dateline.split(',')[0])}</span></div>${s.img?`<img class="pic" loading="lazy" alt="" onerror="this.remove()" src="${M.base}images/${esc(s.id)}.jpg">`:''}<h3>${esc(s.headline)}</h3><p class="dk">${esc(s.dek)}</p><p class="ex">${esc(s.excerpt)}</p><div class="foot"><span class="tag">${esc(s.dateline.split(",")[0])}</span><span class="read">${s.audio?`<span class="hp" title="Has audio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-9 9v6a3 3 0 0 0 3 3h2v-8H5v-1a7 7 0 0 1 14 0v1h-3v8h2a3 3 0 0 0 3-3v-6a9 9 0 0 0-9-9z"/></svg><span class="vh">Has audio · </span></span> `:''}${read[s.id]?'Read ✓':esc(s.mins)+' min read'}</span></div></a>`}).join(''):'<p class="empty">No dispatches match. Clear a filter.</p>')}
+document.getElementById('bar').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id=='rnd'){const u=S.filter(s=>!read[s.id]),p=(u.length?u:S);go(p[Math.floor(Math.random()*p.length)].id);return}
  if('h' in b.dataset){const h=b.dataset.h=='null'?null:+b.dataset.h;fh=fh===h?null:h}if(b.dataset.v)fv=fv===b.dataset.v?null:b.dataset.v;bar();stand()});
 bar();stand();
 /* charts */
@@ -283,7 +289,7 @@ function chart(el,c){el.innerHTML=`<h4>${esc(c.title)}</h4>`+(c.type=='line'?`<d
  if(window.chartRO)chartRO.disconnect();window.chartRO=new ResizeObserver(draw);chartRO.observe(svg);draw()}
 /* reader */
 const art=document.getElementById('art'),prog=document.getElementById('prog');let idx=-1,io=null;
-function open_(){const id=decodeURIComponent(location.hash.slice(1));idx=S.findIndex(s=>s.id==id);
+function open_(){const id=here();idx=S.findIndex(s=>s.id==id);
  if(aCur&&(idx<0||S[idx].id!=aCur.id))closePlayer(); // the player belongs to one dispatch: leaving it pauses (keeping the place) and closes it
  if(idx<0){document.body.classList.remove('reading');document.title='Dispatches from the Tails';stand();return}
  const s=S[idx],v=vk(s.valence),nx=S[idx+1];document.body.classList.add('reading');document.body.className='reading '+v;
@@ -294,16 +300,21 @@ function open_(){const id=decodeURIComponent(location.hash.slice(1));idx=S.findI
  ${s.numsL?`<section class="nums"><h4>By the numbers</h4><div class="tiles">${s.numsL.map(n=>`<div class="tile"><b>${esc(n.n)}</b><span>${esc(n.t)}</span></div>`).join('')}</div></section>`:''}
  ${s.wrongT?`<section class="wrong"><h4>What 2026 got wrong</h4><p>${esc(s.wrongT)}</p></section>`:''}
  ${s.howL?`<section class="how"><h4>How we got here</h4><ol class="tline">${s.howL.map(h=>`<li><b>${esc(h.d)}</b>${esc(h.t)}</li>`).join('')}</ol></section>`:''}
- ${nx?`<a class="nextc ${vk(nx.valence)}" href="#${esc(nx.id)}"><span class="lab">Next · Dispatch ${esc(nx.tale)} · ${esc(nx.outlet)} · ${esc(long(nx.report_date))}</span><h3>${esc(nx.headline)}</h3><span class="lab">${esc(nx.dek)}</span></a>`:(s.tale<M.total?`<div class="nextc sealed mixed"><span class="lab">Dispatch ${s.tale+1}</span><h3>The next dispatch opens ${esc(lg(pub(s.tale+1)))}</h3></div>`:'')}</article></div>`;
+ ${nx?`<a class="nextc ${vk(nx.valence)}" href="${esc(href(nx.id))}"><span class="lab">Next · Dispatch ${esc(nx.tale)} · ${esc(nx.outlet)} · ${esc(long(nx.report_date))}</span><h3>${esc(nx.headline)}</h3><span class="lab">${esc(nx.dek)}</span></a>`:(s.tale<M.total?`<div class="nextc sealed mixed"><span class="lab">Dispatch ${s.tale+1}</span><h3>The next dispatch opens ${esc(lg(pub(s.tale+1)))}</h3></div>`:'')}</article></div>`;
  document.getElementById('tt').textContent=s.outlet+' · '+s.headline;
  document.getElementById('prev').disabled=idx==0;document.getElementById('next').disabled=idx==S.length-1;
  document.title=s.headline+' · Dispatches from the Tails';window.scrollTo(0,0);if(s.chart)chart(document.getElementById('gfx'),s.chart);read[s.id]=1;saveRead();lights();progress();aMark=-1;syncListen();follow()}
 function lights(){const li=[...art.querySelectorAll('.tline li')];if(!li.length)return;const h=document.documentElement,f=h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight);const n=Math.ceil(f*li.length*1.15);li.forEach((e,i)=>e.classList.toggle('lit',i<Math.max(1,n)))}
 function progress(){const h=document.documentElement;prog.style.width=(document.body.classList.contains('reading')?100*h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight):0)+'%'}
 addEventListener('scroll',()=>{progress();lights()},{passive:true});
-addEventListener('hashchange',open_);
-document.getElementById('back').onclick=()=>{if(M.story){location.href=M.base;return}history.pushState('','',location.pathname+location.search);open_();document.getElementById('stand').scrollIntoView()};
-document.getElementById('prev').onclick=()=>{if(idx>0)location.hash=S[idx-1].id};document.getElementById('next').onclick=()=>{if(idx<S.length-1)location.hash=S[idx+1].id};
+// Each dispatch has its own path, <base><id>/, with a static page (and preview tags) behind it.
+// Moving between dispatches changes the path without reloading; the back button and old #<id> links still work.
+addEventListener('popstate',open_);addEventListener('hashchange',()=>{if(legacy())open_()});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.target)return;
+ const u=new URL(a.href,location.href);if(u.origin!=location.origin||!u.pathname.startsWith(M.base))return;const id=decodeURIComponent(u.pathname.slice(M.base.length).split('/')[0]);
+ if(id&&!S.some(s=>s.id==id))return;e.preventDefault();go(id)});
+document.getElementById('back').onclick=()=>{go('');document.getElementById('stand').scrollIntoView()};
+document.getElementById('prev').onclick=()=>{if(idx>0)go(S[idx-1].id)};document.getElementById('next').onclick=()=>{if(idx<S.length-1)go(S[idx+1].id)};
 addEventListener('keydown',e=>{if(idx<0||e.metaKey||e.ctrlKey)return;if(e.key=='ArrowLeft')document.getElementById('prev').click();if(e.key=='ArrowRight')document.getElementById('next').click();if(e.key=='Escape')document.getElementById('back').click()});
 let tx=null;addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});addEventListener('touchend',e=>{if(idx<0||tx===null)return;const dx=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(dx)>110&&!getSelection().toString())(dx<0?document.getElementById('next'):document.getElementById('prev')).click()},{passive:true});
 
@@ -446,7 +457,7 @@ art.addEventListener('click',e=>{const g=e.target.closest('.ag');if(!g)return;e.
  const s=S.find(x=>x.id==g.dataset.id);if(agMine(g))au.paused?au.play():au.pause();else start(s)});
 addEventListener('keydown',e=>{if(!agBig())return;if(e.key=='Escape'&&agEl().classList.contains('fs'))agFull();
  else if(e.key==' '){e.preventDefault();au.paused?au.play():au.pause()}else if(e.key=='ArrowLeft')au.currentTime-=10;else if(e.key=='ArrowRight')au.currentTime+=10});
-if(M.story&&!location.hash)history.replaceState('','','#'+M.story);open_();
+legacy();open_();
 
 }
 </script></body></html>
