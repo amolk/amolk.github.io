@@ -2,6 +2,7 @@
 """Build Dispatches from the Tails from the released stories in tails/stories into public/singularity/dispatches-from-the-tails/.
 Usage: python3 tails/build.py"""
 import json,glob,re,html,os,math
+from urllib.parse import urlparse
 from sentences import split as sentences
 ROOT=os.path.dirname(os.path.abspath(__file__))
 OUT=os.path.join(os.path.dirname(ROOT),'public','singularity','dispatches-from-the-tails')
@@ -107,10 +108,13 @@ def page(story,base):
        f'<link rel="alternate" type="application/rss+xml" title="Dispatches from the Tails" href="{esc(URL)}feed.xml">']
     out=tpl.replace('{{TITLE}}',esc(title)).replace('{{META}}','\n'.join(M)).replace('{{INTRO}}',esc(CFG['intro'])).replace('{{LEDE}}',re.sub(r'\bsingularity\b','<a class="sg" href="/singularity/">singularity</a>',esc(CFG.get('lede','')))).replace('{{RANGE}}',esc(CFG['range'])).replace('/*DATA*/null',data).replace('{{GA}}',(lambda g:(f'<script async src="https://www.googletagmanager.com/gtag/js?id={g}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag(\'js\',new Date());gtag(\'config\',\'{g}\');</script>' if g else ''))(CFG.get('ga_id','')))
     return out
-open(os.path.join(OUT,'index.html'),'w',encoding='utf-8').write(page(None,''))
+# The series root as an absolute path ("/singularity/dispatches-from-the-tails/"): every page uses the same base,
+# so the reader can move between /<root>/<id>/ paths without reloading and still find images, words and audio.
+BASE=urlparse(URL).path
+open(os.path.join(OUT,'index.html'),'w',encoding='utf-8').write(page(None,BASE))
 for s in stories:
     d=os.path.join(OUT,s['id']); os.makedirs(d,exist_ok=True)
-    open(os.path.join(d,'index.html'),'w',encoding='utf-8').write(page(s,'../'))
+    open(os.path.join(d,'index.html'),'w',encoding='utf-8').write(page(s,BASE))
 # RSS
 def enclosure(s):
     if not s['audio']: return ''
