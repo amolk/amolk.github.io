@@ -15,8 +15,8 @@ import difflib, json, os, sys
 import numpy as np
 from words import norm, transcribe
 
-VOICE, TAG = "standard:irish-woman", "[curious, conversational] "
-PITCH = (225, 285)           # Hz, median: this voice reads plainly at 245 to 270, and excited reads start near 290
+VOICE, TAG = "standard:uk-woman-northern", "[curious, conversational] "
+PITCH = (185, 245)           # Hz, median: this voice read plainly at about 211 in its audition (Amol's pick, Dec 2026); excited reads run higher
 TAKES, TARGET_DB, PEAK = 6, -15.5, 0.89
 
 

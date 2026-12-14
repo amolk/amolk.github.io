@@ -126,5 +126,21 @@
   "from": "produces fines, just not here. ...",
   "until": "... she joined the network hoping to collect again.",
   "seconds": 36.2
+ },
+ "sunpung": {
+  "question": "If AI agents settle every disagreement before you see the file, can you still disagree?",
+  "say": "If AI agents settle every disagreement before you see the file, can you still disagree?",
+  "start": [
+   29,
+   3
+  ],
+  "end": [
+   35,
+   14
+  ],
+  "why": "Officials still get at least three options, yet across 2.3 million decisions they chose the first one 97.4% of the time and often pressed the seal within 11 seconds. That makes the reader ask whether a choice nobody uses still counts. The fade cuts off on 'as far as I can tell…', just before we learn what she found.",
+  "from": "must offer the signing official at least three ...",
+  "until": "... form, and as far as I can tell",
+  "seconds": 35.9
  }
 }

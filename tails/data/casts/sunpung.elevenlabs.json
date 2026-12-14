@@ -1,0 +1,23 @@
+{
+ "model": "eleven_v3",
+ "narrators": {
+  "Narrator 1": "elevenlabs:DUuJPHitwh1FTaJodsda",
+  "Narrator 2": "elevenlabs:wMCbgOffpHOXGJKX2Ys0"
+ },
+ "characters": {
+  "Noh Ji-ho": "elevenlabs:y3J9lm4KG5NLFtSFEB5A",
+  "Seong Tae-min": "elevenlabs:wstmCVSVzHzNM3bbwPQw",
+  "Gu Byeong-cheol": "elevenlabs:n8B20JwuvlbTyCI2z0jL",
+  "Baek Min-jae": "elevenlabs:fwH9jZjJVWYg6qwyWr01",
+  "Hwang Seo-yeon": "elevenlabs:6duWcifTK8IiauWDQntp"
+ },
+ "genders": {
+  "elevenlabs:DUuJPHitwh1FTaJodsda": "male",
+  "elevenlabs:wMCbgOffpHOXGJKX2Ys0": "female",
+  "elevenlabs:y3J9lm4KG5NLFtSFEB5A": "female",
+  "elevenlabs:wstmCVSVzHzNM3bbwPQw": "male",
+  "elevenlabs:n8B20JwuvlbTyCI2z0jL": "male",
+  "elevenlabs:fwH9jZjJVWYg6qwyWr01": "male",
+  "elevenlabs:6duWcifTK8IiauWDQntp": "female"
+ }
+}

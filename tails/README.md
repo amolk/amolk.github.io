@@ -14,6 +14,8 @@ Unreleased tales are not in this repository. A daily scheduled job adds the day'
 
 After the daily release puts a story in `stories/`, `publish.py` on the Mac makes everything it goes out with, in `tails/bundles/<id>/` (not in git): the text, the multi-voice narration, word timings, a transcript diff to check the narration against, a social teaser video under 1 minute, and the X post, LinkedIn post and LinkedIn first comment.
 
+Prepare each dispatch the day before it goes out. On its release day, releasing it is only a timed step: put the prepared story in `stories/`, run `publish.py <id> --live`, then commit and push. All the work below, including Amol's review of the edits and his voice picks, is done the day before, in a private worktree. Nothing unreleased is committed or pushed, because this repository is public.
+
 A dispatch is prepared on the local models, which cost nothing, and read on ElevenLabs once, at the end:
 
 1. **Stage and iterate locally.** Stage the dispatch, listen, and fix what's wrong (pronunciations in `data/pronounce.json`, the cast in `data/casts/<id>.json`, the question, the excerpt), staging again until it's right. With no ElevenLabs picks yet, the narration is read by Fish Audio Drama 3 (or Maya2 for India).
@@ -40,7 +42,7 @@ The post text is copied from the press schedule (`x3`, `li_post`, `li_comment`, 
 
 Each dispatch opens on one short question that makes people curious about the story, both in its teaser and before the headline on its page. `data/teasers.json` holds it as `question` (what the screen shows) and `say` (the same words for the voice, with numbers spelled out). When a dispatch has none, `publish.py` asks Claude (`claude -p`) for one, based on the question in the LinkedIn post.
 
-`teaser_voice.py` records it in a conversational voice (Fish Audio Drama 3, the Irish woman), because a newsreader's delivery is too flat for an invitation and an excited one is over the top. It keeps the first take with the right words and a natural pitch. `opening.py` then joins the recording to the front of the narration without rendering or encoding the narration again, moves the sentence marks to match, and keeps the narration without it as `bundles/<id>/narration.mp3`. To change the wording, edit `question` and `say` and stage again. Dispatches staged before this step existed have no opening question until they are staged again.
+`teaser_voice.py` records it in a conversational voice (Fish Audio Drama 3, the Northern English woman, Amol's pick in December 2026; the Irish woman before that), because a newsreader's delivery is too flat for an invitation and an excited one is over the top. It keeps the first take with the right words and a natural pitch. `opening.py` then joins the recording to the front of the narration without rendering or encoding the narration again, moves the sentence marks to match, and keeps the narration without it as `bundles/<id>/narration.mp3`. To change the wording, edit `question` and `say` and stage again. Dispatches staged before this step existed have no opening question until they are staged again.
 
 ### The teaser
 
