@@ -618,6 +618,104 @@
   "speed": 0,
   "outcome": 0.5
  },
+ "later-twins": {
+  "caption": "A later twin watching a home video of the older brother he never met, Leicester. (Illustration)",
+  "chart": {
+   "type": "line",
+   "title": "Twins born each year: later twins in Britain, and twins of living children born in England after treatment abroad",
+   "unit": "children",
+   "x_label": "Year",
+   "series": [
+    {
+     "label": "Later twins born in Britain",
+     "points": [
+      [
+       2037,
+       20
+      ],
+      [
+       2038,
+       60
+      ],
+      [
+       2039,
+       90
+      ],
+      [
+       2040,
+       120
+      ],
+      [
+       2041,
+       140
+      ],
+      [
+       2042,
+       150
+      ],
+      [
+       2043,
+       155
+      ],
+      [
+       2044,
+       150
+      ]
+     ]
+    },
+    {
+     "label": "Twins of living children, treatment abroad",
+     "points": [
+      [
+       2038,
+       10
+      ],
+      [
+       2039,
+       60
+      ],
+      [
+       2040,
+       150
+      ],
+      [
+       2041,
+       300
+      ],
+      [
+       2042,
+       520
+      ],
+      [
+       2043,
+       850
+      ],
+      [
+       2044,
+       1300
+      ]
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "x": 2036,
+     "label": "Law for bereaved parents"
+    },
+    {
+     "x": 2038,
+     "label": "First countries license twins of living children"
+    },
+    {
+     "x": 2045.1,
+     "label": "Petition debated, refused"
+    }
+   ],
+   "note": "Source: University of Leicester Later Twins Study and NHS maternity records (fictional)"
+  },
+  "speed": 0,
+  "outcome": 1
+ },
  "briefcase": {
   "caption": "Contractors bid on a house at auction in a gated community in north Scottsdale, Arizona, while a law graduate works on a regulatory comment in a driveway across the street. (Illustration)",
   "chart": {

@@ -5,12 +5,12 @@
   "valence": "weird"
  },
  {
-  "teaser": "A water bill at an Arizona AI lab",
+  "teaser": "Taiwan's chip plants dark four nights a week",
   "report_date": "2027-12-12",
   "valence": "bad"
  },
  {
-  "teaser": "Taiwan's chip plants dark four nights a week",
+  "teaser": "A water bill at an Arizona AI lab",
   "report_date": "2027-12-12",
   "valence": "bad"
  },
@@ -73,11 +73,6 @@
   "teaser": "British companies run for dead founders",
   "report_date": "2040-10-19",
   "valence": "weird"
- },
- {
-  "teaser": "A boy born 17 years after his twin",
-  "report_date": "2045-06-14",
-  "valence": "mixed"
  },
  {
   "teaser": "An AI that runs Central Asia's rivers",
