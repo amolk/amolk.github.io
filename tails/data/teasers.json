@@ -142,5 +142,21 @@
   "from": "must offer the signing official at least three ...",
   "until": "... form, and as far as I can tell",
   "seconds": 35.9
+ },
+ "briefcase": {
+  "question": "What happens when the graduates who did everything right can't get a first job?",
+  "say": "What happens when the graduates who did everything right can't get a first job?",
+  "start": [
+   57,
+   17
+  ],
+  "end": [
+   63,
+   7
+  ],
+  "why": "A law graduate shut out by AI turns her training against AI's power lines ('I can't stop the software. I can make the building wait.'), floods regulators with 1.4 million comments, and the clip fades just as the agency starts to advertise jobs.",
+  "from": "and a power line is the one part ...",
+  "until": "... To get through them, the agency advertised",
+  "seconds": 40.2
  }
 }

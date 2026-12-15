@@ -1,0 +1,2237 @@
+{
+ "tts_job": 1,
+ "sound": "standard",
+ "lang": "en",
+ "locale": null,
+ "sounds": [
+  "standard",
+  "indic"
+ ],
+ "voices": null,
+ "cast": true,
+ "narrators": {
+  "Narrator 1": "standard:radio-male",
+  "Narrator 2": "standard:radio-female-british"
+ },
+ "characters": [
+  {
+   "name": "Dana Whitcomb",
+   "gender": "female",
+   "age": "29",
+   "accent": "American (Arizona)",
+   "voice": "standard:us-woman-young",
+   "assigned": true
+  },
+  {
+   "name": "Lena Bridgewater",
+   "gender": "female",
+   "age": "58",
+   "accent": "American",
+   "voice": "standard:radio-female",
+   "assigned": true
+  },
+  {
+   "name": "Warren Aldous",
+   "gender": "male",
+   "age": "44",
+   "accent": "American (Arizona)",
+   "voice": "standard:story-male-noir",
+   "assigned": true
+  },
+  {
+   "name": "Dale Ochoa",
+   "gender": "male",
+   "age": "51",
+   "accent": "American (Arizona)",
+   "voice": "standard:us-man-southern",
+   "assigned": true
+  },
+  {
+   "name": "Priya Cole",
+   "gender": "female",
+   "age": "36",
+   "accent": "American (Arizona)",
+   "voice": "standard:story-female",
+   "assigned": true
+  }
+ ],
+ "transcript": "2c1b3d7adb61bb64",
+ "spans": [
+  {
+   "id": 1,
+   "units": [
+    23,
+    24
+   ],
+   "text": "He's a nice man. He waved at my mom,",
+   "ranges": [
+    {
+     "unit": 23,
+     "start": 1,
+     "end": 17
+    },
+    {
+     "unit": 24,
+     "start": 0,
+     "end": 19
+    }
+   ],
+   "character": "Dana Whitcomb"
+  },
+  {
+   "id": 2,
+   "units": [
+    25,
+    26,
+    27
+   ],
+   "text": "I looked him up afterwards. His company's on the contractor list for three of the projects I wrote in about. I doubt he knows.",
+   "ranges": [
+    {
+     "unit": 25,
+     "start": 1,
+     "end": 28
+    },
+    {
+     "unit": 26,
+     "start": 0,
+     "end": 80
+    },
+    {
+     "unit": 27,
+     "start": 0,
+     "end": 17
+    }
+   ],
+   "character": "Dana Whitcomb"
+  },
+  {
+   "id": 3,
+   "units": [
+    39
+   ],
+   "text": "rungers,",
+   "ranges": [
+    {
+     "unit": 39,
+     "start": 32,
+     "end": 40
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 4,
+   "units": [
+    39
+   ],
+   "text": "builders,",
+   "ranges": [
+    {
+     "unit": 39,
+     "start": 109,
+     "end": 118
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 5,
+   "units": [
+    47
+   ],
+   "text": "We Did Everything Right.",
+   "ranges": [
+    {
+     "unit": 47,
+     "start": 17,
+     "end": 41
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 6,
+   "units": [
+    52,
+    53
+   ],
+   "text": "The more schooling you'd had, the more likely you were to vote for us. God, I said that on a lot of panels,",
+   "ranges": [
+    {
+     "unit": 52,
+     "start": 1,
+     "end": 71
+    },
+    {
+     "unit": 53,
+     "start": 0,
+     "end": 36
+    }
+   ],
+   "character": "Lena Bridgewater"
+  },
+  {
+   "id": 7,
+   "units": [
+    54,
+    55
+   ],
+   "text": "Those people were making pretty good money, too. I didn't talk about that nearly as much.",
+   "ranges": [
+    {
+     "unit": 54,
+     "start": 1,
+     "end": 49
+    },
+    {
+     "unit": 55,
+     "start": 0,
+     "end": 40
+    }
+   ],
+   "character": "Lena Bridgewater"
+  },
+  {
+   "id": 8,
+   "units": [
+    61
+   ],
+   "text": "I can't stop the software,",
+   "ranges": [
+    {
+     "unit": 61,
+     "start": 1,
+     "end": 27
+    }
+   ],
+   "character": "Dana Whitcomb"
+  },
+  {
+   "id": 9,
+   "units": [
+    62
+   ],
+   "text": "I can make the building wait.",
+   "ranges": [
+    {
+     "unit": 62,
+     "start": 1,
+     "end": 30
+    }
+   ],
+   "character": "Dana Whitcomb"
+  },
+  {
+   "id": 10,
+   "units": [
+    73
+   ],
+   "text": "It was seven years of school, and this is honestly the only thing I know how to do,",
+   "ranges": [
+    {
+     "unit": 73,
+     "start": 1,
+     "end": 84
+    }
+   ],
+   "character": "Dana Whitcomb"
+  },
+  {
+   "id": 11,
+   "units": [
+    74
+   ],
+   "text": "Most of them take me about a day.",
+   "ranges": [
+    {
+     "unit": 74,
+     "start": 1,
+     "end": 34
+    }
+   ],
+   "character": "Dana Whitcomb"
+  },
+  {
+   "id": 12,
+   "units": [
+    94
+   ],
+   "text": "levy seats.",
+   "ranges": [
+    {
+     "unit": 94,
+     "start": 25,
+     "end": 36
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 13,
+   "units": [
+    95
+   ],
+   "text": "What we've got is people being paid to sit there,",
+   "ranges": [
+    {
+     "unit": 95,
+     "start": 1,
+     "end": 50
+    }
+   ],
+   "character": "Warren Aldous"
+  },
+  {
+   "id": 14,
+   "units": [
+    96,
+    97,
+    98
+   ],
+   "text": "A first-year analyst used to learn by doing the dull work. That's all done before she sits down now. The law can make a firm give her a desk, but I don't know how you write a statute that makes anybody train her.",
+   "ranges": [
+    {
+     "unit": 96,
+     "start": 1,
+     "end": 59
+    },
+    {
+     "unit": 97,
+     "start": 0,
+     "end": 41
+    },
+    {
+     "unit": 98,
+     "start": 0,
+     "end": 111
+    }
+   ],
+   "character": "Warren Aldous"
+  },
+  {
+   "id": 15,
+   "units": [
+    104
+   ],
+   "text": "I've got three thousand college graduates who want to learn how to run wire,",
+   "ranges": [
+    {
+     "unit": 104,
+     "start": 1,
+     "end": 77
+    }
+   ],
+   "character": "Dale Ochoa"
+  },
+  {
+   "id": 16,
+   "units": [
+    105,
+    106
+   ],
+   "text": "And their neighbors are writing in to stop the jobs we'd send those kids out on. I've had it explained to me a few times now and I still don't get it.",
+   "ranges": [
+    {
+     "unit": 105,
+     "start": 1,
+     "end": 81
+    },
+    {
+     "unit": 106,
+     "start": 0,
+     "end": 69
+    }
+   ],
+   "character": "Dale Ochoa"
+  },
+  {
+   "id": 17,
+   "units": [
+    108
+   ],
+   "text": "He's offering my voters a job they didn't train for,",
+   "ranges": [
+    {
+     "unit": 108,
+     "start": 1,
+     "end": 53
+    }
+   ],
+   "character": "Priya Cole"
+  },
+  {
+   "id": 18,
+   "units": [
+    109
+   ],
+   "text": "These are people with $200,000 in loans for one specific career.",
+   "ranges": [
+    {
+     "unit": 109,
+     "start": 1,
+     "end": 65
+    }
+   ],
+   "character": "Priya Cole"
+  }
+ ],
+ "ranges": [
+  {
+   "unit": 0,
+   "start": 0,
+   "end": 29,
+   "text": "Scottsdale, October 27, 2030.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 1,
+   "start": 0,
+   "end": 99,
+   "text": "A Scottsdale Law Graduate Has Never Worked as a Lawyer. She Has Filed 61 Comments Against the Grid.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 2,
+   "start": 0,
+   "end": 20,
+   "text": "By Marguerite Finch.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 3,
+   "start": 0,
+   "end": 165,
+   "text": "On Tuesday morning Dana Whitcomb carried a folding chair and her laptop out to her parents' driveway on East Paraiso Drive, in a gated community in north Scottsdale.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 4,
+   "start": 0,
+   "end": 70,
+   "text": "From there she could work and watch the auction across the cul-de-sac.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 5,
+   "start": 0,
+   "end": 15,
+   "text": "Whitcomb is 29.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 6,
+   "start": 0,
+   "end": 82,
+   "text": "She has a law degree from a top-20 school and has never been employed as a lawyer.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 7,
+   "start": 0,
+   "end": 201,
+   "text": "She lives in her old bedroom upstairs, and she pays for her share of the groceries with about 15 hours a week of contract work, checking contracts that an AI system has already drafted, at $31 an hour.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 8,
+   "start": 0,
+   "end": 45,
+   "text": "The rest of her time goes to public comments.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 9,
+   "start": 0,
+   "end": 163,
+   "text": "A public comment is a formal written objection to something a government agency is about to approve, and the agency has to read it and answer it before it decides.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 10,
+   "start": 0,
+   "end": 110,
+   "text": "On Tuesday Whitcomb was writing her 61st, against a new high-voltage power line that would feed a data centre.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 11,
+   "start": 0,
+   "end": 172,
+   "text": "She had noticed that the utility's map showed a vacant lot under the line, and that the school district had already drawn up plans for an elementary school on the same lot.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 12,
+   "start": 0,
+   "end": 156,
+   "text": "If the state committee that approves power lines had to move the route, it would have to give public notice and hold a new hearing, which would take months.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 13,
+   "start": 0,
+   "end": 28,
+   "text": "The comment was due at five.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 14,
+   "start": 0,
+   "end": 117,
+   "text": "The house being auctioned across the street belonged to a married couple, both lawyers who handled business lawsuits.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 15,
+   "start": 0,
+   "end": 141,
+   "text": "Much of the junior work in their field, reading documents and drafting motions, is now done by AI, and their firm let them both go last year.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 16,
+   "start": 0,
+   "end": 89,
+   "text": "They fell behind on the mortgage, and the lender put the house up for a foreclosure sale.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 17,
+   "start": 0,
+   "end": 42,
+   "text": "Nine bidders signed in on the front steps.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 18,
+   "start": 0,
+   "end": 37,
+   "text": "Seven of them were trade contractors.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 19,
+   "start": 0,
+   "end": 52,
+   "text": "The winner, at $1.34 million, was Ruben Arriaga, 47.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 20,
+   "start": 0,
+   "end": 80,
+   "text": "He owns a 60-person electrical company in Mesa, and his crews wire data centres.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 21,
+   "start": 0,
+   "end": 33,
+   "text": "Arriaga had never met the couple.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 22,
+   "start": 0,
+   "end": 35,
+   "text": "Whitcomb knew them only to wave at.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 23,
+   "start": 1,
+   "end": 17,
+   "text": "He's a nice man.",
+   "speaker": "Dana Whitcomb",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 24,
+   "start": 0,
+   "end": 19,
+   "text": "He waved at my mom,",
+   "speaker": "Dana Whitcomb",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 24,
+   "start": 21,
+   "end": 46,
+   "text": "Whitcomb said of Arriaga.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 25,
+   "start": 1,
+   "end": 28,
+   "text": "I looked him up afterwards.",
+   "speaker": "Dana Whitcomb",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 26,
+   "start": 0,
+   "end": 80,
+   "text": "His company's on the contractor list for three of the projects I wrote in about.",
+   "speaker": "Dana Whitcomb",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 27,
+   "start": 0,
+   "end": 17,
+   "text": "I doubt he knows.",
+   "speaker": "Dana Whitcomb",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 28,
+   "start": 0,
+   "end": 75,
+   "text": "The midterm elections are nine days away, and this cul-de-sac sums them up.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 29,
+   "start": 0,
+   "end": 83,
+   "text": "The couple lost their jobs to AI and their house to a man who wires AI's buildings.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 30,
+   "start": 0,
+   "end": 115,
+   "text": "Across the street, a law graduate who never got a lawyer's job spends her days trying to slow those buildings down.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 31,
+   "start": 0,
+   "end": 16,
+   "text": "Two new parties.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 32,
+   "start": 0,
+   "end": 50,
+   "text": "Whitcomb will vote Republican, as she did in 2028.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 33,
+   "start": 0,
+   "end": 28,
+   "text": "So did most people like her.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 34,
+   "start": 0,
+   "end": 134,
+   "text": "In the national exit poll that year, voters under 40 with graduate degrees backed the Republican candidate for president by 11 points.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 35,
+   "start": 0,
+   "end": 73,
+   "text": "Eight years earlier the same group had favored Democrats by more than 30.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 36,
+   "start": 0,
+   "end": 79,
+   "text": "They helped elect a president who had promised to slow artificial intelligence.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 37,
+   "start": 0,
+   "end": 154,
+   "text": "The Democrats, meanwhile, have become the party of the people building it: electricians, lineworkers and concrete crews, whose pay has rarely been higher.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 38,
+   "start": 0,
+   "end": 56,
+   "text": "Pollsters call Whitcomb's group the briefcase populists.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 39,
+   "start": 0,
+   "end": 30,
+   "text": "In Arizona the two camps go by",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 39,
+   "start": 32,
+   "end": 40,
+   "text": "rungers,",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 39,
+   "start": 42,
+   "end": 107,
+   "text": "who want the bottom rung of the career ladder rebuilt by law, and",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 39,
+   "start": 109,
+   "end": 118,
+   "text": "builders,",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 39,
+   "start": 120,
+   "end": 155,
+   "text": "who want the data centres finished.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 40,
+   "start": 0,
+   "end": 17,
+   "text": "How she got here.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 41,
+   "start": 0,
+   "end": 37,
+   "text": "Whitcomb finished law school in 2027.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 42,
+   "start": 0,
+   "end": 89,
+   "text": "She had a job lined up at a law firm, and the firm withdrew the offer before she started.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 43,
+   "start": 0,
+   "end": 188,
+   "text": "Hiring of new white-collar graduates had been falling since 2026, when analysts counted 1.5 million office jobs missing against the trend, most of them jobs that were simply never offered.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 44,
+   "start": 0,
+   "end": 90,
+   "text": "In 2027 the 200 biggest law firms hired 60% fewer first-year lawyers than the year before.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 45,
+   "start": 0,
+   "end": 135,
+   "text": "That same year an electrician on a data-centre job in Mesa could earn $210,000, working six 12-hour shifts a week for most of the year.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 46,
+   "start": 0,
+   "end": 59,
+   "text": "The graduates marched in Washington that October, in suits.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 47,
+   "start": 0,
+   "end": 15,
+   "text": "One banner read",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 47,
+   "start": 17,
+   "end": 41,
+   "text": "We Did Everything Right.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 48,
+   "start": 0,
+   "end": 94,
+   "text": "A Republican senator from Nebraska, Thomas Hale Corrigan, made the phrase his campaign slogan.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 49,
+   "start": 0,
+   "end": 186,
+   "text": "He had spent years backing farmers who did not want data centres on their land, and he told the graduates the same thing he told the farmers: the people who decided this never asked you.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 50,
+   "start": 0,
+   "end": 30,
+   "text": "He won the presidency in 2028.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 51,
+   "start": 0,
+   "end": 150,
+   "text": "He even came within three points in Fairfax County, Virginia, a suburb full of graduate degrees that Democrats had won by more than 30 points in 2024.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 52,
+   "start": 1,
+   "end": 71,
+   "text": "The more schooling you'd had, the more likely you were to vote for us.",
+   "speaker": "Lena Bridgewater",
+   "voice": "standard:radio-female"
+  },
+  {
+   "unit": 53,
+   "start": 0,
+   "end": 36,
+   "text": "God, I said that on a lot of panels,",
+   "speaker": "Lena Bridgewater",
+   "voice": "standard:radio-female"
+  },
+  {
+   "unit": 53,
+   "start": 38,
+   "end": 87,
+   "text": "said Lena Bridgewater, 58, a Democratic pollster.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 54,
+   "start": 1,
+   "end": 49,
+   "text": "Those people were making pretty good money, too.",
+   "speaker": "Lena Bridgewater",
+   "voice": "standard:radio-female"
+  },
+  {
+   "unit": 55,
+   "start": 0,
+   "end": 40,
+   "text": "I didn't talk about that nearly as much.",
+   "speaker": "Lena Bridgewater",
+   "voice": "standard:radio-female"
+  },
+  {
+   "unit": 56,
+   "start": 0,
+   "end": 14,
+   "text": "Why she files.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 57,
+   "start": 0,
+   "end": 39,
+   "text": "Nobody pays Whitcomb to write comments.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 58,
+   "start": 0,
+   "end": 37,
+   "text": "She gives three reasons for doing it.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 59,
+   "start": 0,
+   "end": 23,
+   "text": "The first is the cause.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 60,
+   "start": 0,
+   "end": 183,
+   "text": "Every new data centre runs the kind of software that does the junior work she trained for, and a power line is the one part of a data centre that has to pass through a public hearing.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 61,
+   "start": 1,
+   "end": 27,
+   "text": "I can't stop the software,",
+   "speaker": "Dana Whitcomb",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 61,
+   "start": 29,
+   "end": 38,
+   "text": "she said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 62,
+   "start": 1,
+   "end": 30,
+   "text": "I can make the building wait.",
+   "speaker": "Dana Whitcomb",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 63,
+   "start": 0,
+   "end": 29,
+   "text": "The second is the job market.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 64,
+   "start": 0,
+   "end": 233,
+   "text": "When the federal regulator that oversees the power grid proposed a rule in 2029 to speed up grid connections for data centres, it drew 1.4 million comments, most of them from young graduates like Whitcomb, each one argued separately.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 65,
+   "start": 0,
+   "end": 97,
+   "text": "The law says an agency must answer every serious point raised, or a court can throw its rule out.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 66,
+   "start": 0,
+   "end": 83,
+   "text": "To get through them, the agency advertised 120 lawyer jobs, each lasting two years.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 67,
+   "start": 0,
+   "end": 32,
+   "text": "It received 19,000 applications.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 68,
+   "start": 0,
+   "end": 103,
+   "text": "Hiring managers there now ask candidates for their docket record, the list of comments they have filed.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 69,
+   "start": 0,
+   "end": 17,
+   "text": "Whitcomb applied.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 70,
+   "start": 0,
+   "end": 21,
+   "text": "She is still waiting.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 71,
+   "start": 0,
+   "end": 21,
+   "text": "The third is company.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 72,
+   "start": 0,
+   "end": 107,
+   "text": "She and about 300 other graduates in Arizona share a spreadsheet of open comment periods and split them up.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 73,
+   "start": 1,
+   "end": 84,
+   "text": "It was seven years of school, and this is honestly the only thing I know how to do,",
+   "speaker": "Dana Whitcomb",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 73,
+   "start": 86,
+   "end": 95,
+   "text": "she said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 74,
+   "start": 1,
+   "end": 34,
+   "text": "Most of them take me about a day.",
+   "speaker": "Dana Whitcomb",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 75,
+   "start": 0,
+   "end": 18,
+   "text": "The comments work.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 76,
+   "start": 0,
+   "end": 169,
+   "text": "Several writers spotted a gap in the federal rule: if two data centres were due to share a substation and one pulled out, would the engineering study have to start over?",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 77,
+   "start": 0,
+   "end": 80,
+   "text": "The agency reopened the rule to answer that question, and it is still not final.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 78,
+   "start": 0,
+   "end": 74,
+   "text": "Utilities, unsure which rules will apply, have slowed their own approvals.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 79,
+   "start": 0,
+   "end": 95,
+   "text": "Data centres now wait an average of 14 months longer for power than when the rule was proposed.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 80,
+   "start": 0,
+   "end": 112,
+   "text": "Some developers have stopped waiting and are building gas turbines on site, which need only a county air permit.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 81,
+   "start": 0,
+   "end": 43,
+   "text": "Whitcomb has started writing to the county.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 82,
+   "start": 0,
+   "end": 82,
+   "text": "Across the cul-de-sac, Arriaga signed the auction papers on the hood of his truck.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 83,
+   "start": 0,
+   "end": 31,
+   "text": "He plans to rent the house out.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 84,
+   "start": 0,
+   "end": 75,
+   "text": "He said the delays had not cost him work, because turbines need wiring too.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 85,
+   "start": 0,
+   "end": 38,
+   "text": "He said he felt bad about the lawyers.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 86,
+   "start": 0,
+   "end": 16,
+   "text": "The ladder levy.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 87,
+   "start": 0,
+   "end": 58,
+   "text": "In June 2029 President Corrigan signed the First Rung Act.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 88,
+   "start": 0,
+   "end": 165,
+   "text": "Any company with more than $1 billion in US revenue must keep the same share of beginners, people in their first two years of work, on its payroll as it had in 2019.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 89,
+   "start": 0,
+   "end": 72,
+   "text": "A company that falls short pays a charge of 4% of its entire US payroll.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 90,
+   "start": 0,
+   "end": 34,
+   "text": "Everyone calls it the ladder levy.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 91,
+   "start": 0,
+   "end": 84,
+   "text": "The Treasury reported in September that 58% of the companies covered simply paid it.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 92,
+   "start": 0,
+   "end": 41,
+   "text": "For others, the charge has an odd effect.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 93,
+   "start": 0,
+   "end": 144,
+   "text": "A company with a $100 million payroll that is one beginner short owes $4 million, so it hires one beginner, whether or not it has work for them.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 94,
+   "start": 0,
+   "end": 23,
+   "text": "Critics call these jobs",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 94,
+   "start": 25,
+   "end": 36,
+   "text": "levy seats.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 95,
+   "start": 1,
+   "end": 50,
+   "text": "What we've got is people being paid to sit there,",
+   "speaker": "Warren Aldous",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "unit": 95,
+   "start": 52,
+   "end": 141,
+   "text": "said Warren Aldous, 44, an economist in Phoenix who supported the law and now has doubts.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 96,
+   "start": 1,
+   "end": 59,
+   "text": "A first-year analyst used to learn by doing the dull work.",
+   "speaker": "Warren Aldous",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "unit": 97,
+   "start": 0,
+   "end": 41,
+   "text": "That's all done before she sits down now.",
+   "speaker": "Warren Aldous",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "unit": 98,
+   "start": 0,
+   "end": 111,
+   "text": "The law can make a firm give her a desk, but I don't know how you write a statute that makes anybody train her.",
+   "speaker": "Warren Aldous",
+   "voice": "standard:story-male-noir"
+  },
+  {
+   "unit": 99,
+   "start": 0,
+   "end": 9,
+   "text": "The race.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 100,
+   "start": 0,
+   "end": 135,
+   "text": "At the union hall of the electricians' local in Phoenix, 9,000 people applied this year for 450 places in the five-year apprenticeship.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 101,
+   "start": 0,
+   "end": 49,
+   "text": "Most of the new apprentices have college degrees.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 102,
+   "start": 0,
+   "end": 68,
+   "text": "Union members have started asking why their own sons did not get in.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 103,
+   "start": 0,
+   "end": 114,
+   "text": "Dale Ochoa, 51, a former lineworker, is the Democratic candidate for the House seat that covers Whitcomb's street.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 104,
+   "start": 1,
+   "end": 77,
+   "text": "I've got three thousand college graduates who want to learn how to run wire,",
+   "speaker": "Dale Ochoa",
+   "voice": "standard:us-man-southern"
+  },
+  {
+   "unit": 104,
+   "start": 79,
+   "end": 111,
+   "text": "he said at the hall on Thursday.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 105,
+   "start": 1,
+   "end": 81,
+   "text": "And their neighbors are writing in to stop the jobs we'd send those kids out on.",
+   "speaker": "Dale Ochoa",
+   "voice": "standard:us-man-southern"
+  },
+  {
+   "unit": 106,
+   "start": 0,
+   "end": 69,
+   "text": "I've had it explained to me a few times now and I still don't get it.",
+   "speaker": "Dale Ochoa",
+   "voice": "standard:us-man-southern"
+  },
+  {
+   "unit": 107,
+   "start": 0,
+   "end": 88,
+   "text": "His Republican opponent, Priya Cole, 36, is a lawyer who lost her job at a firm in 2027.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 108,
+   "start": 1,
+   "end": 53,
+   "text": "He's offering my voters a job they didn't train for,",
+   "speaker": "Priya Cole",
+   "voice": "standard:story-female"
+  },
+  {
+   "unit": 108,
+   "start": 55,
+   "end": 64,
+   "text": "she said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 109,
+   "start": 1,
+   "end": 65,
+   "text": "These are people with $200,000 in loans for one specific career.",
+   "speaker": "Priya Cole",
+   "voice": "standard:story-female"
+  },
+  {
+   "unit": 110,
+   "start": 0,
+   "end": 46,
+   "text": "The two parties have swapped more than voters.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 111,
+   "start": 0,
+   "end": 66,
+   "text": "Cole defends the 1946 law that makes agencies take public comment.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 112,
+   "start": 0,
+   "end": 77,
+   "text": "Ochoa backs a bill that would limit each person to one comment of five pages.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 113,
+   "start": 0,
+   "end": 37,
+   "text": "Polls put the race within two points.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 114,
+   "start": 0,
+   "end": 141,
+   "text": "On Tuesday Whitcomb filed her comment at 4:40, twenty minutes before it was due, and carried the folding chair back into her parents' garage.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 115,
+   "start": 0,
+   "end": 64,
+   "text": "Arriaga's truck was still in the driveway across the cul-de-sac.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  }
+ ],
+ "estimate": {
+  "characters": 9385,
+  "by_sound": {
+   "standard": {
+    "characters": 9385,
+    "usd": 0.0
+   }
+  },
+  "usd": 0.0
+ },
+ "units": [
+  {
+   "text": "Scottsdale, October 27, 2030.",
+   "para": 0,
+   "spoken": "Scottsdale, October twenty-seven, twenty thirty.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "A Scottsdale Law Graduate Has Never Worked as a Lawyer. She Has Filed 61 Comments Against the Grid.",
+   "para": 0,
+   "spoken": "A Scottsdale Law Graduate Has Never Worked as a Lawyer. She Has Filed sixty-one Comments Against the Grid.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "By Marguerite Finch.",
+   "para": 1,
+   "spoken": "By Marguerite Finch.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "On Tuesday morning Dana Whitcomb carried a folding chair and her laptop out to her parents' driveway on East Paraiso Drive, in a gated community in north Scottsdale.",
+   "para": 2,
+   "spoken": "On Tuesday morning Dana Whitcomb carried a folding chair and her laptop out to her parents' driveway on East Paraiso Drive, in a gated community in north Scottsdale.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "From there she could work and watch the auction across the cul-de-sac.",
+   "para": 2,
+   "spoken": "From there she could work and watch the auction across the cul-de-sac.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Whitcomb is 29.",
+   "para": 3,
+   "spoken": "Whitcomb is twenty-nine.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "She has a law degree from a top-20 school and has never been employed as a lawyer.",
+   "para": 3,
+   "spoken": "She has a law degree from a top-twenty school and has never been employed as a lawyer.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "She lives in her old bedroom upstairs, and she pays for her share of the groceries with about 15 hours a week of contract work, checking contracts that an AI system has already drafted, at $31 an hour.",
+   "para": 3,
+   "spoken": "She lives in her old bedroom upstairs, and she pays for her share of the groceries with about fifteen hours a week of contract work, checking contracts that an AI system has already drafted, at thirty-one dollars an hour.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The rest of her time goes to public comments.",
+   "para": 4,
+   "spoken": "The rest of her time goes to public comments.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "A public comment is a formal written objection to something a government agency is about to approve, and the agency has to read it and answer it before it decides.",
+   "para": 4,
+   "spoken": "A public comment is a formal written objection to something a government agency is about to approve, and the agency has to read it and answer it before it decides.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "On Tuesday Whitcomb was writing her 61st, against a new high-voltage power line that would feed a data centre.",
+   "para": 4,
+   "spoken": "On Tuesday Whitcomb was writing her sixty-onest, against a new high-voltage power line that would feed a data centre.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "She had noticed that the utility's map showed a vacant lot under the line, and that the school district had already drawn up plans for an elementary school on the same lot.",
+   "para": 4,
+   "spoken": "She had noticed that the utility's map showed a vacant lot under the line, and that the school district had already drawn up plans for an elementary school on the same lot.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "If the state committee that approves power lines had to move the route, it would have to give public notice and hold a new hearing, which would take months.",
+   "para": 4,
+   "spoken": "If the state committee that approves power lines had to move the route, it would have to give public notice and hold a new hearing, which would take months.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The comment was due at five.",
+   "para": 4,
+   "spoken": "The comment was due at five.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The house being auctioned across the street belonged to a married couple, both lawyers who handled business lawsuits.",
+   "para": 5,
+   "spoken": "The house being auctioned across the street belonged to a married couple, both lawyers who handled business lawsuits.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Much of the junior work in their field, reading documents and drafting motions, is now done by AI, and their firm let them both go last year.",
+   "para": 5,
+   "spoken": "Much of the junior work in their field, reading documents and drafting motions, is now done by AI, and their firm let them both go last year.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "They fell behind on the mortgage, and the lender put the house up for a foreclosure sale.",
+   "para": 5,
+   "spoken": "They fell behind on the mortgage, and the lender put the house up for a foreclosure sale.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Nine bidders signed in on the front steps.",
+   "para": 5,
+   "spoken": "Nine bidders signed in on the front steps.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Seven of them were trade contractors.",
+   "para": 5,
+   "spoken": "Seven of them were trade contractors.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The winner, at $1.34 million, was Ruben Arriaga, 47.",
+   "para": 6,
+   "spoken": "The winner, at one point three four million dollars, was Ruben Arriaga, forty-seven.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "He owns a 60-person electrical company in Mesa, and his crews wire data centres.",
+   "para": 6,
+   "spoken": "He owns a sixty-person electrical company in Mesa, and his crews wire data centres.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Arriaga had never met the couple.",
+   "para": 6,
+   "spoken": "Arriaga had never met the couple.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Whitcomb knew them only to wave at.",
+   "para": 6,
+   "spoken": "Whitcomb knew them only to wave at.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"He's a nice man.",
+   "para": 7,
+   "parts": [
+    {
+     "spoken": "He's a nice man.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "He waved at my mom,\" Whitcomb said of Arriaga.",
+   "para": 7,
+   "parts": [
+    {
+     "spoken": "He waved at my mom,",
+     "voice": "standard:us-woman-young"
+    },
+    {
+     "spoken": "Whitcomb said of Arriaga.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"I looked him up afterwards.",
+   "para": 7,
+   "parts": [
+    {
+     "spoken": "I looked him up afterwards.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "His company's on the contractor list for three of the projects I wrote in about.",
+   "para": 7,
+   "parts": [
+    {
+     "spoken": "His company's on the contractor list for three of the projects I wrote in about.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "I doubt he knows.\"",
+   "para": 7,
+   "parts": [
+    {
+     "spoken": "I doubt he knows.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "The midterm elections are nine days away, and this cul-de-sac sums them up.",
+   "para": 8,
+   "spoken": "The midterm elections are nine days away, and this cul-de-sac sums them up.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The couple lost their jobs to AI and their house to a man who wires AI's buildings.",
+   "para": 8,
+   "spoken": "The couple lost their jobs to AI and their house to a man who wires AI's buildings.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Across the street, a law graduate who never got a lawyer's job spends her days trying to slow those buildings down.",
+   "para": 8,
+   "spoken": "Across the street, a law graduate who never got a lawyer's job spends her days trying to slow those buildings down.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Two new parties.",
+   "para": 9,
+   "spoken": "Two new parties.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Whitcomb will vote Republican, as she did in 2028.",
+   "para": 10,
+   "spoken": "Whitcomb will vote Republican, as she did in twenty twenty-eight.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "So did most people like her.",
+   "para": 10,
+   "spoken": "So did most people like her.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "In the national exit poll that year, voters under 40 with graduate degrees backed the Republican candidate for president by 11 points.",
+   "para": 10,
+   "spoken": "In the national exit poll that year, voters under forty with graduate degrees backed the Republican candidate for president by eleven points.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Eight years earlier the same group had favored Democrats by more than 30.",
+   "para": 10,
+   "spoken": "Eight years earlier the same group had favored Democrats by more than thirty.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "They helped elect a president who had promised to slow artificial intelligence.",
+   "para": 10,
+   "spoken": "They helped elect a president who had promised to slow artificial intelligence.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The Democrats, meanwhile, have become the party of the people building it: electricians, lineworkers and concrete crews, whose pay has rarely been higher.",
+   "para": 11,
+   "spoken": "The Democrats, meanwhile, have become the party of the people building it: electricians, lineworkers and concrete crews, whose pay has rarely been higher.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Pollsters call Whitcomb's group the briefcase populists.",
+   "para": 11,
+   "spoken": "Pollsters call Whitcomb's group the briefcase populists.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "In Arizona the two camps go by \"rungers,\" who want the bottom rung of the career ladder rebuilt by law, and \"builders,\" who want the data centres finished.",
+   "para": 11,
+   "spoken": "In Arizona the two camps go by \"rungers,\" who want the bottom rung of the career ladder rebuilt by law, and \"builders,\" who want the data centres finished.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "How she got here.",
+   "para": 12,
+   "spoken": "How she got here.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Whitcomb finished law school in 2027.",
+   "para": 13,
+   "spoken": "Whitcomb finished law school in twenty twenty-seven.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "She had a job lined up at a law firm, and the firm withdrew the offer before she started.",
+   "para": 13,
+   "spoken": "She had a job lined up at a law firm, and the firm withdrew the offer before she started.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Hiring of new white-collar graduates had been falling since 2026, when analysts counted 1.5 million office jobs missing against the trend, most of them jobs that were simply never offered.",
+   "para": 13,
+   "spoken": "Hiring of new white-collar graduates had been falling since twenty twenty-six, when analysts counted one point five million office jobs missing against the trend, most of them jobs that were simply never offered.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "In 2027 the 200 biggest law firms hired 60% fewer first-year lawyers than the year before.",
+   "para": 13,
+   "spoken": "In twenty twenty-seven the two hundred biggest law firms hired sixty percent fewer first-year lawyers than the year before.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "That same year an electrician on a data-centre job in Mesa could earn $210,000, working six 12-hour shifts a week for most of the year.",
+   "para": 14,
+   "spoken": "That same year an electrician on a data-centre job in Mesa could earn two hundred ten thousand dollars, working six twelve-hour shifts a week for most of the year.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The graduates marched in Washington that October, in suits.",
+   "para": 15,
+   "spoken": "The graduates marched in Washington that October, in suits.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "One banner read \"We Did Everything Right.\"",
+   "para": 15,
+   "spoken": "One banner read \"We Did Everything Right.\"",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "A Republican senator from Nebraska, Thomas Hale Corrigan, made the phrase his campaign slogan.",
+   "para": 15,
+   "spoken": "A Republican senator from Nebraska, Thomas Hale Corrigan, made the phrase his campaign slogan.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "He had spent years backing farmers who did not want data centres on their land, and he told the graduates the same thing he told the farmers: the people who decided this never asked you.",
+   "para": 15,
+   "spoken": "He had spent years backing farmers who did not want data centres on their land, and he told the graduates the same thing he told the farmers: the people who decided this never asked you.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "He won the presidency in 2028.",
+   "para": 15,
+   "spoken": "He won the presidency in twenty twenty-eight.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "He even came within three points in Fairfax County, Virginia, a suburb full of graduate degrees that Democrats had won by more than 30 points in 2024.",
+   "para": 15,
+   "spoken": "He even came within three points in Fairfax County, Virginia, a suburb full of graduate degrees that Democrats had won by more than thirty points in twenty twenty-four.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"The more schooling you'd had, the more likely you were to vote for us.",
+   "para": 16,
+   "parts": [
+    {
+     "spoken": "The more schooling you'd had, the more likely you were to vote for us.",
+     "voice": "standard:radio-female"
+    }
+   ]
+  },
+  {
+   "text": "God, I said that on a lot of panels,\" said Lena Bridgewater, 58, a Democratic pollster.",
+   "para": 16,
+   "parts": [
+    {
+     "spoken": "God, I said that on a lot of panels,",
+     "voice": "standard:radio-female"
+    },
+    {
+     "spoken": "said Lena Bridgewater, fifty-eight, a Democratic pollster.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"Those people were making pretty good money, too.",
+   "para": 16,
+   "parts": [
+    {
+     "spoken": "Those people were making pretty good money, too.",
+     "voice": "standard:radio-female"
+    }
+   ]
+  },
+  {
+   "text": "I didn't talk about that nearly as much.\"",
+   "para": 16,
+   "parts": [
+    {
+     "spoken": "I didn't talk about that nearly as much.",
+     "voice": "standard:radio-female"
+    }
+   ]
+  },
+  {
+   "text": "Why she files.",
+   "para": 17,
+   "spoken": "Why she files.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Nobody pays Whitcomb to write comments.",
+   "para": 18,
+   "spoken": "Nobody pays Whitcomb to write comments.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "She gives three reasons for doing it.",
+   "para": 18,
+   "spoken": "She gives three reasons for doing it.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The first is the cause.",
+   "para": 19,
+   "spoken": "The first is the cause.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Every new data centre runs the kind of software that does the junior work she trained for, and a power line is the one part of a data centre that has to pass through a public hearing.",
+   "para": 19,
+   "spoken": "Every new data centre runs the kind of software that does the junior work she trained for, and a power line is the one part of a data centre that has to pass through a public hearing.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"I can't stop the software,\" she said.",
+   "para": 19,
+   "parts": [
+    {
+     "spoken": "I can't stop the software,",
+     "voice": "standard:us-woman-young"
+    },
+    {
+     "spoken": "she said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"I can make the building wait.\"",
+   "para": 19,
+   "parts": [
+    {
+     "spoken": "I can make the building wait.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "The second is the job market.",
+   "para": 20,
+   "spoken": "The second is the job market.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "When the federal regulator that oversees the power grid proposed a rule in 2029 to speed up grid connections for data centres, it drew 1.4 million comments, most of them from young graduates like Whitcomb, each one argued separately.",
+   "para": 20,
+   "spoken": "When the federal regulator that oversees the power grid proposed a rule in twenty twenty-nine to speed up grid connections for data centres, it drew one point four million comments, most of them from young graduates like Whitcomb, each one argued separately.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The law says an agency must answer every serious point raised, or a court can throw its rule out.",
+   "para": 20,
+   "spoken": "The law says an agency must answer every serious point raised, or a court can throw its rule out.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "To get through them, the agency advertised 120 lawyer jobs, each lasting two years.",
+   "para": 20,
+   "spoken": "To get through them, the agency advertised one hundred twenty lawyer jobs, each lasting two years.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "It received 19,000 applications.",
+   "para": 20,
+   "spoken": "It received nineteen thousand applications.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Hiring managers there now ask candidates for their docket record, the list of comments they have filed.",
+   "para": 20,
+   "spoken": "Hiring managers there now ask candidates for their docket record, the list of comments they have filed.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Whitcomb applied.",
+   "para": 20,
+   "spoken": "Whitcomb applied.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "She is still waiting.",
+   "para": 20,
+   "spoken": "She is still waiting.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The third is company.",
+   "para": 21,
+   "spoken": "The third is company.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "She and about 300 other graduates in Arizona share a spreadsheet of open comment periods and split them up.",
+   "para": 21,
+   "spoken": "She and about three hundred other graduates in Arizona share a spreadsheet of open comment periods and split them up.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"It was seven years of school, and this is honestly the only thing I know how to do,\" she said.",
+   "para": 21,
+   "parts": [
+    {
+     "spoken": "It was seven years of school, and this is honestly the only thing I know how to do,",
+     "voice": "standard:us-woman-young"
+    },
+    {
+     "spoken": "she said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"Most of them take me about a day.\"",
+   "para": 21,
+   "parts": [
+    {
+     "spoken": "Most of them take me about a day.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "The comments work.",
+   "para": 22,
+   "spoken": "The comments work.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Several writers spotted a gap in the federal rule: if two data centres were due to share a substation and one pulled out, would the engineering study have to start over?",
+   "para": 22,
+   "spoken": "Several writers spotted a gap in the federal rule: if two data centres were due to share a substation and one pulled out, would the engineering study have to start over?",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The agency reopened the rule to answer that question, and it is still not final.",
+   "para": 22,
+   "spoken": "The agency reopened the rule to answer that question, and it is still not final.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Utilities, unsure which rules will apply, have slowed their own approvals.",
+   "para": 22,
+   "spoken": "Utilities, unsure which rules will apply, have slowed their own approvals.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Data centres now wait an average of 14 months longer for power than when the rule was proposed.",
+   "para": 22,
+   "spoken": "Data centres now wait an average of fourteen months longer for power than when the rule was proposed.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Some developers have stopped waiting and are building gas turbines on site, which need only a county air permit.",
+   "para": 22,
+   "spoken": "Some developers have stopped waiting and are building gas turbines on site, which need only a county air permit.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Whitcomb has started writing to the county.",
+   "para": 22,
+   "spoken": "Whitcomb has started writing to the county.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Across the cul-de-sac, Arriaga signed the auction papers on the hood of his truck.",
+   "para": 23,
+   "spoken": "Across the cul-de-sac, Arriaga signed the auction papers on the hood of his truck.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "He plans to rent the house out.",
+   "para": 23,
+   "spoken": "He plans to rent the house out.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "He said the delays had not cost him work, because turbines need wiring too.",
+   "para": 23,
+   "spoken": "He said the delays had not cost him work, because turbines need wiring too.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "He said he felt bad about the lawyers.",
+   "para": 23,
+   "spoken": "He said he felt bad about the lawyers.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The ladder levy.",
+   "para": 24,
+   "spoken": "The ladder levy.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "In June 2029 President Corrigan signed the First Rung Act.",
+   "para": 25,
+   "spoken": "In June twenty twenty-nine President Corrigan signed the First Rung Act.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Any company with more than $1 billion in US revenue must keep the same share of beginners, people in their first two years of work, on its payroll as it had in 2019.",
+   "para": 25,
+   "spoken": "Any company with more than one billion dollars in US revenue must keep the same share of beginners, people in their first two years of work, on its payroll as it had in twenty nineteen.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "A company that falls short pays a charge of 4% of its entire US payroll.",
+   "para": 25,
+   "spoken": "A company that falls short pays a charge of four percent of its entire US payroll.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Everyone calls it the ladder levy.",
+   "para": 25,
+   "spoken": "Everyone calls it the ladder levy.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The Treasury reported in September that 58% of the companies covered simply paid it.",
+   "para": 26,
+   "spoken": "The Treasury reported in September that fifty-eight percent of the companies covered simply paid it.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "For others, the charge has an odd effect.",
+   "para": 26,
+   "spoken": "For others, the charge has an odd effect.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "A company with a $100 million payroll that is one beginner short owes $4 million, so it hires one beginner, whether or not it has work for them.",
+   "para": 26,
+   "spoken": "A company with a one hundred million dollars payroll that is one beginner short owes four million dollars, so it hires one beginner, whether or not it has work for them.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Critics call these jobs \"levy seats.\"",
+   "para": 26,
+   "spoken": "Critics call these jobs \"levy seats.\"",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"What we've got is people being paid to sit there,\" said Warren Aldous, 44, an economist in Phoenix who supported the law and now has doubts.",
+   "para": 27,
+   "parts": [
+    {
+     "spoken": "What we've got is people being paid to sit there,",
+     "voice": "standard:story-male-noir"
+    },
+    {
+     "spoken": "said Warren Aldous, forty-four, an economist in Phoenix who supported the law and now has doubts.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"A first-year analyst used to learn by doing the dull work.",
+   "para": 27,
+   "parts": [
+    {
+     "spoken": "A first-year analyst used to learn by doing the dull work.",
+     "voice": "standard:story-male-noir"
+    }
+   ]
+  },
+  {
+   "text": "That's all done before she sits down now.",
+   "para": 27,
+   "parts": [
+    {
+     "spoken": "That's all done before she sits down now.",
+     "voice": "standard:story-male-noir"
+    }
+   ]
+  },
+  {
+   "text": "The law can make a firm give her a desk, but I don't know how you write a statute that makes anybody train her.\"",
+   "para": 27,
+   "parts": [
+    {
+     "spoken": "The law can make a firm give her a desk, but I don't know how you write a statute that makes anybody train her.",
+     "voice": "standard:story-male-noir"
+    }
+   ]
+  },
+  {
+   "text": "The race.",
+   "para": 28,
+   "spoken": "The race.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "At the union hall of the electricians' local in Phoenix, 9,000 people applied this year for 450 places in the five-year apprenticeship.",
+   "para": 29,
+   "spoken": "At the union hall of the electricians' local in Phoenix, nine thousand people applied this year for four hundred fifty places in the five-year apprenticeship.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Most of the new apprentices have college degrees.",
+   "para": 29,
+   "spoken": "Most of the new apprentices have college degrees.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Union members have started asking why their own sons did not get in.",
+   "para": 29,
+   "spoken": "Union members have started asking why their own sons did not get in.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Dale Ochoa, 51, a former lineworker, is the Democratic candidate for the House seat that covers Whitcomb's street.",
+   "para": 30,
+   "spoken": "Dale Ochoa, fifty-one, a former lineworker, is the Democratic candidate for the House seat that covers Whitcomb's street.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"I've got three thousand college graduates who want to learn how to run wire,\" he said at the hall on Thursday.",
+   "para": 30,
+   "parts": [
+    {
+     "spoken": "I've got three thousand college graduates who want to learn how to run wire,",
+     "voice": "standard:us-man-southern"
+    },
+    {
+     "spoken": "he said at the hall on Thursday.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"And their neighbors are writing in to stop the jobs we'd send those kids out on.",
+   "para": 30,
+   "parts": [
+    {
+     "spoken": "And their neighbors are writing in to stop the jobs we'd send those kids out on.",
+     "voice": "standard:us-man-southern"
+    }
+   ]
+  },
+  {
+   "text": "I've had it explained to me a few times now and I still don't get it.\"",
+   "para": 30,
+   "parts": [
+    {
+     "spoken": "I've had it explained to me a few times now and I still don't get it.",
+     "voice": "standard:us-man-southern"
+    }
+   ]
+  },
+  {
+   "text": "His Republican opponent, Priya Cole, 36, is a lawyer who lost her job at a firm in 2027.",
+   "para": 31,
+   "spoken": "His Republican opponent, Priya Cole, thirty-six, is a lawyer who lost her job at a firm in twenty twenty-seven.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"He's offering my voters a job they didn't train for,\" she said.",
+   "para": 31,
+   "parts": [
+    {
+     "spoken": "He's offering my voters a job they didn't train for,",
+     "voice": "standard:story-female"
+    },
+    {
+     "spoken": "she said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"These are people with $200,000 in loans for one specific career.\"",
+   "para": 31,
+   "parts": [
+    {
+     "spoken": "These are people with two hundred thousand dollars in loans for one specific career.",
+     "voice": "standard:story-female"
+    }
+   ]
+  },
+  {
+   "text": "The two parties have swapped more than voters.",
+   "para": 32,
+   "spoken": "The two parties have swapped more than voters.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Cole defends the 1946 law that makes agencies take public comment.",
+   "para": 32,
+   "spoken": "Cole defends the nineteen forty-six law that makes agencies take public comment.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Ochoa backs a bill that would limit each person to one comment of five pages.",
+   "para": 32,
+   "spoken": "Ochoa backs a bill that would limit each person to one comment of five pages.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Polls put the race within two points.",
+   "para": 32,
+   "spoken": "Polls put the race within two points.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "On Tuesday Whitcomb filed her comment at 4:40, twenty minutes before it was due, and carried the folding chair back into her parents' garage.",
+   "para": 33,
+   "spoken": "On Tuesday Whitcomb filed her comment at four:forty, twenty minutes before it was due, and carried the folding chair back into her parents' garage.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Arriaga's truck was still in the driveway across the cul-de-sac.",
+   "para": 33,
+   "spoken": "Arriaga's truck was still in the driveway across the cul-de-sac.",
+   "voice": "standard:radio-male"
+  }
+ ]
+}
