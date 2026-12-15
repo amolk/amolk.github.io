@@ -1,0 +1,3082 @@
+{
+ "tts_job": 1,
+ "sound": "standard",
+ "lang": "en",
+ "locale": null,
+ "sounds": [
+  "standard",
+  "indic"
+ ],
+ "voices": null,
+ "cast": true,
+ "narrators": {
+  "Narrator 1": "standard:radio-male",
+  "Narrator 2": "standard:radio-female-british"
+ },
+ "characters": [
+  {
+   "name": "Gauri",
+   "gender": "female",
+   "age": "adult",
+   "accent": "Indian English",
+   "voice": "indic:Malini",
+   "assigned": true
+  },
+  {
+   "name": "Raghav",
+   "gender": "male",
+   "age": "54",
+   "accent": "Indian English",
+   "voice": "indic:Vasant",
+   "assigned": true
+  },
+  {
+   "name": "Keane",
+   "gender": "female",
+   "age": "adult",
+   "accent": "Irish",
+   "voice": "standard:irish-woman",
+   "assigned": true
+  },
+  {
+   "name": "Anvi",
+   "gender": "female",
+   "age": "27",
+   "accent": "American",
+   "voice": "standard:us-woman-young",
+   "assigned": true
+  },
+  {
+   "name": "Claire Fenwick",
+   "gender": "female",
+   "age": "36",
+   "accent": "British (Midlands)",
+   "voice": "standard:australian-woman",
+   "assigned": true
+  }
+ ],
+ "transcript": "fb01c063261f8110",
+ "spans": [
+  {
+   "id": 1,
+   "units": [
+    3
+   ],
+   "text": "thrand.",
+   "ranges": [
+    {
+     "unit": 3,
+     "start": 88,
+     "end": 95
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 2,
+   "units": [
+    13
+   ],
+   "text": "He was terrible at reading and good at everything else,",
+   "ranges": [
+    {
+     "unit": 13,
+     "start": 1,
+     "end": 56
+    }
+   ],
+   "character": "Gauri"
+  },
+  {
+   "id": 3,
+   "units": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "text": "Talking, mostly. The bus driver knew our whole life. And from about 5 he'd sit up with his dad after dinner asking things. Where do thoughts go. What does it mean to be alive. Can you be friends with a tree. If a Star Trek transporter takes you apart and builds you again, is it still you. I'd go to bed and they'd still be at it.",
+   "ranges": [
+    {
+     "unit": 14,
+     "start": 1,
+     "end": 17
+    },
+    {
+     "unit": 15,
+     "start": 0,
+     "end": 35
+    },
+    {
+     "unit": 16,
+     "start": 0,
+     "end": 69
+    },
+    {
+     "unit": 17,
+     "start": 0,
+     "end": 21
+    },
+    {
+     "unit": 18,
+     "start": 0,
+     "end": 30
+    },
+    {
+     "unit": 19,
+     "start": 0,
+     "end": 31
+    },
+    {
+     "unit": 20,
+     "start": 0,
+     "end": 81
+    },
+    {
+     "unit": 21,
+     "start": 0,
+     "end": 40
+    }
+   ],
+   "character": "Gauri"
+  },
+  {
+   "id": 4,
+   "units": [
+    38
+   ],
+   "text": "I held his hand and I told him I'd bring him back,",
+   "ranges": [
+    {
+     "unit": 38,
+     "start": 1,
+     "end": 51
+    }
+   ],
+   "character": "Raghav"
+  },
+  {
+   "id": 5,
+   "units": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+   ],
+   "text": "Not him exactly. A brother, a twin. I knew Vedant would understand. I said, whatever it takes, I'll do it. I don't know if he heard me. The nurses said sometimes they can hear.",
+   "ranges": [
+    {
+     "unit": 39,
+     "start": 1,
+     "end": 17
+    },
+    {
+     "unit": 40,
+     "start": 0,
+     "end": 18
+    },
+    {
+     "unit": 41,
+     "start": 0,
+     "end": 31
+    },
+    {
+     "unit": 42,
+     "start": 0,
+     "end": 38
+    },
+    {
+     "unit": 43,
+     "start": 0,
+     "end": 28
+    },
+    {
+     "unit": 44,
+     "start": 0,
+     "end": 40
+    }
+   ],
+   "character": "Raghav"
+  },
+  {
+   "id": 6,
+   "units": [
+    47
+   ],
+   "text": "Everybody was very kind about it,",
+   "ranges": [
+    {
+     "unit": 47,
+     "start": 1,
+     "end": 34
+    }
+   ],
+   "character": "Raghav"
+  },
+  {
+   "id": 7,
+   "units": [
+    48
+   ],
+   "text": "You could see they thought I'd lost it a bit.",
+   "ranges": [
+    {
+     "unit": 48,
+     "start": 1,
+     "end": 46
+    }
+   ],
+   "character": "Raghav"
+  },
+  {
+   "id": 8,
+   "units": [
+    51,
+    52
+   ],
+   "text": "He had his plan. I had Anvi to get to school.",
+   "ranges": [
+    {
+     "unit": 51,
+     "start": 1,
+     "end": 17
+    },
+    {
+     "unit": 52,
+     "start": 0,
+     "end": 28
+    }
+   ],
+   "character": "Gauri"
+  },
+  {
+   "id": 9,
+   "units": [
+    66
+   ],
+   "text": "immortal.",
+   "ranges": [
+    {
+     "unit": 66,
+     "start": 16,
+     "end": 25
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 10,
+   "units": [
+    77
+   ],
+   "text": "We were braced for resentment,",
+   "ranges": [
+    {
+     "unit": 77,
+     "start": 1,
+     "end": 31
+    }
+   ],
+   "character": "Keane"
+  },
+  {
+   "id": 11,
+   "units": [
+    78,
+    79,
+    80,
+    81
+   ],
+   "text": "What we got was hero worship. They don't think of themselves as the copy. They think of themselves as the little brother. The big brother just happens to be dead.",
+   "ranges": [
+    {
+     "unit": 78,
+     "start": 1,
+     "end": 30
+    },
+    {
+     "unit": 79,
+     "start": 0,
+     "end": 43
+    },
+    {
+     "unit": 80,
+     "start": 0,
+     "end": 47
+    },
+    {
+     "unit": 81,
+     "start": 0,
+     "end": 40
+    }
+   ],
+   "character": "Keane"
+  },
+  {
+   "id": 12,
+   "units": [
+    86
+   ],
+   "text": "zee",
+   "ranges": [
+    {
+     "unit": 86,
+     "start": 9,
+     "end": 12
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 13,
+   "units": [
+    87
+   ],
+   "text": "I tell him, you don't have to like what Vedant liked,",
+   "ranges": [
+    {
+     "unit": 87,
+     "start": 1,
+     "end": 54
+    }
+   ],
+   "character": "Gauri"
+  },
+  {
+   "id": 14,
+   "units": [
+    88,
+    89
+   ],
+   "text": "He says he knows. Then he puts the video on again.",
+   "ranges": [
+    {
+     "unit": 88,
+     "start": 1,
+     "end": 18
+    },
+    {
+     "unit": 89,
+     "start": 0,
+     "end": 32
+    }
+   ],
+   "character": "Gauri"
+  },
+  {
+   "id": 15,
+   "units": [
+    93
+   ],
+   "text": "The first time I saw him do the ear thing, I had to go and sit in the car,",
+   "ranges": [
+    {
+     "unit": 93,
+     "start": 1,
+     "end": 75
+    }
+   ],
+   "character": "Raghav"
+  },
+  {
+   "id": 16,
+   "units": [
+    94,
+    95,
+    96,
+    97
+   ],
+   "text": "You raise a child to become someone. The reading, the swimming, the questions at dinner, all of it, because you want to see who he turns into. With Vedant, that just stopped, at 8. You don't get to find out.",
+   "ranges": [
+    {
+     "unit": 94,
+     "start": 1,
+     "end": 37
+    },
+    {
+     "unit": 95,
+     "start": 0,
+     "end": 105
+    },
+    {
+     "unit": 96,
+     "start": 0,
+     "end": 37
+    },
+    {
+     "unit": 97,
+     "start": 0,
+     "end": 26
+    }
+   ],
+   "character": "Raghav"
+  },
+  {
+   "id": 17,
+   "units": [
+    99,
+    100
+   ],
+   "text": "I know Amar is not him. But, I still get to see it through - through Amar.",
+   "ranges": [
+    {
+     "unit": 99,
+     "start": 1,
+     "end": 24
+    },
+    {
+     "unit": 100,
+     "start": 0,
+     "end": 50
+    }
+   ],
+   "character": "Raghav"
+  },
+  {
+   "id": 18,
+   "units": [
+    102,
+    103,
+    104
+   ],
+   "text": "We had all this love with nowhere to put it. So now Amar gets his share, plus Vedant's. Poor kid!",
+   "ranges": [
+    {
+     "unit": 102,
+     "start": 1,
+     "end": 45
+    },
+    {
+     "unit": 103,
+     "start": 0,
+     "end": 42
+    },
+    {
+     "unit": 104,
+     "start": 0,
+     "end": 9
+    }
+   ],
+   "character": "Raghav"
+  },
+  {
+   "id": 19,
+   "units": [
+    108
+   ],
+   "text": "Some days I'm more his mum than his sister,",
+   "ranges": [
+    {
+     "unit": 108,
+     "start": 1,
+     "end": 44
+    }
+   ],
+   "character": "Anvi"
+  },
+  {
+   "id": 20,
+   "units": [
+    109,
+    110,
+    111
+   ],
+   "text": "I love him to bits, put that in. But I lost my brother, and then my parents spent nine years getting him back, and I was the kid who was still here. Now there's a little boy trying to be Vedant by watching videos on my phone.",
+   "ranges": [
+    {
+     "unit": 109,
+     "start": 1,
+     "end": 33
+    },
+    {
+     "unit": 110,
+     "start": 0,
+     "end": 115
+    },
+    {
+     "unit": 111,
+     "start": 0,
+     "end": 76
+    }
+   ],
+   "character": "Anvi"
+  },
+  {
+   "id": 21,
+   "units": [
+    113,
+    114,
+    115
+   ],
+   "text": "The videos stop at 8. He'll be 8 next year. After that there's nothing to copy.",
+   "ranges": [
+    {
+     "unit": 113,
+     "start": 1,
+     "end": 22
+    },
+    {
+     "unit": 114,
+     "start": 0,
+     "end": 21
+    },
+    {
+     "unit": 115,
+     "start": 0,
+     "end": 35
+    }
+   ],
+   "character": "Anvi"
+  },
+  {
+   "id": 22,
+   "units": [
+    121
+   ],
+   "text": "The sevens and eights are just coming up,",
+   "ranges": [
+    {
+     "unit": 121,
+     "start": 1,
+     "end": 42
+    }
+   ],
+   "character": "Keane"
+  },
+  {
+   "id": 23,
+   "units": [
+    122
+   ],
+   "text": "It's the thing I'd most like to get right, and we don't know yet.",
+   "ranges": [
+    {
+     "unit": 122,
+     "start": 1,
+     "end": 66
+    }
+   ],
+   "character": "Keane"
+  },
+  {
+   "id": 24,
+   "units": [
+    127,
+    128
+   ],
+   "text": "We know Isla. She's funny, she sleeps, she eats her vegetables,",
+   "ranges": [
+    {
+     "unit": 127,
+     "start": 1,
+     "end": 14
+    },
+    {
+     "unit": 128,
+     "start": 0,
+     "end": 49
+    }
+   ],
+   "character": "Claire Fenwick"
+  },
+  {
+   "id": 25,
+   "units": [
+    130,
+    131,
+    132
+   ],
+   "text": "Her twin wouldn't. Another one of her, without the kidney gene. That's all we're asking.",
+   "ranges": [
+    {
+     "unit": 130,
+     "start": 1,
+     "end": 19
+    },
+    {
+     "unit": 131,
+     "start": 0,
+     "end": 44
+    },
+    {
+     "unit": 132,
+     "start": 0,
+     "end": 24
+    }
+   ],
+   "character": "Claire Fenwick"
+  }
+ ],
+ "ranges": [
+  {
+   "unit": 0,
+   "start": 0,
+   "end": 25,
+   "text": "Leicester, June 14, 2045.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 1,
+   "start": 0,
+   "end": 115,
+   "text": "A Leicester Boy Was Born 17 Years After His Twin. Like Many of Britain's 940 Later Twins, He Wants to Be Like Him..",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 2,
+   "start": 0,
+   "end": 16,
+   "text": "By Rachel Imrie.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 3,
+   "start": 0,
+   "end": 86,
+   "text": "On Monday morning Pauline Drury held up a card with a cartoon alien on it and the word",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 3,
+   "start": 88,
+   "end": 95,
+   "text": "thrand.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 4,
+   "start": 0,
+   "end": 79,
+   "text": "Amar Kulkarni, who is 6, read it back to her in a robot voice, and she laughed.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 5,
+   "start": 0,
+   "end": 99,
+   "text": "They were in the little room off the Year 1 classroom at Harrison Road Primary School in Leicester.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 6,
+   "start": 0,
+   "end": 91,
+   "text": "Every June, each child in Year 1, the English first grade, reads out 40 words to a teacher.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 7,
+   "start": 0,
+   "end": 104,
+   "text": "Half are made-up words, the ones with the aliens next to them, so nobody can have learned them by heart.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 8,
+   "start": 0,
+   "end": 20,
+   "text": "You need 32 to pass.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 9,
+   "start": 0,
+   "end": 12,
+   "text": "Amar got 38.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 10,
+   "start": 0,
+   "end": 58,
+   "text": "Drury, 63, has given the test in the same room since 2012.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 11,
+   "start": 0,
+   "end": 156,
+   "text": "When Amar started school, his parents gave her a reading plan from an American elementary school, dated 2028, for a seven-year-old who mixed up his letters.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 12,
+   "start": 0,
+   "end": 41,
+   "text": "The boy was Amar's older brother, Vedant.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 13,
+   "start": 1,
+   "end": 56,
+   "text": "He was terrible at reading and good at everything else,",
+   "speaker": "Gauri",
+   "voice": "indic:Malini"
+  },
+  {
+   "unit": 13,
+   "start": 58,
+   "end": 120,
+   "text": "said their mother, Gauri, who picked Amar up at three o'clock.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 14,
+   "start": 1,
+   "end": 17,
+   "text": "Talking, mostly.",
+   "speaker": "Gauri",
+   "voice": "indic:Malini"
+  },
+  {
+   "unit": 15,
+   "start": 0,
+   "end": 35,
+   "text": "The bus driver knew our whole life.",
+   "speaker": "Gauri",
+   "voice": "indic:Malini"
+  },
+  {
+   "unit": 16,
+   "start": 0,
+   "end": 69,
+   "text": "And from about 5 he'd sit up with his dad after dinner asking things.",
+   "speaker": "Gauri",
+   "voice": "indic:Malini"
+  },
+  {
+   "unit": 17,
+   "start": 0,
+   "end": 21,
+   "text": "Where do thoughts go.",
+   "speaker": "Gauri",
+   "voice": "indic:Malini"
+  },
+  {
+   "unit": 18,
+   "start": 0,
+   "end": 30,
+   "text": "What does it mean to be alive.",
+   "speaker": "Gauri",
+   "voice": "indic:Malini"
+  },
+  {
+   "unit": 19,
+   "start": 0,
+   "end": 31,
+   "text": "Can you be friends with a tree.",
+   "speaker": "Gauri",
+   "voice": "indic:Malini"
+  },
+  {
+   "unit": 20,
+   "start": 0,
+   "end": 81,
+   "text": "If a Star Trek transporter takes you apart and builds you again, is it still you.",
+   "speaker": "Gauri",
+   "voice": "indic:Malini"
+  },
+  {
+   "unit": 21,
+   "start": 0,
+   "end": 40,
+   "text": "I'd go to bed and they'd still be at it.",
+   "speaker": "Gauri",
+   "voice": "indic:Malini"
+  },
+  {
+   "unit": 22,
+   "start": 0,
+   "end": 47,
+   "text": "Vedant was killed in March 2029, when he was 8.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 23,
+   "start": 0,
+   "end": 119,
+   "text": "A man with a rifle walked into his school in Marlow Falls, a small town in the American Midwest, and shot six children.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 24,
+   "start": 0,
+   "end": 18,
+   "text": "Four of them died.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 25,
+   "start": 0,
+   "end": 70,
+   "text": "Amar was born nine and a half years later, from one of Vedant's cells.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 26,
+   "start": 0,
+   "end": 30,
+   "text": "He is Vedant's identical twin.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 27,
+   "start": 0,
+   "end": 136,
+   "text": "He is one of about 940 children born in Britain since 2037 under a law that lets parents whose child has died have a twin of that child.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 28,
+   "start": 0,
+   "end": 58,
+   "text": "The worry was that they would grow up feeling like copies.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 29,
+   "start": 0,
+   "end": 93,
+   "text": "A University of Leicester study that follows them has found something closer to the opposite.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 30,
+   "start": 0,
+   "end": 95,
+   "text": "And the idea of having a child you already know has spread to parents whose children are alive.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 31,
+   "start": 0,
+   "end": 21,
+   "text": "Nine years in a tank.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 32,
+   "start": 0,
+   "end": 108,
+   "text": "The Kulkarnis had moved to the United States from Mumbai in 2019, for Raghav Kulkarni's job at a university.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 33,
+   "start": 0,
+   "end": 37,
+   "text": "Their daughter, Anvi, was a year old.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 34,
+   "start": 0,
+   "end": 32,
+   "text": "Vedant was born two years later.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 35,
+   "start": 0,
+   "end": 64,
+   "text": "Vedant was flown to the children's hospital in the nearest city.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 36,
+   "start": 0,
+   "end": 95,
+   "text": "A little after seven that evening, a neurosurgeon told his parents he was not going to wake up.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 37,
+   "start": 0,
+   "end": 43,
+   "text": "Raghav went back in and sat next to Vedant.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 38,
+   "start": 1,
+   "end": 51,
+   "text": "I held his hand and I told him I'd bring him back,",
+   "speaker": "Raghav",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 38,
+   "start": 53,
+   "end": 80,
+   "text": "said Raghav, who is now 54.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 39,
+   "start": 1,
+   "end": 17,
+   "text": "Not him exactly.",
+   "speaker": "Raghav",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 40,
+   "start": 0,
+   "end": 18,
+   "text": "A brother, a twin.",
+   "speaker": "Raghav",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 41,
+   "start": 0,
+   "end": 31,
+   "text": "I knew Vedant would understand.",
+   "speaker": "Raghav",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 42,
+   "start": 0,
+   "end": 38,
+   "text": "I said, whatever it takes, I'll do it.",
+   "speaker": "Raghav",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 43,
+   "start": 0,
+   "end": 28,
+   "text": "I don't know if he heard me.",
+   "speaker": "Raghav",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 44,
+   "start": 0,
+   "end": 40,
+   "text": "The nurses said sometimes they can hear.",
+   "speaker": "Raghav",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 45,
+   "start": 0,
+   "end": 102,
+   "text": "Before the ventilator was turned off, Raghav asked the doctors to take a small piece of Vedant's skin.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 46,
+   "start": 0,
+   "end": 109,
+   "text": "He builds computer models of the brain for a living, and he knew living cells can be kept frozen for decades.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 47,
+   "start": 1,
+   "end": 34,
+   "text": "Everybody was very kind about it,",
+   "speaker": "Raghav",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 47,
+   "start": 36,
+   "end": 44,
+   "text": "he said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 48,
+   "start": 1,
+   "end": 46,
+   "text": "You could see they thought I'd lost it a bit.",
+   "speaker": "Raghav",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 49,
+   "start": 0,
+   "end": 22,
+   "text": "Gauri didn't stop him.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 50,
+   "start": 0,
+   "end": 70,
+   "text": "For about a year, she said, she didn't want to know the cells existed.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 51,
+   "start": 1,
+   "end": 17,
+   "text": "He had his plan.",
+   "speaker": "Gauri",
+   "voice": "indic:Malini"
+  },
+  {
+   "unit": 52,
+   "start": 0,
+   "end": 28,
+   "text": "I had Anvi to get to school.",
+   "speaker": "Gauri",
+   "voice": "indic:Malini"
+  },
+  {
+   "unit": 53,
+   "start": 0,
+   "end": 45,
+   "text": "The cells waited while the science caught up.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 54,
+   "start": 0,
+   "end": 79,
+   "text": "By 2030, labs using AI to run their experiments were cloning monkeys routinely.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 55,
+   "start": 0,
+   "end": 42,
+   "text": "By 2035 they no longer needed a donor egg.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 56,
+   "start": 0,
+   "end": 71,
+   "text": "A skin cell is wound back until it behaves like a newly fertilised egg.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 57,
+   "start": 0,
+   "end": 56,
+   "text": "Then it goes into the mother's womb like any IVF embryo.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 58,
+   "start": 0,
+   "end": 35,
+   "text": "Parliament changed the law in 2036.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 59,
+   "start": 0,
+   "end": 57,
+   "text": "It covers children who died between the ages of 1 and 12.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 60,
+   "start": 0,
+   "end": 105,
+   "text": "If a child died of something in their own genes, the clinic has to correct that gene in the embryo first.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 61,
+   "start": 0,
+   "end": 43,
+   "text": "None of this is legal in the United States.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 62,
+   "start": 0,
+   "end": 60,
+   "text": "You have to live in Britain for a year before you can apply.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 63,
+   "start": 0,
+   "end": 92,
+   "text": "Raghav took a job at the University of Leicester and the family moved in the summer of 2036.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 64,
+   "start": 0,
+   "end": 107,
+   "text": "Gauri said Raghav refreshed the tracking on his phone the whole time Vedant's cells were over the Atlantic.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 65,
+   "start": 0,
+   "end": 32,
+   "text": "Amar was born in September 2038.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 66,
+   "start": 0,
+   "end": 14,
+   "text": "The name means",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 66,
+   "start": 16,
+   "end": 25,
+   "text": "immortal.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 67,
+   "start": 0,
+   "end": 15,
+   "text": "Gauri chose it.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 68,
+   "start": 0,
+   "end": 15,
+   "text": "The cereal box.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 69,
+   "start": 0,
+   "end": 123,
+   "text": "Children's intensive care units in Britain now offer parents a skin sample along with the hand prints and the lock of hair.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 70,
+   "start": 0,
+   "end": 21,
+   "text": "Most parents say yes.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 71,
+   "start": 0,
+   "end": 17,
+   "text": "Few have used it.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 72,
+   "start": 0,
+   "end": 75,
+   "text": "Yearly health checks have found nothing that comes from being a later twin.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 73,
+   "start": 0,
+   "end": 57,
+   "text": "What the Leicester study did not plan for was the videos.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 74,
+   "start": 0,
+   "end": 83,
+   "text": "Last year Dr Ciara Keane's team interviewed the 260 old enough to answer questions.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 75,
+   "start": 0,
+   "end": 77,
+   "text": "Of those, 190 had watched videos of the older child, most of them many times.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 76,
+   "start": 0,
+   "end": 88,
+   "text": "About half of those had copied something on purpose: a laugh, a phrase, a football team.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 77,
+   "start": 1,
+   "end": 31,
+   "text": "We were braced for resentment,",
+   "speaker": "Keane",
+   "voice": "standard:irish-woman"
+  },
+  {
+   "unit": 77,
+   "start": 33,
+   "end": 44,
+   "text": "Keane said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 78,
+   "start": 1,
+   "end": 30,
+   "text": "What we got was hero worship.",
+   "speaker": "Keane",
+   "voice": "standard:irish-woman"
+  },
+  {
+   "unit": 79,
+   "start": 0,
+   "end": 43,
+   "text": "They don't think of themselves as the copy.",
+   "speaker": "Keane",
+   "voice": "standard:irish-woman"
+  },
+  {
+   "unit": 80,
+   "start": 0,
+   "end": 47,
+   "text": "They think of themselves as the little brother.",
+   "speaker": "Keane",
+   "voice": "standard:irish-woman"
+  },
+  {
+   "unit": 81,
+   "start": 0,
+   "end": 40,
+   "text": "The big brother just happens to be dead.",
+   "speaker": "Keane",
+   "voice": "standard:irish-woman"
+  },
+  {
+   "unit": 82,
+   "start": 0,
+   "end": 28,
+   "text": "The robot voice is Vedant's.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 83,
+   "start": 0,
+   "end": 131,
+   "text": "In a video from 2027, Vedant, then 6, reads the back of a cereal box to the camera as a robot and gets the giggles halfway through.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 84,
+   "start": 0,
+   "end": 110,
+   "text": "Amar found it on his sister's phone when he was 4 and has watched it, his mother reckons, a few hundred times.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 85,
+   "start": 0,
+   "end": 33,
+   "text": "His robot has an American accent.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 86,
+   "start": 0,
+   "end": 7,
+   "text": "He says",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 86,
+   "start": 9,
+   "end": 12,
+   "text": "zee",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 86,
+   "start": 14,
+   "end": 88,
+   "text": "for the last letter of the alphabet, and Drury has stopped correcting him.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 87,
+   "start": 1,
+   "end": 54,
+   "text": "I tell him, you don't have to like what Vedant liked,",
+   "speaker": "Gauri",
+   "voice": "indic:Malini"
+  },
+  {
+   "unit": 87,
+   "start": 56,
+   "end": 67,
+   "text": "Gauri said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 88,
+   "start": 1,
+   "end": 18,
+   "text": "He says he knows.",
+   "speaker": "Gauri",
+   "voice": "indic:Malini"
+  },
+  {
+   "unit": 89,
+   "start": 0,
+   "end": 32,
+   "text": "Then he puts the video on again.",
+   "speaker": "Gauri",
+   "voice": "indic:Malini"
+  },
+  {
+   "unit": 90,
+   "start": 0,
+   "end": 24,
+   "text": "Amar has Vedant's smile.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 91,
+   "start": 0,
+   "end": 60,
+   "text": "When he is thinking he pulls at his ear, the way Vedant did.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 92,
+   "start": 0,
+   "end": 32,
+   "text": "That isn't on any of the videos.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 93,
+   "start": 1,
+   "end": 75,
+   "text": "The first time I saw him do the ear thing, I had to go and sit in the car,",
+   "speaker": "Raghav",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 93,
+   "start": 77,
+   "end": 89,
+   "text": "Raghav said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 94,
+   "start": 1,
+   "end": 37,
+   "text": "You raise a child to become someone.",
+   "speaker": "Raghav",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 95,
+   "start": 0,
+   "end": 105,
+   "text": "The reading, the swimming, the questions at dinner, all of it, because you want to see who he turns into.",
+   "speaker": "Raghav",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 96,
+   "start": 0,
+   "end": 37,
+   "text": "With Vedant, that just stopped, at 8.",
+   "speaker": "Raghav",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 97,
+   "start": 0,
+   "end": 26,
+   "text": "You don't get to find out.",
+   "speaker": "Raghav",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 98,
+   "start": 0,
+   "end": 10,
+   "text": "He paused.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 99,
+   "start": 1,
+   "end": 24,
+   "text": "I know Amar is not him.",
+   "speaker": "Raghav",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 100,
+   "start": 0,
+   "end": 50,
+   "text": "But, I still get to see it through - through Amar.",
+   "speaker": "Raghav",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 101,
+   "start": 0,
+   "end": 15,
+   "text": "Then he smiled.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 102,
+   "start": 1,
+   "end": 45,
+   "text": "We had all this love with nowhere to put it.",
+   "speaker": "Raghav",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 103,
+   "start": 0,
+   "end": 42,
+   "text": "So now Amar gets his share, plus Vedant's.",
+   "speaker": "Raghav",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 104,
+   "start": 0,
+   "end": 9,
+   "text": "Poor kid!",
+   "speaker": "Raghav",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 105,
+   "start": 0,
+   "end": 54,
+   "text": "Their sister, Anvi, now 27, shot most of those videos.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 106,
+   "start": 0,
+   "end": 28,
+   "text": "She was 11 when Vedant died.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 107,
+   "start": 0,
+   "end": 111,
+   "text": "She lives ten minutes away, does the school run twice a week, and in her parents' wills she is Amar's guardian.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 108,
+   "start": 1,
+   "end": 44,
+   "text": "Some days I'm more his mum than his sister,",
+   "speaker": "Anvi",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 108,
+   "start": 46,
+   "end": 55,
+   "text": "she said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 109,
+   "start": 1,
+   "end": 33,
+   "text": "I love him to bits, put that in.",
+   "speaker": "Anvi",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 110,
+   "start": 0,
+   "end": 115,
+   "text": "But I lost my brother, and then my parents spent nine years getting him back, and I was the kid who was still here.",
+   "speaker": "Anvi",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 111,
+   "start": 0,
+   "end": 76,
+   "text": "Now there's a little boy trying to be Vedant by watching videos on my phone.",
+   "speaker": "Anvi",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 112,
+   "start": 0,
+   "end": 12,
+   "text": "She stopped.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 113,
+   "start": 1,
+   "end": 22,
+   "text": "The videos stop at 8.",
+   "speaker": "Anvi",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 114,
+   "start": 0,
+   "end": 21,
+   "text": "He'll be 8 next year.",
+   "speaker": "Anvi",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 115,
+   "start": 0,
+   "end": 35,
+   "text": "After that there's nothing to copy.",
+   "speaker": "Anvi",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 116,
+   "start": 0,
+   "end": 108,
+   "text": "At least three companies will make new videos of a dead child from the old ones, a year older each birthday.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 117,
+   "start": 0,
+   "end": 28,
+   "text": "Keane asks families to wait.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 118,
+   "start": 0,
+   "end": 42,
+   "text": "Anvi said nobody is getting her originals.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 119,
+   "start": 0,
+   "end": 118,
+   "text": "Keane's team now visits each family in the months before the later twin reaches the age at which the older child died.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 120,
+   "start": 0,
+   "end": 94,
+   "text": "So far those have mostly been brothers and sisters who died as toddlers, with little on video.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 121,
+   "start": 1,
+   "end": 42,
+   "text": "The sevens and eights are just coming up,",
+   "speaker": "Keane",
+   "voice": "standard:irish-woman"
+  },
+  {
+   "unit": 121,
+   "start": 44,
+   "end": 55,
+   "text": "Keane said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 122,
+   "start": 1,
+   "end": 66,
+   "text": "It's the thing I'd most like to get right, and we don't know yet.",
+   "speaker": "Keane",
+   "voice": "standard:irish-woman"
+  },
+  {
+   "unit": 123,
+   "start": 0,
+   "end": 25,
+   "text": "A child you already know.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 124,
+   "start": 0,
+   "end": 48,
+   "text": "The Kulkarnis wanted back a child they had lost.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 125,
+   "start": 0,
+   "end": 65,
+   "text": "Parents whose children were alive began to ask the next question.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 126,
+   "start": 0,
+   "end": 86,
+   "text": "If you have a healthy child you love, why take a chance on a stranger the second time?",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 127,
+   "start": 1,
+   "end": 14,
+   "text": "We know Isla.",
+   "speaker": "Claire Fenwick",
+   "voice": "standard:australian-woman"
+  },
+  {
+   "unit": 128,
+   "start": 0,
+   "end": 49,
+   "text": "She's funny, she sleeps, she eats her vegetables,",
+   "speaker": "Claire Fenwick",
+   "voice": "standard:australian-woman"
+  },
+  {
+   "unit": 128,
+   "start": 51,
+   "end": 85,
+   "text": "said Claire Fenwick, 36, of Derby.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 129,
+   "start": 0,
+   "end": 78,
+   "text": "Her daughter, who is 4, carries a gene that raises her risk of kidney disease.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 130,
+   "start": 1,
+   "end": 19,
+   "text": "Her twin wouldn't.",
+   "speaker": "Claire Fenwick",
+   "voice": "standard:australian-woman"
+  },
+  {
+   "unit": 131,
+   "start": 0,
+   "end": 44,
+   "text": "Another one of her, without the kidney gene.",
+   "speaker": "Claire Fenwick",
+   "voice": "standard:australian-woman"
+  },
+  {
+   "unit": 132,
+   "start": 0,
+   "end": 24,
+   "text": "That's all we're asking.",
+   "speaker": "Claire Fenwick",
+   "voice": "standard:australian-woman"
+  },
+  {
+   "unit": 133,
+   "start": 0,
+   "end": 107,
+   "text": "A petition to allow twins of living children got 164,000 signatures and a debate in Parliament in February.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 134,
+   "start": 0,
+   "end": 23,
+   "text": "The government said no.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 135,
+   "start": 0,
+   "end": 74,
+   "text": "The loudest complaint about the 2036 law comes from parents it leaves out.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 136,
+   "start": 0,
+   "end": 90,
+   "text": "Most children who die in Britain die before their first birthday, and the law starts at 1.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 137,
+   "start": 0,
+   "end": 36,
+   "text": "Families who could pay did not wait.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 138,
+   "start": 0,
+   "end": 63,
+   "text": "In 2038 two countries began licensing twins of living children.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 139,
+   "start": 0,
+   "end": 77,
+   "text": "At least seven do now, and the nearest is a four-hour flight from Birmingham.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 140,
+   "start": 0,
+   "end": 69,
+   "text": "The mother flies out for the embryo transfer and comes home pregnant.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 141,
+   "start": 0,
+   "end": 66,
+   "text": "The baby is born in an NHS hospital, and no British law is broken.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 142,
+   "start": 0,
+   "end": 110,
+   "text": "Last year about 1,300 were born that way in England, more than all the later twins born in Britain since 2037.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 143,
+   "start": 0,
+   "end": 32,
+   "text": "One of them is at Harrison Road.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 144,
+   "start": 0,
+   "end": 85,
+   "text": "Rosie Walsh, 6, is the identical twin of her sister Ellie, 9, born three years later.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 145,
+   "start": 0,
+   "end": 74,
+   "text": "Ellie takes a tablet every morning for an inherited cholesterol condition.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 146,
+   "start": 0,
+   "end": 67,
+   "text": "Rosie had the gene corrected before she was born and takes nothing.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 147,
+   "start": 0,
+   "end": 38,
+   "text": "Nobody is studying the older children.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 148,
+   "start": 0,
+   "end": 62,
+   "text": "Rosie read the alien words on Monday in the same room as Amar.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 149,
+   "start": 0,
+   "end": 54,
+   "text": "Drury, who has taught them both, said Rosie is louder.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  }
+ ],
+ "estimate": {
+  "characters": 8919,
+  "by_sound": {
+   "standard": {
+    "characters": 7643,
+    "usd": 0.0
+   },
+   "indic": {
+    "characters": 1276,
+    "usd": 0.0
+   }
+  },
+  "usd": 0.0
+ },
+ "units": [
+  {
+   "text": "Leicester, June 14, 2045.",
+   "para": 0,
+   "spoken": "Leicester, June fourteen, twenty forty-five.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "A Leicester Boy Was Born 17 Years After His Twin. Like Many of Britain's 940 Later Twins, He Wants to Be Like Him..",
+   "para": 0,
+   "spoken": "A Leicester Boy Was Born seventeen Years After His Twin. Like Many of Britain's nine hundred forty Later Twins, He Wants to Be Like Him..",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "By Rachel Imrie.",
+   "para": 1,
+   "spoken": "By Rachel Imrie.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "On Monday morning Pauline Drury held up a card with a cartoon alien on it and the word \"thrand.\"",
+   "para": 2,
+   "spoken": "On Monday morning Pauline Drury held up a card with a cartoon alien on it and the word \"thrand.\"",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Amar Kulkarni, who is 6, read it back to her in a robot voice, and she laughed.",
+   "para": 2,
+   "spoken": "Amar Kulkarni, who is six, read it back to her in a robot voice, and she laughed.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "They were in the little room off the Year 1 classroom at Harrison Road Primary School in Leicester.",
+   "para": 3,
+   "spoken": "They were in the little room off the Year one classroom at Harrison Road Primary School in Leicester.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Every June, each child in Year 1, the English first grade, reads out 40 words to a teacher.",
+   "para": 3,
+   "spoken": "Every June, each child in Year one, the English first grade, reads out forty words to a teacher.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Half are made-up words, the ones with the aliens next to them, so nobody can have learned them by heart.",
+   "para": 3,
+   "spoken": "Half are made-up words, the ones with the aliens next to them, so nobody can have learned them by heart.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "You need 32 to pass.",
+   "para": 3,
+   "spoken": "You need thirty-two to pass.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Amar got 38.",
+   "para": 3,
+   "spoken": "Amar got thirty-eight.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Drury, 63, has given the test in the same room since 2012.",
+   "para": 4,
+   "spoken": "Drury, sixty-three, has given the test in the same room since twenty twelve.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "When Amar started school, his parents gave her a reading plan from an American elementary school, dated 2028, for a seven-year-old who mixed up his letters.",
+   "para": 4,
+   "spoken": "When Amar started school, his parents gave her a reading plan from an American elementary school, dated twenty twenty-eight, for a seven-year-old who mixed up his letters.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The boy was Amar's older brother, Vedant.",
+   "para": 4,
+   "spoken": "The boy was Amar's older brother, Vedant.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"He was terrible at reading and good at everything else,\" said their mother, Gauri, who picked Amar up at three o'clock.",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "He was terrible at reading and good at everything else,",
+     "voice": "indic:Malini"
+    },
+    {
+     "spoken": "said their mother, Gauri, who picked Amar up at three o'clock.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"Talking, mostly.",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "Talking, mostly.",
+     "voice": "indic:Malini"
+    }
+   ]
+  },
+  {
+   "text": "The bus driver knew our whole life.",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "The bus driver knew our whole life.",
+     "voice": "indic:Malini"
+    }
+   ]
+  },
+  {
+   "text": "And from about 5 he'd sit up with his dad after dinner asking things.",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "And from about five he'd sit up with his dad after dinner asking things.",
+     "voice": "indic:Malini"
+    }
+   ]
+  },
+  {
+   "text": "Where do thoughts go.",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "Where do thoughts go.",
+     "voice": "indic:Malini"
+    }
+   ]
+  },
+  {
+   "text": "What does it mean to be alive.",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "What does it mean to be alive.",
+     "voice": "indic:Malini"
+    }
+   ]
+  },
+  {
+   "text": "Can you be friends with a tree.",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "Can you be friends with a tree.",
+     "voice": "indic:Malini"
+    }
+   ]
+  },
+  {
+   "text": "If a Star Trek transporter takes you apart and builds you again, is it still you.",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "If a Star Trek transporter takes you apart and builds you again, is it still you.",
+     "voice": "indic:Malini"
+    }
+   ]
+  },
+  {
+   "text": "I'd go to bed and they'd still be at it.\"",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "I'd go to bed and they'd still be at it.",
+     "voice": "indic:Malini"
+    }
+   ]
+  },
+  {
+   "text": "Vedant was killed in March 2029, when he was 8.",
+   "para": 6,
+   "spoken": "Vedant was killed in March twenty twenty-nine, when he was eight.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "A man with a rifle walked into his school in Marlow Falls, a small town in the American Midwest, and shot six children.",
+   "para": 6,
+   "spoken": "A man with a rifle walked into his school in Marlow Falls, a small town in the American Midwest, and shot six children.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Four of them died.",
+   "para": 6,
+   "spoken": "Four of them died.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Amar was born nine and a half years later, from one of Vedant's cells.",
+   "para": 6,
+   "spoken": "Amar was born nine and a half years later, from one of Vedant's cells.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "He is Vedant's identical twin.",
+   "para": 6,
+   "spoken": "He is Vedant's identical twin.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "He is one of about 940 children born in Britain since 2037 under a law that lets parents whose child has died have a twin of that child.",
+   "para": 7,
+   "spoken": "He is one of about nine hundred forty children born in Britain since twenty thirty-seven under a law that lets parents whose child has died have a twin of that child.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The worry was that they would grow up feeling like copies.",
+   "para": 7,
+   "spoken": "The worry was that they would grow up feeling like copies.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "A University of Leicester study that follows them has found something closer to the opposite.",
+   "para": 7,
+   "spoken": "A University of Leicester study that follows them has found something closer to the opposite.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "And the idea of having a child you already know has spread to parents whose children are alive.",
+   "para": 7,
+   "spoken": "And the idea of having a child you already know has spread to parents whose children are alive.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Nine years in a tank.",
+   "para": 8,
+   "spoken": "Nine years in a tank.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The Kulkarnis had moved to the United States from Mumbai in 2019, for Raghav Kulkarni's job at a university.",
+   "para": 9,
+   "spoken": "The Kulkarnis had moved to the United States from Mumbai in twenty nineteen, for Raghav Kulkarni's job at a university.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Their daughter, Anvi, was a year old.",
+   "para": 9,
+   "spoken": "Their daughter, Anvi, was a year old.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Vedant was born two years later.",
+   "para": 9,
+   "spoken": "Vedant was born two years later.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Vedant was flown to the children's hospital in the nearest city.",
+   "para": 10,
+   "spoken": "Vedant was flown to the children's hospital in the nearest city.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "A little after seven that evening, a neurosurgeon told his parents he was not going to wake up.",
+   "para": 10,
+   "spoken": "A little after seven that evening, a neurosurgeon told his parents he was not going to wake up.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Raghav went back in and sat next to Vedant.",
+   "para": 10,
+   "spoken": "Raghav went back in and sat next to Vedant.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"I held his hand and I told him I'd bring him back,\" said Raghav, who is now 54.",
+   "para": 10,
+   "parts": [
+    {
+     "spoken": "I held his hand and I told him I'd bring him back,",
+     "voice": "indic:Vasant"
+    },
+    {
+     "spoken": "said Raghav, who is now fifty-four.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"Not him exactly.",
+   "para": 10,
+   "parts": [
+    {
+     "spoken": "Not him exactly.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "A brother, a twin.",
+   "para": 10,
+   "parts": [
+    {
+     "spoken": "A brother, a twin.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "I knew Vedant would understand.",
+   "para": 10,
+   "parts": [
+    {
+     "spoken": "I knew Vedant would understand.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "I said, whatever it takes, I'll do it.",
+   "para": 10,
+   "parts": [
+    {
+     "spoken": "I said, whatever it takes, I'll do it.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "I don't know if he heard me.",
+   "para": 10,
+   "parts": [
+    {
+     "spoken": "I don't know if he heard me.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "The nurses said sometimes they can hear.\"",
+   "para": 10,
+   "parts": [
+    {
+     "spoken": "The nurses said sometimes they can hear.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "Before the ventilator was turned off, Raghav asked the doctors to take a small piece of Vedant's skin.",
+   "para": 11,
+   "spoken": "Before the ventilator was turned off, Raghav asked the doctors to take a small piece of Vedant's skin.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "He builds computer models of the brain for a living, and he knew living cells can be kept frozen for decades.",
+   "para": 11,
+   "spoken": "He builds computer models of the brain for a living, and he knew living cells can be kept frozen for decades.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"Everybody was very kind about it,\" he said.",
+   "para": 11,
+   "parts": [
+    {
+     "spoken": "Everybody was very kind about it,",
+     "voice": "indic:Vasant"
+    },
+    {
+     "spoken": "he said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"You could see they thought I'd lost it a bit.\"",
+   "para": 11,
+   "parts": [
+    {
+     "spoken": "You could see they thought I'd lost it a bit.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "Gauri didn't stop him.",
+   "para": 12,
+   "spoken": "Gauri didn't stop him.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "For about a year, she said, she didn't want to know the cells existed.",
+   "para": 12,
+   "spoken": "For about a year, she said, she didn't want to know the cells existed.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"He had his plan.",
+   "para": 12,
+   "parts": [
+    {
+     "spoken": "He had his plan.",
+     "voice": "indic:Malini"
+    }
+   ]
+  },
+  {
+   "text": "I had Anvi to get to school.\"",
+   "para": 12,
+   "parts": [
+    {
+     "spoken": "I had Anvi to get to school.",
+     "voice": "indic:Malini"
+    }
+   ]
+  },
+  {
+   "text": "The cells waited while the science caught up.",
+   "para": 13,
+   "spoken": "The cells waited while the science caught up.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "By 2030, labs using AI to run their experiments were cloning monkeys routinely.",
+   "para": 13,
+   "spoken": "By twenty thirty, labs using AI to run their experiments were cloning monkeys routinely.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "By 2035 they no longer needed a donor egg.",
+   "para": 13,
+   "spoken": "By twenty thirty-five they no longer needed a donor egg.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "A skin cell is wound back until it behaves like a newly fertilised egg.",
+   "para": 13,
+   "spoken": "A skin cell is wound back until it behaves like a newly fertilised egg.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Then it goes into the mother's womb like any IVF embryo.",
+   "para": 13,
+   "spoken": "Then it goes into the mother's womb like any IVF embryo.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Parliament changed the law in 2036.",
+   "para": 14,
+   "spoken": "Parliament changed the law in twenty thirty-six.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "It covers children who died between the ages of 1 and 12.",
+   "para": 14,
+   "spoken": "It covers children who died between the ages of one and twelve.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "If a child died of something in their own genes, the clinic has to correct that gene in the embryo first.",
+   "para": 14,
+   "spoken": "If a child died of something in their own genes, the clinic has to correct that gene in the embryo first.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "None of this is legal in the United States.",
+   "para": 14,
+   "spoken": "None of this is legal in the United States.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "You have to live in Britain for a year before you can apply.",
+   "para": 15,
+   "spoken": "You have to live in Britain for a year before you can apply.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Raghav took a job at the University of Leicester and the family moved in the summer of 2036.",
+   "para": 15,
+   "spoken": "Raghav took a job at the University of Leicester and the family moved in the summer of twenty thirty-six.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Gauri said Raghav refreshed the tracking on his phone the whole time Vedant's cells were over the Atlantic.",
+   "para": 15,
+   "spoken": "Gauri said Raghav refreshed the tracking on his phone the whole time Vedant's cells were over the Atlantic.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Amar was born in September 2038.",
+   "para": 15,
+   "spoken": "Amar was born in September twenty thirty-eight.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The name means \"immortal.\"",
+   "para": 15,
+   "spoken": "The name means \"immortal.\"",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Gauri chose it.",
+   "para": 15,
+   "spoken": "Gauri chose it.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The cereal box.",
+   "para": 16,
+   "spoken": "The cereal box.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Children's intensive care units in Britain now offer parents a skin sample along with the hand prints and the lock of hair.",
+   "para": 17,
+   "spoken": "Children's intensive care units in Britain now offer parents a skin sample along with the hand prints and the lock of hair.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Most parents say yes.",
+   "para": 17,
+   "spoken": "Most parents say yes.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Few have used it.",
+   "para": 17,
+   "spoken": "Few have used it.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Yearly health checks have found nothing that comes from being a later twin.",
+   "para": 18,
+   "spoken": "Yearly health checks have found nothing that comes from being a later twin.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "What the Leicester study did not plan for was the videos.",
+   "para": 18,
+   "spoken": "What the Leicester study did not plan for was the videos.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Last year Dr Ciara Keane's team interviewed the 260 old enough to answer questions.",
+   "para": 18,
+   "spoken": "Last year Dr Ciara Keane's team interviewed the two hundred sixty old enough to answer questions.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Of those, 190 had watched videos of the older child, most of them many times.",
+   "para": 18,
+   "spoken": "Of those, one hundred ninety had watched videos of the older child, most of them many times.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "About half of those had copied something on purpose: a laugh, a phrase, a football team.",
+   "para": 18,
+   "spoken": "About half of those had copied something on purpose: a laugh, a phrase, a football team.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"We were braced for resentment,\" Keane said.",
+   "para": 19,
+   "parts": [
+    {
+     "spoken": "We were braced for resentment,",
+     "voice": "standard:irish-woman"
+    },
+    {
+     "spoken": "Keane said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"What we got was hero worship.",
+   "para": 19,
+   "parts": [
+    {
+     "spoken": "What we got was hero worship.",
+     "voice": "standard:irish-woman"
+    }
+   ]
+  },
+  {
+   "text": "They don't think of themselves as the copy.",
+   "para": 19,
+   "parts": [
+    {
+     "spoken": "They don't think of themselves as the copy.",
+     "voice": "standard:irish-woman"
+    }
+   ]
+  },
+  {
+   "text": "They think of themselves as the little brother.",
+   "para": 19,
+   "parts": [
+    {
+     "spoken": "They think of themselves as the little brother.",
+     "voice": "standard:irish-woman"
+    }
+   ]
+  },
+  {
+   "text": "The big brother just happens to be dead.\"",
+   "para": 19,
+   "parts": [
+    {
+     "spoken": "The big brother just happens to be dead.",
+     "voice": "standard:irish-woman"
+    }
+   ]
+  },
+  {
+   "text": "The robot voice is Vedant's.",
+   "para": 20,
+   "spoken": "The robot voice is Vedant's.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "In a video from 2027, Vedant, then 6, reads the back of a cereal box to the camera as a robot and gets the giggles halfway through.",
+   "para": 20,
+   "spoken": "In a video from twenty twenty-seven, Vedant, then six, reads the back of a cereal box to the camera as a robot and gets the giggles halfway through.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Amar found it on his sister's phone when he was 4 and has watched it, his mother reckons, a few hundred times.",
+   "para": 20,
+   "spoken": "Amar found it on his sister's phone when he was four and has watched it, his mother reckons, a few hundred times.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "His robot has an American accent.",
+   "para": 20,
+   "spoken": "His robot has an American accent.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "He says \"zee\" for the last letter of the alphabet, and Drury has stopped correcting him.",
+   "para": 20,
+   "spoken": "He says \"zee\" for the last letter of the alphabet, and Drury has stopped correcting him.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"I tell him, you don't have to like what Vedant liked,\" Gauri said.",
+   "para": 21,
+   "parts": [
+    {
+     "spoken": "I tell him, you don't have to like what Vedant liked,",
+     "voice": "indic:Malini"
+    },
+    {
+     "spoken": "Gauri said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"He says he knows.",
+   "para": 21,
+   "parts": [
+    {
+     "spoken": "He says he knows.",
+     "voice": "indic:Malini"
+    }
+   ]
+  },
+  {
+   "text": "Then he puts the video on again.\"",
+   "para": 21,
+   "parts": [
+    {
+     "spoken": "Then he puts the video on again.",
+     "voice": "indic:Malini"
+    }
+   ]
+  },
+  {
+   "text": "Amar has Vedant's smile.",
+   "para": 22,
+   "spoken": "Amar has Vedant's smile.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "When he is thinking he pulls at his ear, the way Vedant did.",
+   "para": 22,
+   "spoken": "When he is thinking he pulls at his ear, the way Vedant did.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "That isn't on any of the videos.",
+   "para": 22,
+   "spoken": "That isn't on any of the videos.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"The first time I saw him do the ear thing, I had to go and sit in the car,\" Raghav said.",
+   "para": 23,
+   "parts": [
+    {
+     "spoken": "The first time I saw him do the ear thing, I had to go and sit in the car,",
+     "voice": "indic:Vasant"
+    },
+    {
+     "spoken": "Raghav said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"You raise a child to become someone.",
+   "para": 23,
+   "parts": [
+    {
+     "spoken": "You raise a child to become someone.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "The reading, the swimming, the questions at dinner, all of it, because you want to see who he turns into.",
+   "para": 23,
+   "parts": [
+    {
+     "spoken": "The reading, the swimming, the questions at dinner, all of it, because you want to see who he turns into.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "With Vedant, that just stopped, at 8.",
+   "para": 23,
+   "parts": [
+    {
+     "spoken": "With Vedant, that just stopped, at eight.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "You don't get to find out.\"",
+   "para": 23,
+   "parts": [
+    {
+     "spoken": "You don't get to find out.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "He paused.",
+   "para": 23,
+   "spoken": "He paused.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"I know Amar is not him.",
+   "para": 23,
+   "parts": [
+    {
+     "spoken": "I know Amar is not him.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "But, I still get to see it through - through Amar.\"",
+   "para": 23,
+   "parts": [
+    {
+     "spoken": "But, I still get to see it through - through Amar.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "Then he smiled.",
+   "para": 24,
+   "spoken": "Then he smiled.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"We had all this love with nowhere to put it.",
+   "para": 24,
+   "parts": [
+    {
+     "spoken": "We had all this love with nowhere to put it.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "So now Amar gets his share, plus Vedant's.",
+   "para": 24,
+   "parts": [
+    {
+     "spoken": "So now Amar gets his share, plus Vedant's.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "Poor kid!\"",
+   "para": 24,
+   "parts": [
+    {
+     "spoken": "Poor kid!",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "Their sister, Anvi, now 27, shot most of those videos.",
+   "para": 25,
+   "spoken": "Their sister, Anvi, now twenty-seven, shot most of those videos.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "She was 11 when Vedant died.",
+   "para": 25,
+   "spoken": "She was eleven when Vedant died.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "She lives ten minutes away, does the school run twice a week, and in her parents' wills she is Amar's guardian.",
+   "para": 25,
+   "spoken": "She lives ten minutes away, does the school run twice a week, and in her parents' wills she is Amar's guardian.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"Some days I'm more his mum than his sister,\" she said.",
+   "para": 26,
+   "parts": [
+    {
+     "spoken": "Some days I'm more his mum than his sister,",
+     "voice": "standard:us-woman-young"
+    },
+    {
+     "spoken": "she said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"I love him to bits, put that in.",
+   "para": 26,
+   "parts": [
+    {
+     "spoken": "I love him to bits, put that in.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "But I lost my brother, and then my parents spent nine years getting him back, and I was the kid who was still here.",
+   "para": 26,
+   "parts": [
+    {
+     "spoken": "But I lost my brother, and then my parents spent nine years getting him back, and I was the kid who was still here.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "Now there's a little boy trying to be Vedant by watching videos on my phone.\"",
+   "para": 26,
+   "parts": [
+    {
+     "spoken": "Now there's a little boy trying to be Vedant by watching videos on my phone.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "She stopped.",
+   "para": 26,
+   "spoken": "She stopped.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"The videos stop at 8.",
+   "para": 26,
+   "parts": [
+    {
+     "spoken": "The videos stop at eight.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "He'll be 8 next year.",
+   "para": 26,
+   "parts": [
+    {
+     "spoken": "He'll be eight next year.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "After that there's nothing to copy.\"",
+   "para": 26,
+   "parts": [
+    {
+     "spoken": "After that there's nothing to copy.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "At least three companies will make new videos of a dead child from the old ones, a year older each birthday.",
+   "para": 27,
+   "spoken": "At least three companies will make new videos of a dead child from the old ones, a year older each birthday.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Keane asks families to wait.",
+   "para": 27,
+   "spoken": "Keane asks families to wait.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Anvi said nobody is getting her originals.",
+   "para": 27,
+   "spoken": "Anvi said nobody is getting her originals.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Keane's team now visits each family in the months before the later twin reaches the age at which the older child died.",
+   "para": 28,
+   "spoken": "Keane's team now visits each family in the months before the later twin reaches the age at which the older child died.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "So far those have mostly been brothers and sisters who died as toddlers, with little on video.",
+   "para": 28,
+   "spoken": "So far those have mostly been brothers and sisters who died as toddlers, with little on video.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"The sevens and eights are just coming up,\" Keane said.",
+   "para": 28,
+   "parts": [
+    {
+     "spoken": "The sevens and eights are just coming up,",
+     "voice": "standard:irish-woman"
+    },
+    {
+     "spoken": "Keane said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"It's the thing I'd most like to get right, and we don't know yet.\"",
+   "para": 28,
+   "parts": [
+    {
+     "spoken": "It's the thing I'd most like to get right, and we don't know yet.",
+     "voice": "standard:irish-woman"
+    }
+   ]
+  },
+  {
+   "text": "A child you already know.",
+   "para": 29,
+   "spoken": "A child you already know.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The Kulkarnis wanted back a child they had lost.",
+   "para": 30,
+   "spoken": "The Kulkarnis wanted back a child they had lost.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Parents whose children were alive began to ask the next question.",
+   "para": 30,
+   "spoken": "Parents whose children were alive began to ask the next question.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "If you have a healthy child you love, why take a chance on a stranger the second time?",
+   "para": 30,
+   "spoken": "If you have a healthy child you love, why take a chance on a stranger the second time?",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"We know Isla.",
+   "para": 31,
+   "parts": [
+    {
+     "spoken": "We know Isla.",
+     "voice": "standard:australian-woman"
+    }
+   ]
+  },
+  {
+   "text": "She's funny, she sleeps, she eats her vegetables,\" said Claire Fenwick, 36, of Derby.",
+   "para": 31,
+   "parts": [
+    {
+     "spoken": "She's funny, she sleeps, she eats her vegetables,",
+     "voice": "standard:australian-woman"
+    },
+    {
+     "spoken": "said Claire Fenwick, thirty-six, of Derby.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "Her daughter, who is 4, carries a gene that raises her risk of kidney disease.",
+   "para": 31,
+   "spoken": "Her daughter, who is four, carries a gene that raises her risk of kidney disease.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"Her twin wouldn't.",
+   "para": 31,
+   "parts": [
+    {
+     "spoken": "Her twin wouldn't.",
+     "voice": "standard:australian-woman"
+    }
+   ]
+  },
+  {
+   "text": "Another one of her, without the kidney gene.",
+   "para": 31,
+   "parts": [
+    {
+     "spoken": "Another one of her, without the kidney gene.",
+     "voice": "standard:australian-woman"
+    }
+   ]
+  },
+  {
+   "text": "That's all we're asking.\"",
+   "para": 31,
+   "parts": [
+    {
+     "spoken": "That's all we're asking.",
+     "voice": "standard:australian-woman"
+    }
+   ]
+  },
+  {
+   "text": "A petition to allow twins of living children got 164,000 signatures and a debate in Parliament in February.",
+   "para": 32,
+   "spoken": "A petition to allow twins of living children got one hundred sixty-four thousand signatures and a debate in Parliament in February.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The government said no.",
+   "para": 32,
+   "spoken": "The government said no.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The loudest complaint about the 2036 law comes from parents it leaves out.",
+   "para": 32,
+   "spoken": "The loudest complaint about the twenty thirty-six law comes from parents it leaves out.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Most children who die in Britain die before their first birthday, and the law starts at 1.",
+   "para": 32,
+   "spoken": "Most children who die in Britain die before their first birthday, and the law starts at one.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Families who could pay did not wait.",
+   "para": 33,
+   "spoken": "Families who could pay did not wait.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "In 2038 two countries began licensing twins of living children.",
+   "para": 33,
+   "spoken": "In twenty thirty-eight two countries began licensing twins of living children.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "At least seven do now, and the nearest is a four-hour flight from Birmingham.",
+   "para": 33,
+   "spoken": "At least seven do now, and the nearest is a four-hour flight from Birmingham.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The mother flies out for the embryo transfer and comes home pregnant.",
+   "para": 33,
+   "spoken": "The mother flies out for the embryo transfer and comes home pregnant.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The baby is born in an NHS hospital, and no British law is broken.",
+   "para": 33,
+   "spoken": "The baby is born in an NHS hospital, and no British law is broken.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Last year about 1,300 were born that way in England, more than all the later twins born in Britain since 2037.",
+   "para": 33,
+   "spoken": "Last year about one thousand three hundred were born that way in England, more than all the later twins born in Britain since twenty thirty-seven.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "One of them is at Harrison Road.",
+   "para": 34,
+   "spoken": "One of them is at Harrison Road.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Rosie Walsh, 6, is the identical twin of her sister Ellie, 9, born three years later.",
+   "para": 34,
+   "spoken": "Rosie Walsh, six, is the identical twin of her sister Ellie, nine, born three years later.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Ellie takes a tablet every morning for an inherited cholesterol condition.",
+   "para": 34,
+   "spoken": "Ellie takes a tablet every morning for an inherited cholesterol condition.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Rosie had the gene corrected before she was born and takes nothing.",
+   "para": 34,
+   "spoken": "Rosie had the gene corrected before she was born and takes nothing.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Nobody is studying the older children.",
+   "para": 34,
+   "spoken": "Nobody is studying the older children.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Rosie read the alien words on Monday in the same room as Amar.",
+   "para": 35,
+   "spoken": "Rosie read the alien words on Monday in the same room as Amar.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Drury, who has taught them both, said Rosie is louder.",
+   "para": 35,
+   "spoken": "Drury, who has taught them both, said Rosie is louder.",
+   "voice": "standard:radio-male"
+  }
+ ]
+}

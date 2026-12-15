@@ -158,5 +158,21 @@
   "from": "and a power line is the one part ...",
   "until": "... To get through them, the agency advertised",
   "seconds": 40.2
+ },
+ "later-twins": {
+  "question": "If parents who lost a child could have that child's identical twin, would the twin feel like a copy?",
+  "say": "If parents who lost a child could have that child's identical twin, would the twin feel like a copy?",
+  "start": [
+   104,
+   3
+  ],
+  "end": [
+   112,
+   16
+  ],
+  "why": "The older sister says the boy is learning to be his dead brother from her phone, warns that the videos stop at age 8 and \"there's nothing to copy\" after that, and the clip fades as companies offer to fake new videos of the dead child.",
+  "from": "minutes away, does the school run twice a ...",
+  "until": "... After that there's nothing to copy.\"",
+  "seconds": 35.8
  }
 }

@@ -1,0 +1,23 @@
+{
+ "model": "eleven_v3",
+ "narrators": {
+  "Narrator 1": "elevenlabs:DUuJPHitwh1FTaJodsda",
+  "Narrator 2": "elevenlabs:wMCbgOffpHOXGJKX2Ys0"
+ },
+ "characters": {
+  "Gauri": "elevenlabs:d7QFWkpBB3ZqESRMypg1",
+  "Raghav": "elevenlabs:TzOw5gTICpOGdHQ7Tn05",
+  "Keane": "elevenlabs:VB4JW7V2WFSp1tEyWbj5",
+  "Anvi": "elevenlabs:OMnG7XW4rwAtQMlsURFp",
+  "Claire Fenwick": "elevenlabs:vBRU4ztAu1MfP8arDoB3"
+ },
+ "genders": {
+  "elevenlabs:DUuJPHitwh1FTaJodsda": "male",
+  "elevenlabs:wMCbgOffpHOXGJKX2Ys0": "female",
+  "elevenlabs:d7QFWkpBB3ZqESRMypg1": "female",
+  "elevenlabs:TzOw5gTICpOGdHQ7Tn05": "male",
+  "elevenlabs:VB4JW7V2WFSp1tEyWbj5": "female",
+  "elevenlabs:OMnG7XW4rwAtQMlsURFp": "female",
+  "elevenlabs:vBRU4ztAu1MfP8arDoB3": "female"
+ }
+}
