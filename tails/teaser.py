@@ -8,6 +8,8 @@
    on a line that leaves the listener wanting the rest.
 4. The end card, with "See the full story at the link below."
 Lines 2 and 4 are the same in every teaser, so their recordings are in data/teaser-voice/.
+The series jingles frame it as on the dispatch page: the intro sting under the first second, the chime between
+the question and line 2, and the outro bed from the moment the end card starts to come up.
 
 The excerpt is chosen by words, not seconds, so it survives a re-render of the audio.
 data/teasers.json maps each story id to:
@@ -43,7 +45,10 @@ FPS, W, H, SR = 30, 1080, 1080, 48000
 FADE_IN, FADE_OUT = 3.0, 6.0          # seconds of audio fade at each end of the excerpt
 HOLD = 3.4                            # end card shown after the audio ends
 MIN_LEN, MAX_LEN = 30.0, 42.0         # excerpt length, seconds (the whole video stays under 60 s)
-LEAD, BEAT, CUT = 0.35, 0.45, 0.15    # silence before the question, after it, and before the excerpt
+LEAD, BEAT, CUT = 1.0, 0.6, 0.15      # before the question (the intro sting leads in), after it (the chime), and before the excerpt
+JINGLES = os.path.join(SITE, "jingles")    # Eleven Music jingles, level-matched to the narration; the page player uses them too
+CHIME_AT = 0.1                        # the chime starts this long after the question ends
+OUTRO_TAIL = 1.0                      # the outro bed fades out over the video's last second
 
 SERIES = "DISPATCHES FROM THE TAILS"
 TAGLINE = "Fictional news stories from beyond the singularity"
@@ -384,7 +389,12 @@ def render(sid, out, mp3=None, words_path=None, still=None):
     track = np.zeros(int(t_end * SR), np.float32)
     clip = pcm(mp3, "-ss", f"{a:.3f}", "-to", f"{b:.3f}",
                af=f"afade=t=in:st=0:d={FADE_IN},afade=t=out:st={b - a - FADE_OUT:.3f}:d={FADE_OUT}")
-    for sound, at in ((q_audio, LEAD), (bridge, t_bridge), (clip, t_cut), (signoff, t_cut + b - a + 0.1)):
+    sting, chime, outro = (pcm(os.path.join(JINGLES, n + ".mp3")) for n in ("intro", "chime", "outro"))
+    t_outro = t_cut + b - a - 2.6                                                   # when the end card starts to come up (frames())
+    n_out = min(len(outro), int((t_end - t_outro) * SR))
+    outro = outro[:n_out] * np.minimum(1, np.arange(n_out, 0, -1) / (OUTRO_TAIL * SR))   # ends with the video, faded
+    for sound, at in ((sting, 0.0), (q_audio, LEAD), (chime, LEAD + len(q_audio) / SR + CHIME_AT), (bridge, t_bridge),
+                      (clip, t_cut), (outro, t_outro), (signoff, t_cut + b - a + 0.1)):
         i = int(at * SR)
         n = min(len(sound), len(track) - i)
         track[i:i + n] += sound[:n]

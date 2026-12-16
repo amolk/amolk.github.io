@@ -328,11 +328,40 @@ const savePos=()=>{try{localStorage.setItem('tails-audio',JSON.stringify(aPos))}
 const A_RATES=[1,1.25,1.5];let aRate=+(localStorage.getItem('tails-aRate')||1);if(!A_RATES.includes(aRate))aRate=1;
 const aClock=t=>{t=Math.max(0,Math.round(t||0));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')};
 const audioSrc=id=>(M.audio||M.base+'audio/')+id+'.mp3';
+// Jingles (Eleven Music, December 2026), played beside the narration so the MP3s stay as they are: the intro
+// sting leads in for JG_LEAD seconds before the opening question (only on a listen from the very start), the
+// chime sits in the pause between the question and the headline, and the outro bed follows the last word.
+// They play through Web Audio, which a tap unlocks for the rest of the visit, so the chime and the outro can
+// start on their own on phones too. During the lead-in the narration plays muted and the clock stays at 0:00;
+// then it rewinds to the start and is heard.
+const JG_LEAD=1.6,JG_CHIME=.55;  // seconds of sting before the question; chime starts this long before the headline gap ends
+let jgCtx=null,jgSrc=[],aLead=0,aLanding=false,jgChime=0;const jgBuf={};
+const aT=()=>aLead?0:au.currentTime;
+function jgInit(){  // from a tap
+ if(!jgCtx){const C=window.AudioContext||window.webkitAudioContext;if(!C)return;try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}jgCtx=new C()}
+ if(jgCtx.state=='suspended')jgCtx.resume().catch(()=>{})}
+const jgGet=k=>jgBuf[k]=jgBuf[k]||fetch(M.base+'jingles/'+k+'.mp3').then(r=>{if(!r.ok)throw r.status;return r.arrayBuffer()}).then(b=>new Promise((ok,no)=>jgCtx.decodeAudioData(b,ok,no)));
+function jgPlay(k){if(jgCtx)jgGet(k).then(b=>{const n=jgCtx.createBufferSource();n.buffer=b;n.connect(jgCtx.destination);n.onended=()=>{jgSrc=jgSrc.filter(x=>x!=n)};jgSrc.push(n);n.start()}).catch(()=>{})}
+function jgStop(){jgSrc.forEach(n=>{try{n.stop()}catch(e){}});jgSrc=[]}
+function aEndLead(rewind){clearTimeout(aLead);aLead=0;if(rewind){aLanding=true;au.currentTime=0;aLanding=false}au.muted=false;jgPlan();syncBar()}
+function aGo(intro){  // play the narration, from a tap; with intro, the sting leads in first
+ jgInit();jgStop();if(aLead)aEndLead(false);
+ if(intro&&jgCtx){au.muted=true;aLead=-1;au.play().catch(()=>{});
+  jgGet('intro').then(()=>{if(aLead!=-1)return;jgPlay('intro');aLead=setTimeout(()=>aEndLead(true),JG_LEAD*1000)},()=>{if(aLead==-1)aEndLead(true)})}
+ else au.play().catch(()=>{})}
+const aToggle=()=>au.paused?aGo(au.ended||au.currentTime<.3):au.pause();
+function jgPlan(){clearTimeout(jgChime);jgChime=0;
+ if(!aCur||!aCur.qend||au.paused||aLead||!jgCtx)return;const at=aCur.qend-JG_CHIME-au.currentTime;
+ if(at>0)jgChime=setTimeout(()=>{jgChime=0;if(!au.paused&&!aLead)jgPlay('chime')},1000*at/(au.playbackRate||1))}
+['playing','seeked','ratechange','pause'].forEach(ev=>au.addEventListener(ev,jgPlan));
+au.addEventListener('pause',()=>{if(aLead){jgStop();aEndLead(true)}},true);
+au.addEventListener('seeking',()=>{if(aLead&&!aLanding)aEndLead(false)});
+au.addEventListener('ended',()=>{if(aCur)jgPlay('outro')});
 function syncListen(){agTick();agDock()}
 function syncBar(){
  mpp.innerHTML=au.paused?PLAY:PAUSE;mpp.setAttribute('aria-label',au.paused?'Play':'Pause');
- const d=au.duration||(aCur&&aCur.audio)||0;mpc.textContent=aClock(au.currentTime);mpl.textContent='-'+aClock(d-au.currentTime);
- if(!mps.matches(':active'))mps.value=d?Math.round(1000*au.currentTime/d):0;mpr.textContent=aRate+'×';syncListen();follow();
+ const d=au.duration||(aCur&&aCur.audio)||0,t=aT();mpc.textContent=aClock(t);mpl.textContent='-'+aClock(d-t);
+ if(!mps.matches(':active'))mps.value=d?Math.round(1000*t/d):0;mpr.textContent=aRate+'×';syncListen();follow();
 }
 // Read-along: highlight the sentence being read, from the start times align.py recorded.
 let aMark=-1,userScroll=0;const sents=()=>art.querySelectorAll('.body .s');
@@ -340,29 +369,29 @@ let aMark=-1,userScroll=0;const sents=()=>art.querySelectorAll('.body .s');
 function follow(){
  const el=art.querySelector('.body'),s=idx>=0?S[idx]:null;if(!el||!s)return;const ss=sents();
  const on=!!(aCur&&aCur.id==s.id&&s.marks&&s.marks.length==ss.length);el.classList.toggle('follow',on);
- let i=-1;if(on&&au.currentTime>0){const m=s.marks,t=au.currentTime+.15;let lo=0,hi=m.length-1;while(lo<=hi){const k=(lo+hi)>>1;if(m[k]<=t){i=k;lo=k+1}else hi=k-1}}
+ let i=-1;if(on&&aT()>0){const m=s.marks,t=aT()+.15;let lo=0,hi=m.length-1;while(lo<=hi){const k=(lo+hi)>>1;if(m[k]<=t){i=k;lo=k+1}else hi=k-1}}
  if(i==aMark)return;if(ss[aMark])ss[aMark].classList.remove('now');aMark=i;if(i<0)return;const n=ss[i];n.classList.add('now');
  if(!au.paused&&!agEl()&&Date.now()-userScroll>5000){/* not under the hero player: it shows the words itself, so the page stays put */const r=n.getBoundingClientRect();if(r.top<90||r.bottom>innerHeight-40)n.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
 }
 function start(s){
- if(aCur&&aCur.id==s.id){au.paused?au.play():au.pause();return}
+ if(aCur&&aCur.id==s.id){aToggle();return}
  aCur=s;au.src=audioSrc(s.id);au.playbackRate=aRate;mpt.textContent=s.headline;mp.className='mp '+vk(s.valence);agLoad(s);
  const resume=aPos[s.id]||0;if(resume)au.addEventListener('loadedmetadata',()=>{au.currentTime=resume},{once:true});
- au.play().catch(()=>{});
+ aGo(!resume);
  if('mediaSession' in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:s.headline,artist:s.outlet+' · Dispatches from the Tails',artwork:s.img?[{src:new URL(M.base+'images/'+s.id+'.jpg',location.href).href,sizes:'1400x933',type:'image/jpeg'}]:[]});
   navigator.mediaSession.setActionHandler('seekbackward',()=>{au.currentTime-=15});navigator.mediaSession.setActionHandler('seekforward',()=>{au.currentTime+=15})}
 }
 art.addEventListener('click',e=>{
- const sp=e.target.closest('.body.follow .s');if(sp&&!getSelection().toString()){au.currentTime=S[idx].marks[[...sents()].indexOf(sp)];userScroll=Date.now();if(au.paused)au.play()}});
-mpp.onclick=()=>{if(aCur)au.paused?au.play():au.pause()};
+ const sp=e.target.closest('.body.follow .s');if(sp&&!getSelection().toString()){au.currentTime=S[idx].marks[[...sents()].indexOf(sp)];userScroll=Date.now();jgStop();if(au.paused){jgInit();au.play().catch(()=>{})}}});
+mpp.onclick=()=>{if(aCur)aToggle()};
 mps.oninput=()=>{const d=au.duration||aCur.audio;mpc.textContent=aClock(d*mps.value/1000)};
 mps.onchange=()=>{const d=au.duration||aCur.audio;au.currentTime=d*mps.value/1000};
 function nextRate(){aRate=A_RATES[(A_RATES.indexOf(aRate)+1)%A_RATES.length];au.playbackRate=aRate;try{localStorage.setItem('tails-aRate',aRate)}catch(e){}
  art.querySelectorAll('.ag .spd').forEach(b=>b.textContent=aRate+'×');syncBar()}
 mpr.onclick=nextRate;
-function closePlayer(){heardFlush();au.pause();if(aCur&&au.currentTime>0&&!au.ended){aPos[aCur.id]=Math.floor(au.currentTime);savePos()}mp.className='mp';aCur=null;agFor=null;syncListen()}
+function closePlayer(){heardFlush();au.pause();jgStop();if(aCur&&au.currentTime>0&&!au.ended){aPos[aCur.id]=Math.floor(au.currentTime);savePos()}mp.className='mp';aCur=null;agFor=null;syncListen()}
 document.getElementById('mpx').onclick=closePlayer;
-au.addEventListener('timeupdate',()=>{syncBar();if(aCur&&Date.now()-lastSave>4000){lastSave=Date.now();aPos[aCur.id]=Math.floor(au.currentTime);savePos()}});
+au.addEventListener('timeupdate',()=>{syncBar();if(aCur&&Date.now()-lastSave>4000){lastSave=Date.now();aPos[aCur.id]=Math.floor(aT());savePos()}});
 ['play','pause','loadedmetadata'].forEach(ev=>au.addEventListener(ev,()=>{if(aCur&&ev=='pause'){aPos[aCur.id]=Math.floor(au.currentTime);savePos()}syncBar()}));
 au.addEventListener('ended',()=>{if(aCur){delete aPos[aCur.id];savePos()}syncBar()});
 // Listening analytics (Google Analytics 4). Events carry dispatch_id:
@@ -377,7 +406,7 @@ let heard=0,heardAt=null;const miles={};
 function heardFlush(){if(heard>=1){const d=au.duration||(aCur&&aCur.audio)||0;track('audio_listen',{seconds:Math.round(heard),percent_reached:d?Math.min(100,Math.round(100*au.currentTime/d)):0})}heard=0;heardAt=null}
 au.addEventListener('play',()=>{heardAt=au.currentTime;track('audio_play',{resume:au.currentTime>1?1:0})});
 au.addEventListener('seeking',()=>{heardAt=null});
-au.addEventListener('timeupdate',()=>{if(!aCur||au.paused)return;const t=au.currentTime,from=heardAt;heardAt=t;
+au.addEventListener('timeupdate',()=>{if(!aCur||au.paused||aLead){heardAt=null;return}const t=au.currentTime,from=heardAt;heardAt=t;
  if(from===null||t<=from||t-from>=3)return;heard+=t-from;
  // A milestone counts only when playback crosses it, not when a seek jumps past it.
  const d=au.duration;if(!d)return;const m=miles[aCur.id]=miles[aCur.id]||{};for(const q of [25,50,75])if(!m[q]&&from<d*q/100&&t>=d*q/100){m[q]=1;track('audio_progress',{percent:q})}});
@@ -416,7 +445,7 @@ function agTick(){
  const go=g.querySelector('.go'),p0=aPos[s.id],label=mine?(au.paused?'Play':'Pause'):(p0?'Resume · '+aClock(s.audio-p0)+' left':'Listen · '+Math.round(s.audio/60)+' min');
  if(go.dataset.l!=label){go.dataset.l=label;go.innerHTML=(mine&&!au.paused?PAUSE:PLAY)+'<span>'+label+'</span>';go.setAttribute('aria-label',label.replace(' · ',', '))}
  if(!mine)return;
- const t=au.currentTime,d=au.duration||s.audio||1,cap=g.querySelector('.cap'),sec=g.querySelector('.sec');
+ const t=aT(),d=au.duration||s.audio||1,cap=g.querySelector('.cap'),sec=g.querySelector('.sec');
  let lo=0,hi=agPages.length-1,i=-1;while(lo<=hi){const k=(lo+hi)>>1;if(agPages[k].t0<=t+.05){i=k;lo=k+1}else hi=k-1}
  if(i!=agPg||!cap.firstChild&&agPages[i]&&!agPages[i].head){agPg=i;const p=agPages[i];
   if(p&&p.head){sec.textContent=p.head;sec.classList.add('on');cap.innerHTML='';agSpans=[]}
@@ -452,11 +481,11 @@ document.addEventListener('fullscreenchange',agAfter);
 art.addEventListener('click',e=>{const g=e.target.closest('.ag');if(!g)return;e.stopPropagation();
  if(e.target.closest('.max')){agFull();return}
  if(e.target.closest('.spd')){nextRate();return}
- if(e.target.closest('.ft .pp')){au.paused?au.play():au.pause();return}
+ if(e.target.closest('.ft .pp')){aToggle();return}
  if(e.target.closest('.bar'))return;                         // seeking is done on pointerdown
- const s=S.find(x=>x.id==g.dataset.id);if(agMine(g))au.paused?au.play():au.pause();else start(s)});
+ const s=S.find(x=>x.id==g.dataset.id);if(agMine(g))aToggle();else start(s)});
 addEventListener('keydown',e=>{if(!agBig())return;if(e.key=='Escape'&&agEl().classList.contains('fs'))agFull();
- else if(e.key==' '){e.preventDefault();au.paused?au.play():au.pause()}else if(e.key=='ArrowLeft')au.currentTime-=10;else if(e.key=='ArrowRight')au.currentTime+=10});
+ else if(e.key==' '){e.preventDefault();aToggle()}else if(e.key=='ArrowLeft')au.currentTime-=10;else if(e.key=='ArrowRight')au.currentTime+=10});
 legacy();open_();
 
 }
