@@ -764,5 +764,62 @@
   },
   "speed": 1,
   "outcome": -0.5
+ },
+ "baby-boom": {
+  "caption": "A former cram-school floor in Nishinomiya, Hyogo, where ten families now share a kitchen and a night rota. (Illustration)",
+  "chart": {
+   "type": "line",
+   "title": "Births in Japan, rolling 12-month totals, September 2027 to September 2030 (thousands)",
+   "unit": "thousand births, rolling 12 months",
+   "x_label": "12 months to Sep 2027 through Sep 2030",
+   "series": [
+    {
+     "label": "Births, rolling 12 months",
+     "points": [
+      [
+       2027.75,
+       660
+      ],
+      [
+       2028.25,
+       668
+      ],
+      [
+       2028.75,
+       694
+      ],
+      [
+       2029.25,
+       733
+      ],
+      [
+       2029.75,
+       781
+      ],
+      [
+       2030.25,
+       826
+      ],
+      [
+       2030.75,
+       858
+      ]
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "x": 2028.46,
+     "label": "Child allowance raised"
+    },
+    {
+     "x": 2030.25,
+     "label": "Cram school for parents opens"
+    }
+   ],
+   "note": "Source: health ministry monthly figures; half-year values between the two published totals interpolated (fictional)"
+  },
+  "speed": 1,
+  "outcome": 0.5
  }
 }

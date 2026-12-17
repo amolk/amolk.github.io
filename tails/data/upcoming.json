@@ -15,11 +15,6 @@
   "valence": "bad"
  },
  {
-  "teaser": "Birmingham machine shops paid in 18 days",
-  "report_date": "2027-12-14",
-  "valence": "good"
- },
- {
   "teaser": "Port Sudan after 22 days of drone strikes",
   "report_date": "2029-03-27",
   "valence": "bad"
@@ -28,11 +23,6 @@
   "teaser": "Monterrey's robot-run lines and busy notaries",
   "report_date": "2030-09-08",
   "valence": "weird"
- },
- {
-  "teaser": "Korea's births rise in old cram schools",
-  "report_date": "2030-11-22",
-  "valence": "mixed"
  },
  {
   "teaser": "Manila leaves a reef on a simulation's odds",
