@@ -91,7 +91,8 @@ tpl=open(os.path.join(ROOT,'template.html'),encoding='utf-8').read()
 URL=CFG['url'].rstrip('/')+'/'
 def esc(x): return html.escape(str(x),quote=True)
 def page(story,base):
-    meta={'total':CFG['total'],'start':CFG['start'],'base':base,'audio':CFG.get('audio_base',''),'story':story['id'] if story else None,'upcoming':UP}
+    meta={'total':CFG['total'],'start':CFG['start'],'base':base,'audio':CFG.get('audio_base',''),'story':story['id'] if story else None,'upcoming':UP,
+          'chimes':sorted(f[:-4] for f in os.listdir(os.path.join(OUT,'jingles')) if f.startswith('chime') and f.endswith('.mp3'))}  # rotated by dispatch number
     data=json.dumps({'stories':stories,'meta':meta},ensure_ascii=False).replace('</','<\\/')
     if story:
         title=f"{story['headline']} · Dispatches from the Tails"
