@@ -174,5 +174,21 @@
   "from": "minutes away, does the school run twice a ...",
   "until": "... After that there's nothing to copy.\"",
   "seconds": 35.8
+ },
+ "baby-boom": {
+  "question": "When AI frees people from careers, what will they put their lives into?",
+  "say": "When AI frees people from careers, what will they put their lives into?",
+  "start": [
+   48,
+   9
+  ],
+  "end": [
+   57,
+   6
+  ],
+  "why": "A striking statistic (women who never got a job offer are far more likely to have a child) leads to nearly half of new parents saying they 'wanted something to put myself into', then shows Kuroda drilling her baby the way she once drilled for exams, and the clip fades out mid-anecdote before we learn whether her plan works.",
+  "from": "18% of those who never got an offer ...",
+  "until": "... \"Then I sat on that side",
+  "seconds": 38.1
  }
 }

@@ -1,0 +1,2579 @@
+{
+ "tts_job": 1,
+ "sound": "standard",
+ "lang": "en",
+ "locale": null,
+ "sounds": [
+  "standard",
+  "indic"
+ ],
+ "voices": null,
+ "cast": true,
+ "narrators": {
+  "Narrator 1": "standard:radio-male",
+  "Narrator 2": "standard:radio-female-british"
+ },
+ "characters": [
+  {
+   "name": "Ayaka Kuroda",
+   "gender": "female",
+   "age": "27",
+   "accent": "Japanese",
+   "voice": "standard:us-woman-young",
+   "assigned": true
+  },
+  {
+   "name": "Mio Hirano",
+   "gender": "female",
+   "age": "24",
+   "accent": "Japanese",
+   "voice": "standard:story-female",
+   "assigned": true
+  },
+  {
+   "name": "Kumiko Kuroda",
+   "gender": "female",
+   "age": "62",
+   "accent": "Japanese",
+   "voice": "standard:chinese-woman",
+   "assigned": true
+  },
+  {
+   "name": "Tetsuya Onishi",
+   "gender": "male",
+   "age": "58",
+   "accent": "Japanese",
+   "voice": "standard:uk-man",
+   "assigned": true
+  }
+ ],
+ "transcript": "ed506487b45394b4",
+ "spans": [
+  {
+   "id": 1,
+   "units": [
+    14
+   ],
+   "text": "I sat right there, eight in the morning till ten at night,",
+   "ranges": [
+    {
+     "unit": 14,
+     "start": 1,
+     "end": 59
+    }
+   ],
+   "character": "Ayaka Kuroda"
+  },
+  {
+   "id": 2,
+   "units": [
+    15,
+    16,
+    17
+   ],
+   "text": "I'd been sitting exams since I was ten. Job hunting was another exam. Then I had a year of nothing, and I'm bad at nothing.",
+   "ranges": [
+    {
+     "unit": 15,
+     "start": 1,
+     "end": 40
+    },
+    {
+     "unit": 16,
+     "start": 0,
+     "end": 29
+    },
+    {
+     "unit": 17,
+     "start": 0,
+     "end": 53
+    }
+   ],
+   "character": "Ayaka Kuroda"
+  },
+  {
+   "id": 3,
+   "units": [
+    30
+   ],
+   "text": "In my seminar maybe five people did the job hunt,",
+   "ranges": [
+    {
+     "unit": 30,
+     "start": 1,
+     "end": 50
+    }
+   ],
+   "character": "Mio Hirano"
+  },
+  {
+   "id": 4,
+   "units": [
+    31
+   ],
+   "text": "The rest of us didn't see the point.",
+   "ranges": [
+    {
+     "unit": 31,
+     "start": 1,
+     "end": 37
+    }
+   ],
+   "character": "Mio Hirano"
+  },
+  {
+   "id": 5,
+   "units": [
+    44
+   ],
+   "text": "People kept popping in to ask how she'd got him to sleep,",
+   "ranges": [
+    {
+     "unit": 44,
+     "start": 1,
+     "end": 58
+    }
+   ],
+   "character": "Ayaka Kuroda"
+  },
+  {
+   "id": 6,
+   "units": [
+    45
+   ],
+   "text": "I remember thinking, when did anybody last ask me how I did something?",
+   "ranges": [
+    {
+     "unit": 45,
+     "start": 1,
+     "end": 71
+    }
+   ],
+   "character": "Ayaka Kuroda"
+  },
+  {
+   "id": 7,
+   "units": [
+    55
+   ],
+   "text": "I wanted something to put myself into",
+   "ranges": [
+    {
+     "unit": 55,
+     "start": 19,
+     "end": 56
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 8,
+   "units": [
+    59
+   ],
+   "text": "He wasn't interested in the rattle,",
+   "ranges": [
+    {
+     "unit": 59,
+     "start": 1,
+     "end": 36
+    }
+   ],
+   "character": "Ayaka Kuroda"
+  },
+  {
+   "id": 9,
+   "units": [
+    60,
+    61
+   ],
+   "text": "Then I sat on that side to read. I turned a page and over he went.",
+   "ranges": [
+    {
+     "unit": 60,
+     "start": 1,
+     "end": 33
+    },
+    {
+     "unit": 61,
+     "start": 0,
+     "end": 33
+    }
+   ],
+   "character": "Ayaka Kuroda"
+  },
+  {
+   "id": 10,
+   "units": [
+    69
+   ],
+   "text": "I asked which bit he'd written himself,",
+   "ranges": [
+    {
+     "unit": 69,
+     "start": 1,
+     "end": 40
+    }
+   ],
+   "character": "Ayaka Kuroda"
+  },
+  {
+   "id": 11,
+   "units": [
+    70
+   ],
+   "text": "He pointed to the night feeds.",
+   "ranges": [
+    {
+     "unit": 70,
+     "start": 1,
+     "end": 31
+    }
+   ],
+   "character": "Ayaka Kuroda"
+  },
+  {
+   "id": 12,
+   "units": [
+    73
+   ],
+   "text": "Nobody asked where they worked,",
+   "ranges": [
+    {
+     "unit": 73,
+     "start": 1,
+     "end": 32
+    }
+   ],
+   "character": "Ayaka Kuroda"
+  },
+  {
+   "id": 13,
+   "units": [
+    74
+   ],
+   "text": "They asked me how I got Nagi to sleep five hours in a row.",
+   "ranges": [
+    {
+     "unit": 74,
+     "start": 1,
+     "end": 59
+    }
+   ],
+   "character": "Ayaka Kuroda"
+  },
+  {
+   "id": 14,
+   "units": [
+    78
+   ],
+   "text": "They gave my son a certificate for looking after his own baby,",
+   "ranges": [
+    {
+     "unit": 78,
+     "start": 1,
+     "end": 63
+    }
+   ],
+   "character": "Kumiko Kuroda"
+  },
+  {
+   "id": 15,
+   "units": [
+    79,
+    80
+   ],
+   "text": "I raised two and did 30 years at the post office. Nobody gave me a certificate.",
+   "ranges": [
+    {
+     "unit": 79,
+     "start": 1,
+     "end": 50
+    },
+    {
+     "unit": 80,
+     "start": 0,
+     "end": 29
+    }
+   ],
+   "character": "Kumiko Kuroda"
+  },
+  {
+   "id": 16,
+   "units": [
+    93
+   ],
+   "text": "He asked me to come and talk to the class,",
+   "ranges": [
+    {
+     "unit": 93,
+     "start": 1,
+     "end": 43
+    }
+   ],
+   "character": "Ayaka Kuroda"
+  },
+  {
+   "id": 17,
+   "units": [
+    94,
+    95
+   ],
+   "text": "Me. I used to get a D for my first-choice university.",
+   "ranges": [
+    {
+     "unit": 94,
+     "start": 1,
+     "end": 4
+    },
+    {
+     "unit": 95,
+     "start": 0,
+     "end": 49
+    }
+   ],
+   "character": "Ayaka Kuroda"
+  },
+  {
+   "id": 18,
+   "units": [
+    101
+   ],
+   "text": "He asked if it would help if he quit,",
+   "ranges": [
+    {
+     "unit": 101,
+     "start": 1,
+     "end": 38
+    }
+   ],
+   "character": "Ayaka Kuroda"
+  },
+  {
+   "id": 19,
+   "units": [
+    102,
+    103
+   ],
+   "text": "I said I didn't know. I mean, it would.",
+   "ranges": [
+    {
+     "unit": 102,
+     "start": 1,
+     "end": 22
+    },
+    {
+     "unit": 103,
+     "start": 0,
+     "end": 17
+    }
+   ],
+   "character": "Ayaka Kuroda"
+  },
+  {
+   "id": 20,
+   "units": [
+    110
+   ],
+   "text": "I left her line blank for three weeks,",
+   "ranges": [
+    {
+     "unit": 110,
+     "start": 1,
+     "end": 39
+    }
+   ],
+   "character": "Mio Hirano"
+  },
+  {
+   "id": 21,
+   "units": [
+    111,
+    112
+   ],
+   "text": "She finally did it on a Friday. I thought, couldn't you have done that yesterday?",
+   "ranges": [
+    {
+     "unit": 111,
+     "start": 1,
+     "end": 32
+    },
+    {
+     "unit": 112,
+     "start": 0,
+     "end": 49
+    }
+   ],
+   "character": "Mio Hirano"
+  },
+  {
+   "id": 22,
+   "units": [
+    117
+   ],
+   "text": "My whole career, we've asked couples how many they plan to have, and they've said two,",
+   "ranges": [
+    {
+     "unit": 117,
+     "start": 1,
+     "end": 87
+    }
+   ],
+   "character": "Tetsuya Onishi"
+  },
+  {
+   "id": 23,
+   "units": [
+    118,
+    119
+   ],
+   "text": "These people had a baby so they could do one thing really well. Then they found out how long it takes.",
+   "ranges": [
+    {
+     "unit": 118,
+     "start": 1,
+     "end": 64
+    },
+    {
+     "unit": 119,
+     "start": 0,
+     "end": 38
+    }
+   ],
+   "character": "Tetsuya Onishi"
+  },
+  {
+   "id": 24,
+   "units": [
+    123
+   ],
+   "text": "I'd just be doing two of them badly,",
+   "ranges": [
+    {
+     "unit": 123,
+     "start": 1,
+     "end": 37
+    }
+   ],
+   "character": "Ayaka Kuroda"
+  }
+ ],
+ "ranges": [
+  {
+   "unit": 0,
+   "start": 0,
+   "end": 31,
+   "text": "Nishinomiya, November 29, 2030.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 1,
+   "start": 0,
+   "end": 45,
+   "text": "Births in Japan Rise 30% From Their 2027 Low.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 2,
+   "start": 0,
+   "end": 16,
+   "text": "By Hinako Maeda.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 3,
+   "start": 0,
+   "end": 112,
+   "text": "On the seventh floor of an old cram school, the night rota is written on a classroom whiteboard in green marker.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 4,
+   "start": 0,
+   "end": 45,
+   "text": "Above it is a half-erased trigonometry proof.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 5,
+   "start": 0,
+   "end": 25,
+   "text": "Ten babies live here now.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 6,
+   "start": 0,
+   "end": 57,
+   "text": "The rota says who gets up at 2 a.m. for the twins in 704.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 7,
+   "start": 0,
+   "end": 47,
+   "text": "Beside it is a sheet with a line for each baby.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 8,
+   "start": 0,
+   "end": 85,
+   "text": "Every Thursday the parents write down what each one did for the first time that week.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 9,
+   "start": 0,
+   "end": 63,
+   "text": "Ayaka Kuroda used to check this wall for her mock exam results.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 10,
+   "start": 0,
+   "end": 44,
+   "text": "This Thursday she looked for her son's name.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 11,
+   "start": 0,
+   "end": 46,
+   "text": "Nagi, five months old, had rolled to his left.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 12,
+   "start": 0,
+   "end": 32,
+   "text": "He was asleep against her chest.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 13,
+   "start": 0,
+   "end": 95,
+   "text": "Kuroda, 27, spent eleven months in this room, studying to retake her university entrance exams.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 14,
+   "start": 1,
+   "end": 59,
+   "text": "I sat right there, eight in the morning till ten at night,",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 14,
+   "start": 61,
+   "end": 107,
+   "text": "she said, pointing to a shelf of rice cookers.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 15,
+   "start": 1,
+   "end": 40,
+   "text": "I'd been sitting exams since I was ten.",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 16,
+   "start": 0,
+   "end": 29,
+   "text": "Job hunting was another exam.",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 17,
+   "start": 0,
+   "end": 53,
+   "text": "Then I had a year of nothing, and I'm bad at nothing.",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 18,
+   "start": 0,
+   "end": 18,
+   "text": "The job that went.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 19,
+   "start": 0,
+   "end": 76,
+   "text": "Kuroda applied to more than 80 companies before she graduated in March 2027.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 20,
+   "start": 0,
+   "end": 51,
+   "text": "One was a factory that needed someone to buy parts.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 21,
+   "start": 0,
+   "end": 63,
+   "text": "When she tried again a year later, its AI was doing the buying.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 22,
+   "start": 0,
+   "end": 53,
+   "text": "This summer one of the factory's suppliers went bust.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 23,
+   "start": 0,
+   "end": 104,
+   "text": "By morning the AI had agreed a price with another approved supplier and changed the production schedule.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 24,
+   "start": 0,
+   "end": 47,
+   "text": "The factory is busier than when Kuroda applied.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 25,
+   "start": 0,
+   "end": 28,
+   "text": "It still has no human buyer.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 26,
+   "start": 0,
+   "end": 40,
+   "text": "Big companies across Japan did the same.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 27,
+   "start": 0,
+   "end": 63,
+   "text": "In 2028 they took on half as many graduates as the year before.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 28,
+   "start": 0,
+   "end": 29,
+   "text": "In 2029 they halved it again.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 29,
+   "start": 0,
+   "end": 73,
+   "text": "That was the year Kuroda's neighbour Mio Hirano, 24, finished university.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 30,
+   "start": 1,
+   "end": 50,
+   "text": "In my seminar maybe five people did the job hunt,",
+   "speaker": "Mio Hirano",
+   "voice": "standard:story-female"
+  },
+  {
+   "unit": 30,
+   "start": 52,
+   "end": 61,
+   "text": "she said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 31,
+   "start": 1,
+   "end": 37,
+   "text": "The rest of us didn't see the point.",
+   "speaker": "Mio Hirano",
+   "voice": "standard:story-female"
+  },
+  {
+   "unit": 32,
+   "start": 0,
+   "end": 77,
+   "text": "They had trained for work since primary school, and now their days were free.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 33,
+   "start": 0,
+   "end": 24,
+   "text": "Some of them had babies.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 34,
+   "start": 0,
+   "end": 80,
+   "text": "On Tuesday the health ministry reported 858,000 births in the year to September.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 35,
+   "start": 0,
+   "end": 42,
+   "text": "That is 30% more than three years earlier.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 36,
+   "start": 0,
+   "end": 82,
+   "text": "Recent graduates are only part of the rise, but they are the part nobody expected.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 37,
+   "start": 0,
+   "end": 29,
+   "text": "Something to put myself into.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 38,
+   "start": 0,
+   "end": 45,
+   "text": "By 2029 Kuroda had given up looking for work.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 39,
+   "start": 0,
+   "end": 36,
+   "text": "Her old cram school had closed, too.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 40,
+   "start": 0,
+   "end": 87,
+   "text": "Children could get free lessons from an AI, so families had stopped paying for classes.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 41,
+   "start": 0,
+   "end": 91,
+   "text": "The owner of the building turned the seventh floor into family rooms with a shared kitchen.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 42,
+   "start": 0,
+   "end": 111,
+   "text": "Kuroda and her husband, Shota, were still living with their parents when a friend moved in here and had a baby.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 43,
+   "start": 0,
+   "end": 21,
+   "text": "Kuroda went to visit.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 44,
+   "start": 1,
+   "end": 58,
+   "text": "People kept popping in to ask how she'd got him to sleep,",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 44,
+   "start": 60,
+   "end": 69,
+   "text": "she said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 45,
+   "start": 1,
+   "end": 71,
+   "text": "I remember thinking, when did anybody last ask me how I did something?",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 46,
+   "start": 0,
+   "end": 27,
+   "text": "Money made a baby possible.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 47,
+   "start": 0,
+   "end": 97,
+   "text": "In 2028 Japan raised its child allowance to 100,000 yen a month for every child below school age.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 48,
+   "start": 0,
+   "end": 48,
+   "text": "A tax on what companies spend on AI pays for it.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 49,
+   "start": 0,
+   "end": 54,
+   "text": "Nagi's allowance covers the rent and most of the food.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 50,
+   "start": 0,
+   "end": 37,
+   "text": "Parents with jobs get the same money.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 51,
+   "start": 0,
+   "end": 102,
+   "text": "But among women who graduated between 2027 and 2029, 18% of those who never got an offer have a child.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 52,
+   "start": 0,
+   "end": 34,
+   "text": "Among those who were hired, 7% do.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 53,
+   "start": 0,
+   "end": 78,
+   "text": "A survey this summer asked new parents without careers why they'd had a child.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 54,
+   "start": 0,
+   "end": 30,
+   "text": "Only 19% picked the allowance.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 55,
+   "start": 0,
+   "end": 17,
+   "text": "Nearly half chose",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 55,
+   "start": 19,
+   "end": 56,
+   "text": "I wanted something to put myself into",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 55,
+   "start": 57,
+   "end": 58,
+   "text": ".",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 56,
+   "start": 0,
+   "end": 56,
+   "text": "Kuroda works at it the way she once worked for the exam.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 57,
+   "start": 0,
+   "end": 61,
+   "text": "Every night she tells a free AI coach what Nagi did that day.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 58,
+   "start": 0,
+   "end": 86,
+   "text": "Nagi only rolled to his right, so last week it suggested putting his toys on his left.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 59,
+   "start": 1,
+   "end": 36,
+   "text": "He wasn't interested in the rattle,",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 59,
+   "start": 38,
+   "end": 47,
+   "text": "she said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 60,
+   "start": 1,
+   "end": 33,
+   "text": "Then I sat on that side to read.",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 61,
+   "start": 0,
+   "end": 33,
+   "text": "I turned a page and over he went.",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 62,
+   "start": 0,
+   "end": 14,
+   "text": "A certificate.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 63,
+   "start": 0,
+   "end": 70,
+   "text": "Raising a child well now earns the kind of respect a good job used to.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 64,
+   "start": 0,
+   "end": 58,
+   "text": "In 2029 a marriage app stopped asking where people worked.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 65,
+   "start": 0,
+   "end": 38,
+   "text": "It asked how they would raise a child.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 66,
+   "start": 0,
+   "end": 69,
+   "text": "That is how Kuroda met Shota, 29, who has never held a full-time job.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 67,
+   "start": 0,
+   "end": 50,
+   "text": "Their AI assistants swapped plans before they met.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 68,
+   "start": 0,
+   "end": 25,
+   "text": "Shota's ran to six pages.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 69,
+   "start": 1,
+   "end": 40,
+   "text": "I asked which bit he'd written himself,",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 69,
+   "start": 42,
+   "end": 54,
+   "text": "Kuroda said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 70,
+   "start": 1,
+   "end": 31,
+   "text": "He pointed to the night feeds.",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 71,
+   "start": 0,
+   "end": 44,
+   "text": "In October she went to a university reunion.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 72,
+   "start": 0,
+   "end": 41,
+   "text": "Fourteen people came, and three had jobs.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 73,
+   "start": 1,
+   "end": 32,
+   "text": "Nobody asked where they worked,",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 73,
+   "start": 34,
+   "end": 43,
+   "text": "she said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 74,
+   "start": 1,
+   "end": 59,
+   "text": "They asked me how I got Nagi to sleep five hours in a row.",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 75,
+   "start": 0,
+   "end": 80,
+   "text": "The neighbourhood association gave the seventh floor its annual award this year.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 76,
+   "start": 0,
+   "end": 48,
+   "text": "Last year it went to the volunteer fire brigade.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 77,
+   "start": 0,
+   "end": 53,
+   "text": "Shota's mother, Kumiko Kuroda, 62, was not impressed.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 78,
+   "start": 1,
+   "end": 63,
+   "text": "They gave my son a certificate for looking after his own baby,",
+   "speaker": "Kumiko Kuroda",
+   "voice": "standard:chinese-woman"
+  },
+  {
+   "unit": 78,
+   "start": 65,
+   "end": 74,
+   "text": "she said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 79,
+   "start": 1,
+   "end": 50,
+   "text": "I raised two and did 30 years at the post office.",
+   "speaker": "Kumiko Kuroda",
+   "voice": "standard:chinese-woman"
+  },
+  {
+   "unit": 80,
+   "start": 0,
+   "end": 29,
+   "text": "Nobody gave me a certificate.",
+   "speaker": "Kumiko Kuroda",
+   "voice": "standard:chinese-woman"
+  },
+  {
+   "unit": 81,
+   "start": 0,
+   "end": 14,
+   "text": "The mock exam.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 82,
+   "start": 0,
+   "end": 43,
+   "text": "Forty families are waiting for a room here.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 83,
+   "start": 0,
+   "end": 74,
+   "text": "The allowance covers the rent, so the owner doesn't worry about their pay.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 84,
+   "start": 0,
+   "end": 32,
+   "text": "He worries about the night rota.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 85,
+   "start": 0,
+   "end": 61,
+   "text": "He used to ask couples to write down how they would share it.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 86,
+   "start": 0,
+   "end": 74,
+   "text": "Then AI coaches started writing the answers, and every answer was perfect.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 87,
+   "start": 0,
+   "end": 26,
+   "text": "So now he interviews them.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 88,
+   "start": 0,
+   "end": 41,
+   "text": "He asks what time each of them gets home.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 89,
+   "start": 0,
+   "end": 63,
+   "text": "In April Kuroda's old cram school reopened on the fourth floor.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 90,
+   "start": 0,
+   "end": 45,
+   "text": "It teaches couples how to pass his interview.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 91,
+   "start": 0,
+   "end": 69,
+   "text": "Once a month they sit a mock exam, and the results go up on the wall.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 92,
+   "start": 0,
+   "end": 30,
+   "text": "Her old maths teacher runs it.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 93,
+   "start": 1,
+   "end": 43,
+   "text": "He asked me to come and talk to the class,",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 93,
+   "start": 45,
+   "end": 57,
+   "text": "Kuroda said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 94,
+   "start": 1,
+   "end": 4,
+   "text": "Me.",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 95,
+   "start": 0,
+   "end": 49,
+   "text": "I used to get a D for my first-choice university.",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 96,
+   "start": 0,
+   "end": 34,
+   "text": "A D meant she would probably fail.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 97,
+   "start": 0,
+   "end": 39,
+   "text": "After the reunion a classmate rang her.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 98,
+   "start": 0,
+   "end": 69,
+   "text": "He was one of the three with jobs, and he and his wife wanted a room.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 99,
+   "start": 0,
+   "end": 31,
+   "text": "Their interview had gone badly.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 100,
+   "start": 0,
+   "end": 21,
+   "text": "He gets home at nine.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 101,
+   "start": 1,
+   "end": 38,
+   "text": "He asked if it would help if he quit,",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 101,
+   "start": 40,
+   "end": 52,
+   "text": "Kuroda said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 102,
+   "start": 1,
+   "end": 22,
+   "text": "I said I didn't know.",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 103,
+   "start": 0,
+   "end": 17,
+   "text": "I mean, it would.",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 104,
+   "start": 0,
+   "end": 20,
+   "text": "He left in November.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 105,
+   "start": 0,
+   "end": 56,
+   "text": "His job was to check the orders his company's AI placed.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 106,
+   "start": 0,
+   "end": 56,
+   "text": "The company hasn't advertised for anyone to replace him.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 107,
+   "start": 0,
+   "end": 15,
+   "text": "A second child.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 108,
+   "start": 0,
+   "end": 68,
+   "text": "Upstairs, the parents read each other's lines on the Thursday sheet.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 109,
+   "start": 0,
+   "end": 68,
+   "text": "Hirano's daughter, Yui, was the last of the ten babies to roll over.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 110,
+   "start": 1,
+   "end": 39,
+   "text": "I left her line blank for three weeks,",
+   "speaker": "Mio Hirano",
+   "voice": "standard:story-female"
+  },
+  {
+   "unit": 110,
+   "start": 41,
+   "end": 53,
+   "text": "Hirano said.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 111,
+   "start": 1,
+   "end": 32,
+   "text": "She finally did it on a Friday.",
+   "speaker": "Mio Hirano",
+   "voice": "standard:story-female"
+  },
+  {
+   "unit": 112,
+   "start": 0,
+   "end": 49,
+   "text": "I thought, couldn't you have done that yesterday?",
+   "speaker": "Mio Hirano",
+   "voice": "standard:story-female"
+  },
+  {
+   "unit": 113,
+   "start": 0,
+   "end": 33,
+   "text": "Hirano doesn't want another baby.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 114,
+   "start": 0,
+   "end": 59,
+   "text": "Neither do most of the new parents in this summer's survey.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 115,
+   "start": 0,
+   "end": 44,
+   "text": "Asked if they planned a second, 68% said no.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 116,
+   "start": 0,
+   "end": 88,
+   "text": "That surprised Tetsuya Onishi, 58, who ran the survey for a national research institute.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 117,
+   "start": 1,
+   "end": 87,
+   "text": "My whole career, we've asked couples how many they plan to have, and they've said two,",
+   "speaker": "Tetsuya Onishi",
+   "voice": "standard:uk-man"
+  },
+  {
+   "unit": 117,
+   "start": 89,
+   "end": 97,
+   "text": "he said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 118,
+   "start": 1,
+   "end": 64,
+   "text": "These people had a baby so they could do one thing really well.",
+   "speaker": "Tetsuya Onishi",
+   "voice": "standard:uk-man"
+  },
+  {
+   "unit": 119,
+   "start": 0,
+   "end": 38,
+   "text": "Then they found out how long it takes.",
+   "speaker": "Tetsuya Onishi",
+   "voice": "standard:uk-man"
+  },
+  {
+   "unit": 120,
+   "start": 0,
+   "end": 49,
+   "text": "It is too early to see this in the birth figures.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 121,
+   "start": 0,
+   "end": 102,
+   "text": "But if these parents mean it, the contest that gave them a first child will stop them having a second.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 122,
+   "start": 0,
+   "end": 62,
+   "text": "Kuroda's mother has already asked when the next one is coming.",
+   "speaker": "Narrator 1",
+   "voice": "standard:radio-male"
+  },
+  {
+   "unit": 123,
+   "start": 1,
+   "end": 37,
+   "text": "I'd just be doing two of them badly,",
+   "speaker": "Ayaka Kuroda",
+   "voice": "standard:us-woman-young"
+  },
+  {
+   "unit": 123,
+   "start": 39,
+   "end": 51,
+   "text": "Kuroda said.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 124,
+   "start": 0,
+   "end": 60,
+   "text": "Nagi's allowance stops in April 2037, when he starts school.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 125,
+   "start": 0,
+   "end": 30,
+   "text": "Until then, there is the rota.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 126,
+   "start": 0,
+   "end": 48,
+   "text": "Last month mothers took 61% of the night shifts.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 127,
+   "start": 0,
+   "end": 46,
+   "text": "On Thursday night Shota was down to feed Nagi.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 128,
+   "start": 0,
+   "end": 71,
+   "text": "Under the trigonometry proof was the 2 a.m. shift for the twins in 704.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "unit": 129,
+   "start": 0,
+   "end": 45,
+   "text": "Beside it, in green, was Ayaka Kuroda's name.",
+   "speaker": "Narrator 2",
+   "voice": "standard:radio-female-british"
+  }
+ ],
+ "estimate": {
+  "characters": 7094,
+  "by_sound": {
+   "standard": {
+    "characters": 7094,
+    "usd": 0.0
+   }
+  },
+  "usd": 0.0
+ },
+ "units": [
+  {
+   "text": "Nishinomiya, November 29, 2030.",
+   "para": 0,
+   "spoken": "Nishinomiya, November twenty-nine, twenty thirty.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Births in Japan Rise 30% From Their 2027 Low.",
+   "para": 0,
+   "spoken": "Births in Japan Rise thirty percent From Their twenty twenty-seven Low.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "By Hinako Maeda.",
+   "para": 1,
+   "spoken": "By Hinako Maeda.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "On the seventh floor of an old cram school, the night rota is written on a classroom whiteboard in green marker.",
+   "para": 2,
+   "spoken": "On the seventh floor of an old cram school, the night rota is written on a classroom whiteboard in green marker.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Above it is a half-erased trigonometry proof.",
+   "para": 2,
+   "spoken": "Above it is a half-erased trigonometry proof.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Ten babies live here now.",
+   "para": 3,
+   "spoken": "Ten babies live here now.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The rota says who gets up at 2 a.m. for the twins in 704.",
+   "para": 3,
+   "spoken": "The rota says who gets up at two a.m. for the twins in seven hundred four.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Beside it is a sheet with a line for each baby.",
+   "para": 3,
+   "spoken": "Beside it is a sheet with a line for each baby.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Every Thursday the parents write down what each one did for the first time that week.",
+   "para": 3,
+   "spoken": "Every Thursday the parents write down what each one did for the first time that week.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Ayaka Kuroda used to check this wall for her mock exam results.",
+   "para": 4,
+   "spoken": "Ayaka Kuroda used to check this wall for her mock exam results.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "This Thursday she looked for her son's name.",
+   "para": 4,
+   "spoken": "This Thursday she looked for her son's name.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Nagi, five months old, had rolled to his left.",
+   "para": 4,
+   "spoken": "Nagi, five months old, had rolled to his left.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "He was asleep against her chest.",
+   "para": 4,
+   "spoken": "He was asleep against her chest.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Kuroda, 27, spent eleven months in this room, studying to retake her university entrance exams.",
+   "para": 5,
+   "spoken": "Kuroda, twenty-seven, spent eleven months in this room, studying to retake her university entrance exams.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"I sat right there, eight in the morning till ten at night,\" she said, pointing to a shelf of rice cookers.",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "I sat right there, eight in the morning till ten at night,",
+     "voice": "standard:us-woman-young"
+    },
+    {
+     "spoken": "she said, pointing to a shelf of rice cookers.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"I'd been sitting exams since I was ten.",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "I'd been sitting exams since I was ten.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "Job hunting was another exam.",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "Job hunting was another exam.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "Then I had a year of nothing, and I'm bad at nothing.\"",
+   "para": 5,
+   "parts": [
+    {
+     "spoken": "Then I had a year of nothing, and I'm bad at nothing.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "The job that went.",
+   "para": 6,
+   "spoken": "The job that went.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Kuroda applied to more than 80 companies before she graduated in March 2027.",
+   "para": 7,
+   "spoken": "Kuroda applied to more than eighty companies before she graduated in March twenty twenty-seven.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "One was a factory that needed someone to buy parts.",
+   "para": 7,
+   "spoken": "One was a factory that needed someone to buy parts.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "When she tried again a year later, its AI was doing the buying.",
+   "para": 7,
+   "spoken": "When she tried again a year later, its AI was doing the buying.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "This summer one of the factory's suppliers went bust.",
+   "para": 8,
+   "spoken": "This summer one of the factory's suppliers went bust.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "By morning the AI had agreed a price with another approved supplier and changed the production schedule.",
+   "para": 8,
+   "spoken": "By morning the AI had agreed a price with another approved supplier and changed the production schedule.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The factory is busier than when Kuroda applied.",
+   "para": 8,
+   "spoken": "The factory is busier than when Kuroda applied.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "It still has no human buyer.",
+   "para": 8,
+   "spoken": "It still has no human buyer.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Big companies across Japan did the same.",
+   "para": 9,
+   "spoken": "Big companies across Japan did the same.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "In 2028 they took on half as many graduates as the year before.",
+   "para": 9,
+   "spoken": "In twenty twenty-eight they took on half as many graduates as the year before.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "In 2029 they halved it again.",
+   "para": 9,
+   "spoken": "In twenty twenty-nine they halved it again.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "That was the year Kuroda's neighbour Mio Hirano, 24, finished university.",
+   "para": 9,
+   "spoken": "That was the year Kuroda's neighbour Mio Hirano, twenty-four, finished university.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"In my seminar maybe five people did the job hunt,\" she said.",
+   "para": 9,
+   "parts": [
+    {
+     "spoken": "In my seminar maybe five people did the job hunt,",
+     "voice": "standard:story-female"
+    },
+    {
+     "spoken": "she said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"The rest of us didn't see the point.\"",
+   "para": 9,
+   "parts": [
+    {
+     "spoken": "The rest of us didn't see the point.",
+     "voice": "standard:story-female"
+    }
+   ]
+  },
+  {
+   "text": "They had trained for work since primary school, and now their days were free.",
+   "para": 10,
+   "spoken": "They had trained for work since primary school, and now their days were free.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Some of them had babies.",
+   "para": 10,
+   "spoken": "Some of them had babies.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "On Tuesday the health ministry reported 858,000 births in the year to September.",
+   "para": 11,
+   "spoken": "On Tuesday the health ministry reported eight hundred fifty-eight thousand births in the year to September.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "That is 30% more than three years earlier.",
+   "para": 11,
+   "spoken": "That is thirty percent more than three years earlier.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Recent graduates are only part of the rise, but they are the part nobody expected.",
+   "para": 11,
+   "spoken": "Recent graduates are only part of the rise, but they are the part nobody expected.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Something to put myself into.",
+   "para": 12,
+   "spoken": "Something to put myself into.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "By 2029 Kuroda had given up looking for work.",
+   "para": 13,
+   "spoken": "By twenty twenty-nine Kuroda had given up looking for work.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Her old cram school had closed, too.",
+   "para": 13,
+   "spoken": "Her old cram school had closed, too.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Children could get free lessons from an AI, so families had stopped paying for classes.",
+   "para": 13,
+   "spoken": "Children could get free lessons from an AI, so families had stopped paying for classes.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "The owner of the building turned the seventh floor into family rooms with a shared kitchen.",
+   "para": 14,
+   "spoken": "The owner of the building turned the seventh floor into family rooms with a shared kitchen.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Kuroda and her husband, Shota, were still living with their parents when a friend moved in here and had a baby.",
+   "para": 14,
+   "spoken": "Kuroda and her husband, Shota, were still living with their parents when a friend moved in here and had a baby.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Kuroda went to visit.",
+   "para": 14,
+   "spoken": "Kuroda went to visit.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"People kept popping in to ask how she'd got him to sleep,\" she said.",
+   "para": 15,
+   "parts": [
+    {
+     "spoken": "People kept popping in to ask how she'd got him to sleep,",
+     "voice": "standard:us-woman-young"
+    },
+    {
+     "spoken": "she said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"I remember thinking, when did anybody last ask me how I did something?\"",
+   "para": 15,
+   "parts": [
+    {
+     "spoken": "I remember thinking, when did anybody last ask me how I did something?",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "Money made a baby possible.",
+   "para": 16,
+   "spoken": "Money made a baby possible.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "In 2028 Japan raised its child allowance to 100,000 yen a month for every child below school age.",
+   "para": 16,
+   "spoken": "In twenty twenty-eight Japan raised its child allowance to one hundred thousand yen a month for every child below school age.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "A tax on what companies spend on AI pays for it.",
+   "para": 16,
+   "spoken": "A tax on what companies spend on AI pays for it.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Nagi's allowance covers the rent and most of the food.",
+   "para": 16,
+   "spoken": "Nagi's allowance covers the rent and most of the food.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Parents with jobs get the same money.",
+   "para": 17,
+   "spoken": "Parents with jobs get the same money.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "But among women who graduated between 2027 and 2029, 18% of those who never got an offer have a child.",
+   "para": 17,
+   "spoken": "But among women who graduated between twenty twenty-seven and twenty twenty-nine, eighteen percent of those who never got an offer have a child.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Among those who were hired, 7% do.",
+   "para": 17,
+   "spoken": "Among those who were hired, seven percent do.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "A survey this summer asked new parents without careers why they'd had a child.",
+   "para": 18,
+   "spoken": "A survey this summer asked new parents without careers why they'd had a child.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Only 19% picked the allowance.",
+   "para": 18,
+   "spoken": "Only nineteen percent picked the allowance.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Nearly half chose \"I wanted something to put myself into\".",
+   "para": 18,
+   "spoken": "Nearly half chose \"I wanted something to put myself into\".",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Kuroda works at it the way she once worked for the exam.",
+   "para": 19,
+   "spoken": "Kuroda works at it the way she once worked for the exam.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Every night she tells a free AI coach what Nagi did that day.",
+   "para": 19,
+   "spoken": "Every night she tells a free AI coach what Nagi did that day.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Nagi only rolled to his right, so last week it suggested putting his toys on his left.",
+   "para": 19,
+   "spoken": "Nagi only rolled to his right, so last week it suggested putting his toys on his left.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"He wasn't interested in the rattle,\" she said.",
+   "para": 20,
+   "parts": [
+    {
+     "spoken": "He wasn't interested in the rattle,",
+     "voice": "standard:us-woman-young"
+    },
+    {
+     "spoken": "she said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"Then I sat on that side to read.",
+   "para": 20,
+   "parts": [
+    {
+     "spoken": "Then I sat on that side to read.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "I turned a page and over he went.\"",
+   "para": 20,
+   "parts": [
+    {
+     "spoken": "I turned a page and over he went.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "A certificate.",
+   "para": 21,
+   "spoken": "A certificate.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Raising a child well now earns the kind of respect a good job used to.",
+   "para": 22,
+   "spoken": "Raising a child well now earns the kind of respect a good job used to.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "In 2029 a marriage app stopped asking where people worked.",
+   "para": 23,
+   "spoken": "In twenty twenty-nine a marriage app stopped asking where people worked.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "It asked how they would raise a child.",
+   "para": 23,
+   "spoken": "It asked how they would raise a child.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "That is how Kuroda met Shota, 29, who has never held a full-time job.",
+   "para": 23,
+   "spoken": "That is how Kuroda met Shota, twenty-nine, who has never held a full-time job.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Their AI assistants swapped plans before they met.",
+   "para": 23,
+   "spoken": "Their AI assistants swapped plans before they met.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Shota's ran to six pages.",
+   "para": 23,
+   "spoken": "Shota's ran to six pages.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"I asked which bit he'd written himself,\" Kuroda said.",
+   "para": 24,
+   "parts": [
+    {
+     "spoken": "I asked which bit he'd written himself,",
+     "voice": "standard:us-woman-young"
+    },
+    {
+     "spoken": "Kuroda said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"He pointed to the night feeds.\"",
+   "para": 24,
+   "parts": [
+    {
+     "spoken": "He pointed to the night feeds.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "In October she went to a university reunion.",
+   "para": 25,
+   "spoken": "In October she went to a university reunion.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Fourteen people came, and three had jobs.",
+   "para": 25,
+   "spoken": "Fourteen people came, and three had jobs.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"Nobody asked where they worked,\" she said.",
+   "para": 25,
+   "parts": [
+    {
+     "spoken": "Nobody asked where they worked,",
+     "voice": "standard:us-woman-young"
+    },
+    {
+     "spoken": "she said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"They asked me how I got Nagi to sleep five hours in a row.\"",
+   "para": 25,
+   "parts": [
+    {
+     "spoken": "They asked me how I got Nagi to sleep five hours in a row.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "The neighbourhood association gave the seventh floor its annual award this year.",
+   "para": 26,
+   "spoken": "The neighbourhood association gave the seventh floor its annual award this year.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Last year it went to the volunteer fire brigade.",
+   "para": 26,
+   "spoken": "Last year it went to the volunteer fire brigade.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Shota's mother, Kumiko Kuroda, 62, was not impressed.",
+   "para": 26,
+   "spoken": "Shota's mother, Kumiko Kuroda, sixty-two, was not impressed.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"They gave my son a certificate for looking after his own baby,\" she said.",
+   "para": 27,
+   "parts": [
+    {
+     "spoken": "They gave my son a certificate for looking after his own baby,",
+     "voice": "standard:chinese-woman"
+    },
+    {
+     "spoken": "she said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"I raised two and did 30 years at the post office.",
+   "para": 27,
+   "parts": [
+    {
+     "spoken": "I raised two and did thirty years at the post office.",
+     "voice": "standard:chinese-woman"
+    }
+   ]
+  },
+  {
+   "text": "Nobody gave me a certificate.\"",
+   "para": 27,
+   "parts": [
+    {
+     "spoken": "Nobody gave me a certificate.",
+     "voice": "standard:chinese-woman"
+    }
+   ]
+  },
+  {
+   "text": "The mock exam.",
+   "para": 28,
+   "spoken": "The mock exam.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Forty families are waiting for a room here.",
+   "para": 29,
+   "spoken": "Forty families are waiting for a room here.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The allowance covers the rent, so the owner doesn't worry about their pay.",
+   "para": 29,
+   "spoken": "The allowance covers the rent, so the owner doesn't worry about their pay.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "He worries about the night rota.",
+   "para": 29,
+   "spoken": "He worries about the night rota.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "He used to ask couples to write down how they would share it.",
+   "para": 30,
+   "spoken": "He used to ask couples to write down how they would share it.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Then AI coaches started writing the answers, and every answer was perfect.",
+   "para": 30,
+   "spoken": "Then AI coaches started writing the answers, and every answer was perfect.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "So now he interviews them.",
+   "para": 30,
+   "spoken": "So now he interviews them.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "He asks what time each of them gets home.",
+   "para": 30,
+   "spoken": "He asks what time each of them gets home.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "In April Kuroda's old cram school reopened on the fourth floor.",
+   "para": 31,
+   "spoken": "In April Kuroda's old cram school reopened on the fourth floor.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "It teaches couples how to pass his interview.",
+   "para": 31,
+   "spoken": "It teaches couples how to pass his interview.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Once a month they sit a mock exam, and the results go up on the wall.",
+   "para": 31,
+   "spoken": "Once a month they sit a mock exam, and the results go up on the wall.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Her old maths teacher runs it.",
+   "para": 32,
+   "spoken": "Her old maths teacher runs it.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"He asked me to come and talk to the class,\" Kuroda said.",
+   "para": 32,
+   "parts": [
+    {
+     "spoken": "He asked me to come and talk to the class,",
+     "voice": "standard:us-woman-young"
+    },
+    {
+     "spoken": "Kuroda said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"Me.",
+   "para": 32,
+   "parts": [
+    {
+     "spoken": "Me.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "I used to get a D for my first-choice university.\"",
+   "para": 32,
+   "parts": [
+    {
+     "spoken": "I used to get a D for my first-choice university.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "A D meant she would probably fail.",
+   "para": 32,
+   "spoken": "A D meant she would probably fail.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "After the reunion a classmate rang her.",
+   "para": 33,
+   "spoken": "After the reunion a classmate rang her.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "He was one of the three with jobs, and he and his wife wanted a room.",
+   "para": 33,
+   "spoken": "He was one of the three with jobs, and he and his wife wanted a room.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Their interview had gone badly.",
+   "para": 33,
+   "spoken": "Their interview had gone badly.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "He gets home at nine.",
+   "para": 33,
+   "spoken": "He gets home at nine.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"He asked if it would help if he quit,\" Kuroda said.",
+   "para": 34,
+   "parts": [
+    {
+     "spoken": "He asked if it would help if he quit,",
+     "voice": "standard:us-woman-young"
+    },
+    {
+     "spoken": "Kuroda said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"I said I didn't know.",
+   "para": 34,
+   "parts": [
+    {
+     "spoken": "I said I didn't know.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "I mean, it would.\"",
+   "para": 34,
+   "parts": [
+    {
+     "spoken": "I mean, it would.",
+     "voice": "standard:us-woman-young"
+    }
+   ]
+  },
+  {
+   "text": "He left in November.",
+   "para": 35,
+   "spoken": "He left in November.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "His job was to check the orders his company's AI placed.",
+   "para": 35,
+   "spoken": "His job was to check the orders his company's AI placed.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "The company hasn't advertised for anyone to replace him.",
+   "para": 35,
+   "spoken": "The company hasn't advertised for anyone to replace him.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "A second child.",
+   "para": 36,
+   "spoken": "A second child.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Upstairs, the parents read each other's lines on the Thursday sheet.",
+   "para": 37,
+   "spoken": "Upstairs, the parents read each other's lines on the Thursday sheet.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Hirano's daughter, Yui, was the last of the ten babies to roll over.",
+   "para": 37,
+   "spoken": "Hirano's daughter, Yui, was the last of the ten babies to roll over.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"I left her line blank for three weeks,\" Hirano said.",
+   "para": 38,
+   "parts": [
+    {
+     "spoken": "I left her line blank for three weeks,",
+     "voice": "standard:story-female"
+    },
+    {
+     "spoken": "Hirano said.",
+     "voice": "standard:radio-male"
+    }
+   ]
+  },
+  {
+   "text": "\"She finally did it on a Friday.",
+   "para": 38,
+   "parts": [
+    {
+     "spoken": "She finally did it on a Friday.",
+     "voice": "standard:story-female"
+    }
+   ]
+  },
+  {
+   "text": "I thought, couldn't you have done that yesterday?\"",
+   "para": 38,
+   "parts": [
+    {
+     "spoken": "I thought, couldn't you have done that yesterday?",
+     "voice": "standard:story-female"
+    }
+   ]
+  },
+  {
+   "text": "Hirano doesn't want another baby.",
+   "para": 39,
+   "spoken": "Hirano doesn't want another baby.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Neither do most of the new parents in this summer's survey.",
+   "para": 39,
+   "spoken": "Neither do most of the new parents in this summer's survey.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Asked if they planned a second, 68% said no.",
+   "para": 39,
+   "spoken": "Asked if they planned a second, sixty-eight percent said no.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "That surprised Tetsuya Onishi, 58, who ran the survey for a national research institute.",
+   "para": 40,
+   "spoken": "That surprised Tetsuya Onishi, fifty-eight, who ran the survey for a national research institute.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "\"My whole career, we've asked couples how many they plan to have, and they've said two,\" he said.",
+   "para": 40,
+   "parts": [
+    {
+     "spoken": "My whole career, we've asked couples how many they plan to have, and they've said two,",
+     "voice": "standard:uk-man"
+    },
+    {
+     "spoken": "he said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "\"These people had a baby so they could do one thing really well.",
+   "para": 40,
+   "parts": [
+    {
+     "spoken": "These people had a baby so they could do one thing really well.",
+     "voice": "standard:uk-man"
+    }
+   ]
+  },
+  {
+   "text": "Then they found out how long it takes.\"",
+   "para": 40,
+   "parts": [
+    {
+     "spoken": "Then they found out how long it takes.",
+     "voice": "standard:uk-man"
+    }
+   ]
+  },
+  {
+   "text": "It is too early to see this in the birth figures.",
+   "para": 41,
+   "spoken": "It is too early to see this in the birth figures.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "But if these parents mean it, the contest that gave them a first child will stop them having a second.",
+   "para": 41,
+   "spoken": "But if these parents mean it, the contest that gave them a first child will stop them having a second.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "Kuroda's mother has already asked when the next one is coming.",
+   "para": 42,
+   "spoken": "Kuroda's mother has already asked when the next one is coming.",
+   "voice": "standard:radio-male"
+  },
+  {
+   "text": "\"I'd just be doing two of them badly,\" Kuroda said.",
+   "para": 43,
+   "parts": [
+    {
+     "spoken": "I'd just be doing two of them badly,",
+     "voice": "standard:us-woman-young"
+    },
+    {
+     "spoken": "Kuroda said.",
+     "voice": "standard:radio-female-british"
+    }
+   ]
+  },
+  {
+   "text": "Nagi's allowance stops in April 2037, when he starts school.",
+   "para": 44,
+   "spoken": "Nagi's allowance stops in April twenty thirty-seven, when he starts school.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Until then, there is the rota.",
+   "para": 44,
+   "spoken": "Until then, there is the rota.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Last month mothers took 61% of the night shifts.",
+   "para": 44,
+   "spoken": "Last month mothers took sixty-one percent of the night shifts.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "On Thursday night Shota was down to feed Nagi.",
+   "para": 44,
+   "spoken": "On Thursday night Shota was down to feed Nagi.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Under the trigonometry proof was the 2 a.m. shift for the twins in 704.",
+   "para": 45,
+   "spoken": "Under the trigonometry proof was the two a.m. shift for the twins in seven hundred four.",
+   "voice": "standard:radio-female-british"
+  },
+  {
+   "text": "Beside it, in green, was Ayaka Kuroda's name.",
+   "para": 45,
+   "spoken": "Beside it, in green, was Ayaka Kuroda's name.",
+   "voice": "standard:radio-female-british"
+  }
+ ]
+}
