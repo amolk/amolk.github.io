@@ -342,8 +342,20 @@ let jgCtx=null,jgSrc=[],aLead=0,aLeadT0=0,aFrom=0,jgChime=0;const jgBuf={};
 // aLead: 0, -1 while the sting loads, or the hand-over timer while it plays. aFrom: where the sting starts
 // (or, paused with the narration at 0, where the listener is) on the listener's timeline.
 const aT=()=>aLead?0:au.currentTime;                                   // narration time: captions and marks
-const aV=()=>aLead>0&&jgCtx?Math.min(OFF,jgCtx.currentTime-aLeadT0):aLead||au.paused&&au.currentTime<.05&&!au.ended?aFrom:au.currentTime+OFF;  // listener's time
-const aVD=s=>(au.duration||(s&&s.audio)||0)+OFF;
+// The outro is on the timeline too: it follows the narration's last word for TAIL seconds, and seeking into
+// it plays it from there. aTail: its stop timer while it plays; aTailAt: where it stands while paused, or null.
+const TAIL=OFF?8:0;let aTail=0,aTailT0=0,aTailAt=null,aTailIv=0;
+const aDur=s=>au.duration||(s&&s.audio)||0;
+const aOn=()=>!au.paused||!!aTail;
+function aTailClear(){if(aTail||aTailIv){clearTimeout(aTail);clearInterval(aTailIv);jgStop()}aTail=aTailIv=0;aTailAt=null}
+function aTailGo(from){  // play the outro from `from` seconds in
+ aTailClear();if(!jgCtx||from>=TAIL){aTailAt=TAIL;syncBar();return}
+ jgPlay('outro',from);aTailT0=jgCtx.currentTime-from;
+ aTail=setTimeout(()=>{clearInterval(aTailIv);aTail=aTailIv=0;aTailAt=TAIL;syncBar()},(TAIL-from)*1000);
+ aTailIv=setInterval(syncBar,250);syncBar()}
+const aTailPos=()=>aTail?Math.min(TAIL,jgCtx.currentTime-aTailT0):aTailAt;
+const aV=()=>aTail||aTailAt!==null?OFF+aDur(aCur)+aTailPos():aLead>0&&jgCtx?Math.min(OFF,jgCtx.currentTime-aLeadT0):aLead||au.paused&&au.currentTime<.05&&!au.ended?aFrom:au.currentTime+OFF;  // listener's time
+const aVD=s=>aDur(s)+OFF+TAIL;
 function jgInit(){  // from a tap
  if(!jgCtx){const C=window.AudioContext||window.webkitAudioContext;if(!C)return;try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}jgCtx=new C()}
  if(jgCtx.state=='suspended')jgCtx.resume().catch(()=>{})}
@@ -352,27 +364,32 @@ function jgPlay(k,from=0){if(jgCtx)jgGet(k).then(b=>{const n=jgCtx.createBufferS
 function jgStop(){jgSrc.forEach(n=>{try{n.stop()}catch(e){}});jgSrc=[]}
 function aEndLead(rewind){clearTimeout(aLead);aLead=0;if(rewind)au.currentTime=0;au.muted=false;jgPlan();syncBar()}
 function aGo(intro){  // play, from a tap; with intro, from aFrom inside the sting
- jgInit();jgStop();if(aLead)aEndLead(false);
+ jgInit();aTailClear();jgStop();if(aLead)aEndLead(false);
  if(intro&&jgCtx&&aFrom<OFF){const from=aFrom;au.muted=true;aLead=-1;au.currentTime=0;au.play().catch(()=>{});
   jgGet('intro').then(()=>{if(aLead!=-1)return;jgPlay('intro',from);aLeadT0=jgCtx.currentTime-from;
    aLead=setTimeout(()=>{aFrom=OFF;aEndLead(true)},(OFF-from)*1000)},()=>{if(aLead==-1){aFrom=OFF;aEndLead(true)}})}
  else{aFrom=OFF;au.muted=false;au.play().catch(()=>{})}
  syncBar()}
 function aSeekV(v){  // seek on the listener's timeline
- if(!aCur)return;v=Math.max(0,v);
- if(v>=OFF){if(aLead){jgStop();aEndLead(false)}aFrom=OFF;au.currentTime=Math.min(v-OFF,au.duration||Infinity);return}
- const on=!au.paused||aLead;aFrom=v;if(on)aGo(true);else{jgStop();au.currentTime=0;syncBar()}}
-const aToggle=()=>{if(!au.paused){au.pause();return}if(au.ended)aFrom=0;aGo(au.currentTime<.05||au.ended)};
+ if(!aCur)return;v=Math.max(0,v);const on=aOn()||!!aLead,d=aDur(aCur);aTailClear();
+ if(v>=OFF+d){if(aLead){jgStop();aEndLead(false)}if(!au.paused)au.pause();au.currentTime=d;aFrom=OFF;aTailAt=v-OFF-d;if(on)aTailGo(aTailAt);else syncBar();return}
+ if(v>=OFF){if(aLead){jgStop();aEndLead(false)}aFrom=OFF;au.currentTime=v-OFF;if(on&&au.paused){au.muted=false;au.play().catch(()=>{})}return}aFrom=v;if(on)aGo(true);else{jgStop();au.currentTime=0;syncBar()}}
+const aToggle=()=>{
+ if(aTail){const t=aTailPos();aTailClear();aTailAt=t;syncBar();return}              // pause in the outro
+ if(!au.paused){au.pause();return}
+ if(aTailAt!==null&&aTailAt<TAIL){jgInit();aTailGo(aTailAt);return}                   // resume the outro
+ if(au.ended||aTailAt!==null){aTailClear();aFrom=0;aGo(true);return}                  // from the top
+ aGo(au.currentTime<.05)};
 const jgChimeFor=s=>{const c=M.chimes||['chime-1'];return c[((s.tale|0)+c.length-1)%c.length]};  // each dispatch gets one of the chimes, in turn by its number
 function jgPlan(){clearTimeout(jgChime);jgChime=0;
  if(!aCur||!aCur.qend||au.paused||aLead||!jgCtx)return;const at=aCur.qend-JG_CHIME-au.currentTime;
  if(at>0)jgChime=setTimeout(()=>{jgChime=0;if(!au.paused&&!aLead)jgPlay(jgChimeFor(aCur))},1000*at/(au.playbackRate||1))}
 ['playing','seeked','ratechange','pause'].forEach(ev=>au.addEventListener(ev,jgPlan));
 au.addEventListener('pause',()=>{if(aLead){const v=aV();jgStop();aEndLead(true);aFrom=v}},true);   // paused in the sting: stay there
-au.addEventListener('ended',()=>{if(aCur)jgPlay('outro')});
+au.addEventListener('ended',()=>{if(aCur&&!aTail&&aTailAt===null)aTailGo(0)});
 function syncListen(){agTick();agDock()}
 function syncBar(){
- mpp.innerHTML=au.paused?PLAY:PAUSE;mpp.setAttribute('aria-label',au.paused?'Play':'Pause');
+ mpp.innerHTML=aOn()?PAUSE:PLAY;mpp.setAttribute('aria-label',aOn()?'Pause':'Play');
  const d=aCur?aVD(aCur):0,t=aV();mpc.textContent=aClock(t);mpl.textContent='-'+aClock(d-t);
  if(!mps.matches(':active'))mps.value=d?Math.round(1000*t/d):0;mpr.textContent=aRate+'×';syncListen();follow();
 }
@@ -402,7 +419,7 @@ mps.onchange=()=>aSeekV(aVD(aCur)*mps.value/1000);
 function nextRate(){aRate=A_RATES[(A_RATES.indexOf(aRate)+1)%A_RATES.length];au.playbackRate=aRate;try{localStorage.setItem('tails-aRate',aRate)}catch(e){}
  art.querySelectorAll('.ag .spd').forEach(b=>b.textContent=aRate+'×');syncBar()}
 mpr.onclick=nextRate;
-function closePlayer(){heardFlush();au.pause();jgStop();if(aCur&&au.currentTime>0&&!au.ended){aPos[aCur.id]=Math.floor(au.currentTime);savePos()}mp.className='mp';aCur=null;agFor=null;syncListen()}
+function closePlayer(){heardFlush();au.pause();aTailClear();jgStop();if(aCur&&au.currentTime>0&&!au.ended){aPos[aCur.id]=Math.floor(au.currentTime);savePos()}mp.className='mp';aCur=null;agFor=null;syncListen()}
 document.getElementById('mpx').onclick=closePlayer;
 au.addEventListener('timeupdate',()=>{syncBar();if(aCur&&Date.now()-lastSave>4000){lastSave=Date.now();aPos[aCur.id]=Math.floor(aT());savePos()}});
 ['play','pause','loadedmetadata'].forEach(ev=>au.addEventListener(ev,()=>{if(aCur&&ev=='pause'){aPos[aCur.id]=Math.floor(au.currentTime);savePos()}syncBar()}));
@@ -454,9 +471,9 @@ function agBuild(){
 const curly=w=>w.replace(/^"/,'“').replace(/"/g,'”').replace(/'/g,'’');
 function agTick(){
  const g=agEl();agRaf=0;if(!g)return;const mine=agMine(g),s=S.find(x=>x.id==g.dataset.id);
- g.classList.toggle('live',mine);g.classList.toggle('paused',!mine||au.paused);
- const go=g.querySelector('.go'),p0=aPos[s.id],label=mine?(au.paused?'Play':'Pause'):(p0?'Resume · '+aClock(s.audio-p0)+' left':'Listen · '+Math.round(s.audio/60)+' min');
- if(go.dataset.l!=label){go.dataset.l=label;go.innerHTML=(mine&&!au.paused?PAUSE:PLAY)+'<span>'+label+'</span>';go.setAttribute('aria-label',label.replace(' · ',', '))}
+ g.classList.toggle('live',mine);g.classList.toggle('paused',!mine||!aOn());
+ const go=g.querySelector('.go'),p0=aPos[s.id],label=mine?(aOn()?'Pause':'Play'):(p0?'Resume · '+aClock(s.audio-p0)+' left':'Listen · '+Math.round(s.audio/60)+' min');
+ if(go.dataset.l!=label){go.dataset.l=label;go.innerHTML=(mine&&aOn()?PAUSE:PLAY)+'<span>'+label+'</span>';go.setAttribute('aria-label',label.replace(' · ',', '))}
  if(!mine)return;
  const t=aT(),d=au.duration||s.audio||1,cap=g.querySelector('.cap'),sec=g.querySelector('.sec');
  let lo=0,hi=agPages.length-1,i=-1;while(lo<=hi){const k=(lo+hi)>>1;if(agPages[k].t0<=t+.05){i=k;lo=k+1}else hi=k-1}
@@ -465,9 +482,9 @@ function agTick(){
   else{sec.classList.remove('on');cap.innerHTML=p?p.w.map(w=>'<span>'+esc(curly(w[0]))+'</span>').join(' '):'';agSpans=[...cap.children]}}
  const p=agPages[agPg];
  if(p&&!p.head)p.w.forEach((w,k)=>{const said=w[1]<=t+.05,on=said&&(k+1>=p.w.length?t<p.t1:p.w[k+1][1]>t+.05);if(agSpans[k])agSpans[k].className=on?'on':said?'sd':''});
- const pp=g.querySelector('.ft .pp'),pl=au.paused?'Play':'Pause';if(pp.dataset.l!=pl){pp.dataset.l=pl;pp.innerHTML=au.paused?PLAY:PAUSE;pp.setAttribute('aria-label',pl)}
+ const pp=g.querySelector('.ft .pp'),pl=aOn()?'Pause':'Play';if(pp.dataset.l!=pl){pp.dataset.l=pl;pp.innerHTML=aOn()?PAUSE:PLAY;pp.setAttribute('aria-label',pl)}
  const v=aV(),vd=aVD(s);if(!agDrag)agBar(g,v/vd);g.querySelector('.c').textContent=aClock(v);g.querySelector('.l').textContent='-'+aClock(vd-v);
- if(!au.paused)agRaf=requestAnimationFrame(agTick);
+ if(aOn())agRaf=requestAnimationFrame(agTick);
 }
 let agDrag=null;
 function agBar(g,f){const b=g.querySelector('.bar');b.querySelector('i').style.width=b.querySelector('u').style.left=(100*f)+'%';b.setAttribute('aria-valuenow',Math.round(100*f))}
