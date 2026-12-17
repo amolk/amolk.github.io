@@ -154,7 +154,8 @@ def stage(sid, schedule, redo, passthrough):
     teaser.save_hook(sid, hook, words)
     mp4 = os.path.join(out, "teaser.mp4")
     made_from = {"mp3": sha(mp3), "words": sha(wpath), "question": q_sha, "hook": [hook["start"], hook["end"]],
-                 "code": sha(os.path.join(ROOT, "teaser.py"), *sorted(glob.glob(os.path.join(teaser.LINES, "*"))))}
+                 "code": sha(os.path.join(ROOT, "teaser.py"), *sorted(glob.glob(os.path.join(teaser.LINES, "*"))),
+                          *sorted(glob.glob(os.path.join(teaser.JINGLES, "*.mp3"))))}
     if "teaser" not in redo and os.path.exists(mp4) and old.get("teaser", {}).get("made_from") == made_from:
         seconds = old["teaser"]["seconds"]
         print(f"{sid}: teaser exists, kept")
