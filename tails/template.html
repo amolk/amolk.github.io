@@ -350,9 +350,10 @@ function aGo(intro){  // play the narration, from a tap; with intro, the sting l
   jgGet('intro').then(()=>{if(aLead!=-1)return;jgPlay('intro');aLead=setTimeout(()=>aEndLead(true),JG_LEAD*1000)},()=>{if(aLead==-1)aEndLead(true)})}
  else au.play().catch(()=>{})}
 const aToggle=()=>au.paused?aGo(au.ended||au.currentTime<.3):au.pause();
+const jgChimeFor=s=>{const c=M.chimes||['chime-1'];return c[((s.tale|0)+c.length-1)%c.length]};  // each dispatch gets one of the chimes, in turn by its number
 function jgPlan(){clearTimeout(jgChime);jgChime=0;
  if(!aCur||!aCur.qend||au.paused||aLead||!jgCtx)return;const at=aCur.qend-JG_CHIME-au.currentTime;
- if(at>0)jgChime=setTimeout(()=>{jgChime=0;if(!au.paused&&!aLead)jgPlay('chime')},1000*at/(au.playbackRate||1))}
+ if(at>0)jgChime=setTimeout(()=>{jgChime=0;if(!au.paused&&!aLead)jgPlay(jgChimeFor(aCur))},1000*at/(au.playbackRate||1))}
 ['playing','seeked','ratechange','pause'].forEach(ev=>au.addEventListener(ev,jgPlan));
 au.addEventListener('pause',()=>{if(aLead){jgStop();aEndLead(true)}},true);
 au.addEventListener('seeking',()=>{if(aLead&&!aLanding)aEndLead(false)});

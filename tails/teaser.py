@@ -389,7 +389,10 @@ def render(sid, out, mp3=None, words_path=None, still=None):
     track = np.zeros(int(t_end * SR), np.float32)
     clip = pcm(mp3, "-ss", f"{a:.3f}", "-to", f"{b:.3f}",
                af=f"afade=t=in:st=0:d={FADE_IN},afade=t=out:st={b - a - FADE_OUT:.3f}:d={FADE_OUT}")
-    sting, chime, outro = (pcm(os.path.join(JINGLES, n + ".mp3")) for n in ("intro", "chime", "outro"))
+    chimes = sorted(glob.glob(os.path.join(JINGLES, "chime*.mp3")))                 # in turn by dispatch number, as on the page
+    tale = int(label.split()[-1])
+    sting, chime, outro = (pcm(p) for p in (os.path.join(JINGLES, "intro.mp3"), chimes[(tale - 1) % len(chimes)],
+                                            os.path.join(JINGLES, "outro.mp3")))
     t_outro = t_cut + b - a - 2.6                                                   # when the end card starts to come up (frames())
     n_out = min(len(outro), int((t_end - t_outro) * SR))
     outro = outro[:n_out] * np.minimum(1, np.arange(n_out, 0, -1) / (OUTRO_TAIL * SR))   # ends with the video, faded
