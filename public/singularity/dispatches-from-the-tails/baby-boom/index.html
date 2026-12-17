@@ -342,39 +342,51 @@ const A_RATES=[1,1.25,1.5];let aRate=+(localStorage.getItem('tails-aRate')||1);i
 const aClock=t=>{t=Math.max(0,Math.round(t||0));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')};
 const audioSrc=id=>(M.audio||M.base+'audio/')+id+'.mp3';
 // Jingles (Eleven Music, December 2026), played beside the narration so the MP3s stay as they are: the intro
-// sting leads in for JG_LEAD seconds before the opening question (only on a listen from the very start), the
-// chime sits in the pause between the question and the headline, and the outro bed follows the last word.
-// They play through Web Audio, which a tap unlocks for the rest of the visit, so the chime and the outro can
-// start on their own on phones too. During the lead-in the narration plays muted and the clock stays at 0:00;
-// then it rewinds to the start and is heard.
+// sting opens the timeline, the chime sits in the pause between the question and the headline, and the outro
+// bed follows the last word. They play through Web Audio, which a tap unlocks for the rest of the visit, so the
+// chime and the outro can start on their own on phones too.
+// The sting is part of the timeline the listener sees: the clock and the bar start at the sting's first note
+// and the narration begins OFF seconds in, so seeking back into the first OFF seconds plays the sting from
+// there. While the sting plays, the narration is held at its start, playing muted (that keeps phones willing
+// to play it), and it rewinds to 0 and is heard when the sting hands over.
 const JG_LEAD=1.6,JG_CHIME=.55;  // seconds of sting before the question; chime starts this long before the headline gap ends
-let jgCtx=null,jgSrc=[],aLead=0,aLanding=false,jgChime=0;const jgBuf={};
-const aT=()=>aLead?0:au.currentTime;
+const OFF=(window.AudioContext||window.webkitAudioContext)?JG_LEAD:0;
+let jgCtx=null,jgSrc=[],aLead=0,aLeadT0=0,aFrom=0,jgChime=0;const jgBuf={};
+// aLead: 0, -1 while the sting loads, or the hand-over timer while it plays. aFrom: where the sting starts
+// (or, paused with the narration at 0, where the listener is) on the listener's timeline.
+const aT=()=>aLead?0:au.currentTime;                                   // narration time: captions and marks
+const aV=()=>aLead>0&&jgCtx?Math.min(OFF,jgCtx.currentTime-aLeadT0):aLead||au.paused&&au.currentTime<.05&&!au.ended?aFrom:au.currentTime+OFF;  // listener's time
+const aVD=s=>(au.duration||(s&&s.audio)||0)+OFF;
 function jgInit(){  // from a tap
  if(!jgCtx){const C=window.AudioContext||window.webkitAudioContext;if(!C)return;try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}jgCtx=new C()}
  if(jgCtx.state=='suspended')jgCtx.resume().catch(()=>{})}
 const jgGet=k=>jgBuf[k]=jgBuf[k]||fetch(M.base+'jingles/'+k+'.mp3').then(r=>{if(!r.ok)throw r.status;return r.arrayBuffer()}).then(b=>new Promise((ok,no)=>jgCtx.decodeAudioData(b,ok,no)));
-function jgPlay(k){if(jgCtx)jgGet(k).then(b=>{const n=jgCtx.createBufferSource();n.buffer=b;n.connect(jgCtx.destination);n.onended=()=>{jgSrc=jgSrc.filter(x=>x!=n)};jgSrc.push(n);n.start()}).catch(()=>{})}
+function jgPlay(k,from=0){if(jgCtx)jgGet(k).then(b=>{const n=jgCtx.createBufferSource();n.buffer=b;n.connect(jgCtx.destination);n.onended=()=>{jgSrc=jgSrc.filter(x=>x!=n)};jgSrc.push(n);n.start(0,from)}).catch(()=>{})}
 function jgStop(){jgSrc.forEach(n=>{try{n.stop()}catch(e){}});jgSrc=[]}
-function aEndLead(rewind){clearTimeout(aLead);aLead=0;if(rewind){aLanding=true;au.currentTime=0;aLanding=false}au.muted=false;jgPlan();syncBar()}
-function aGo(intro){  // play the narration, from a tap; with intro, the sting leads in first
+function aEndLead(rewind){clearTimeout(aLead);aLead=0;if(rewind)au.currentTime=0;au.muted=false;jgPlan();syncBar()}
+function aGo(intro){  // play, from a tap; with intro, from aFrom inside the sting
  jgInit();jgStop();if(aLead)aEndLead(false);
- if(intro&&jgCtx){au.muted=true;aLead=-1;au.play().catch(()=>{});
-  jgGet('intro').then(()=>{if(aLead!=-1)return;jgPlay('intro');aLead=setTimeout(()=>aEndLead(true),JG_LEAD*1000)},()=>{if(aLead==-1)aEndLead(true)})}
- else au.play().catch(()=>{})}
-const aToggle=()=>au.paused?aGo(au.ended||au.currentTime<.3):au.pause();
+ if(intro&&jgCtx&&aFrom<OFF){const from=aFrom;au.muted=true;aLead=-1;au.currentTime=0;au.play().catch(()=>{});
+  jgGet('intro').then(()=>{if(aLead!=-1)return;jgPlay('intro',from);aLeadT0=jgCtx.currentTime-from;
+   aLead=setTimeout(()=>{aFrom=OFF;aEndLead(true)},(OFF-from)*1000)},()=>{if(aLead==-1){aFrom=OFF;aEndLead(true)}})}
+ else{aFrom=OFF;au.muted=false;au.play().catch(()=>{})}
+ syncBar()}
+function aSeekV(v){  // seek on the listener's timeline
+ if(!aCur)return;v=Math.max(0,v);
+ if(v>=OFF){if(aLead){jgStop();aEndLead(false)}aFrom=OFF;au.currentTime=Math.min(v-OFF,au.duration||Infinity);return}
+ const on=!au.paused||aLead;aFrom=v;if(on)aGo(true);else{jgStop();au.currentTime=0;syncBar()}}
+const aToggle=()=>{if(!au.paused){au.pause();return}if(au.ended)aFrom=0;aGo(au.currentTime<.05||au.ended)};
 const jgChimeFor=s=>{const c=M.chimes||['chime-1'];return c[((s.tale|0)+c.length-1)%c.length]};  // each dispatch gets one of the chimes, in turn by its number
 function jgPlan(){clearTimeout(jgChime);jgChime=0;
  if(!aCur||!aCur.qend||au.paused||aLead||!jgCtx)return;const at=aCur.qend-JG_CHIME-au.currentTime;
  if(at>0)jgChime=setTimeout(()=>{jgChime=0;if(!au.paused&&!aLead)jgPlay(jgChimeFor(aCur))},1000*at/(au.playbackRate||1))}
 ['playing','seeked','ratechange','pause'].forEach(ev=>au.addEventListener(ev,jgPlan));
-au.addEventListener('pause',()=>{if(aLead){jgStop();aEndLead(true)}},true);
-au.addEventListener('seeking',()=>{if(aLead&&!aLanding)aEndLead(false)});
+au.addEventListener('pause',()=>{if(aLead){const v=aV();jgStop();aEndLead(true);aFrom=v}},true);   // paused in the sting: stay there
 au.addEventListener('ended',()=>{if(aCur)jgPlay('outro')});
 function syncListen(){agTick();agDock()}
 function syncBar(){
  mpp.innerHTML=au.paused?PLAY:PAUSE;mpp.setAttribute('aria-label',au.paused?'Play':'Pause');
- const d=au.duration||(aCur&&aCur.audio)||0,t=aT();mpc.textContent=aClock(t);mpl.textContent='-'+aClock(d-t);
+ const d=aCur?aVD(aCur):0,t=aV();mpc.textContent=aClock(t);mpl.textContent='-'+aClock(d-t);
  if(!mps.matches(':active'))mps.value=d?Math.round(1000*t/d):0;mpr.textContent=aRate+'×';syncListen();follow();
 }
 // Read-along: highlight the sentence being read, from the start times align.py recorded.
@@ -391,15 +403,15 @@ function start(s){
  if(aCur&&aCur.id==s.id){aToggle();return}
  aCur=s;au.src=audioSrc(s.id);au.playbackRate=aRate;mpt.textContent=s.headline;mp.className='mp '+vk(s.valence);agLoad(s);
  const resume=aPos[s.id]||0;if(resume)au.addEventListener('loadedmetadata',()=>{au.currentTime=resume},{once:true});
- aGo(!resume);
+ aFrom=resume?OFF:0;aGo(!resume);
  if('mediaSession' in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:s.headline,artist:s.outlet+' · Dispatches from the Tails',artwork:s.img?[{src:new URL(M.base+'images/'+s.id+'.jpg',location.href).href,sizes:'1400x933',type:'image/jpeg'}]:[]});
-  navigator.mediaSession.setActionHandler('seekbackward',()=>{au.currentTime-=15});navigator.mediaSession.setActionHandler('seekforward',()=>{au.currentTime+=15})}
+  navigator.mediaSession.setActionHandler('seekbackward',()=>aSeekV(aV()-15));navigator.mediaSession.setActionHandler('seekforward',()=>aSeekV(aV()+15))}
 }
 art.addEventListener('click',e=>{
- const sp=e.target.closest('.body.follow .s');if(sp&&!getSelection().toString()){au.currentTime=S[idx].marks[[...sents()].indexOf(sp)];userScroll=Date.now();jgStop();if(au.paused){jgInit();au.play().catch(()=>{})}}});
+ const sp=e.target.closest('.body.follow .s');if(sp&&!getSelection().toString()){userScroll=Date.now();jgStop();aSeekV(S[idx].marks[[...sents()].indexOf(sp)]+OFF);if(au.paused)aGo(false)}});
 mpp.onclick=()=>{if(aCur)aToggle()};
-mps.oninput=()=>{const d=au.duration||aCur.audio;mpc.textContent=aClock(d*mps.value/1000)};
-mps.onchange=()=>{const d=au.duration||aCur.audio;au.currentTime=d*mps.value/1000};
+mps.oninput=()=>{mpc.textContent=aClock(aVD(aCur)*mps.value/1000)};
+mps.onchange=()=>aSeekV(aVD(aCur)*mps.value/1000);
 function nextRate(){aRate=A_RATES[(A_RATES.indexOf(aRate)+1)%A_RATES.length];au.playbackRate=aRate;try{localStorage.setItem('tails-aRate',aRate)}catch(e){}
  art.querySelectorAll('.ag .spd').forEach(b=>b.textContent=aRate+'×');syncBar()}
 mpr.onclick=nextRate;
@@ -467,19 +479,19 @@ function agTick(){
  const p=agPages[agPg];
  if(p&&!p.head)p.w.forEach((w,k)=>{const said=w[1]<=t+.05,on=said&&(k+1>=p.w.length?t<p.t1:p.w[k+1][1]>t+.05);if(agSpans[k])agSpans[k].className=on?'on':said?'sd':''});
  const pp=g.querySelector('.ft .pp'),pl=au.paused?'Play':'Pause';if(pp.dataset.l!=pl){pp.dataset.l=pl;pp.innerHTML=au.paused?PLAY:PAUSE;pp.setAttribute('aria-label',pl)}
- if(!agDrag)agBar(g,t/d);g.querySelector('.c').textContent=aClock(t);g.querySelector('.l').textContent='-'+aClock(d-t);
+ const v=aV(),vd=aVD(s);if(!agDrag)agBar(g,v/vd);g.querySelector('.c').textContent=aClock(v);g.querySelector('.l').textContent='-'+aClock(vd-v);
  if(!au.paused)agRaf=requestAnimationFrame(agTick);
 }
 let agDrag=null;
 function agBar(g,f){const b=g.querySelector('.bar');b.querySelector('i').style.width=b.querySelector('u').style.left=(100*f)+'%';b.setAttribute('aria-valuenow',Math.round(100*f))}
-function agSeekAt(b,x){const r=b.getBoundingClientRect(),f=Math.min(1,Math.max(0,(x-r.left)/r.width)),d=au.duration||aCur.audio;
- agBar(b.closest('.ag'),f);au.currentTime=d*f;const c=b.closest('.ag').querySelector('.c');c.textContent=aClock(d*f)}
+function agSeekAt(b,x){const r=b.getBoundingClientRect(),f=Math.min(1,Math.max(0,(x-r.left)/r.width)),d=aVD(aCur);
+ agBar(b.closest('.ag'),f);aSeekV(d*f);const c=b.closest('.ag').querySelector('.c');c.textContent=aClock(d*f)}
 art.addEventListener('pointerdown',e=>{const b=e.target.closest('.ag .bar');if(!b||!agMine(b.closest('.ag')))return;
  e.preventDefault();agDrag=b;b.classList.add('drag');b.setPointerCapture(e.pointerId);agSeekAt(b,e.clientX)});
 art.addEventListener('pointermove',e=>{if(agDrag)agSeekAt(agDrag,e.clientX)});
 ['pointerup','pointercancel'].forEach(ev=>art.addEventListener(ev,()=>{if(!agDrag)return;agDrag.classList.remove('drag');agDrag=null;if(!agRaf)agTick()}));
 art.addEventListener('keydown',e=>{const b=e.target.closest('.ag .bar');if(!b||!agMine(b.closest('.ag')))return;
- if(e.key=='ArrowLeft'||e.key=='ArrowRight'){e.preventDefault();e.stopPropagation();au.currentTime+=e.key=='ArrowLeft'?-5:5}});
+ if(e.key=='ArrowLeft'||e.key=='ArrowRight'){e.preventDefault();e.stopPropagation();aSeekV(aV()+(e.key=='ArrowLeft'?-5:5))}});
 function agDock(){const g=agEl();let away=true;if(agMine(g)){const r=g.getBoundingClientRect();away=r.bottom<70||r.top>innerHeight}
  mp.classList.toggle('on',!!aCur&&away&&!agBig())}
 addEventListener('scroll',agDock,{passive:true});
@@ -499,7 +511,7 @@ art.addEventListener('click',e=>{const g=e.target.closest('.ag');if(!g)return;e.
  if(e.target.closest('.bar'))return;                         // seeking is done on pointerdown
  const s=S.find(x=>x.id==g.dataset.id);if(agMine(g))aToggle();else start(s)});
 addEventListener('keydown',e=>{if(!agBig())return;if(e.key=='Escape'&&agEl().classList.contains('fs'))agFull();
- else if(e.key==' '){e.preventDefault();aToggle()}else if(e.key=='ArrowLeft')au.currentTime-=10;else if(e.key=='ArrowRight')au.currentTime+=10});
+ else if(e.key==' '){e.preventDefault();aToggle()}else if(e.key=='ArrowLeft')aSeekV(aV()-10);else if(e.key=='ArrowRight')aSeekV(aV()+10)});
 legacy();open_();
 
 }
