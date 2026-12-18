@@ -4,6 +4,7 @@
 @import "./portfolio.css";
 @import "./timeline.css";
 @import "./knee.css";
+@import "./projects-table.css";
 @import "./case-study.css";
 @tailwind base;
 @tailwind components;

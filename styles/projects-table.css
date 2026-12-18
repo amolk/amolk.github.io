@@ -1,0 +1,183 @@
+/* Projects page: the sortable "All projects" table under the knee. */
+.ptable {
+  padding-top: 72px;
+}
+.ptable-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 24px;
+  margin-bottom: 20px;
+}
+.ptable-head h2 {
+  margin: 0;
+  font-family: var(--home-display);
+  font-size: clamp(28px, 3vw, 36px);
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  color: var(--home-text);
+}
+.ptable-count {
+  margin: 0;
+  font-size: 14px;
+  color: var(--home-muted);
+}
+.ptable-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--home-line);
+  border-radius: 14px;
+  background: var(--home-raised);
+}
+.ptable-scroll:focus-visible {
+  outline: 3px solid var(--home-accent);
+  outline-offset: 2px;
+}
+.ptable table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 15px;
+  line-height: 20px;
+}
+.ptable th,
+.ptable td {
+  padding: 11px 14px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--home-line);
+  white-space: nowrap;
+}
+.ptable tbody tr:last-child > * {
+  border-bottom: 0;
+}
+.ptable thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 0;
+  background: var(--home-tint);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--home-muted);
+}
+.ptable thead th:not([data-sort-key]) {
+  padding: 10px 14px;
+}
+.ptable thead button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  padding: 10px 14px;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.ptable thead button::after {
+  content: "↕";
+  opacity: 0.35;
+  font-size: 12px;
+}
+.ptable th[aria-sort] button {
+  color: var(--home-text);
+}
+.ptable th[aria-sort="ascending"] button::after {
+  content: "↑";
+  opacity: 1;
+}
+.ptable th[aria-sort="descending"] button::after {
+  content: "↓";
+  opacity: 1;
+}
+.ptable thead button:hover {
+  color: var(--home-text);
+}
+.ptable thead button:focus-visible {
+  outline: 3px solid var(--home-accent);
+  outline-offset: -3px;
+}
+.ptable .ptable-num,
+.ptable .ptable-num button {
+  text-align: right;
+  justify-content: flex-end;
+  font-variant-numeric: tabular-nums;
+}
+.ptable tbody tr:hover > * {
+  background: var(--home-tint);
+}
+.ptable tbody .ptable-name {
+  font-weight: 600;
+  white-space: normal;
+  min-width: 200px;
+}
+.ptable-name a {
+  color: var(--home-text);
+  text-decoration: underline;
+  text-decoration-color: var(--home-link-line);
+  text-underline-offset: 3px;
+}
+.ptable-name a:hover {
+  color: var(--home-accent);
+  text-decoration-color: currentColor;
+}
+.ptable-parent {
+  display: block;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--home-muted);
+}
+.ptable-date {
+  font-variant-numeric: tabular-nums;
+}
+.ptable-status::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 7px;
+  border-radius: 50%;
+  vertical-align: 1px;
+  background: #6b7280;
+}
+.ptable-status-active::before {
+  background: #2f7d4f;
+}
+.ptable-status-shipped::before {
+  background: #2f5fae;
+}
+.ptable-status-paused::before {
+  background: #c47a12;
+}
+.ptable-status-archived::before {
+  background: #7d8a95;
+}
+.ptable-status-exploration::before {
+  background: #7a4fb0;
+}
+.ptable td.ptable-tags {
+  white-space: normal;
+  min-width: 220px;
+  font-size: 13px;
+  color: var(--home-muted);
+}
+@media (max-width: 767px) {
+  .ptable {
+    padding-top: 48px;
+  }
+  .ptable table {
+    font-size: 14px;
+  }
+  .ptable tbody .ptable-name {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    min-width: 150px;
+    max-width: 170px;
+    background: var(--home-raised);
+    box-shadow: 1px 0 0 var(--home-line);
+  }
+}
