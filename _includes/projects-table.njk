@@ -28,7 +28,7 @@
           <td class="ptable-tags"><ul>{% for tag in row.tags %}<li><button type="button" class="ptable-pill" data-tag="{{ tag }}" aria-label="Show only projects tagged {{ tag }}">{{ tag }}</button></li>{% endfor %}</ul></td>
           <td class="ptable-when">
             <div class="ptable-track{% if row.active %} is-active{% endif %}" aria-hidden="true">{% for tick in table.ticks %}<i style="left: {{ tick.left }}%"></i>{% endfor %}{% for p in row.periods %}<b style="left: {{ p.left }}%; width: {{ p.width }}%" title="{{ p.title }}"></b>{% endfor %}</div>
-            <span class="ptable-span">{{ row.span }}{% if row.periods.length > 1 %} · {{ row.periods.length }} stints{% endif %}</span>
+            <span class="ptable-span">{{ row.span }}</span>
           </td>
         </tr>
         {% endfor %}
