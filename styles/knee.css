@@ -197,11 +197,11 @@
 }
 @media (max-width: 767px) {
   .knee-head {
-    padding-top: 168px;
+    padding-top: calc(168px + var(--home-header-extra, 0px));
   }
   .knee-head h1 {
-    font-size: 48px;
-    line-height: 50px;
+    font-size: clamp(22px, 11vw, 48px);
+    line-height: 1.04;
     white-space: normal;
   }
 }
@@ -237,6 +237,35 @@
     flex: 1;
     padding: 0 4px;
     font-size: 13px;
+  }
+}
+.knee-hint-touch,
+.knee-window .knee-short,
+.knee-window.is-compact .knee-long {
+  display: none;
+}
+.knee-window.is-compact .knee-short {
+  display: inline;
+}
+@media (hover: none) and (pointer: coarse) {
+  .knee-hint-pointer {
+    display: none;
+  }
+  .knee-hint-touch {
+    display: inline;
+  }
+}
+/* Small phones: keep the title clear of the ribbon and fit all five windows. */
+@media (max-width: 379px) {
+  .knee-picker {
+    padding: 0 12px;
+  }
+  .knee-window {
+    gap: 2px;
+  }
+  .knee-window button {
+    padding: 0 2px;
+    font-size: 12px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

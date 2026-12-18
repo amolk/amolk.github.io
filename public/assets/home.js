@@ -79,3 +79,23 @@ if (!motionPreference.matches && "IntersectionObserver" in window) {
       element.classList.add("is-visible");
   });
 }
+
+// Large text or a very narrow screen can wrap the phone nav onto extra rows.
+// Center the wrapped rows and push the page content down by however much taller the header grew.
+const header = document.querySelector(".home-header");
+const headerNav = header?.querySelector(".home-navigation");
+if (header && headerNav) {
+  const fitHeader = () => {
+    const links = headerNav.querySelectorAll("a");
+    headerNav.classList.remove("is-wrapped");
+    const wrapped = links.length > 1 && links[links.length - 1].offsetTop > links[0].offsetTop + 2;
+    headerNav.classList.toggle("is-wrapped", wrapped);
+    const phone = window.matchMedia("(max-width: 767px)").matches;
+    // 16px offset + 112px header is what the phone layouts reserve.
+    const extra = phone ? Math.max(0, Math.ceil(header.offsetTop + header.offsetHeight - 128)) : 0;
+    document.documentElement.style.setProperty("--home-header-extra", `${extra}px`);
+  };
+  fitHeader();
+  new ResizeObserver(fitHeader).observe(header);
+  document.fonts?.ready.then(fitHeader);
+}

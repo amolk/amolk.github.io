@@ -116,7 +116,7 @@ a{color:inherit}button{font:inherit;color:inherit}
 .ag .shade{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.35),transparent 22%,transparent 42%,rgba(0,0,0,.86));opacity:0;transition:opacity .4s}
 .ag.live .shade{opacity:1}
 .ag button{border:0;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
-.ag .go{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);gap:10px;padding:13px 22px 13px 16px;border-radius:40px;background:rgba(0,0,0,.72);font:700 17px/1 "Archivo Narrow",sans-serif;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);transition:opacity .25s}
+.ag .go{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);gap:10px;white-space:nowrap;padding:13px 22px 13px 16px;border-radius:40px;background:rgba(0,0,0,.72);font:700 17px/1 "Archivo Narrow",sans-serif;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);transition:opacity .25s}
 .ag .go svg{width:22px;height:22px;fill:currentColor}
 .ag.live .go{padding:18px;border-radius:50%}.ag.live .go span{display:none}.ag.live:not(.paused) .go{opacity:0;pointer-events:none}
 .ag .cap,.ag .sec,.ag .ft{display:none}.ag.live .cap,.ag.live .sec{display:block}.ag.live .ft{display:flex}
@@ -176,6 +176,7 @@ details.floor summary{cursor:pointer;font:800 26px/1.2 Newsreader,serif;min-heig
 .pstamp{--sc:light-dark(#b3202b,#ff5c63);display:inline-grid;justify-items:center;gap:2px;color:var(--sc);border:3.5px double var(--sc);border-radius:9px;padding:5px 11px 4px;transform:rotate(-7deg);font:800 10px/1 "Archivo Narrow",sans-serif;text-transform:uppercase;letter-spacing:.2em;opacity:.92;-webkit-mask-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' seed='7'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.5 1.7'/></filter><rect width='140' height='140' filter='url(%23n)'/></svg>");mask-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' seed='7'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.2 1.55'/></filter><rect width='140' height='140' filter='url(%23n)'/></svg>");-webkit-mask-size:140px;mask-size:140px;pointer-events:none;white-space:nowrap}
 .pstamp b{font:800 20px/1 "Archivo Narrow",sans-serif;letter-spacing:.05em}
 .pstamp.big{padding:8px 16px 7px;font-size:11.5px;border-width:4.5px;float:right;margin:4px 0 12px 18px;transform:rotate(-6deg)}.pstamp.big b{font-size:27px}
+@media(max-width:600px){.pstamp.big{float:none;display:grid;width:max-content;margin:4px 6px 16px auto;padding:6px 12px 5px;font-size:10px;border-width:4px}.pstamp.big b{font-size:22px}}
 .pstamp.corner{position:absolute;top:-24px;right:12px;z-index:2;padding:3px 8px 2px;font-size:8px;border-width:3px;transform:rotate(4deg);opacity:1;background:var(--paper);-webkit-mask-image:none;mask-image:none}.pstamp.corner b{font-size:14px}
 .stamp{display:inline-flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 14px;padding:6px 10px;border:1.5px dashed var(--ink);font:700 12.5px/1.2 "Archivo Narrow",sans-serif;letter-spacing:.02em;transform:rotate(-.6deg)}
 .stamp b{font-weight:700;text-transform:uppercase;letter-spacing:.08em}
@@ -288,14 +289,14 @@ function chart(el,c){el.innerHTML=`<h4>${esc(c.title)}</h4>`+(c.type=='line'?`<d
  if(c.type!='line'){const B=c.bars||[],vals=B.map(b=>+b[1]),mx=Math.max(...vals),mn=Math.min(...vals.filter(v=>v>0)),lg=mn>0&&mx/mn>200;const w=v=>lg?Math.log10(v/mn*10)/Math.log10(mx/mn*10):v/mx;
   el.querySelector('.bars').innerHTML=(c.unit?`<div class="lab" style="margin-bottom:4px">${esc(c.unit)}${lg?' (log scale)':''}</div>`:'')+B.map((b,i)=>`<div class="brow" style="${i?'--c:var(--mute)':''}"><span>${esc(b[0])}</span><div class="bb" style="width:${Math.max(1,100*w(+b[1]))}%"></div><b>${esc(nf(+b[1]))}</b></div>`).join('');return}
  const svg=el.querySelector('svg'),ser=c.series||[];
- const draw=()=>{const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;const sm=W<520,m={l:46,r:12,t:sm?16:26,b:26};
+ const draw=()=>{const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;const sm=W<520,nA=Math.min((c.annotations||[]).length,3),m={l:46,r:12,t:sm?16+(nA?nA*14+2:0):26,b:26};
   const P=ser.flatMap(s=>s.points);const xs=P.map(p=>+p[0]),ys=P.map(p=>+p[1]);let x0=Math.min(...xs),x1=Math.max(...xs);if(x0==x1)x1=x0+1;
   let lo=Math.min(...ys),hi=Math.max(...ys);if(lo>0&&lo<hi*.45)lo=0;const[y0,y1,ys_]=nice(lo,hi,sm?3:5);
   const X=x=>m.l+(x-x0)/(x1-x0)*(W-m.l-m.r),Y=y=>H-m.b-(y-y0)/(y1-y0||1)*(H-m.t-m.b);let o='';
   for(let y=y0;y<=y1+1e-9;y+=ys_)o+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(y)}" y2="${Y(y)}" stroke="var(--hair)"/><text x="${m.l-6}" y="${Y(y)+4}" text-anchor="end">${esc(nf(y))}</text>`;
   if(y0<0)o+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--mute)"/>`;
   const yr=x0>1900,[a,b,st]=nice(x0,x1,sm?3:6);for(let x=a;x<=b+1e-9;x+=st){if(x<x0-1e-9||x>x1+1e-9)continue;o+=`<text x="${X(x)}" y="${H-6}" text-anchor="middle">${esc(yr?(st<1&&x%1?'':Math.round(x)):nf(x))}</text>`}
-  (c.annotations||[]).slice(0,3).forEach((n,i)=>{const ax=X(+n.x);if(ax<m.l-1||ax>W-m.r+1)return;const ty=m.t-6+i*14,rt=ax>W*.62;o+=`<line x1="${ax}" x2="${ax}" y1="${ty+4}" y2="${H-m.b}" stroke="var(--ink)" stroke-dasharray="3 3" opacity=".5"/><text class="an" x="${ax+(rt?-4:4)}" y="${ty}" text-anchor="${rt?'end':'start'}">${esc(sm&&n.label.length>18?n.label.slice(0,17)+'…':n.label)}</text>`});
+  (c.annotations||[]).slice(0,3).forEach((n,i)=>{const ax=X(+n.x);if(ax<m.l-1||ax>W-m.r+1)return;const ty=sm?10+i*14:m.t-6+i*14,rt=ax>W*.62;o+=`<line x1="${ax}" x2="${ax}" y1="${ty+4}" y2="${H-m.b}" stroke="var(--ink)" stroke-dasharray="3 3" opacity=".5"/><text class="an" x="${ax+(rt?-4:4)}" y="${ty}" text-anchor="${rt?'end':'start'}">${esc(sm&&n.label.length>18?n.label.slice(0,17)+'…':n.label)}</text>`});
   ser.forEach((s,i)=>{const pts=s.points.map(p=>[X(+p[0]),Y(+p[1])]);o+=`<polyline fill="none" stroke="${i?'var(--mute)':'var(--c)'}" stroke-width="${i?2:3.2}" ${i?'stroke-dasharray="5 4"':''} stroke-linejoin="round" points="${pts.map(p=>p.join(',')).join(' ')}"/>`;
    const L=pts[pts.length-1],v=s.points[s.points.length-1][1];o+=`<circle cx="${L[0]}" cy="${L[1]}" r="${i?3:4.5}" fill="${i?'var(--mute)':'var(--c)'}"/><text class="an" x="${L[0]-6}" y="${L[1]+(i?16:-9)}" text-anchor="end">${esc(nf(+v))}</text>`});
   svg.innerHTML=o};

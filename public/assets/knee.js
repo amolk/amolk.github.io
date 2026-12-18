@@ -23,11 +23,14 @@
   const N = P.length, T0 = Math.min(2000, Math.floor(yf(P[0].start))), TNOW = Math.max(yf(new Date()), P[N - 1].t) + 0.01;
   const col = (p) => (STATUS[p.status] || ["", "#667"])[1];
   root.querySelector("[data-knee-legend]").innerHTML = Object.values(STATUS).map(([l, c]) => `<span><i style="background:${c}"></i>${l}</span>`).join("");
-  const PRE = [["25 years", TNOW - T0], ["10 years", 10], ["2 years", 2], ["1 year", 1], ["90 days", 0.25]];
+  const PRE = [["25 years", TNOW - T0, "25y"], ["10 years", 10, "10y"], ["2 years", 2, "2y"], ["1 year", 1, "1y"], ["90 days", 0.25, "90d"]];
   const win = root.querySelector("[data-knee-window]");
-  win.innerHTML = PRE.map(([l], i) => `<button type="button" data-z="${i}" aria-pressed="${i === 0}">${l}</button>`).join("");
+  win.innerHTML = PRE.map(([l, , sh], i) => `<button type="button" data-z="${i}" aria-pressed="${i === 0}" aria-label="${l}"><span class="knee-long">${l}</span><span class="knee-short" aria-hidden="true">${sh}</span></button>`).join("");
+  // Large text or a narrow screen: fall back to short labels when the full ones would spill out of the pill.
+  const fitWindow = () => { win.classList.remove("is-compact"); if (win.scrollWidth > win.clientWidth + 1 || [...win.children].some((b) => b.firstElementChild.offsetWidth + 12 > b.clientWidth)) win.classList.add("is-compact"); };
   bar.hidden = false;
   picker.hidden = false;
+  fitWindow();
   const MINS = 0.15, MAXS = TNOW - T0, clampS = (s) => Math.min(Math.max(s, MINS), MAXS);
   let span = MAXS, anim = 0, geom = [];
   const art = svg.querySelector(".knee-art");
@@ -120,8 +123,9 @@
     setTimeout(() => (location.href = a.getAttribute("href")), 480);
   });
   addEventListener("pageshow", () => { bloom.style.visibility = "hidden"; bloom.style.clipPath = ""; });
-  const ro = new ResizeObserver(draw);
+  const refit = () => { fitWindow(); draw(); };
+  const ro = new ResizeObserver(refit);
   ro.observe(svg);
   ro.observe(bar);
-  document.fonts?.ready.then(draw);
+  document.fonts?.ready.then(refit);
 })();
