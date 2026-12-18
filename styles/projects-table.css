@@ -1,0 +1,274 @@
+/* Projects page: the sortable "All projects" table under the knee. */
+.ptable {
+  padding-top: 72px;
+}
+.ptable-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 24px;
+  margin-bottom: 20px;
+}
+.ptable-head h2 {
+  margin: 0;
+  font-family: var(--home-display);
+  font-size: clamp(28px, 3vw, 36px);
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  color: var(--home-text);
+}
+.ptable-count {
+  margin: 0;
+  font-size: 14px;
+  color: var(--home-muted);
+}
+.ptable-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--home-line);
+  border-radius: 14px;
+  background: var(--home-raised);
+}
+.ptable-scroll:focus-visible {
+  outline: 3px solid var(--home-accent);
+  outline-offset: 2px;
+}
+.ptable table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 15px;
+  line-height: 20px;
+}
+.ptable th,
+.ptable td {
+  padding: 11px 14px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--home-line);
+  white-space: nowrap;
+}
+.ptable tbody tr:last-child > * {
+  border-bottom: 0;
+}
+.ptable thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 0;
+  background: var(--home-tint);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--home-muted);
+}
+.ptable thead th:not([data-sort-key]) {
+  padding: 10px 14px;
+}
+.ptable thead button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  padding: 10px 14px;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.ptable thead button::after {
+  content: "↕";
+  opacity: 0.35;
+  font-size: 12px;
+}
+.ptable th[aria-sort] button {
+  color: var(--home-text);
+}
+.ptable th[aria-sort="ascending"] button::after {
+  content: "↑";
+  opacity: 1;
+}
+.ptable th[aria-sort="descending"] button::after {
+  content: "↓";
+  opacity: 1;
+}
+.ptable thead button:hover {
+  color: var(--home-text);
+}
+.ptable thead button:focus-visible {
+  outline: 3px solid var(--home-accent);
+  outline-offset: -3px;
+}
+.ptable tbody tr:hover > * {
+  background: var(--home-tint);
+}
+.ptable tbody .ptable-name {
+  font-weight: 600;
+  white-space: normal;
+  min-width: 200px;
+}
+.ptable-name a {
+  color: var(--home-text);
+  text-decoration: underline;
+  text-decoration-color: var(--home-link-line);
+  text-underline-offset: 3px;
+}
+.ptable-name a:hover {
+  color: var(--home-accent);
+  text-decoration-color: currentColor;
+}
+.ptable-parent {
+  display: block;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--home-muted);
+}
+.ptable-active {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 8px;
+  border-radius: 50%;
+  vertical-align: 2px;
+  background: #2f9e5b;
+  box-shadow: 0 0 0 3px rgb(47 158 91 / 0.18);
+}
+.ptable .ptable-when {
+  width: 42%;
+  min-width: 340px;
+}
+.ptable thead .ptable-when {
+  padding-bottom: 8px;
+}
+.ptable-axis {
+  position: relative;
+  height: 14px;
+  margin: 0 14px;
+  font: 500 11px/14px var(--home-mono);
+  color: var(--home-muted);
+}
+.ptable-axis span {
+  position: absolute;
+  transform: translateX(-50%);
+}
+.ptable td.ptable-when {
+  padding-top: 13px;
+}
+.ptable-track {
+  position: relative;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--home-tint);
+}
+.ptable-track i {
+  position: absolute;
+  top: -2px;
+  bottom: -2px;
+  width: 1px;
+  background: var(--home-line);
+}
+.ptable-track b {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  min-width: 3px;
+  border-radius: 4px;
+  background: var(--home-accent);
+}
+.ptable-track.is-active b:last-child {
+  background: #2f9e5b;
+}
+.ptable-span {
+  display: block;
+  margin-top: 5px;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--home-muted);
+  font-variant-numeric: tabular-nums;
+}
+.ptable td.ptable-tags {
+  white-space: normal;
+  min-width: 260px;
+  padding-top: 9px;
+  padding-bottom: 9px;
+}
+.ptable-tags ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ptable-pill {
+  display: inline-block;
+  padding: 0 9px;
+  border: 1px solid var(--home-line);
+  border-radius: 999px;
+  background: var(--home-surface);
+  font: 500 12px/20px var(--home-display);
+  color: var(--home-muted);
+  white-space: nowrap;
+}
+button.ptable-pill {
+  cursor: pointer;
+}
+button.ptable-pill:hover {
+  border-color: var(--home-accent);
+  color: var(--home-text);
+}
+.ptable-pill:focus-visible {
+  outline: 2px solid var(--home-accent);
+  outline-offset: 1px;
+}
+.ptable-pill.is-on {
+  border-color: var(--home-button);
+  background: var(--home-button);
+  color: var(--home-button-text);
+}
+.ptable-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: -6px 0 14px;
+  font-size: 14px;
+  color: var(--home-muted);
+}
+.ptable-filter[hidden] {
+  display: none;
+}
+.ptable-clear {
+  padding: 0 10px;
+  border: 1px solid var(--home-line);
+  border-radius: 999px;
+  background: var(--home-raised);
+  font: 600 13px/24px var(--home-display);
+  color: var(--home-text);
+  cursor: pointer;
+}
+.ptable-clear:hover {
+  border-color: var(--home-accent);
+}
+.ptable-clear:focus-visible {
+  outline: 3px solid var(--home-accent);
+  outline-offset: 2px;
+}
+@media (max-width: 767px) {
+  .ptable {
+    padding-top: 48px;
+  }
+  .ptable table {
+    font-size: 14px;
+  }
+  .ptable tbody .ptable-name {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    min-width: 150px;
+    max-width: 170px;
+    background: var(--home-raised);
+    box-shadow: 1px 0 0 var(--home-line);
+  }
+}

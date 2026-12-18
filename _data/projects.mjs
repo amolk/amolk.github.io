@@ -4,6 +4,7 @@ import { renderMarkdown } from "../lib/markdown.mjs";
 import { projectIndex } from "../lib/projectIndex.mjs";
 import { tagSlug } from "../lib/tags.mjs";
 import { timelineModel } from "../lib/timeline.mjs";
+import { projectTable } from "../lib/projectTable.mjs";
 
 const linkFields = [
   ["website_url", "Website", "Globe"],
@@ -130,6 +131,7 @@ export default async function () {
     tag.projects.sort((a, b) =>
       (b.year_started ?? "").localeCompare(a.year_started ?? ""),
     );
+  const timeline = timelineModel(index.visible);
   return {
     total: all.length,
     visible: index.visible,
@@ -144,6 +146,7 @@ export default async function () {
         projects: index.cards.filter((p) => p.category === key),
       }))
       .filter((g) => g.projects.length),
-    timeline: timelineModel(index.visible),
+    timeline,
+    table: projectTable(timeline.rows),
   };
 }
