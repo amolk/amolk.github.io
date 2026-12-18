@@ -21,7 +21,7 @@ Over the next 30 minutes, she watched the number climb. 19. 34. 51. At 6:42 she 
 
 The drug in the bag is KT-41, made by Kestrel Bio of South San Francisco. On its own it is inert. Inside the body it has to lock on to the peptide, and only the two together wake up T cells, the white blood cells that kill cancer tumours. What works best, Kestrel's AI has found, is a jyotishi, a traditional Hindu astrologer, telling a frightened, ill patient they will get better by a specific date, and meaning it.
 
-### Appendix F
+**Appendix F**
 
 Kestrel's AI designed KT-41 and has run its trial since it opened at 380 Indian hospitals last June. Within five weeks it had the pattern that now guides the study: T cells woke up only in patients whose peptide had been high in the forty minutes before the drip. In everyone else the drug passed through unused.
 
@@ -37,7 +37,7 @@ Some patients produce enough of the peptide on their own. With no one sent in, t
 
 In September, India's drug regulator approved bringing in "context providers" before the drip. The Maharashtra Andhashraddha Nirmoolan Samiti, the rationalist society founded by Narendra Dabholkar, has asked the Bombay High Court to stop the state paying astrologers to practise medicine. Shrikant Gokhale, a Mumbai cancer specialist outside the trial, spent two weekends on the raw data. "We found one hospital had the dates wrong," he said. "We fixed it and the gap got bigger. That was not what I was hoping for."
 
-### Guruji
+**Guruji**
 
 Vasant Joshi, 76, is a jyotishi. His clients call him Guruji. He has worked from the same first-floor room in Narayan Peth since 1979: a mattress on the floor with a white sheet, a low desk, a Kalnirnay calendar on the wall, and a steel cupboard of Date Panchang almanacs going back to the year he started. His fee has been 501 rupees since 2011.
 
@@ -45,7 +45,7 @@ This month he moved a wedding date, told a man from Satara not to sign anything 
 
 Last August a young woman from Kestrel came up the stairs with a consent form, written in Marathi. Guruji thought she had come about a marriage match. Two men followed her, carrying a patient in a plastic chair. He read for him the way he always reads. Kestrel offered 3000 rupees. Guruji declined and only accepted his 501 rupees fee. He has read for 31 trial patients since. Kestrel says 29 responded, which puts him in the top tenth of its 640 providers.
 
-### Nikhil
+**Nikhil**
 
 Nikhil Joshi writes payments software for a fintech firm in Bengaluru. A rationalist, he has argued with his father about astrology for twenty years.
 
@@ -59,7 +59,7 @@ Doctors fitted a stent, a small tube that keeps the bile duct open, and Nikhil m
 
 "I actually laughed," Nikhil said. "Then I rang the nurse and asked can I go to a different one. She said yes, but the first one is ten minutes from you and his numbers are good. I said, what numbers. She said, 29 out of 31 cancer remission rate."
 
-### The band
+**The band**
 
 Kestrel's AI concluded that delivering KT-41 means engineering two minds. The patient has to believe the reading. The jyotishi has to give the reading the patient needs, while believing every word of it himself. Nobody tells him what to say. Instead, for the whole session, the patient wears a transcranial state inducer, a soft band across the temples. When the jyotishi asks a question, the AI nudges what comes into the patient's head: which dream he remembers, which colour he noticed first that morning, which argument surfaces. The jyotishi works from those answers, and his own arithmetic carries him to the conclusion that, said aloud, releases the peptide. The industry now calls this dual psychic engineering.
 
