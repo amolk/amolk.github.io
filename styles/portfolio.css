@@ -664,7 +664,7 @@
   .page-masthead {
     padding: calc(96px + 64px) 0 calc(96px + 96px);
     min-height: 0;
-    padding-top: calc(96px + 96px);
+    padding-top: calc(96px + 96px + var(--home-header-extra, 0px));
     padding-bottom: 256px;
   }
   .page-masthead-art {
@@ -692,7 +692,7 @@
     );
   }
   .projects-masthead {
-    padding-top: calc(96px + 96px);
+    padding-top: calc(96px + 96px + var(--home-header-extra, 0px));
     padding-bottom: calc(96px * 4);
     min-height: 0;
   }

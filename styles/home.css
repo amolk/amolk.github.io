@@ -915,7 +915,9 @@ html[data-direction="amber"] .home-page {
     width: calc(100% - 48px);
   }
   .home-header-inner {
-    height: 112px;
+    height: auto;
+    min-height: 112px;
+    padding-bottom: 4px;
     position: relative;
     flex-wrap: wrap;
     align-content: start;
@@ -933,8 +935,9 @@ html[data-direction="amber"] .home-page {
   .home-navigation {
     order: 3;
     width: 100%;
+    flex-wrap: wrap;
     justify-content: space-between;
-    gap: 8px;
+    gap: 0 8px;
     margin-left: 0;
   }
   .home-navigation a {
@@ -943,7 +946,7 @@ html[data-direction="amber"] .home-page {
   }
   .home-hero-inner {
     min-height: 740px;
-    padding-top: calc(96px + 96px);
+    padding-top: calc(96px + 96px + var(--home-header-extra, 0px));
     padding-bottom: calc(96px * 3 + 64px);
     align-items: start;
   }
@@ -1221,5 +1224,26 @@ html[data-direction="amber"] .home-page {
   .page-masthead h1 {
     color: CanvasText;
     background: none;
+  }
+}
+/* Very narrow layouts, including phones with enlarged text or page zoom:
+   give the header more room and let the nav wrap onto two centered rows. */
+@media (max-width: 767px) {
+  .home-navigation.is-wrapped {
+    justify-content: center;
+    column-gap: 20px;
+  }
+}
+@media (max-width: 339px) {
+  .home-header {
+    top: 8px;
+    width: calc(100% - 16px);
+  }
+  .home-header-inner {
+    width: calc(100% - 24px);
+    gap: 4px;
+  }
+  .home-wordmark {
+    white-space: nowrap;
   }
 }

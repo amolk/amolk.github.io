@@ -495,7 +495,7 @@
     line-height: 40px;
   }
   .case-study {
-    padding-top: calc(96px + 96px);
+    padding-top: calc(96px + 96px + var(--home-header-extra, 0px));
     padding-bottom: 64px;
   }
   .case-header h1 {
@@ -632,5 +632,17 @@
   .portfolio-page .case-explainer .ex > header > h1 {
     font-size: 48px;
     line-height: 48px;
+  }
+}
+@media (max-width: 767px) {
+  .portfolio-page .case-explainer .ex .ex-cli {
+    display: block;
+    overflow-x: auto;
+  }
+}
+@media (max-width: 359px) {
+  .portfolio-page .case-explainer .ex .ex-cli td:first-child {
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 }
