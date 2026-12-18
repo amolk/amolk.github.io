@@ -239,6 +239,34 @@
     font-size: 13px;
   }
 }
+.knee-hint-touch {
+  display: none;
+}
+@media (hover: none) and (pointer: coarse) {
+  .knee-hint-pointer {
+    display: none;
+  }
+  .knee-hint-touch {
+    display: inline;
+  }
+}
+/* Small phones: keep the title clear of the ribbon and fit all five windows. */
+@media (max-width: 379px) {
+  .knee-head h1 {
+    font-size: 40px;
+    line-height: 42px;
+  }
+  .knee-picker {
+    padding: 0 12px;
+  }
+  .knee-window {
+    gap: 2px;
+  }
+  .knee-window button {
+    padding: 0 2px;
+    font-size: 12px;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   .knee-bloom {
     transition: none;
