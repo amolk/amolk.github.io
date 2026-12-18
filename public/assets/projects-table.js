@@ -11,33 +11,24 @@
   const filterLabel = root.querySelector("[data-ptable-filter-label]");
   const defaultCount = count.textContent;
 
-  // The page is built ahead of time, so re-check "active" against today:
-  // anything not worked on in the last 30 days reads as paused.
-  const ACTIVE_WITHIN_DAYS = 30;
+  // The page is built ahead of time, so drop the active dot from anything
+  // that has gone untouched for two months since the build.
+  const ACTIVE_WITHIN_DAYS = 61;
   const cutoff = Date.now() - ACTIVE_WITHIN_DAYS * 86400000;
-  const LABELS = { active: "Active", paused: "Paused" };
   for (const row of rows) {
-    if (row.dataset.sourceStatus !== "active") continue;
-    const status =
-      Date.parse(row.dataset.end + "T00:00:00") >= cutoff ? "active" : "paused";
-    const badge = row.querySelector("[data-ptable-status]");
-    badge.className = `ptable-status ptable-status-${status}`;
-    badge.textContent = LABELS[status];
-    row.dataset.status = LABELS[status];
+    if (Date.parse(row.dataset.end + "T00:00:00") >= cutoff) continue;
+    row.querySelector(".ptable-active")?.remove();
+    row.querySelector(".ptable-track")?.classList.remove("is-active");
   }
 
   const byTitle = (a, b) => a.dataset.title.localeCompare(b.dataset.title);
   const sort = (th, dir) => {
-    const { sortKey: key, sortType: type } = th.dataset;
+    const key = th.dataset.sortKey;
     const sign = dir === "ascending" ? 1 : -1;
-    const value = (row) =>
-      type === "number" ? Number(row.dataset[key]) : row.dataset[key];
-    const sorted = [...tbody.rows].sort((a, b) => {
-      const x = value(a);
-      const y = value(b);
-      const order = type === "number" ? x - y : x.localeCompare(y);
-      return sign * order || byTitle(a, b);
-    });
+    const sorted = [...tbody.rows].sort(
+      (a, b) =>
+        sign * a.dataset[key].localeCompare(b.dataset[key]) || byTitle(a, b),
+    );
     tbody.append(...sorted);
     for (const h of heads) h.removeAttribute("aria-sort");
     th.setAttribute("aria-sort", dir);

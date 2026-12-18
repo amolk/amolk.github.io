@@ -2,7 +2,7 @@
 <section class="home-container ptable" id="all-projects" aria-labelledby="ptable-title" data-ptable>
   <div class="ptable-head">
     <h2 id="ptable-title">All projects</h2>
-    <p class="ptable-count" data-ptable-count aria-live="polite">{{ table.length }} projects. Click a column to sort, or a tag to filter.</p>
+    <p class="ptable-count" data-ptable-count aria-live="polite">{{ table.rows.length }} projects. Click a column to sort, or a tag to filter.</p>
   </div>
   <div class="ptable-filter" data-ptable-filter hidden>
     <span>Tagged</span>
@@ -13,21 +13,23 @@
     <table>
       <thead>
         <tr>
-          <th scope="col" class="ptable-name" data-sort-key="title" data-sort-type="text"><button type="button">Project</button></th>
+          <th scope="col" class="ptable-name" data-sort-key="title"><button type="button">Project</button></th>
           <th scope="col" class="ptable-tags">Tags</th>
-          <th scope="col" data-sort-key="status" data-sort-type="text"><button type="button">Status</button></th>
-          <th scope="col" data-sort-key="start" data-sort-type="text" data-sort-first="desc"><button type="button">Started</button></th>
-          <th scope="col" data-sort-key="end" data-sort-type="text" data-sort-first="desc" aria-sort="descending"><button type="button">Last active</button></th>
+          <th scope="col" class="ptable-when" data-sort-key="end" data-sort-first="desc" aria-sort="descending">
+            <button type="button">Timeline</button>
+            <div class="ptable-axis" aria-hidden="true">{% for tick in table.ticks %}<span style="left: {{ tick.left }}%">{{ tick.year }}</span>{% endfor %}</div>
+          </th>
         </tr>
       </thead>
       <tbody>
-        {% for row in table %}
-        <tr data-title="{{ row.title | lower }}" data-status="{{ row.statusLabel }}" data-source-status="{{ row.sourceStatus }}" data-start="{{ row.start }}" data-end="{{ row.end }}" data-tags="{{ row.tags | join('|') }}">
-          <th scope="row" class="ptable-name"><a href="{{ row.url }}" title="{{ row.summary }}">{{ row.title }}</a>{% if row.parentLabel %}<span class="ptable-parent">part of {{ row.parentLabel }}</span>{% endif %}</th>
+        {% for row in table.rows %}
+        <tr data-title="{{ row.title | lower }}" data-start="{{ row.start }}" data-end="{{ row.end }}" data-tags="{{ row.tags | join('|') }}">
+          <th scope="row" class="ptable-name">{% if row.active %}<span class="ptable-active" title="Worked on in the last two months"><span class="sr-only">Active: </span></span>{% endif %}<a href="{{ row.url }}" title="{{ row.summary }}">{{ row.title }}</a>{% if row.parentLabel %}<span class="ptable-parent">part of {{ row.parentLabel }}</span>{% endif %}</th>
           <td class="ptable-tags"><ul>{% for tag in row.tags %}<li><button type="button" class="ptable-pill" data-tag="{{ tag }}" aria-label="Show only projects tagged {{ tag }}">{{ tag }}</button></li>{% endfor %}</ul></td>
-          <td><span class="ptable-status ptable-status-{{ row.status }}" data-ptable-status>{{ row.statusLabel }}</span></td>
-          <td class="ptable-date">{{ row.startLabel }}</td>
-          <td class="ptable-date">{{ row.endLabel }}</td>
+          <td class="ptable-when">
+            <div class="ptable-track{% if row.active %} is-active{% endif %}" aria-hidden="true">{% for tick in table.ticks %}<i style="left: {{ tick.left }}%"></i>{% endfor %}{% for p in row.periods %}<b style="left: {{ p.left }}%; width: {{ p.width }}%" title="{{ p.title }}"></b>{% endfor %}</div>
+            <span class="ptable-span">{{ row.span }}{% if row.periods.length > 1 %} · {{ row.periods.length }} stints{% endif %}</span>
+          </td>
         </tr>
         {% endfor %}
       </tbody>
