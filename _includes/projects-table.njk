@@ -2,33 +2,32 @@
 <section class="home-container ptable" id="all-projects" aria-labelledby="ptable-title" data-ptable>
   <div class="ptable-head">
     <h2 id="ptable-title">All projects</h2>
-    <p class="ptable-count">{{ table.length }} projects. Click a column to sort.</p>
+    <p class="ptable-count" data-ptable-count aria-live="polite">{{ table.length }} projects. Click a column to sort, or a tag to filter.</p>
+  </div>
+  <div class="ptable-filter" data-ptable-filter hidden>
+    <span>Tagged</span>
+    <span class="ptable-pill is-on" data-ptable-filter-label></span>
+    <button type="button" class="ptable-clear" data-ptable-clear>Clear filter <span aria-hidden="true">×</span></button>
   </div>
   <div class="ptable-scroll" tabindex="0" role="region" aria-labelledby="ptable-title">
     <table>
       <thead>
         <tr>
           <th scope="col" class="ptable-name" data-sort-key="title" data-sort-type="text"><button type="button">Project</button></th>
-          <th scope="col" data-sort-key="category" data-sort-type="text"><button type="button">Category</button></th>
+          <th scope="col" class="ptable-tags">Tags</th>
           <th scope="col" data-sort-key="status" data-sort-type="text"><button type="button">Status</button></th>
           <th scope="col" data-sort-key="start" data-sort-type="text" data-sort-first="desc"><button type="button">Started</button></th>
           <th scope="col" data-sort-key="end" data-sort-type="text" data-sort-first="desc" aria-sort="descending"><button type="button">Last active</button></th>
-          <th scope="col" class="ptable-num" data-sort-key="days" data-sort-type="number" data-sort-first="desc"><button type="button">Time active</button></th>
-          <th scope="col" class="ptable-num" data-sort-key="periods" data-sort-type="number" data-sort-first="desc"><button type="button">Stints</button></th>
-          <th scope="col" class="ptable-tags">Tags</th>
         </tr>
       </thead>
       <tbody>
         {% for row in table %}
-        <tr data-title="{{ row.title | lower }}" data-category="{{ row.categoryLabel }}" data-status="{{ row.statusLabel }}" data-start="{{ row.start }}" data-end="{{ row.end }}" data-days="{{ row.days }}" data-periods="{{ row.periods }}">
+        <tr data-title="{{ row.title | lower }}" data-status="{{ row.statusLabel }}" data-source-status="{{ row.sourceStatus }}" data-start="{{ row.start }}" data-end="{{ row.end }}" data-tags="{{ row.tags | join('|') }}">
           <th scope="row" class="ptable-name"><a href="{{ row.url }}" title="{{ row.summary }}">{{ row.title }}</a>{% if row.parentLabel %}<span class="ptable-parent">part of {{ row.parentLabel }}</span>{% endif %}</th>
-          <td>{{ row.categoryLabel }}</td>
-          <td><span class="ptable-status ptable-status-{{ row.status }}">{{ row.statusLabel }}</span></td>
+          <td class="ptable-tags"><ul>{% for tag in row.tags %}<li><button type="button" class="ptable-pill" data-tag="{{ tag }}" aria-label="Show only projects tagged {{ tag }}">{{ tag }}</button></li>{% endfor %}</ul></td>
+          <td><span class="ptable-status ptable-status-{{ row.status }}" data-ptable-status>{{ row.statusLabel }}</span></td>
           <td class="ptable-date">{{ row.startLabel }}</td>
           <td class="ptable-date">{{ row.endLabel }}</td>
-          <td class="ptable-num"{% if row.approx %} title="Dated by year only"{% endif %}>{{ row.activeLabel }}</td>
-          <td class="ptable-num">{{ row.periods }}</td>
-          <td class="ptable-tags">{{ row.tags | join(", ") }}</td>
         </tr>
         {% endfor %}
       </tbody>

@@ -147,9 +147,6 @@ export default async function () {
       }))
       .filter((g) => g.projects.length),
     timeline,
-    table: projectTable(
-      timeline.rows,
-      Object.fromEntries(categories.map(([key, label]) => [key, label])),
-    ),
+    table: projectTable(timeline.rows),
   };
 }

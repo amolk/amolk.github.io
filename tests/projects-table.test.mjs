@@ -1,8 +1,10 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { formatDuration, projectTable } from "../lib/projectTable.mjs";
+import { effectiveStatus, projectTable } from "../lib/projectTable.mjs";
 
-test("active time totals inclusive days across periods and marks year-only projects", () => {
+const now = +new Date("2026-12-18T12:00:00");
+
+test("rows span every period and show year-only projects by year", () => {
   const rows = projectTable(
     [
       {
@@ -10,43 +12,35 @@ test("active time totals inclusive days across periods and marks year-only proje
           title: "A",
           url: "/a/",
           status: "active",
-          category: "tool",
           ranges: ["x"],
-          tags: [],
+          tags: ["web"],
         },
         ranges: [
-          { start: "2026-01-01", end: "2026-01-10" },
+          { start: "2026-12-01", end: "2026-12-10" },
           { start: "2025-06-01", end: "2025-06-01" },
         ],
       },
       {
-        project: {
-          title: "B",
-          url: "/b/",
-          status: "archived",
-          category: "older",
-          tags: [],
-        },
+        project: { title: "B", url: "/b/", status: "archived", tags: [] },
         ranges: [{ start: "2020-01-01", end: "2020-12-31" }],
       },
     ],
-    { tool: "Tools" },
+    now,
   );
-  assert.equal(rows[0].days, 11);
-  assert.equal(rows[0].periods, 2);
   assert.equal(rows[0].start, "2025-06-01");
-  assert.equal(rows[0].end, "2026-01-10");
-  assert.equal(rows[0].categoryLabel, "Tools");
-  assert.equal(rows[0].activeLabel, "11 days");
-  assert.equal(rows[1].approx, true);
-  assert.equal(rows[1].activeLabel, "~1 yr");
+  assert.equal(rows[0].end, "2026-12-10");
+  assert.equal(rows[0].statusLabel, "Active");
+  assert.deepEqual(rows[0].tags, ["web"]);
   assert.equal(rows[1].startLabel, "2020");
+  assert.equal(rows[1].status, "archived");
 });
 
-test("durations read as days, months, then years", () => {
-  assert.equal(formatDuration(1), "1 day");
-  assert.equal(formatDuration(59), "59 days");
-  assert.equal(formatDuration(162), "5 mo");
-  assert.equal(formatDuration(900), "2.5 yr");
-  assert.equal(formatDuration(5000), "14 yr");
+test("active only within the last 30 days, otherwise paused", () => {
+  assert.equal(effectiveStatus("active", "2026-11-19", now), "active");
+  assert.equal(effectiveStatus("active", "2026-11-17", now), "paused");
+  assert.equal(effectiveStatus("archived", "2026-12-17", now), "archived");
+  assert.equal(
+    effectiveStatus("exploration", "2025-01-01", now),
+    "exploration",
+  );
 });

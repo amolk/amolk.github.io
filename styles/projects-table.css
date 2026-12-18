@@ -100,12 +100,6 @@
   outline: 3px solid var(--home-accent);
   outline-offset: -3px;
 }
-.ptable .ptable-num,
-.ptable .ptable-num button {
-  text-align: right;
-  justify-content: flex-end;
-  font-variant-numeric: tabular-nums;
-}
 .ptable tbody tr:hover > * {
   background: var(--home-tint);
 }
@@ -160,9 +154,71 @@
 }
 .ptable td.ptable-tags {
   white-space: normal;
-  min-width: 220px;
-  font-size: 13px;
+  min-width: 260px;
+  padding-top: 9px;
+  padding-bottom: 9px;
+}
+.ptable-tags ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ptable-pill {
+  display: inline-block;
+  padding: 0 9px;
+  border: 1px solid var(--home-line);
+  border-radius: 999px;
+  background: var(--home-surface);
+  font: 500 12px/20px var(--home-display);
   color: var(--home-muted);
+  white-space: nowrap;
+}
+button.ptable-pill {
+  cursor: pointer;
+}
+button.ptable-pill:hover {
+  border-color: var(--home-accent);
+  color: var(--home-text);
+}
+.ptable-pill:focus-visible {
+  outline: 2px solid var(--home-accent);
+  outline-offset: 1px;
+}
+.ptable-pill.is-on {
+  border-color: var(--home-button);
+  background: var(--home-button);
+  color: var(--home-button-text);
+}
+.ptable-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: -6px 0 14px;
+  font-size: 14px;
+  color: var(--home-muted);
+}
+.ptable-filter[hidden] {
+  display: none;
+}
+.ptable-clear {
+  padding: 0 10px;
+  border: 1px solid var(--home-line);
+  border-radius: 999px;
+  background: var(--home-raised);
+  font: 600 13px/24px var(--home-display);
+  color: var(--home-text);
+  cursor: pointer;
+}
+.ptable-clear:hover {
+  border-color: var(--home-accent);
+}
+.ptable-clear:focus-visible {
+  outline: 3px solid var(--home-accent);
+  outline-offset: 2px;
 }
 @media (max-width: 767px) {
   .ptable {
