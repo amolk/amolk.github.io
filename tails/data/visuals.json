@@ -821,5 +821,46 @@
   },
   "speed": 1,
   "outcome": 0.5
+ },
+ "psychic-engineering": {
+  "caption": "A jyotishi reads for his son before a KT-41 infusion, Narayan Peth, Pune. (Illustration)",
+  "chart": {
+   "type": "bar",
+   "title": "KT-41 trial: patients whose tumours shrank, by who was with them before the drip",
+   "unit": "% of patients",
+   "bars": [
+    [
+     "No one sent in",
+     12
+    ],
+    [
+     "Synthetic peptide in the bag",
+     14
+    ],
+    [
+     "Actor reading a jyotishi's script",
+     15
+    ],
+    [
+     "Jyotishi told what to predict",
+     19
+    ],
+    [
+     "Hypnotist",
+     24
+    ],
+    [
+     "Temple priest",
+     31
+    ],
+    [
+     "Jyotishi",
+     78
+    ]
+   ],
+   "note": "Source: Kestrel Bio trial protocol, Appendix F (fictional)"
+  },
+  "speed": 0,
+  "outcome": 0.5
  }
 }
