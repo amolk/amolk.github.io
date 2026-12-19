@@ -19,3 +19,4 @@ public/singularity/dispatches-from-the-tails/audio/
 
 # Per-dispatch publish bundles (tails/publish.py): MP3s and teaser videos, not for git
 tails/bundles/
+tails/__pycache__/
