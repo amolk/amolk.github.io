@@ -190,5 +190,21 @@
   "from": "18% of those who never got an offer ...",
   "until": "... \"Then I sat on that side",
   "seconds": 38.1
+ },
+ "psychic-engineering": {
+  "question": "What if your cancer drug requires an astrologer to work?",
+  "say": "What if your cancer drug requires an astrologer to work?",
+  "start": [
+   93,
+   16
+  ],
+  "end": [
+   100,
+   0
+  ],
+  "from": "the almanac open at a page gone soft ...",
+  "until": "... while I stopped minding that I wanted it.\"",
+  "seconds": 41.3,
+  "why": ""
  }
 }

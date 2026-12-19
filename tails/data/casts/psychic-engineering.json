@@ -1,0 +1,2271 @@
+{
+ "tts_job": 1,
+ "sound": "indic",
+ "lang": "en",
+ "locale": null,
+ "sounds": [
+  "indic",
+  "standard"
+ ],
+ "voices": null,
+ "cast": true,
+ "narrators": {
+  "Narrator 1": "indic:Siddhant",
+  "Narrator 2": "indic:Vaidehi"
+ },
+ "characters": [
+  {
+   "name": "Megan Doyle",
+   "gender": "female",
+   "age": "34",
+   "accent": "American",
+   "voice": "standard:story-female"
+  },
+  {
+   "name": "Shrikant Gokhale",
+   "gender": "male",
+   "age": "adult",
+   "accent": "Indian (Marathi)",
+   "voice": "indic:Anirban"
+  },
+  {
+   "name": "Vasant Joshi",
+   "gender": "male",
+   "age": "76",
+   "accent": "Indian (Marathi)",
+   "voice": "indic:Vasant"
+  },
+  {
+   "name": "Nikhil Joshi",
+   "gender": "male",
+   "age": "41",
+   "accent": "Indian (Marathi)",
+   "voice": "indic:Akshat"
+  }
+ ],
+ "transcript": "cf6ef8287e0c3f7e",
+ "spans": [
+  {
+   "id": 1,
+   "units": [
+    29
+   ],
+   "text": "context providers",
+   "ranges": [
+    {
+     "unit": 29,
+     "start": 77,
+     "end": 94
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 2,
+   "units": [
+    33
+   ],
+   "text": "jyotishi, Parashari method, 25+ years in practice, practitioner who believes the prediction.",
+   "ranges": [
+    {
+     "unit": 33,
+     "start": 26,
+     "end": 118
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 3,
+   "units": [
+    41
+   ],
+   "text": "I read it out to the team twice,",
+   "ranges": [
+    {
+     "unit": 41,
+     "start": 1,
+     "end": 33
+    }
+   ],
+   "character": "Megan Doyle"
+  },
+  {
+   "id": 4,
+   "units": [
+    42,
+    43
+   ],
+   "text": "Then someone asked, where do we get these astrologers. And we had to actually answer that.",
+   "ranges": [
+    {
+     "unit": 42,
+     "start": 1,
+     "end": 55
+    },
+    {
+     "unit": 43,
+     "start": 0,
+     "end": 35
+    }
+   ],
+   "character": "Megan Doyle"
+  },
+  {
+   "id": 5,
+   "units": [
+    44
+   ],
+   "text": "context providers",
+   "ranges": [
+    {
+     "unit": 44,
+     "start": 59,
+     "end": 76
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 6,
+   "units": [
+    47
+   ],
+   "text": "We found one hospital had the dates wrong,",
+   "ranges": [
+    {
+     "unit": 47,
+     "start": 1,
+     "end": 43
+    }
+   ],
+   "character": "Shrikant Gokhale"
+  },
+  {
+   "id": 7,
+   "units": [
+    48,
+    49
+   ],
+   "text": "We fixed it and the gap got bigger. That was not what I was hoping for.",
+   "ranges": [
+    {
+     "unit": 48,
+     "start": 1,
+     "end": 36
+    },
+    {
+     "unit": 49,
+     "start": 0,
+     "end": 35
+    }
+   ],
+   "character": "Shrikant Gokhale"
+  },
+  {
+   "id": 8,
+   "units": [
+    69
+   ],
+   "text": "I did his Panchang chart that night,",
+   "ranges": [
+    {
+     "unit": 69,
+     "start": 1,
+     "end": 37
+    }
+   ],
+   "character": "Vasant Joshi"
+  },
+  {
+   "id": 9,
+   "units": [
+    70,
+    71,
+    72
+   ],
+   "text": "I have done it maybe a hundred times. I did it again. I didn't tell anybody what I saw.",
+   "ranges": [
+    {
+     "unit": 70,
+     "start": 1,
+     "end": 38
+    },
+    {
+     "unit": 71,
+     "start": 0,
+     "end": 15
+    },
+    {
+     "unit": 72,
+     "start": 0,
+     "end": 33
+    }
+   ],
+   "character": "Vasant Joshi"
+  },
+  {
+   "id": 10,
+   "units": [
+    76
+   ],
+   "text": "Context provider (required)",
+   "ranges": [
+    {
+     "unit": 76,
+     "start": 35,
+     "end": 62
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 11,
+   "units": [
+    78
+   ],
+   "text": "I actually laughed,",
+   "ranges": [
+    {
+     "unit": 78,
+     "start": 1,
+     "end": 20
+    }
+   ],
+   "character": "Nikhil Joshi"
+  },
+  {
+   "id": 12,
+   "units": [
+    79,
+    80,
+    81,
+    82
+   ],
+   "text": "Then I rang the nurse and asked can I go to a different one. She said yes, but the first one is ten minutes from you and his numbers are good. I said, what numbers. She said, 29 out of 31 cancer remission rate.",
+   "ranges": [
+    {
+     "unit": 79,
+     "start": 1,
+     "end": 61
+    },
+    {
+     "unit": 80,
+     "start": 0,
+     "end": 81
+    },
+    {
+     "unit": 81,
+     "start": 0,
+     "end": 21
+    },
+    {
+     "unit": 82,
+     "start": 0,
+     "end": 45
+    }
+   ],
+   "character": "Nikhil Joshi"
+  },
+  {
+   "id": 13,
+   "units": [
+    97,
+    98
+   ],
+   "text": "He wasn't trying to convince me. That's the part I wasn't ready for,",
+   "ranges": [
+    {
+     "unit": 97,
+     "start": 1,
+     "end": 33
+    },
+    {
+     "unit": 98,
+     "start": 0,
+     "end": 35
+    }
+   ],
+   "character": "Nikhil Joshi"
+  },
+  {
+   "id": 14,
+   "units": [
+    99,
+    100,
+    101,
+    102
+   ],
+   "text": "He was doing the sums and he believed the sums. He was seeing things in the numbers he didn't like, and he still said February 23 like it was a date on a timetable. I sat there wanting him to be right. After a while I stopped minding that I wanted it.",
+   "ranges": [
+    {
+     "unit": 99,
+     "start": 1,
+     "end": 48
+    },
+    {
+     "unit": 100,
+     "start": 0,
+     "end": 116
+    },
+    {
+     "unit": 101,
+     "start": 0,
+     "end": 36
+    },
+    {
+     "unit": 102,
+     "start": 0,
+     "end": 49
+    }
+   ],
+   "character": "Nikhil Joshi"
+  },
+  {
+   "id": 15,
+   "units": [
+    105
+   ],
+   "text": "consultant",
+   "ranges": [
+    {
+     "unit": 105,
+     "start": 67,
+     "end": 77
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 16,
+   "units": [
+    105
+   ],
+   "text": "astrologer",
+   "ranges": [
+    {
+     "unit": 105,
+     "start": 91,
+     "end": 101
+    }
+   ],
+   "character": null
+  },
+  {
+   "id": 17,
+   "units": [
+    107
+   ],
+   "text": "I always thought he hadn't heard,",
+   "ranges": [
+    {
+     "unit": 107,
+     "start": 1,
+     "end": 34
+    }
+   ],
+   "character": "Nikhil Joshi"
+  },
+  {
+   "id": 18,
+   "units": [
+    108,
+    109,
+    110
+   ],
+   "text": "He said, I heard. I was standing right there. Then he went back to the almanac and finished the reading.",
+   "ranges": [
+    {
+     "unit": 108,
+     "start": 1,
+     "end": 18
+    },
+    {
+     "unit": 109,
+     "start": 0,
+     "end": 27
+    },
+    {
+     "unit": 110,
+     "start": 0,
+     "end": 58
+    }
+   ],
+   "character": "Nikhil Joshi"
+  }
+ ],
+ "ranges": [
+  {
+   "unit": 0,
+   "start": 0,
+   "end": 24,
+   "text": "Pune, February 15, 2028.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 1,
+   "start": 0,
+   "end": 20,
+   "text": "Psychic Engineering.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 2,
+   "start": 0,
+   "end": 19,
+   "text": "By Sanjay Ghanekar.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 3,
+   "start": 0,
+   "end": 189,
+   "text": "Rupali Pawar, a trial nurse, spent ten minutes before dawn on February 9 outside a closed door at the top of a stairway in Narayan Peth, in Pune's old city, watching a number on her tablet.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 4,
+   "start": 0,
+   "end": 130,
+   "text": "The number came from a patch on the arm of Nikhil Joshi, 41, sitting on a mattress inside the room with his father, an astrologer.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 5,
+   "start": 0,
+   "end": 191,
+   "text": "It reads one peptide in his blood, a short chain of amino acids that the brain pushes out in specific mental states: relief, prayer, the first minutes after good news, the end of a long wait.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 6,
+   "start": 0,
+   "end": 81,
+   "text": "Pawar needed it above 40 picomoles, and holding, before she could start the drip.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 7,
+   "start": 0,
+   "end": 46,
+   "text": "For the first twenty minutes it sat around 12.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 8,
+   "start": 0,
+   "end": 67,
+   "text": "Over the next 30 minutes, she watched the number climb. 19. 34. 51.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 9,
+   "start": 0,
+   "end": 46,
+   "text": "At 6:42 she went back in and started the line.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 10,
+   "start": 0,
+   "end": 73,
+   "text": "The drug in the bag is KT-41, made by Kestrel Bio of South San Francisco.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 11,
+   "start": 0,
+   "end": 23,
+   "text": "On its own it is inert.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 12,
+   "start": 0,
+   "end": 140,
+   "text": "Inside the body it has to lock on to the peptide, and only the two together wake up T cells, the white blood cells that kill cancer tumours.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 13,
+   "start": 0,
+   "end": 178,
+   "text": "What works best, Kestrel's AI has found, is a jyotishi, a traditional Hindu astrologer, telling a frightened, ill patient they will get better by a specific date, and meaning it.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 14,
+   "start": 0,
+   "end": 11,
+   "text": "Appendix F.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 15,
+   "start": 0,
+   "end": 100,
+   "text": "Kestrel's AI designed KT-41 and has run its trial since it opened at 380 Indian hospitals last June.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 16,
+   "start": 0,
+   "end": 162,
+   "text": "Within five weeks it had the pattern that now guides the study: T cells woke up only in patients whose peptide had been high in the forty minutes before the drip.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 17,
+   "start": 0,
+   "end": 48,
+   "text": "In everyone else the drug passed through unused.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 18,
+   "start": 0,
+   "end": 105,
+   "text": "Doctors have long known that patients who expect to get better often do, measurably, with no active drug.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 19,
+   "start": 0,
+   "end": 63,
+   "text": "The peptide is one of the molecules behind that placebo effect.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 20,
+   "start": 0,
+   "end": 48,
+   "text": "For a century, trials were built to subtract it.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 21,
+   "start": 0,
+   "end": 37,
+   "text": "Kestrel's drug is built to run on it.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 22,
+   "start": 0,
+   "end": 63,
+   "text": "The obvious move was to supply the peptide and skip the belief.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 23,
+   "start": 0,
+   "end": 83,
+   "text": "Kestrel tried that first, putting a synthetic copy in the same bag for 90 patients.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 24,
+   "start": 0,
+   "end": 56,
+   "text": "Tumours shrank in 14 of every 100, barely above nothing.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 25,
+   "start": 0,
+   "end": 186,
+   "text": "The brain releases the peptide in short pulses from nerve endings inside the tissue, which a syringe cannot match, and the body clears a steady dose from the blood in about four minutes.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 26,
+   "start": 0,
+   "end": 56,
+   "text": "So the system had to find ways to make patients believe.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 27,
+   "start": 0,
+   "end": 93,
+   "text": "Recordings, breathing exercises and counsellors each raised the level a little, never enough.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 28,
+   "start": 0,
+   "end": 130,
+   "text": "Then the AI began recruiting people who make a living convincing others, a different kind of persuader for each group of patients.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 29,
+   "start": 0,
+   "end": 75,
+   "text": "The results are in Appendix F of the protocol, a ranked list of 41 kinds of",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 29,
+   "start": 77,
+   "end": 94,
+   "text": "context providers",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 29,
+   "start": 95,
+   "end": 96,
+   "text": ".",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 30,
+   "start": 0,
+   "end": 28,
+   "text": "A hospital chaplain is 22nd.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 31,
+   "start": 0,
+   "end": 35,
+   "text": "A licensed hypnotherapist is ninth.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 32,
+   "start": 0,
+   "end": 26,
+   "text": "A temple priest is fourth.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 33,
+   "start": 0,
+   "end": 24,
+   "text": "First, by a distance, is",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 33,
+   "start": 26,
+   "end": 118,
+   "text": "jyotishi, Parashari method, 25+ years in practice, practitioner who believes the prediction.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 34,
+   "start": 0,
+   "end": 57,
+   "text": "Some patients produce enough of the peptide on their own.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 35,
+   "start": 0,
+   "end": 55,
+   "text": "With no one sent in, tumours shrank in 12 of every 100.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 36,
+   "start": 0,
+   "end": 20,
+   "text": "With hypnotists, 24.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 37,
+   "start": 0,
+   "end": 17,
+   "text": "With priests, 31.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 38,
+   "start": 0,
+   "end": 20,
+   "text": "With a jyotishi, 78!",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 39,
+   "start": 0,
+   "end": 55,
+   "text": "Actors reading a jyotishi's words from a script got 15.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 40,
+   "start": 0,
+   "end": 54,
+   "text": "Real jyotishis told in advance what to predict got 19.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 41,
+   "start": 1,
+   "end": 33,
+   "text": "I read it out to the team twice,",
+   "speaker": "Megan Doyle",
+   "voice": "standard:story-female"
+  },
+  {
+   "unit": 41,
+   "start": 35,
+   "end": 88,
+   "text": "said Megan Doyle, 34, who runs the trial for Kestrel.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 42,
+   "start": 1,
+   "end": 55,
+   "text": "Then someone asked, where do we get these astrologers.",
+   "speaker": "Megan Doyle",
+   "voice": "standard:story-female"
+  },
+  {
+   "unit": 43,
+   "start": 0,
+   "end": 35,
+   "text": "And we had to actually answer that.",
+   "speaker": "Megan Doyle",
+   "voice": "standard:story-female"
+  },
+  {
+   "unit": 44,
+   "start": 0,
+   "end": 57,
+   "text": "In September, India's drug regulator approved bringing in",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 44,
+   "start": 59,
+   "end": 76,
+   "text": "context providers",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 44,
+   "start": 78,
+   "end": 94,
+   "text": "before the drip.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 45,
+   "start": 0,
+   "end": 193,
+   "text": "The Maharashtra Andhashraddha Nirmoolan Samiti, the rationalist society founded by Narendra Dabholkar, has asked the Bombay High Court to stop the state paying astrologers to practise medicine.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 46,
+   "start": 0,
+   "end": 99,
+   "text": "Shrikant Gokhale, a Mumbai cancer specialist outside the trial, spent two weekends on the raw data.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 47,
+   "start": 1,
+   "end": 43,
+   "text": "We found one hospital had the dates wrong,",
+   "speaker": "Shrikant Gokhale",
+   "voice": "indic:Anirban"
+  },
+  {
+   "unit": 47,
+   "start": 45,
+   "end": 53,
+   "text": "he said.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 48,
+   "start": 1,
+   "end": 36,
+   "text": "We fixed it and the gap got bigger.",
+   "speaker": "Shrikant Gokhale",
+   "voice": "indic:Anirban"
+  },
+  {
+   "unit": 49,
+   "start": 0,
+   "end": 35,
+   "text": "That was not what I was hoping for.",
+   "speaker": "Shrikant Gokhale",
+   "voice": "indic:Anirban"
+  },
+  {
+   "unit": 50,
+   "start": 0,
+   "end": 7,
+   "text": "Guruji.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 51,
+   "start": 0,
+   "end": 32,
+   "text": "Vasant Joshi, 76, is a jyotishi.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 52,
+   "start": 0,
+   "end": 28,
+   "text": "His clients call him Guruji.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 53,
+   "start": 0,
+   "end": 244,
+   "text": "He has worked from the same first-floor room in Narayan Peth since 1979: a mattress on the floor with a white sheet, a low desk, a Kalnirnay calendar on the wall, and a steel cupboard of Date Panchang almanacs going back to the year he started.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 54,
+   "start": 0,
+   "end": 39,
+   "text": "His fee has been 501 rupees since 2011.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 55,
+   "start": 0,
+   "end": 198,
+   "text": "This month he moved a wedding date, told a man from Satara not to sign anything until after Holi, and spent forty minutes with a retired bank clerk who comes every Thursday and mostly wants to talk.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 56,
+   "start": 0,
+   "end": 98,
+   "text": "Last August a young woman from Kestrel came up the stairs with a consent form, written in Marathi.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 57,
+   "start": 0,
+   "end": 51,
+   "text": "Guruji thought she had come about a marriage match.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 58,
+   "start": 0,
+   "end": 60,
+   "text": "Two men followed her, carrying a patient in a plastic chair.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 59,
+   "start": 0,
+   "end": 40,
+   "text": "He read for him the way he always reads.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 60,
+   "start": 0,
+   "end": 28,
+   "text": "Kestrel offered 3000 rupees.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 61,
+   "start": 0,
+   "end": 53,
+   "text": "Guruji declined and only accepted his 501 rupees fee.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 62,
+   "start": 0,
+   "end": 40,
+   "text": "He has read for 31 trial patients since.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 63,
+   "start": 0,
+   "end": 80,
+   "text": "Kestrel says 29 responded, which puts him in the top tenth of its 640 providers.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 64,
+   "start": 0,
+   "end": 7,
+   "text": "Nikhil.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 65,
+   "start": 0,
+   "end": 70,
+   "text": "Nikhil Joshi writes payments software for a fintech firm in Bengaluru.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 66,
+   "start": 0,
+   "end": 78,
+   "text": "A rationalist, he has argued with his father about astrology for twenty years.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 67,
+   "start": 0,
+   "end": 42,
+   "text": "In late October Nikhil's wife phoned Pune.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 68,
+   "start": 0,
+   "end": 68,
+   "text": "Nikhil had bile duct cancer, and it had already spread to his liver.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 69,
+   "start": 1,
+   "end": 37,
+   "text": "I did his Panchang chart that night,",
+   "speaker": "Vasant Joshi",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 69,
+   "start": 39,
+   "end": 51,
+   "text": "Guruji said.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 70,
+   "start": 1,
+   "end": 38,
+   "text": "I have done it maybe a hundred times.",
+   "speaker": "Vasant Joshi",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 71,
+   "start": 0,
+   "end": 15,
+   "text": "I did it again.",
+   "speaker": "Vasant Joshi",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 72,
+   "start": 0,
+   "end": 33,
+   "text": "I didn't tell anybody what I saw.",
+   "speaker": "Vasant Joshi",
+   "voice": "indic:Vasant"
+  },
+  {
+   "unit": 73,
+   "start": 0,
+   "end": 130,
+   "text": "His wife, Sunanda, 71, said that for a fortnight he skipped dinner and sat up with his almanacs until two or three in the morning.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 74,
+   "start": 0,
+   "end": 119,
+   "text": "Doctors fitted a stent, a small tube that keeps the bile duct open, and Nikhil moved into his parents' flat to recover.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 75,
+   "start": 0,
+   "end": 47,
+   "text": "His oncologist enrolled him in the KT-41 trial.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 76,
+   "start": 0,
+   "end": 33,
+   "text": "The prescription had a box marked",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 76,
+   "start": 35,
+   "end": 62,
+   "text": "Context provider (required)",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 76,
+   "start": 64,
+   "end": 91,
+   "text": "and the five nearest names.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 77,
+   "start": 0,
+   "end": 27,
+   "text": "The first was his father's.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 78,
+   "start": 1,
+   "end": 20,
+   "text": "I actually laughed,",
+   "speaker": "Nikhil Joshi",
+   "voice": "indic:Akshat"
+  },
+  {
+   "unit": 78,
+   "start": 22,
+   "end": 34,
+   "text": "Nikhil said.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 79,
+   "start": 1,
+   "end": 61,
+   "text": "Then I rang the nurse and asked can I go to a different one.",
+   "speaker": "Nikhil Joshi",
+   "voice": "indic:Akshat"
+  },
+  {
+   "unit": 80,
+   "start": 0,
+   "end": 81,
+   "text": "She said yes, but the first one is ten minutes from you and his numbers are good.",
+   "speaker": "Nikhil Joshi",
+   "voice": "indic:Akshat"
+  },
+  {
+   "unit": 81,
+   "start": 0,
+   "end": 21,
+   "text": "I said, what numbers.",
+   "speaker": "Nikhil Joshi",
+   "voice": "indic:Akshat"
+  },
+  {
+   "unit": 82,
+   "start": 0,
+   "end": 45,
+   "text": "She said, 29 out of 31 cancer remission rate.",
+   "speaker": "Nikhil Joshi",
+   "voice": "indic:Akshat"
+  },
+  {
+   "unit": 83,
+   "start": 0,
+   "end": 9,
+   "text": "The band.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 84,
+   "start": 0,
+   "end": 73,
+   "text": "Kestrel's AI concluded that delivering KT-41 means engineering two minds.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 85,
+   "start": 0,
+   "end": 39,
+   "text": "The patient has to believe the reading.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 86,
+   "start": 0,
+   "end": 97,
+   "text": "The jyotishi has to give the reading the patient needs, while believing every word of it himself.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 87,
+   "start": 0,
+   "end": 29,
+   "text": "Nobody tells him what to say.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 88,
+   "start": 0,
+   "end": 111,
+   "text": "Instead, for the whole session, the patient wears a transcranial state inducer, a soft band across the temples.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 89,
+   "start": 0,
+   "end": 179,
+   "text": "When the jyotishi asks a question, the AI nudges what comes into the patient's head: which dream he remembers, which colour he noticed first that morning, which argument surfaces.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 90,
+   "start": 0,
+   "end": 131,
+   "text": "The jyotishi works from those answers, and his own arithmetic carries him to the conclusion that, said aloud, releases the peptide.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 91,
+   "start": 0,
+   "end": 53,
+   "text": "The industry now calls this dual psychic engineering.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 92,
+   "start": 0,
+   "end": 102,
+   "text": "On February 9 Guruji began Nikhil's KT-41 session as he always does, with the birth star, Shatabhisha.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 93,
+   "start": 0,
+   "end": 136,
+   "text": "Then he asked his questions and listened, made notes on Nikhil's Janma Kundali, his birth chart, and worked out where each planet stood.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 94,
+   "start": 0,
+   "end": 234,
+   "text": "After a few quiet minutes he told Nikhil that his sade sati, seven and a half hard years under Saturn, would end on February 23, when Saturn moved into Aries, and that he would be well by Gudi Padwa, the Marathi new year, on March 27.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 95,
+   "start": 0,
+   "end": 43,
+   "text": "Nikhil says he went in to get it over with.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 96,
+   "start": 0,
+   "end": 263,
+   "text": "For the first ten minutes he was watching his father work: the register ruled in pencil, the almanac open at a page gone soft from being turned, the agarbatti his mother lights whether or not anyone is coming, his father's finger going down a column and stopping.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 97,
+   "start": 1,
+   "end": 33,
+   "text": "He wasn't trying to convince me.",
+   "speaker": "Nikhil Joshi",
+   "voice": "indic:Akshat"
+  },
+  {
+   "unit": 98,
+   "start": 0,
+   "end": 35,
+   "text": "That's the part I wasn't ready for,",
+   "speaker": "Nikhil Joshi",
+   "voice": "indic:Akshat"
+  },
+  {
+   "unit": 98,
+   "start": 37,
+   "end": 49,
+   "text": "Nikhil said.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 99,
+   "start": 1,
+   "end": 48,
+   "text": "He was doing the sums and he believed the sums.",
+   "speaker": "Nikhil Joshi",
+   "voice": "indic:Akshat"
+  },
+  {
+   "unit": 100,
+   "start": 0,
+   "end": 116,
+   "text": "He was seeing things in the numbers he didn't like, and he still said February 23 like it was a date on a timetable.",
+   "speaker": "Nikhil Joshi",
+   "voice": "indic:Akshat"
+  },
+  {
+   "unit": 101,
+   "start": 0,
+   "end": 36,
+   "text": "I sat there wanting him to be right.",
+   "speaker": "Nikhil Joshi",
+   "voice": "indic:Akshat"
+  },
+  {
+   "unit": 102,
+   "start": 0,
+   "end": 49,
+   "text": "After a while I stopped minding that I wanted it.",
+   "speaker": "Nikhil Joshi",
+   "voice": "indic:Akshat"
+  },
+  {
+   "unit": 103,
+   "start": 0,
+   "end": 55,
+   "text": "Near the end his father asked what was weighing on him.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 104,
+   "start": 0,
+   "end": 63,
+   "text": "What came into Nikhil's head was his wedding reception in 2016.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 105,
+   "start": 0,
+   "end": 65,
+   "text": "People from his office had asked what his father did, and he said",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 105,
+   "start": 67,
+   "end": 77,
+   "text": "consultant",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 105,
+   "start": 79,
+   "end": 89,
+   "text": "instead of",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 105,
+   "start": 91,
+   "end": 101,
+   "text": "astrologer",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 105,
+   "start": 102,
+   "end": 151,
+   "text": ", at three or four tables, to maybe forty people.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 106,
+   "start": 0,
+   "end": 27,
+   "text": "His father was in the hall.",
+   "speaker": "Narrator 2",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "unit": 107,
+   "start": 1,
+   "end": 34,
+   "text": "I always thought he hadn't heard,",
+   "speaker": "Nikhil Joshi",
+   "voice": "indic:Akshat"
+  },
+  {
+   "unit": 107,
+   "start": 36,
+   "end": 48,
+   "text": "Nikhil said.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 108,
+   "start": 1,
+   "end": 18,
+   "text": "He said, I heard.",
+   "speaker": "Nikhil Joshi",
+   "voice": "indic:Akshat"
+  },
+  {
+   "unit": 109,
+   "start": 0,
+   "end": 27,
+   "text": "I was standing right there.",
+   "speaker": "Nikhil Joshi",
+   "voice": "indic:Akshat"
+  },
+  {
+   "unit": 110,
+   "start": 0,
+   "end": 58,
+   "text": "Then he went back to the almanac and finished the reading.",
+   "speaker": "Nikhil Joshi",
+   "voice": "indic:Akshat"
+  },
+  {
+   "unit": 111,
+   "start": 0,
+   "end": 57,
+   "text": "Nikhil still says the planets have nothing to do with it.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 112,
+   "start": 0,
+   "end": 116,
+   "text": "But now he realizes that the comfort one finds in the wise words of a sage is the medicine he had never believed in.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "unit": 113,
+   "start": 0,
+   "end": 63,
+   "text": "Kestrel now has a new division, focused on Psychic Engineering.",
+   "speaker": "Narrator 1",
+   "voice": "indic:Siddhant"
+  }
+ ],
+ "estimate": {
+  "characters": 8680,
+  "by_sound": {
+   "indic": {
+    "characters": 8559,
+    "usd": 0.0
+   },
+   "standard": {
+    "characters": 121,
+    "usd": 0.0
+   }
+  },
+  "usd": 0.0
+ },
+ "units": [
+  {
+   "text": "Pune, February 15, 2028.",
+   "para": 0,
+   "spoken": "Pune, February fifteen, twenty twenty-eight.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Psychic Engineering.",
+   "para": 0,
+   "spoken": "Psychic Engineering.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "By Sanjay Ghanekar.",
+   "para": 1,
+   "spoken": "By Sanjay Ghanekar.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Rupali Pawar, a trial nurse, spent ten minutes before dawn on February 9 outside a closed door at the top of a stairway in Narayan Peth, in Pune's old city, watching a number on her tablet.",
+   "para": 2,
+   "spoken": "Rupali Pawar, a trial nurse, spent ten minutes before dawn on February nine outside a closed door at the top of a stairway in Narayan Peth, in Pune's old city, watching a number on her tablet.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "The number came from a patch on the arm of Nikhil Joshi, 41, sitting on a mattress inside the room with his father, an astrologer.",
+   "para": 3,
+   "spoken": "The number came from a patch on the arm of Nikhil Joshi, forty-one, sitting on a mattress inside the room with his father, an astrologer.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "It reads one peptide in his blood, a short chain of amino acids that the brain pushes out in specific mental states: relief, prayer, the first minutes after good news, the end of a long wait.",
+   "para": 3,
+   "spoken": "It reads one peptide in his blood, a short chain of amino acids that the brain pushes out in specific mental states: relief, prayer, the first minutes after good news, the end of a long wait.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Pawar needed it above 40 picomoles, and holding, before she could start the drip.",
+   "para": 3,
+   "spoken": "Pawar needed it above forty picomoles, and holding, before she could start the drip.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "For the first twenty minutes it sat around 12.",
+   "para": 3,
+   "spoken": "For the first twenty minutes it sat around twelve.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Over the next 30 minutes, she watched the number climb. 19. 34. 51.",
+   "para": 4,
+   "spoken": "Over the next thirty minutes, she watched the number climb. nineteen. thirty-four. fifty-one.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "At 6:42 she went back in and started the line.",
+   "para": 4,
+   "spoken": "At six:forty-two she went back in and started the line.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "The drug in the bag is KT-41, made by Kestrel Bio of South San Francisco.",
+   "para": 5,
+   "spoken": "The drug in the bag is KT-forty-one, made by Kestrel Bio of South San Francisco.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "On its own it is inert.",
+   "para": 5,
+   "spoken": "On its own it is inert.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Inside the body it has to lock on to the peptide, and only the two together wake up T cells, the white blood cells that kill cancer tumours.",
+   "para": 5,
+   "spoken": "Inside the body it has to lock on to the peptide, and only the two together wake up T cells, the white blood cells that kill cancer tumours.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "What works best, Kestrel's AI has found, is a jyotishi, a traditional Hindu astrologer, telling a frightened, ill patient they will get better by a specific date, and meaning it.",
+   "para": 5,
+   "spoken": "What works best, Kestrel's AI has found, is a jyotishi, a traditional Hindu astrologer, telling a frightened, ill patient they will get better by a specific date, and meaning it.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Appendix F.",
+   "para": 6,
+   "spoken": "Appendix F.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Kestrel's AI designed KT-41 and has run its trial since it opened at 380 Indian hospitals last June.",
+   "para": 7,
+   "spoken": "Kestrel's AI designed KT-forty-one and has run its trial since it opened at three hundred eighty Indian hospitals last June.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Within five weeks it had the pattern that now guides the study: T cells woke up only in patients whose peptide had been high in the forty minutes before the drip.",
+   "para": 7,
+   "spoken": "Within five weeks it had the pattern that now guides the study: T cells woke up only in patients whose peptide had been high in the forty minutes before the drip.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "In everyone else the drug passed through unused.",
+   "para": 7,
+   "spoken": "In everyone else the drug passed through unused.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Doctors have long known that patients who expect to get better often do, measurably, with no active drug.",
+   "para": 8,
+   "spoken": "Doctors have long known that patients who expect to get better often do, measurably, with no active drug.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "The peptide is one of the molecules behind that placebo effect.",
+   "para": 8,
+   "spoken": "The peptide is one of the molecules behind that placebo effect.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "For a century, trials were built to subtract it.",
+   "para": 8,
+   "spoken": "For a century, trials were built to subtract it.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Kestrel's drug is built to run on it.",
+   "para": 8,
+   "spoken": "Kestrel's drug is built to run on it.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "The obvious move was to supply the peptide and skip the belief.",
+   "para": 9,
+   "spoken": "The obvious move was to supply the peptide and skip the belief.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Kestrel tried that first, putting a synthetic copy in the same bag for 90 patients.",
+   "para": 9,
+   "spoken": "Kestrel tried that first, putting a synthetic copy in the same bag for ninety patients.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Tumours shrank in 14 of every 100, barely above nothing.",
+   "para": 9,
+   "spoken": "Tumours shrank in fourteen of every one hundred, barely above nothing.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "The brain releases the peptide in short pulses from nerve endings inside the tissue, which a syringe cannot match, and the body clears a steady dose from the blood in about four minutes.",
+   "para": 9,
+   "spoken": "The brain releases the peptide in short pulses from nerve endings inside the tissue, which a syringe cannot match, and the body clears a steady dose from the blood in about four minutes.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "So the system had to find ways to make patients believe.",
+   "para": 9,
+   "spoken": "So the system had to find ways to make patients believe.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Recordings, breathing exercises and counsellors each raised the level a little, never enough.",
+   "para": 9,
+   "spoken": "Recordings, breathing exercises and counsellors each raised the level a little, never enough.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Then the AI began recruiting people who make a living convincing others, a different kind of persuader for each group of patients.",
+   "para": 9,
+   "spoken": "Then the AI began recruiting people who make a living convincing others, a different kind of persuader for each group of patients.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "The results are in Appendix F of the protocol, a ranked list of 41 kinds of \"context providers\".",
+   "para": 10,
+   "spoken": "The results are in Appendix F of the protocol, a ranked list of forty-one kinds of \"context providers\".",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "A hospital chaplain is 22nd.",
+   "para": 10,
+   "spoken": "A hospital chaplain is twenty-twond.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "A licensed hypnotherapist is ninth.",
+   "para": 10,
+   "spoken": "A licensed hypnotherapist is ninth.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "A temple priest is fourth.",
+   "para": 10,
+   "spoken": "A temple priest is fourth.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "First, by a distance, is \"jyotishi, Parashari method, 25+ years in practice, practitioner who believes the prediction.\"",
+   "para": 10,
+   "spoken": "First, by a distance, is \"jyotishi, Parashari method, twenty-five+ years in practice, practitioner who believes the prediction.\"",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Some patients produce enough of the peptide on their own.",
+   "para": 11,
+   "spoken": "Some patients produce enough of the peptide on their own.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "With no one sent in, tumours shrank in 12 of every 100.",
+   "para": 11,
+   "spoken": "With no one sent in, tumours shrank in twelve of every one hundred.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "With hypnotists, 24.",
+   "para": 11,
+   "spoken": "With hypnotists, twenty-four.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "With priests, 31.",
+   "para": 11,
+   "spoken": "With priests, thirty-one.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "With a jyotishi, 78!",
+   "para": 11,
+   "spoken": "With a jyotishi, seventy-eight!",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Actors reading a jyotishi's words from a script got 15.",
+   "para": 11,
+   "spoken": "Actors reading a jyotishi's words from a script got fifteen.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Real jyotishis told in advance what to predict got 19.",
+   "para": 11,
+   "spoken": "Real jyotishis told in advance what to predict got nineteen.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "\"I read it out to the team twice,\" said Megan Doyle, 34, who runs the trial for Kestrel.",
+   "para": 12,
+   "parts": [
+    {
+     "spoken": "I read it out to the team twice,",
+     "voice": "standard:story-female"
+    },
+    {
+     "spoken": "said Megan Doyle, thirty-four, who runs the trial for Kestrel.",
+     "voice": "indic:Siddhant"
+    }
+   ]
+  },
+  {
+   "text": "\"Then someone asked, where do we get these astrologers.",
+   "para": 12,
+   "parts": [
+    {
+     "spoken": "Then someone asked, where do we get these astrologers.",
+     "voice": "standard:story-female"
+    }
+   ]
+  },
+  {
+   "text": "And we had to actually answer that.\"",
+   "para": 12,
+   "parts": [
+    {
+     "spoken": "And we had to actually answer that.",
+     "voice": "standard:story-female"
+    }
+   ]
+  },
+  {
+   "text": "In September, India's drug regulator approved bringing in \"context providers\" before the drip.",
+   "para": 13,
+   "spoken": "In September, India's drug regulator approved bringing in \"context providers\" before the drip.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "The Maharashtra Andhashraddha Nirmoolan Samiti, the rationalist society founded by Narendra Dabholkar, has asked the Bombay High Court to stop the state paying astrologers to practise medicine.",
+   "para": 13,
+   "spoken": "The Maharashtra Andhashraddha Nirmoolan Samiti, the rationalist society founded by Narendra Dabholkar, has asked the Bombay High Court to stop the state paying astrologers to practise medicine.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Shrikant Gokhale, a Mumbai cancer specialist outside the trial, spent two weekends on the raw data.",
+   "para": 13,
+   "spoken": "Shrikant Gokhale, a Mumbai cancer specialist outside the trial, spent two weekends on the raw data.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "\"We found one hospital had the dates wrong,\" he said.",
+   "para": 13,
+   "parts": [
+    {
+     "spoken": "We found one hospital had the dates wrong,",
+     "voice": "indic:Anirban"
+    },
+    {
+     "spoken": "he said.",
+     "voice": "indic:Vaidehi"
+    }
+   ]
+  },
+  {
+   "text": "\"We fixed it and the gap got bigger.",
+   "para": 13,
+   "parts": [
+    {
+     "spoken": "We fixed it and the gap got bigger.",
+     "voice": "indic:Anirban"
+    }
+   ]
+  },
+  {
+   "text": "That was not what I was hoping for.\"",
+   "para": 13,
+   "parts": [
+    {
+     "spoken": "That was not what I was hoping for.",
+     "voice": "indic:Anirban"
+    }
+   ]
+  },
+  {
+   "text": "Guruji.",
+   "para": 14,
+   "spoken": "Guruji.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Vasant Joshi, 76, is a jyotishi.",
+   "para": 15,
+   "spoken": "Vasant Joshi, seventy-six, is a jyotishi.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "His clients call him Guruji.",
+   "para": 15,
+   "spoken": "His clients call him Guruji.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "He has worked from the same first-floor room in Narayan Peth since 1979: a mattress on the floor with a white sheet, a low desk, a Kalnirnay calendar on the wall, and a steel cupboard of Date Panchang almanacs going back to the year he started.",
+   "para": 15,
+   "spoken": "He has worked from the same first-floor room in Narayan Peth since nineteen seventy-nine: a mattress on the floor with a white sheet, a low desk, a Kalnirnay calendar on the wall, and a steel cupboard of Date Panchang almanacs going back to the year he started.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "His fee has been 501 rupees since 2011.",
+   "para": 15,
+   "spoken": "His fee has been five hundred one rupees since twenty eleven.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "This month he moved a wedding date, told a man from Satara not to sign anything until after Holi, and spent forty minutes with a retired bank clerk who comes every Thursday and mostly wants to talk.",
+   "para": 16,
+   "spoken": "This month he moved a wedding date, told a man from Satara not to sign anything until after Holi, and spent forty minutes with a retired bank clerk who comes every Thursday and mostly wants to talk.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Last August a young woman from Kestrel came up the stairs with a consent form, written in Marathi.",
+   "para": 17,
+   "spoken": "Last August a young woman from Kestrel came up the stairs with a consent form, written in Marathi.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Guruji thought she had come about a marriage match.",
+   "para": 17,
+   "spoken": "Guruji thought she had come about a marriage match.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Two men followed her, carrying a patient in a plastic chair.",
+   "para": 17,
+   "spoken": "Two men followed her, carrying a patient in a plastic chair.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "He read for him the way he always reads.",
+   "para": 17,
+   "spoken": "He read for him the way he always reads.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Kestrel offered 3000 rupees.",
+   "para": 17,
+   "spoken": "Kestrel offered three thousand rupees.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Guruji declined and only accepted his 501 rupees fee.",
+   "para": 17,
+   "spoken": "Guruji declined and only accepted his five hundred one rupees fee.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "He has read for 31 trial patients since.",
+   "para": 17,
+   "spoken": "He has read for thirty-one trial patients since.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Kestrel says 29 responded, which puts him in the top tenth of its 640 providers.",
+   "para": 17,
+   "spoken": "Kestrel says twenty-nine responded, which puts him in the top tenth of its six hundred forty providers.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Nikhil.",
+   "para": 18,
+   "spoken": "Nikhil.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Nikhil Joshi writes payments software for a fintech firm in Bengaluru.",
+   "para": 19,
+   "spoken": "Nikhil Joshi writes payments software for a fintech firm in Bengaluru.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "A rationalist, he has argued with his father about astrology for twenty years.",
+   "para": 19,
+   "spoken": "A rationalist, he has argued with his father about astrology for twenty years.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "In late October Nikhil's wife phoned Pune.",
+   "para": 20,
+   "spoken": "In late October Nikhil's wife phoned Pune.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Nikhil had bile duct cancer, and it had already spread to his liver.",
+   "para": 20,
+   "spoken": "Nikhil had bile duct cancer, and it had already spread to his liver.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "\"I did his Panchang chart that night,\" Guruji said.",
+   "para": 21,
+   "parts": [
+    {
+     "spoken": "I did his Panchang chart that night,",
+     "voice": "indic:Vasant"
+    },
+    {
+     "spoken": "Guruji said.",
+     "voice": "indic:Vaidehi"
+    }
+   ]
+  },
+  {
+   "text": "\"I have done it maybe a hundred times.",
+   "para": 21,
+   "parts": [
+    {
+     "spoken": "I have done it maybe a hundred times.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "I did it again.",
+   "para": 21,
+   "parts": [
+    {
+     "spoken": "I did it again.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "I didn't tell anybody what I saw.\"",
+   "para": 21,
+   "parts": [
+    {
+     "spoken": "I didn't tell anybody what I saw.",
+     "voice": "indic:Vasant"
+    }
+   ]
+  },
+  {
+   "text": "His wife, Sunanda, 71, said that for a fortnight he skipped dinner and sat up with his almanacs until two or three in the morning.",
+   "para": 22,
+   "spoken": "His wife, Sunanda, seventy-one, said that for a fortnight he skipped dinner and sat up with his almanacs until two or three in the morning.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Doctors fitted a stent, a small tube that keeps the bile duct open, and Nikhil moved into his parents' flat to recover.",
+   "para": 23,
+   "spoken": "Doctors fitted a stent, a small tube that keeps the bile duct open, and Nikhil moved into his parents' flat to recover.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "His oncologist enrolled him in the KT-41 trial.",
+   "para": 23,
+   "spoken": "His oncologist enrolled him in the KT-forty-one trial.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "The prescription had a box marked \"Context provider (required)\" and the five nearest names.",
+   "para": 23,
+   "spoken": "The prescription had a box marked \"Context provider (required)\" and the five nearest names.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "The first was his father's.",
+   "para": 23,
+   "spoken": "The first was his father's.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "\"I actually laughed,\" Nikhil said.",
+   "para": 24,
+   "parts": [
+    {
+     "spoken": "I actually laughed,",
+     "voice": "indic:Akshat"
+    },
+    {
+     "spoken": "Nikhil said.",
+     "voice": "indic:Vaidehi"
+    }
+   ]
+  },
+  {
+   "text": "\"Then I rang the nurse and asked can I go to a different one.",
+   "para": 24,
+   "parts": [
+    {
+     "spoken": "Then I rang the nurse and asked can I go to a different one.",
+     "voice": "indic:Akshat"
+    }
+   ]
+  },
+  {
+   "text": "She said yes, but the first one is ten minutes from you and his numbers are good.",
+   "para": 24,
+   "parts": [
+    {
+     "spoken": "She said yes, but the first one is ten minutes from you and his numbers are good.",
+     "voice": "indic:Akshat"
+    }
+   ]
+  },
+  {
+   "text": "I said, what numbers.",
+   "para": 24,
+   "parts": [
+    {
+     "spoken": "I said, what numbers.",
+     "voice": "indic:Akshat"
+    }
+   ]
+  },
+  {
+   "text": "She said, 29 out of 31 cancer remission rate.\"",
+   "para": 24,
+   "parts": [
+    {
+     "spoken": "She said, twenty-nine out of thirty-one cancer remission rate.",
+     "voice": "indic:Akshat"
+    }
+   ]
+  },
+  {
+   "text": "The band.",
+   "para": 25,
+   "spoken": "The band.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Kestrel's AI concluded that delivering KT-41 means engineering two minds.",
+   "para": 26,
+   "spoken": "Kestrel's AI concluded that delivering KT-forty-one means engineering two minds.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "The patient has to believe the reading.",
+   "para": 26,
+   "spoken": "The patient has to believe the reading.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "The jyotishi has to give the reading the patient needs, while believing every word of it himself.",
+   "para": 26,
+   "spoken": "The jyotishi has to give the reading the patient needs, while believing every word of it himself.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Nobody tells him what to say.",
+   "para": 26,
+   "spoken": "Nobody tells him what to say.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Instead, for the whole session, the patient wears a transcranial state inducer, a soft band across the temples.",
+   "para": 26,
+   "spoken": "Instead, for the whole session, the patient wears a transcranial state inducer, a soft band across the temples.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "When the jyotishi asks a question, the AI nudges what comes into the patient's head: which dream he remembers, which colour he noticed first that morning, which argument surfaces.",
+   "para": 26,
+   "spoken": "When the jyotishi asks a question, the AI nudges what comes into the patient's head: which dream he remembers, which colour he noticed first that morning, which argument surfaces.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "The jyotishi works from those answers, and his own arithmetic carries him to the conclusion that, said aloud, releases the peptide.",
+   "para": 26,
+   "spoken": "The jyotishi works from those answers, and his own arithmetic carries him to the conclusion that, said aloud, releases the peptide.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "The industry now calls this dual psychic engineering.",
+   "para": 26,
+   "spoken": "The industry now calls this dual psychic engineering.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "On February 9 Guruji began Nikhil's KT-41 session as he always does, with the birth star, Shatabhisha.",
+   "para": 27,
+   "spoken": "On February nine Guruji began Nikhil's KT-forty-one session as he always does, with the birth star, Shatabhisha.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Then he asked his questions and listened, made notes on Nikhil's Janma Kundali, his birth chart, and worked out where each planet stood.",
+   "para": 27,
+   "spoken": "Then he asked his questions and listened, made notes on Nikhil's Janma Kundali, his birth chart, and worked out where each planet stood.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "After a few quiet minutes he told Nikhil that his sade sati, seven and a half hard years under Saturn, would end on February 23, when Saturn moved into Aries, and that he would be well by Gudi Padwa, the Marathi new year, on March 27.",
+   "para": 27,
+   "spoken": "After a few quiet minutes he told Nikhil that his sade sati, seven and a half hard years under Saturn, would end on February twenty-three, when Saturn moved into Aries, and that he would be well by Gudi Padwa, the Marathi new year, on March twenty-seven.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "Nikhil says he went in to get it over with.",
+   "para": 28,
+   "spoken": "Nikhil says he went in to get it over with.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "For the first ten minutes he was watching his father work: the register ruled in pencil, the almanac open at a page gone soft from being turned, the agarbatti his mother lights whether or not anyone is coming, his father's finger going down a column and stopping.",
+   "para": 28,
+   "spoken": "For the first ten minutes he was watching his father work: the register ruled in pencil, the almanac open at a page gone soft from being turned, the agarbatti his mother lights whether or not anyone is coming, his father's finger going down a column and stopping.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "\"He wasn't trying to convince me.",
+   "para": 29,
+   "parts": [
+    {
+     "spoken": "He wasn't trying to convince me.",
+     "voice": "indic:Akshat"
+    }
+   ]
+  },
+  {
+   "text": "That's the part I wasn't ready for,\" Nikhil said.",
+   "para": 29,
+   "parts": [
+    {
+     "spoken": "That's the part I wasn't ready for,",
+     "voice": "indic:Akshat"
+    },
+    {
+     "spoken": "Nikhil said.",
+     "voice": "indic:Siddhant"
+    }
+   ]
+  },
+  {
+   "text": "\"He was doing the sums and he believed the sums.",
+   "para": 29,
+   "parts": [
+    {
+     "spoken": "He was doing the sums and he believed the sums.",
+     "voice": "indic:Akshat"
+    }
+   ]
+  },
+  {
+   "text": "He was seeing things in the numbers he didn't like, and he still said February 23 like it was a date on a timetable.",
+   "para": 29,
+   "parts": [
+    {
+     "spoken": "He was seeing things in the numbers he didn't like, and he still said February twenty-three like it was a date on a timetable.",
+     "voice": "indic:Akshat"
+    }
+   ]
+  },
+  {
+   "text": "I sat there wanting him to be right.",
+   "para": 29,
+   "parts": [
+    {
+     "spoken": "I sat there wanting him to be right.",
+     "voice": "indic:Akshat"
+    }
+   ]
+  },
+  {
+   "text": "After a while I stopped minding that I wanted it.\"",
+   "para": 29,
+   "parts": [
+    {
+     "spoken": "After a while I stopped minding that I wanted it.",
+     "voice": "indic:Akshat"
+    }
+   ]
+  },
+  {
+   "text": "Near the end his father asked what was weighing on him.",
+   "para": 30,
+   "spoken": "Near the end his father asked what was weighing on him.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "What came into Nikhil's head was his wedding reception in 2016.",
+   "para": 30,
+   "spoken": "What came into Nikhil's head was his wedding reception in twenty sixteen.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "People from his office had asked what his father did, and he said \"consultant\" instead of \"astrologer\", at three or four tables, to maybe forty people.",
+   "para": 30,
+   "spoken": "People from his office had asked what his father did, and he said \"consultant\" instead of \"astrologer\", at three or four tables, to maybe forty people.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "His father was in the hall.",
+   "para": 30,
+   "spoken": "His father was in the hall.",
+   "voice": "indic:Vaidehi"
+  },
+  {
+   "text": "\"I always thought he hadn't heard,\" Nikhil said.",
+   "para": 31,
+   "parts": [
+    {
+     "spoken": "I always thought he hadn't heard,",
+     "voice": "indic:Akshat"
+    },
+    {
+     "spoken": "Nikhil said.",
+     "voice": "indic:Siddhant"
+    }
+   ]
+  },
+  {
+   "text": "\"He said, I heard.",
+   "para": 31,
+   "parts": [
+    {
+     "spoken": "He said, I heard.",
+     "voice": "indic:Akshat"
+    }
+   ]
+  },
+  {
+   "text": "I was standing right there.",
+   "para": 31,
+   "parts": [
+    {
+     "spoken": "I was standing right there.",
+     "voice": "indic:Akshat"
+    }
+   ]
+  },
+  {
+   "text": "Then he went back to the almanac and finished the reading.\"",
+   "para": 31,
+   "parts": [
+    {
+     "spoken": "Then he went back to the almanac and finished the reading.",
+     "voice": "indic:Akshat"
+    }
+   ]
+  },
+  {
+   "text": "Nikhil still says the planets have nothing to do with it.",
+   "para": 32,
+   "spoken": "Nikhil still says the planets have nothing to do with it.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "But now he realizes that the comfort one finds in the wise words of a sage is the medicine he had never believed in.",
+   "para": 32,
+   "spoken": "But now he realizes that the comfort one finds in the wise words of a sage is the medicine he had never believed in.",
+   "voice": "indic:Siddhant"
+  },
+  {
+   "text": "Kestrel now has a new division, focused on Psychic Engineering.",
+   "para": 33,
+   "spoken": "Kestrel now has a new division, focused on Psychic Engineering.",
+   "voice": "indic:Siddhant"
+  }
+ ]
+}

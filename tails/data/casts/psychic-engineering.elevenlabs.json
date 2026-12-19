@@ -1,0 +1,19 @@
+{
+ "model": "eleven_v3",
+ "narrators": {
+  "Narrator 1": "standard:indian-man",
+  "Narrator 2": "standard:indian-woman"
+ },
+ "characters": {
+  "Megan Doyle": "elevenlabs:gwrS2WAgS7ryu6j7RpXm",
+  "Shrikant Gokhale": "elevenlabs:8rwyA7yr1qs9jOG58dcT",
+  "Vasant Joshi": "elevenlabs:IIOE45USi5crFJ4BAoJh",
+  "Nikhil Joshi": "elevenlabs:7wJ9POvo6gsDHs2Omld1"
+ },
+ "genders": {
+  "elevenlabs:gwrS2WAgS7ryu6j7RpXm": "female",
+  "elevenlabs:8rwyA7yr1qs9jOG58dcT": "male",
+  "elevenlabs:IIOE45USi5crFJ4BAoJh": "male",
+  "elevenlabs:7wJ9POvo6gsDHs2Omld1": "male"
+ }
+}
