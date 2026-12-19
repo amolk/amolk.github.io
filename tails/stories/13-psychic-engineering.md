@@ -13,7 +13,7 @@ tail: A drug is engineered to run on the placebo effect, so the AI engineers bel
 odds: 1 in 2,000
 valence: weird
 ---
-Rupali Pawar, a trial nurse, spent ten minutes before dawn on February 9 outside a closed door at the top of a stairway in Narayan Peth, in Pune's old city, watching a number on her tablet.
+Rupali Pawar, a trial nurse, spent ten minutes before dawn on February 9 outside a half-closed door at the top of a stairway in Narayan Peth, in Pune's old city, watching a number on her tablet.
 
 The number came from a patch on the arm of Nikhil Joshi, 41, sitting on a mattress inside the room with his father, an astrologer. It reads one peptide in his blood, a short chain of amino acids that the brain pushes out in specific mental states: relief, prayer, the first minutes after good news, the end of a long wait. Pawar needed it above 40 picomoles, and holding, before she could start the drip. For the first twenty minutes it sat around 12.
 
@@ -35,7 +35,7 @@ Some patients produce enough of the peptide on their own. With no one sent in, t
 
 "I read it out to the team twice," said Megan Doyle, 34, who runs the trial for Kestrel. "Then someone asked, where do we get these astrologers. And we had to actually answer that."
 
-In September, India's drug regulator approved bringing in "context providers" before the drip. The Maharashtra Andhashraddha Nirmoolan Samiti, the rationalist society founded by Narendra Dabholkar, has asked the Bombay High Court to stop the state paying astrologers to practise medicine. Shrikant Gokhale, a Mumbai cancer specialist outside the trial, spent two weekends on the raw data. "We found one hospital had the dates wrong," he said. "We fixed it and the gap got bigger. That was not what I was hoping for."
+In September, India's drug regulator approved bringing in "context providers" before the drip. The Maharashtra Andhashraddha Nirmoolan Samiti, the rationalist society founded by Narendra Dabholkar, has asked the Bombay High Court to stop Kestrel paying astrologers to practise medicine. Shrikant Gokhale, a Mumbai cancer specialist outside the trial, spent two weekends on the raw data. "We found one hospital had the dates wrong," he said. "We fixed it and the gap got bigger. That was not what I was hoping for."
 
 **Guruji**
 
@@ -51,7 +51,7 @@ Nikhil Joshi writes payments software for a fintech firm in Bengaluru. A rationa
 
 In late October Nikhil's wife phoned Pune. Nikhil had bile duct cancer, and it had already spread to his liver.
 
-"I did his Panchang chart that night," Guruji said. "I have done it maybe a hundred times. I did it again. I didn't tell anybody what I saw."
+"I did his Panchang chart that night," Guruji said. "I have done it maybe a dozen times. I did it again. I didn't tell anybody what I saw."
 
 His wife, Sunanda, 71, said that for a fortnight he skipped dinner and sat up with his almanacs until two or three in the morning.
 
@@ -65,15 +65,15 @@ Kestrel's AI concluded that delivering KT-41 means engineering two minds. The pa
 
 On February 9 Guruji began Nikhil's KT-41 session as he always does, with the birth star, Shatabhisha. Then he asked his questions and listened, made notes on Nikhil's Janma Kundali, his birth chart, and worked out where each planet stood. After a few quiet minutes he told Nikhil that his sade sati, seven and a half hard years under Saturn, would end on February 23, when Saturn moved into Aries, and that he would be well by Gudi Padwa, the Marathi new year, on March 27.
 
-Nikhil says he went in to get it over with. For the first ten minutes he was watching his father work: the register ruled in pencil, the almanac open at a page gone soft from being turned, the agarbatti his mother lights whether or not anyone is coming, his father's finger going down a column and stopping.
+Nikhil says he went in to get it over with. For the first ten minutes he was watching his father work: the register ruled in pencil, the almanac open at a page gone soft from being turned, the oodbatti his mother lights whether or not anyone is coming, his father's finger going down a column and stopping.
 
-"He wasn't trying to convince me. That's the part I wasn't ready for," Nikhil said. "He was doing the sums and he believed the sums. He was seeing things in the numbers he didn't like, and he still said February 23 like it was a date on a timetable. I sat there wanting him to be right. After a while I stopped minding that I wanted it."
+"He wasn't trying to convince me. That's the part I wasn't ready for," Nikhil said. "He was doing the sums and he believed the sums. He was seeing things in the numbers he didn't like, and finally he said February 23 like it was a date on a timetable. I sat there wanting him to be right. After a while I stopped minding that I wanted it."
 
 Near the end his father asked what was weighing on him. What came into Nikhil's head was his wedding reception in 2016. People from his office had asked what his father did, and he said "consultant" instead of "astrologer", at three or four tables, to maybe forty people. His father was in the hall.
 
 "I always thought he hadn't heard," Nikhil said. "He said, I heard. I was standing right there. Then he went back to the almanac and finished the reading."
 
-Nikhil still says the planets have nothing to do with it. But now he realizes that the comfort one finds in the wise words of a sage is the medicine he had never believed in.
+Nikhil still says the planets have nothing to do with it. But now he realizes that the comfort one finds in the wise words of a sage is the medicine whose power he had never understood.
 
 Kestrel now has a new division, focused on Psychic Engineering.
 
