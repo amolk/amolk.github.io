@@ -329,7 +329,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(!a|
  if(id&&!S.some(s=>s.id==id))return;e.preventDefault();go(id)});
 document.getElementById('back').onclick=()=>{go('');document.getElementById('stand').scrollIntoView()};
 document.getElementById('prev').onclick=()=>{if(idx>0)go(S[idx-1].id)};document.getElementById('next').onclick=()=>{if(idx<S.length-1)go(S[idx+1].id)};
-addEventListener('keydown',e=>{if(idx<0||e.metaKey||e.ctrlKey)return;if(e.key=='ArrowLeft')document.getElementById('prev').click();if(e.key=='ArrowRight')document.getElementById('next').click();if(e.key=='Escape')document.getElementById('back').click()});
+addEventListener('keydown',e=>{if(idx<0||e.metaKey||e.ctrlKey)return;if((e.key=='ArrowLeft'||e.key=='ArrowRight')&&typeof aCur!='undefined'&&aCur&&!agBig()&&!/INPUT|TEXTAREA/.test(e.target.tagName)){e.preventDefault();aSeekV(aV()+(e.key=='ArrowLeft'?-10:10));return}if(e.key=='ArrowLeft')document.getElementById('prev').click();if(e.key=='ArrowRight')document.getElementById('next').click();if(e.key=='Escape')document.getElementById('back').click()});
 let tx=null;addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});addEventListener('touchend',e=>{if(idx<0||tx===null)return;const dx=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(dx)>110&&!getSelection().toString())(dx<0?document.getElementById('next'):document.getElementById('prev')).click()},{passive:true});
 
 // ---- audio: one player for the whole page, docked in the reader's top bar ----
@@ -509,7 +509,7 @@ art.addEventListener('pointerdown',e=>{const b=e.target.closest('.ag .bar');if(!
 art.addEventListener('pointermove',e=>{if(agDrag)agSeekAt(agDrag,e.clientX)});
 ['pointerup','pointercancel'].forEach(ev=>art.addEventListener(ev,()=>{if(!agDrag)return;agDrag.classList.remove('drag');agDrag=null;if(!agRaf)agTick()}));
 art.addEventListener('keydown',e=>{const b=e.target.closest('.ag .bar');if(!b||!agMine(b.closest('.ag')))return;
- if(e.key=='ArrowLeft'||e.key=='ArrowRight'){e.preventDefault();e.stopPropagation();aSeekV(aV()+(e.key=='ArrowLeft'?-5:5))}});
+ if(e.key=='ArrowLeft'||e.key=='ArrowRight'){e.preventDefault();e.stopPropagation();aSeekV(aV()+(e.key=='ArrowLeft'?-10:10))}});
 function agDock(){const g=agEl();let away=true;if(agMine(g)){const r=g.getBoundingClientRect();away=r.bottom<70||r.top>innerHeight}
  mp.classList.toggle('on',!!aCur&&away&&!agBig())}
 addEventListener('scroll',agDock,{passive:true});
