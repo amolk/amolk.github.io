@@ -618,6 +618,55 @@
   "speed": 0,
   "outcome": 0.5
  },
+ "briefcase": {
+  "caption": "Contractors bid on a house at auction in a gated community in north Scottsdale, Arizona, while a law graduate works on a regulatory comment in a driveway across the street. (Illustration)",
+  "chart": {
+   "type": "line",
+   "title": "Republican margin among U.S. voters under 40 with graduate degrees, national exit polls, 2020 to 2028",
+   "unit": "Republican margin, points",
+   "x_label": "National exit polls, 2020 to 2028",
+   "series": [
+    {
+     "label": "Under 40, graduate degree",
+     "points": [
+      [
+       2020,
+       -31
+      ],
+      [
+       2022,
+       -29
+      ],
+      [
+       2024,
+       -26
+      ],
+      [
+       2026,
+       -17
+      ],
+      [
+       2028,
+       11
+      ]
+     ]
+    }
+   ],
+   "annotations": [
+    {
+     "x": 2027,
+     "label": "Associate hiring falls 60%"
+    },
+    {
+     "x": 2028,
+     "label": "Corrigan elected"
+    }
+   ],
+   "note": "Source: national exit polls; 2022-2026 values are estimates between the two reported elections (fictional)"
+  },
+  "speed": 1,
+  "outcome": -0.5
+ },
  "later-twins": {
   "caption": "A later twin watching a home video of the older brother he never met, Leicester. (Illustration)",
   "chart": {
@@ -716,55 +765,6 @@
   "speed": 0,
   "outcome": 1
  },
- "briefcase": {
-  "caption": "Contractors bid on a house at auction in a gated community in north Scottsdale, Arizona, while a law graduate works on a regulatory comment in a driveway across the street. (Illustration)",
-  "chart": {
-   "type": "line",
-   "title": "Republican margin among U.S. voters under 40 with graduate degrees, national exit polls, 2020 to 2028",
-   "unit": "Republican margin, points",
-   "x_label": "National exit polls, 2020 to 2028",
-   "series": [
-    {
-     "label": "Under 40, graduate degree",
-     "points": [
-      [
-       2020,
-       -31
-      ],
-      [
-       2022,
-       -29
-      ],
-      [
-       2024,
-       -26
-      ],
-      [
-       2026,
-       -17
-      ],
-      [
-       2028,
-       11
-      ]
-     ]
-    }
-   ],
-   "annotations": [
-    {
-     "x": 2027,
-     "label": "Associate hiring falls 60%"
-    },
-    {
-     "x": 2028,
-     "label": "Corrigan elected"
-    }
-   ],
-   "note": "Source: national exit polls; 2022-2026 values are estimates between the two reported elections (fictional)"
-  },
-  "speed": 1,
-  "outcome": -0.5
- },
  "baby-boom": {
   "caption": "A former cram-school floor in Nishinomiya, Hyogo, where ten families now share a kitchen and a night rota. (Illustration)",
   "chart": {
@@ -859,6 +859,31 @@
     ]
    ],
    "note": "Source: Kestrel Bio trial protocol, Appendix F (fictional)"
+  },
+  "speed": 0,
+  "outcome": 0.5
+ },
+ "the-failures": {
+  "caption": "Maren Solheim lowers a nickel oxide film into the cryostat, NTNU, Trondheim. (Illustration)",
+  "chart": {
+   "type": "bar",
+   "title": "AI predictions of new materials tested by seven European labs, September 2028",
+   "unit": "predictions",
+   "bars": [
+    [
+     "Within the model's stated margin",
+     4851
+    ],
+    [
+     "Outside it, explained by lab error",
+     48
+    ],
+    [
+     "Unexplained failures",
+     13
+    ]
+   ],
+   "note": "Source: European lab consortium count (fictional)"
   },
   "speed": 0,
   "outcome": 0.5
