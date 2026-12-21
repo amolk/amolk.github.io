@@ -80,6 +80,29 @@ if (!motionPreference.matches && "IntersectionObserver" in window) {
   });
 }
 
+// Phones: the nav folds into a hamburger menu. Without this script the links stay visible.
+const menuHeader = document.querySelector(".home-header");
+const menuToggle = menuHeader?.querySelector("[data-menu-toggle]");
+if (menuHeader && menuToggle) {
+  const setOpen = (open) => {
+    menuHeader.classList.toggle("is-open", open);
+    menuToggle.setAttribute("aria-expanded", String(open));
+    menuToggle.setAttribute("aria-label", open ? "Close menu" : "Menu");
+  };
+  menuHeader.classList.add("has-menu");
+  menuToggle.hidden = false;
+  menuToggle.addEventListener("click", () => setOpen(!menuHeader.classList.contains("is-open")));
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menuHeader.classList.contains("is-open")) {
+      setOpen(false);
+      menuToggle.focus();
+    }
+  });
+  document.addEventListener("click", (event) => {
+    if (!menuHeader.contains(event.target)) setOpen(false);
+  });
+}
+
 // Large text or a very narrow screen can wrap the phone nav onto extra rows.
 // Center the wrapped rows and push the page content down by however much taller the header grew.
 const header = document.querySelector(".home-header");
