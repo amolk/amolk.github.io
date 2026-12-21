@@ -5,7 +5,7 @@
   --knee-label-font: 14px "Source Sans Pro", system-ui, sans-serif;
   position: relative;
   overflow: hidden;
-  height: max(100svh, 600px);
+  height: calc(max(100svh, 600px) + var(--knee-extra, 0px));
   background: #9fb0bc;
   touch-action: pan-y;
 }

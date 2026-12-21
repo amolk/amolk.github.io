@@ -32,7 +32,7 @@
   picker.hidden = false;
   fitWindow();
   const MINS = 0.15, MAXS = TNOW - T0, clampS = (s) => Math.min(Math.max(s, MINS), MAXS);
-  let span = MAXS, anim = 0, geom = [];
+  let span = MAXS, anim = 0, geom = [], extra = 0;
   const art = svg.querySelector(".knee-art");
   // The original artwork fills the hero above a band for the controls; the extended table fills the band.
   function edgeAt(W, H, band) {
@@ -59,11 +59,15 @@
     const xl = Math.max(W * 0.04, 20);
     // The newest project sits high up the ribbon, just under the site header, and on the paper.
     const nav = document.querySelector(".home-header"), navBottom = nav ? nav.getBoundingClientRect().bottom - sr.top : 80;
-    const top = Math.max(navBottom + (narrow ? 22 : 28), 60);
+    // On phones the title spans the width, so start the curve below it instead of running into it.
+    const top = Math.max(navBottom + (narrow ? 22 : 28), 60, narrow ? head.getBoundingClientRect().bottom - sr.top + 28 : 0);
     const xr = Math.min(E.xAtY(top) + 22 * E.s, W - 8);
     // Start the curve on the paper: about halfway into the ribbon's width, not on its top edge.
     const yb = Math.min(E.yAtX(xl) + 38 * E.s, barTop - picker.offsetHeight - 84);
     picker.style.top = yb + 46 + "px";
+    // Large text eats into the chart from above (header, title) and below (controls): make the hero taller so the curve keeps room.
+    const deficit = (narrow ? 240 : 0) - (yb - top);
+    if (deficit > 4 || (deficit < -4 && extra > 0)) { extra = Math.max(0, Math.round(extra + deficit / 0.85)); root.style.setProperty("--knee-extra", extra + "px"); return; }
     const vis = P.filter((p) => p.t >= zt), k0 = N - vis.length;
     const x = (t) => xl + ((t - zt) / span) * (xr - xl);
     const y = (k) => yb - ((k - k0) / Math.max(N - k0, 1)) * (yb - top);
@@ -123,7 +127,9 @@
     setTimeout(() => (location.href = a.getAttribute("href")), 480);
   });
   addEventListener("pageshow", () => { bloom.style.visibility = "hidden"; bloom.style.clipPath = ""; });
-  const refit = () => { fitWindow(); draw(); };
+  // Large text can push "Exponential." past the screen edge: shrink the title until its longest word fits.
+  const fitTitle = () => { head.style.fontSize = ""; const fs = parseFloat(getComputedStyle(head).fontSize); if (head.scrollWidth > head.clientWidth + 1) head.style.fontSize = Math.floor((fs * head.clientWidth) / head.scrollWidth) + "px"; };
+  const refit = () => { fitWindow(); fitTitle(); draw(); };
   const ro = new ResizeObserver(refit);
   ro.observe(svg);
   ro.observe(bar);

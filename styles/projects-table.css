@@ -272,3 +272,81 @@ button.ptable-pill:hover {
     box-shadow: 1px 0 0 var(--home-line);
   }
 }
+/* Phones: one card per project (name, tags, then a full-width timeline) instead of a table that scrolls sideways.
+   With large text the columns barely fit, so the tags got cut off and the timeline sat off screen. */
+@media (max-width: 600px) {
+  .ptable table,
+  .ptable thead,
+  .ptable tbody {
+    display: block;
+  }
+  .ptable tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    border-bottom: 1px solid var(--home-line);
+  }
+  .ptable tbody tr:last-child {
+    border-bottom: 0;
+  }
+  .ptable th,
+  .ptable td {
+    border-bottom: 0;
+  }
+  .ptable tbody tr:hover {
+    background: var(--home-tint);
+  }
+  .ptable tbody .ptable-name {
+    position: static;
+    min-width: 0;
+    max-width: none;
+    padding-bottom: 6px;
+    background: none;
+    box-shadow: none;
+  }
+  .ptable td.ptable-tags {
+    min-width: 0;
+    padding-top: 0;
+    padding-bottom: 4px;
+  }
+  .ptable .ptable-when,
+  .ptable td.ptable-when {
+    width: auto;
+    min-width: 0;
+    padding-top: 10px;
+  }
+  /* Header: the two sort buttons side by side, with the year axis across the full width below them,
+     lined up with each card's timeline. */
+  .ptable thead tr {
+    position: relative;
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+    padding-bottom: 26px;
+    background: var(--home-tint);
+  }
+  .ptable thead th {
+    position: static;
+  }
+  .ptable thead .ptable-tags {
+    display: none;
+  }
+  .ptable thead .ptable-when {
+    padding: 0;
+  }
+  .ptable thead .ptable-when button {
+    justify-content: flex-end;
+  }
+  .ptable-axis {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 8px;
+    margin: 0;
+  }
+  /* Label every other year so large text doesn't crowd them, and keep the first one inside the card. */
+  .ptable-axis span:nth-child(even) {
+    visibility: hidden;
+  }
+  .ptable-axis span:first-child {
+    transform: none;
+  }
+}
