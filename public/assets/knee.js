@@ -32,7 +32,7 @@
   picker.hidden = false;
   fitWindow();
   const MINS = 0.15, MAXS = TNOW - T0, clampS = (s) => Math.min(Math.max(s, MINS), MAXS);
-  let span = MAXS, anim = 0, geom = [];
+  let span = MAXS, anim = 0, geom = [], extra = 0;
   const art = svg.querySelector(".knee-art");
   // The original artwork fills the hero above a band for the controls; the extended table fills the band.
   function edgeAt(W, H, band) {
@@ -64,6 +64,9 @@
     // Start the curve on the paper: about halfway into the ribbon's width, not on its top edge.
     const yb = Math.min(E.yAtX(xl) + 38 * E.s, barTop - picker.offsetHeight - 84);
     picker.style.top = yb + 46 + "px";
+    // Large text eats into the chart from above (header, title) and below (controls): make the hero taller so the curve keeps room.
+    const deficit = (narrow ? 240 : 0) - (yb - top);
+    if (deficit > 4 || (deficit < -4 && extra > 0)) { extra = Math.max(0, Math.round(extra + deficit / 0.85)); root.style.setProperty("--knee-extra", extra + "px"); return; }
     const vis = P.filter((p) => p.t >= zt), k0 = N - vis.length;
     const x = (t) => xl + ((t - zt) / span) * (xr - xl);
     const y = (k) => yb - ((k - k0) / Math.max(N - k0, 1)) * (yb - top);
@@ -78,7 +81,7 @@
     let lastY = -1e9;
     const labels = [];
     const hrg = document.createRange(); hrg.selectNodeContents(head); const hr = hrg.getBoundingClientRect(), hx1 = hr.right - sr.left, hy1 = hr.bottom - sr.top;
-    measure.font = getComputedStyle(svg).getPropertyValue("--knee-label-font") || "14px sans-serif";
+    measure.font = (getComputedStyle(svg).getPropertyValue("--knee-label-font") || "14px sans-serif").replace(/[\d.]+px/, (m) => parseFloat(m) * textScale() + "px");
     [...geom].reverse().forEach((g) => {
       const x1 = g.x - 11, x0 = x1 - measure.measureText(g.p.title).width;
       const blocked = x0 < 6 || (x0 < hx1 && g.y - 8 < hy1) || g.y - lastY < 19 || geom.some((o) => o !== g && o.x > x0 - 8 && o.x < x1 + 4 && Math.abs(o.y - g.y) < 14);
@@ -123,7 +126,22 @@
     setTimeout(() => (location.href = a.getAttribute("href")), 480);
   });
   addEventListener("pageshow", () => { bloom.style.visibility = "hidden"; bloom.style.clipPath = ""; });
-  const refit = () => { fitWindow(); draw(); };
+  // Phones: keep the title in the left part of the hero so the dots can climb the orange band beside it,
+  // shrinking it when large text would make it run into them.
+  // Phones with a larger font setting scale every font size by some factor (text-size-adjust). Sizes set from here
+  // get that factor applied again, so measure it and divide it back out.
+  const textScale = () => { const t = document.createElement("span"); t.style.cssText = "position:absolute;visibility:hidden;font-size:100px"; root.appendChild(t); const k = parseFloat(getComputedStyle(t).fontSize) / 100 || 1; t.remove(); return k; };
+  const setSize = (el, px) => (el.style.fontSize = Math.round((px / textScale()) * 10) / 10 + "px");
+  const textWidth = (el) => { const r = document.createRange(); r.selectNodeContents(el); return r.getBoundingClientRect().width; };
+  const fitTitle = () => {
+    head.style.fontSize = "";
+    const W = root.clientWidth, room = (W < 600 ? W * 0.74 : W) - (head.getBoundingClientRect().left - root.getBoundingClientRect().left);
+    for (let i = 0; i < 3; i++) { const w = textWidth(head); if (w <= room + 1) break; setSize(head, Math.floor((parseFloat(getComputedStyle(head).fontSize) * room) / w)); }
+  };
+  // Legend and hint stay on one line each, at a smaller size if that's what it takes.
+  const fitLine = (el) => { el.style.fontSize = ""; for (let i = 0; i < 3 && el.scrollWidth > el.clientWidth + 1; i++) setSize(el, Math.max(9, (parseFloat(getComputedStyle(el).fontSize) * el.clientWidth) / el.scrollWidth - 0.2)); };
+  const legend = root.querySelector("[data-knee-legend]"), hint = root.querySelector(".knee-hint");
+  const refit = () => { fitWindow(); fitTitle(); fitLine(legend); fitLine(hint); draw(); };
   const ro = new ResizeObserver(refit);
   ro.observe(svg);
   ro.observe(bar);
