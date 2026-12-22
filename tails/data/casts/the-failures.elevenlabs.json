@@ -1,0 +1,21 @@
+{
+ "model": "eleven_v3",
+ "narrators": {
+  "Narrator 1": "standard:radio-male",
+  "Narrator 2": "standard:radio-female-british"
+ },
+ "characters": {
+  "Maren Solheim": "elevenlabs:SUVXSJC7hh41K4FtAVuH",
+  "Torbjørn Lie": "elevenlabs:GC1txXxPYDcfgO0KfuXm",
+  "Jonas Aaberg": "elevenlabs:Nx71NdDPCA3mcaxfmnWj",
+  "Henrik Moe": "elevenlabs:P3xBpN6XMFIq8y2YfW7P",
+  "former AI company employee": "elevenlabs:k5IgYJw2jfo6mO5HhagG"
+ },
+ "genders": {
+  "elevenlabs:SUVXSJC7hh41K4FtAVuH": "female",
+  "elevenlabs:GC1txXxPYDcfgO0KfuXm": "male",
+  "elevenlabs:Nx71NdDPCA3mcaxfmnWj": "male",
+  "elevenlabs:P3xBpN6XMFIq8y2YfW7P": "male",
+  "elevenlabs:k5IgYJw2jfo6mO5HhagG": "female"
+ }
+}

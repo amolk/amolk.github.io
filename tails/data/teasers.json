@@ -206,5 +206,21 @@
   "until": "... while I stopped minding that I wanted it.\"",
   "seconds": 41.3,
   "why": ""
+ },
+ "the-failures": {
+  "question": "What happens to science when the most valuable experiment is the one that proves the AI wrong?",
+  "say": "What happens to science when the most valuable experiment is the one that proves the AI wrong?",
+  "start": [
+   69,
+   3
+  ],
+  "end": [
+   77,
+   0
+  ],
+  "why": "It opens on robots that throw away every film matching the AI's prediction (so far, all of them), adds two sharp lines, 'you hope something is broken' and 'someone will make a wrong number', then fades as investors line up to back a lab whose job is to fail, leaving open whether the hunt for AI errors can stay honest.",
+  "from": "each film and throw away every one that ...",
+  "until": "... a bomlab if it turns the buyers down.",
+  "seconds": 40.6
  }
 }
