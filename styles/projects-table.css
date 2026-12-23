@@ -176,6 +176,15 @@
   border-radius: 4px;
   background: var(--home-accent);
 }
+/* The row highlight uses --home-tint, the same color as the track, so
+   darken the track and its year ticks while the row is highlighted. */
+.ptable tbody tr:hover .ptable-track {
+  background: var(--home-line);
+}
+.ptable tbody tr:hover .ptable-track i {
+  background: var(--home-muted);
+  opacity: 0.45;
+}
 .ptable-track.is-active b:last-child {
   background: #2f9e5b;
 }
