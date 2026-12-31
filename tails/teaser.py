@@ -180,18 +180,28 @@ def where_when(story):
     return place, f"{d:%A}, {d.day} {d:%B} {d.year}"
 
 
-def dateline(d, where, x=44, y=94):
-    """Where and when the story happens, top left under the dispatch label, in every frame (as on the site).
-    d must draw in RGBA mode, for the translucent backing that keeps it readable over bright art."""
+def header(d, label, where):
+    """The top of every frame, centred: the amber dispatch badge, then when the story happens (large capitals,
+    since the date matters most) and where. A dark fade behind it and soft shadows keep it readable over bright
+    art. d must draw in RGBA mode."""
     place, when = where
-    fb, fr = font(27, AV_DEMI), font(27, AV_MED)
-    sep, px, py, lh = "  ·  ", 14, 9, 36
-    one = fb.getlength(place) + fr.getlength(sep + when) <= W - 2 * x - 2 * px   # else the date goes under the place
-    w = fb.getlength(place) + fr.getlength(sep + when) if one else max(fb.getlength(place), fr.getlength(when))
-    d.rounded_rectangle((x, y, x + w + 2 * px, y + 2 * py + lh * (1 if one else 2) - 4), 6, fill=(0, 0, 0, 150))
-    d.text((x + px, y + py), place, font=fb, fill=(255, 255, 255))
-    if one: d.text((x + px + fb.getlength(place), y + py), sep + when, font=fr, fill=(222, 222, 222))
-    else: d.text((x + px, y + py + lh), when, font=fr, fill=(222, 222, 222))
+    for y in range(400):
+        d.line((0, y, W, y), fill=(0, 0, 0, int(240 * (1 - y / 400) ** 1.15)))
+    def text(xy, s, f, fill, track=0.0):
+        for off, c in (((2, 2), (0, 0, 0, 170)), ((0, 0), fill)):
+            tracked(d, (xy[0] + off[0], xy[1] + off[1]), s, f, c, track) if track else d.text((xy[0] + off[0], xy[1] + off[1]), s, font=f, fill=c)
+    def fit(s, size, face, track, maxw=W - 120):
+        while size > 20 and (sum(font(size, face).getlength(c) + size * track for c in s) - size * track) > maxw: size -= 1
+        f = font(size, face)
+        return f, sum(f.getlength(c) + size * track for c in s) - size * track
+    bf = font(24, AV_BOLD)
+    bw = sum(bf.getlength(c) + bf.size * 0.16 for c in label) - bf.size * 0.16
+    pill(d, ((W - bw) / 2 - 18, 40), label, bf, (10, 10, 10), AMBER)
+    date = when.upper()
+    df, dw = fit(date, 44, AV_HEAVY, 0.04)
+    text(((W - dw) / 2, 98), date, df, (255, 255, 255), 0.04)
+    pf, pw = fit(place, 32, AV_MED, 0)
+    text(((W - pw) / 2, 156), place, pf, (225, 215, 195))
 
 
 def pill(d, xy, text, f, fg, bg, pad=(18, 9), track=0.16):
@@ -269,9 +279,6 @@ def frames(hero, words, t_audio, url, credit, label, where):
     grad = Image.new("L", (1, H))
     for y in range(H): grad.putpixel((0, y), int(235 * ease((y - H * 0.45) / (H * 0.5))))
     grad = grad.resize((W, H))
-    topg = Image.new("L", (1, H))
-    for y in range(H): topg.putpixel((0, y), int(150 * (1 - ease(y / 170))))
-    topg = topg.resize((W, H))
     black = Image.new("RGB", (W, H), (0, 0, 0))
     cf, lab = font(54, AV_HEAVY), font(24, AV_BOLD)
     pg = pages(words, cf, W - 140)
@@ -287,11 +294,9 @@ def frames(hero, words, t_audio, url, credit, label, where):
 
     def frame(t):
         im = darken(kenburns(t), 0.3 + 0.7 * ease(t / FADE_IN))        # rise from dim with the voice
-        im = Image.composite(black, im, grad); im = Image.composite(black, im, topg)
+        im = Image.composite(black, im, grad)      # the top is darkened by header()
         d = ImageDraw.Draw(im, "RGBA")
-        pill(d, (44, 40), label, lab, (10, 10, 10), AMBER)
-        tracked(d, (W - 44, 47), SERIES, lab, (240, 240, 240), 0.12, anchor_right=True)
-        dateline(d, where)
+        header(d, label, where)
         p = next((p for t0, t1, p in pg if t0 <= t < t1), None)
         if p:
             pos, n = layout(p, cf, W - 140, 70)
@@ -330,10 +335,8 @@ def intro(hero, question, bridge, setting, t_bridge, t_cut, label, where):
         x0 = max(min(0.30 * src.width - cw / 2, src.width - cw), 0)
         y0 = max(min(0.52 * src.height - cw / 2, src.height - cw), 0)
         im = darken(src.resize((W, H), Image.Resampling.BILINEAR, box=(x0, y0, x0 + cw, y0 + cw)), 0.36).convert("RGBA")
-        over = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(over)
-        pill(d, (44, 40), label, lab, (10, 10, 10), AMBER)
-        tracked(d, (W - 44, 47), SERIES, lab, (240, 240, 240), 0.12, anchor_right=True)
-        dateline(d, where)
+        over = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(over, "RGBA")
+        header(d, label, where)
         a = 1 - ease((t - t_bridge + 0.4) / 0.35)
         if a > 0:
             spoken(d, question, LEAD, t, qf, H * 0.5, a)
